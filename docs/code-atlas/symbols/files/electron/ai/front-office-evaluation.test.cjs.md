@@ -25,12 +25,9 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 - [&lt;anonymous@110:98&gt;](<front-office-evaluation.test.cjs.md#s-a3e3d5e23dcba832>) (ArrowFunction)
 - [&lt;anonymous@164:78&gt;](<front-office-evaluation.test.cjs.md#s-2485d4aeddeadc95>) (ArrowFunction)
 - [&lt;anonymous@164:78&gt;.A](<front-office-evaluation.test.cjs.md#s-18ca0aaf5f7cb93c>) (ArrowFunction)
-- [&lt;anonymous@183:111&gt;](<front-office-evaluation.test.cjs.md#s-17e1bbffa0618973>) (ArrowFunction)
-- [&lt;anonymous@183:111&gt;.&lt;anonymous@190:38&gt;](<front-office-evaluation.test.cjs.md#s-d5db8162c88c3ee4>) (ArrowFunction)
-- [&lt;anonymous@183:111&gt;.get](<front-office-evaluation.test.cjs.md#s-7d43d282ac6892ab>) (ArrowFunction)
-- [&lt;anonymous@237:5&gt;](<front-office-evaluation.test.cjs.md#s-ef8fa49271a8596e>) (ArrowFunction)
-- [&lt;anonymous@237:5&gt;.get](<front-office-evaluation.test.cjs.md#s-32770249347623de>) (ArrowFunction)
-- [&lt;anonymous@237:5&gt;.providerFor](<front-office-evaluation.test.cjs.md#s-9e48a4694361af44>) (ArrowFunction)
+- [&lt;anonymous@196:5&gt;](<front-office-evaluation.test.cjs.md#s-af53a2d3ea01a8d7>) (ArrowFunction)
+- [&lt;anonymous@196:5&gt;.get](<front-office-evaluation.test.cjs.md#s-ff0f07028a74facc>) (ArrowFunction)
+- [&lt;anonymous@196:5&gt;.providerFor](<front-office-evaluation.test.cjs.md#s-8124bf8d16b10a3c>) (ArrowFunction)
 
 <a id="s-df848e878cccac35"></a>
 
@@ -50,7 +47,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 13.
+Unresolved / external call sites: 12.
 
 - require — module-loader; [electron/ai/front-office-evaluation.test.cjs:1](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L1>)
 - require — module-loader; [electron/ai/front-office-evaluation.test.cjs:2](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L2>)
@@ -60,7 +57,7 @@ Unresolved / external call sites: 13.
 - require — module-loader; [electron/ai/front-office-evaluation.test.cjs:16](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L16>)
 - test — external-or-dynamic-dispatch; [electron/ai/front-office-evaluation.test.cjs:18](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L18>)
 - test — external-or-dynamic-dispatch; [electron/ai/front-office-evaluation.test.cjs:30](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L30>)
-- 5 additional sites in [symbol-index.json](<../../../symbol-index.json>).
+- 4 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
@@ -716,126 +713,11 @@ Unresolved / external call sites: 1.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-17e1bbffa0618973"></a>
+<a id="s-af53a2d3ea01a8d7"></a>
 
-## &lt;anonymous@183:111&gt;
+## &lt;anonymous@196:5&gt;
 
-[electron/ai/front-office-evaluation.test.cjs:183](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L183>) · ArrowFunction · test · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/ai/front-office-evaluation.test.cjs](<front-office-evaluation.test.cjs.md#s-df848e878cccac35>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| t | any | compiler-inferred | required |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [defaultConfig](<llm-front-office/experiment-contracts.cjs.md#s-fc7106338dbce48b>) — [electron/ai/front-office-evaluation.test.cjs:185](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L185>)
-- [createLLMClient](<llm-front-office/provider-gateway.cjs.md#s-865c43e6ea2bf755>) — [electron/ai/front-office-evaluation.test.cjs:201](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L201>)
-- [createLLMClient.complete](<llm-front-office/provider-gateway.cjs.md#s-52f9a78e18c7a535>) — [electron/ai/front-office-evaluation.test.cjs:213](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L213>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 10.
-
-- t.mock.method — external-or-dynamic-dispatch; [electron/ai/front-office-evaluation.test.cjs:190](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L190>)
-- assert.equal — external-or-dynamic-dispatch; [electron/ai/front-office-evaluation.test.cjs:214](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L214>)
-- assert.equal — external-or-dynamic-dispatch; [electron/ai/front-office-evaluation.test.cjs:215](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L215>)
-- assert.deepEqual — external-or-dynamic-dispatch; [electron/ai/front-office-evaluation.test.cjs:216](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L216>)
-- assert.equal — external-or-dynamic-dispatch; [electron/ai/front-office-evaluation.test.cjs:217](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L217>)
-- assert.equal — external-or-dynamic-dispatch; [electron/ai/front-office-evaluation.test.cjs:218](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L218>)
-- assert.deepEqual — external-or-dynamic-dispatch; [electron/ai/front-office-evaluation.test.cjs:219](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L219>)
-- assert.equal — external-or-dynamic-dispatch; [electron/ai/front-office-evaluation.test.cjs:220](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L220>)
-- 2 additional sites in [symbol-index.json](<../../../symbol-index.json>).
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-d5db8162c88c3ee4"></a>
-
-## &lt;anonymous@183:111&gt;.&lt;anonymous@190:38&gt;
-
-[electron/ai/front-office-evaluation.test.cjs:190](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L190>) · ArrowFunction · test · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [&lt;anonymous@183:111&gt;](<front-office-evaluation.test.cjs.md#s-17e1bbffa0618973>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| url | any | compiler-inferred | required |
-| init | any | compiler-inferred | required |
-
-Returns: unknown (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 3.
-
-- calls.push — external-or-dynamic-dispatch; [electron/ai/front-office-evaluation.test.cjs:191](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L191>)
-- JSON.parse — external-or-dynamic-dispatch; [electron/ai/front-office-evaluation.test.cjs:193](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L193>)
-- Response — external-or-dynamic-dispatch; [electron/ai/front-office-evaluation.test.cjs:196](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L196>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-7d43d282ac6892ab"></a>
-
-## &lt;anonymous@183:111&gt;.get
-
-[electron/ai/front-office-evaluation.test.cjs:206](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L206>) · ArrowFunction · test · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [&lt;anonymous@183:111&gt;](<front-office-evaluation.test.cjs.md#s-17e1bbffa0618973>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| alias | any | compiler-inferred | required |
-
-Returns: unknown (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 1.
-
-- aliases.push — external-or-dynamic-dispatch; [electron/ai/front-office-evaluation.test.cjs:207](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L207>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-ef8fa49271a8596e"></a>
-
-## &lt;anonymous@237:5&gt;
-
-[electron/ai/front-office-evaluation.test.cjs:237](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L237>) · ArrowFunction · test · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/front-office-evaluation.test.cjs:196](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L196>) · ArrowFunction · test · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -851,11 +733,11 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [OpenRouterProvider.constructor](<providers/openrouter-provider.cjs.md#s-e3644ae28bea5ca5>) — [electron/ai/front-office-evaluation.test.cjs:245](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L245>)
-- [NvidiaProvider](<providers/nvidia-provider.cjs.md#s-72fe974a679af8ae>) — [electron/ai/front-office-evaluation.test.cjs:246](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L246>)
-- [defaultConfig](<llm-front-office/experiment-contracts.cjs.md#s-fc7106338dbce48b>) — [electron/ai/front-office-evaluation.test.cjs:247](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L247>)
-- [createLLMClient.complete](<llm-front-office/provider-gateway.cjs.md#s-52f9a78e18c7a535>) — [electron/ai/front-office-evaluation.test.cjs:253](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L253>)
-- [createLLMClient](<llm-front-office/provider-gateway.cjs.md#s-865c43e6ea2bf755>) — [electron/ai/front-office-evaluation.test.cjs:253](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L253>)
+- [OpenRouterProvider.constructor](<providers/openrouter-provider.cjs.md#s-e3644ae28bea5ca5>) — [electron/ai/front-office-evaluation.test.cjs:204](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L204>)
+- [NvidiaProvider](<providers/nvidia-provider.cjs.md#s-72fe974a679af8ae>) — [electron/ai/front-office-evaluation.test.cjs:205](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L205>)
+- [defaultConfig](<llm-front-office/experiment-contracts.cjs.md#s-34da979e2a21b4c8>) — [electron/ai/front-office-evaluation.test.cjs:206](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L206>)
+- [createLLMClient.complete](<llm-front-office/provider-gateway.cjs.md#s-4c649650046f0f34>) — [electron/ai/front-office-evaluation.test.cjs:212](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L212>)
+- [createLLMClient](<llm-front-office/provider-gateway.cjs.md#s-64c8ca8e957a8acc>) — [electron/ai/front-office-evaluation.test.cjs:212](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L212>)
 
 **Called by (statically resolved):**
 
@@ -863,27 +745,27 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 5.
 
-- require — module-loader; [electron/ai/front-office-evaluation.test.cjs:240](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L240>)
-- require — module-loader; [electron/ai/front-office-evaluation.test.cjs:241](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L241>)
-- assert.equal — external-or-dynamic-dispatch; [electron/ai/front-office-evaluation.test.cjs:261](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L261>)
-- assert.equal — external-or-dynamic-dispatch; [electron/ai/front-office-evaluation.test.cjs:262](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L262>)
-- response.content.trim — external-or-dynamic-dispatch; [electron/ai/front-office-evaluation.test.cjs:262](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L262>)
+- require — module-loader; [electron/ai/front-office-evaluation.test.cjs:199](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L199>)
+- require — module-loader; [electron/ai/front-office-evaluation.test.cjs:200](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L200>)
+- assert.equal — external-or-dynamic-dispatch; [electron/ai/front-office-evaluation.test.cjs:220](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L220>)
+- assert.equal — external-or-dynamic-dispatch; [electron/ai/front-office-evaluation.test.cjs:221](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L221>)
+- response.content.trim — external-or-dynamic-dispatch; [electron/ai/front-office-evaluation.test.cjs:221](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L221>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-32770249347623de"></a>
+<a id="s-ff0f07028a74facc"></a>
 
-## &lt;anonymous@237:5&gt;.get
+## &lt;anonymous@196:5&gt;.get
 
-[electron/ai/front-office-evaluation.test.cjs:242](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L242>) · ArrowFunction · test · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/front-office-evaluation.test.cjs:201](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L201>) · ArrowFunction · test · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@237:5&gt;](<front-office-evaluation.test.cjs.md#s-ef8fa49271a8596e>).
+Lexical owner: [&lt;anonymous@196:5&gt;](<front-office-evaluation.test.cjs.md#s-af53a2d3ea01a8d7>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -906,17 +788,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-9e48a4694361af44"></a>
+<a id="s-8124bf8d16b10a3c"></a>
 
-## &lt;anonymous@237:5&gt;.providerFor
+## &lt;anonymous@196:5&gt;.providerFor
 
-[electron/ai/front-office-evaluation.test.cjs:257](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L257>) · ArrowFunction · test · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/front-office-evaluation.test.cjs:216](<../../../../../../electron/ai/front-office-evaluation.test.cjs#L216>) · ArrowFunction · test · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@237:5&gt;](<front-office-evaluation.test.cjs.md#s-ef8fa49271a8596e>).
+Lexical owner: [&lt;anonymous@196:5&gt;](<front-office-evaluation.test.cjs.md#s-af53a2d3ea01a8d7>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |

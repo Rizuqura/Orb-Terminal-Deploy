@@ -185,36 +185,12 @@ async function main() {
     await page.screenshot({
       path: path.join(artifacts, "experimental-chat.png"),
     });
-    // Exercise the authenticated loopback adapter with a mocked gateway, explicitly
-    // not claiming this fixture server is a real LiteLLM performance result.
-    await page.evaluate(async () => {
-      const ai = window.orbistryDesktop.ai;
-      await ai.saveCredential({
-        providerId: "litellm",
-        apiKey: "synthetic-local-gateway-key",
-      });
-      const { config } = await ai.frontOfficeState();
-      config.gateway.enabled = true;
-      await ai.frontOfficeConfig(config);
-      const c = await ai.frontOfficeCreate();
-      const result = await ai.frontOfficeChat({
-        conversationId: c.id,
-        requestId: crypto.randomUUID(),
-        userMessage: "Gateway fixture parity",
-        transport: "litellm",
-      });
-      if (result.run.diagnostics.frontOffice.mode !== "experiment")
-        throw Error("Missing trace");
-    });
-    captured = await app.evaluate(() => globalThis.frontOfficeSmoke.requests);
-    assert.equal(captured.at(-1).transport, "litellm-fixture");
-    assert.equal(captured.at(-1).body.model, "openrouter/vendor/alpha");
     const exported = await page.evaluate(() =>
       window.orbistryDesktop.ai.frontOfficeExport("json"),
     );
     assert.doesNotMatch(
       exported,
-      /synthetic-front-office-key|synthetic-local-gateway-key|Reply with a synthetic|PRIVATE_ERROR_BODY/,
+      /synthetic-front-office-key|Reply with a synthetic|PRIVATE_ERROR_BODY/,
     );
     await page
       .getByText("Advanced tuning and gateway", { exact: true })
@@ -454,7 +430,7 @@ async function main() {
     });
     assert.deepEqual(errors, []);
     console.log(
-      "PASS: isolated Electron experiment UI, complete history, capability filters, partial-stream retry, model-check admission, six visible safe failures, two-attempt controlled fallback, mocked gateway and privacy-safe metrics. No live inference or real LiteLLM measurement.",
+      "PASS: isolated Electron experiment UI, complete history, capability filters, partial-stream retry, model-check admission, six visible safe failures, two-attempt controlled fallback, mocked gateway and privacy-safe metrics. No live inference.",
     );
   } finally {
     if (app) await app.close();

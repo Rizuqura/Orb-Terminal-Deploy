@@ -544,18 +544,13 @@ export function useChatRuntime({
     creationId: string,
     includeAgentKnowledge = false,
     contextFile?: ConstructionFileBinding,
-    engineOnly = false,
   ) =>
     operate(async (client, current) => {
       const value = await client.createConversation({
         agentId: gateway ? "orbistry-universe-gateway" : agentRef.current,
-        ...(engineOnly
-          ? { engineOnly: true }
-          : contextFile
-            ? { contextFile }
-            : { contextBoxId }),
+        ...(contextFile ? { contextFile } : { contextBoxId }),
         creationId,
-        ...(!engineOnly && includeAgentKnowledge
+        ...(includeAgentKnowledge
           ? { includeAgentKnowledge }
           : {}),
       });
@@ -1234,9 +1229,6 @@ export function useChatRuntime({
     editContextBox,
     switchContextBox,
     creatingChat,
-    hasEngine: !!agent?.construction?.active?.nodes.some(
-      (n) => n.kind === "Engine" && n.config.engineId === "chronoz",
-    ),
     createChat,
     saveContextBox,
     renameContextBox,

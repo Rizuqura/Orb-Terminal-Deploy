@@ -1,7 +1,7 @@
 const fs = require("node:fs/promises");
 const path = require("node:path");
 
-/** Extracts optional historical documentation for an offline Engine package. An explicitly absent report is disclosed in the artifact and points to its bundled README; unreadable/malformed existing reports still abort packaging. */
+/** Extracts one explicitly marked section from the consolidated historical reports. */
 async function reportSection(repository, slug) {
   if (!/^[a-z0-9.-]+$/.test(slug)) throw Error("Invalid report section.");
   let text;

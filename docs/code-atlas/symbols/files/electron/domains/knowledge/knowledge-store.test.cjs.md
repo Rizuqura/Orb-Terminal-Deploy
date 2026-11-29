@@ -159,11 +159,11 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [parseKnowledgeIndex](<../indexing/knowledge-index.cjs.md#s-d6105072a8fa3f5f>) — [electron/domains/knowledge/knowledge-store.test.cjs:63](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L63>)
-- [parseKnowledgeIndex](<../indexing/knowledge-index.cjs.md#s-d6105072a8fa3f5f>) — [electron/domains/knowledge/knowledge-store.test.cjs:76](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L76>)
-- [parseKnowledgeIndex](<../indexing/knowledge-index.cjs.md#s-d6105072a8fa3f5f>) — [electron/domains/knowledge/knowledge-store.test.cjs:88](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L88>)
-- [parseKnowledgeIndex](<../indexing/knowledge-index.cjs.md#s-d6105072a8fa3f5f>) — [electron/domains/knowledge/knowledge-store.test.cjs:90](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L90>)
-- [parseKnowledgeIndex](<../indexing/knowledge-index.cjs.md#s-d6105072a8fa3f5f>) — [electron/domains/knowledge/knowledge-store.test.cjs:94](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L94>)
+- [parseKnowledgeIndex](<../indexing/knowledge-index.cjs.md#s-3df08f93105e7e65>) — [electron/domains/knowledge/knowledge-store.test.cjs:63](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L63>)
+- [parseKnowledgeIndex](<../indexing/knowledge-index.cjs.md#s-3df08f93105e7e65>) — [electron/domains/knowledge/knowledge-store.test.cjs:76](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L76>)
+- [parseKnowledgeIndex](<../indexing/knowledge-index.cjs.md#s-3df08f93105e7e65>) — [electron/domains/knowledge/knowledge-store.test.cjs:88](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L88>)
+- [parseKnowledgeIndex](<../indexing/knowledge-index.cjs.md#s-3df08f93105e7e65>) — [electron/domains/knowledge/knowledge-store.test.cjs:90](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L90>)
+- [parseKnowledgeIndex](<../indexing/knowledge-index.cjs.md#s-3df08f93105e7e65>) — [electron/domains/knowledge/knowledge-store.test.cjs:94](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L94>)
 
 **Called by (statically resolved):**
 
@@ -271,13 +271,13 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [readKnowledgeIndex](<knowledge-store.cjs.md#s-c0c55e94f399d0ad>) — [electron/domains/knowledge/knowledge-store.test.cjs:108](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L108>)
-- [saveKnowledgeIndex](<knowledge-store.cjs.md#s-23c92923d2d74292>) — [electron/domains/knowledge/knowledge-store.test.cjs:115](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L115>)
-- [saveKnowledgeIndex](<knowledge-store.cjs.md#s-23c92923d2d74292>) — [electron/domains/knowledge/knowledge-store.test.cjs:124](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L124>)
-- [readKnowledgeIndex](<knowledge-store.cjs.md#s-c0c55e94f399d0ad>) — [electron/domains/knowledge/knowledge-store.test.cjs:136](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L136>)
-- [readKnowledgeIndex](<knowledge-store.cjs.md#s-c0c55e94f399d0ad>) — [electron/domains/knowledge/knowledge-store.test.cjs:137](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L137>)
-- [saveKnowledgeIndex](<knowledge-store.cjs.md#s-23c92923d2d74292>) — [electron/domains/knowledge/knowledge-store.test.cjs:139](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L139>)
-- [readKnowledgeIndex](<knowledge-store.cjs.md#s-c0c55e94f399d0ad>) — [electron/domains/knowledge/knowledge-store.test.cjs:148](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L148>)
+- [readKnowledgeIndex](<knowledge-store.cjs.md#s-4c0c3edfce30b184>) — [electron/domains/knowledge/knowledge-store.test.cjs:108](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L108>)
+- [saveKnowledgeIndex](<knowledge-store.cjs.md#s-f5cf3fded367d084>) — [electron/domains/knowledge/knowledge-store.test.cjs:115](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L115>)
+- [saveKnowledgeIndex](<knowledge-store.cjs.md#s-f5cf3fded367d084>) — [electron/domains/knowledge/knowledge-store.test.cjs:124](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L124>)
+- [readKnowledgeIndex](<knowledge-store.cjs.md#s-4c0c3edfce30b184>) — [electron/domains/knowledge/knowledge-store.test.cjs:136](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L136>)
+- [readKnowledgeIndex](<knowledge-store.cjs.md#s-4c0c3edfce30b184>) — [electron/domains/knowledge/knowledge-store.test.cjs:137](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L137>)
+- [saveKnowledgeIndex](<knowledge-store.cjs.md#s-f5cf3fded367d084>) — [electron/domains/knowledge/knowledge-store.test.cjs:139](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L139>)
+- [readKnowledgeIndex](<knowledge-store.cjs.md#s-4c0c3edfce30b184>) — [electron/domains/knowledge/knowledge-store.test.cjs:148](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L148>)
 
 **Called by (statically resolved):**
 
@@ -385,11 +385,11 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [saveKnowledgeIndex](<knowledge-store.cjs.md#s-23c92923d2d74292>) — [electron/domains/knowledge/knowledge-store.test.cjs:158](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L158>)
-- [saveKnowledgeIndex](<knowledge-store.cjs.md#s-23c92923d2d74292>) — [electron/domains/knowledge/knowledge-store.test.cjs:174](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L174>)
-- [saveKnowledgeIndex](<knowledge-store.cjs.md#s-23c92923d2d74292>) — [electron/domains/knowledge/knowledge-store.test.cjs:186](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L186>)
-- [saveKnowledgeIndex](<knowledge-store.cjs.md#s-23c92923d2d74292>) — [electron/domains/knowledge/knowledge-store.test.cjs:191](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L191>)
-- [validateKnowledgeIndex](<knowledge-store.cjs.md#s-a34679b5e2ad30eb>) — [electron/domains/knowledge/knowledge-store.test.cjs:197](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L197>)
+- [saveKnowledgeIndex](<knowledge-store.cjs.md#s-f5cf3fded367d084>) — [electron/domains/knowledge/knowledge-store.test.cjs:158](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L158>)
+- [saveKnowledgeIndex](<knowledge-store.cjs.md#s-f5cf3fded367d084>) — [electron/domains/knowledge/knowledge-store.test.cjs:174](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L174>)
+- [saveKnowledgeIndex](<knowledge-store.cjs.md#s-f5cf3fded367d084>) — [electron/domains/knowledge/knowledge-store.test.cjs:186](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L186>)
+- [saveKnowledgeIndex](<knowledge-store.cjs.md#s-f5cf3fded367d084>) — [electron/domains/knowledge/knowledge-store.test.cjs:191](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L191>)
+- [validateKnowledgeIndex](<knowledge-store.cjs.md#s-1a5da3a57f3f493c>) — [electron/domains/knowledge/knowledge-store.test.cjs:197](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L197>)
 
 **Called by (statically resolved):**
 
@@ -465,13 +465,13 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [saveKnowledgeIndex](<knowledge-store.cjs.md#s-23c92923d2d74292>) — [electron/domains/knowledge/knowledge-store.test.cjs:207](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L207>)
-- [previewKnowledgeSource](<knowledge-store.cjs.md#s-5b3b21e330d3d260>) — [electron/domains/knowledge/knowledge-store.test.cjs:225](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L225>)
-- [previewKnowledgeSource](<knowledge-store.cjs.md#s-5b3b21e330d3d260>) — [electron/domains/knowledge/knowledge-store.test.cjs:242](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L242>)
-- [previewKnowledgeSource](<knowledge-store.cjs.md#s-5b3b21e330d3d260>) — [electron/domains/knowledge/knowledge-store.test.cjs:246](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L246>)
-- [previewKnowledgeSource](<knowledge-store.cjs.md#s-5b3b21e330d3d260>) — [electron/domains/knowledge/knowledge-store.test.cjs:251](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L251>)
-- [readKnowledgeIndex](<knowledge-store.cjs.md#s-c0c55e94f399d0ad>) — [electron/domains/knowledge/knowledge-store.test.cjs:255](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L255>)
-- [previewKnowledgeSource](<knowledge-store.cjs.md#s-5b3b21e330d3d260>) — [electron/domains/knowledge/knowledge-store.test.cjs:260](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L260>)
+- [saveKnowledgeIndex](<knowledge-store.cjs.md#s-f5cf3fded367d084>) — [electron/domains/knowledge/knowledge-store.test.cjs:207](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L207>)
+- [previewKnowledgeSource](<knowledge-store.cjs.md#s-a88534ef3749fde8>) — [electron/domains/knowledge/knowledge-store.test.cjs:225](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L225>)
+- [previewKnowledgeSource](<knowledge-store.cjs.md#s-a88534ef3749fde8>) — [electron/domains/knowledge/knowledge-store.test.cjs:242](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L242>)
+- [previewKnowledgeSource](<knowledge-store.cjs.md#s-a88534ef3749fde8>) — [electron/domains/knowledge/knowledge-store.test.cjs:246](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L246>)
+- [previewKnowledgeSource](<knowledge-store.cjs.md#s-a88534ef3749fde8>) — [electron/domains/knowledge/knowledge-store.test.cjs:251](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L251>)
+- [readKnowledgeIndex](<knowledge-store.cjs.md#s-4c0c3edfce30b184>) — [electron/domains/knowledge/knowledge-store.test.cjs:255](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L255>)
+- [previewKnowledgeSource](<knowledge-store.cjs.md#s-a88534ef3749fde8>) — [electron/domains/knowledge/knowledge-store.test.cjs:260](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L260>)
 
 **Called by (statically resolved):**
 
@@ -612,12 +612,12 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [saveKnowledgeIndex](<knowledge-store.cjs.md#s-23c92923d2d74292>) — [electron/domains/knowledge/knowledge-store.test.cjs:270](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L270>)
-- [saveKnowledgeIndex](<knowledge-store.cjs.md#s-23c92923d2d74292>) — [electron/domains/knowledge/knowledge-store.test.cjs:271](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L271>)
-- [readKnowledgeIndex](<knowledge-store.cjs.md#s-c0c55e94f399d0ad>) — [electron/domains/knowledge/knowledge-store.test.cjs:277](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L277>)
-- [readKnowledgeIndex](<knowledge-store.cjs.md#s-c0c55e94f399d0ad>) — [electron/domains/knowledge/knowledge-store.test.cjs:278](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L278>)
-- [readKnowledgeIndex](<knowledge-store.cjs.md#s-c0c55e94f399d0ad>) — [electron/domains/knowledge/knowledge-store.test.cjs:287](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L287>)
-- [saveKnowledgeIndex](<knowledge-store.cjs.md#s-23c92923d2d74292>) — [electron/domains/knowledge/knowledge-store.test.cjs:289](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L289>)
+- [saveKnowledgeIndex](<knowledge-store.cjs.md#s-f5cf3fded367d084>) — [electron/domains/knowledge/knowledge-store.test.cjs:270](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L270>)
+- [saveKnowledgeIndex](<knowledge-store.cjs.md#s-f5cf3fded367d084>) — [electron/domains/knowledge/knowledge-store.test.cjs:271](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L271>)
+- [readKnowledgeIndex](<knowledge-store.cjs.md#s-4c0c3edfce30b184>) — [electron/domains/knowledge/knowledge-store.test.cjs:277](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L277>)
+- [readKnowledgeIndex](<knowledge-store.cjs.md#s-4c0c3edfce30b184>) — [electron/domains/knowledge/knowledge-store.test.cjs:278](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L278>)
+- [readKnowledgeIndex](<knowledge-store.cjs.md#s-4c0c3edfce30b184>) — [electron/domains/knowledge/knowledge-store.test.cjs:287](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L287>)
+- [saveKnowledgeIndex](<knowledge-store.cjs.md#s-f5cf3fded367d084>) — [electron/domains/knowledge/knowledge-store.test.cjs:289](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L289>)
 
 **Called by (statically resolved):**
 

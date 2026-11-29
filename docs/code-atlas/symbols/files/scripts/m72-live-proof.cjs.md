@@ -71,7 +71,7 @@ Returns: any (compiler-inferred). Implementation present.
 - [createContextOrchestrator](<../electron/ai/orchestrator.cjs.md#s-c34acea6475035a9>) — [scripts/m72-live-proof.cjs:31](<../../../../../scripts/m72-live-proof.cjs#L31>)
 - [OllamaProvider.constructor](<../electron/ai/providers/ollama-provider.cjs.md#s-6a0c68a6d6f2569c>) — [scripts/m72-live-proof.cjs:34](<../../../../../scripts/m72-live-proof.cjs#L34>)
 - [createContextOrchestrator.run](<../electron/ai/orchestrator.cjs.md#s-be352215519f7acf>) — [scripts/m72-live-proof.cjs:37](<../../../../../scripts/m72-live-proof.cjs#L37>)
-- [listModelRuns](<../electron/ai/run-store.cjs.md#s-4c5761eaea31276f>) — [scripts/m72-live-proof.cjs:49](<../../../../../scripts/m72-live-proof.cjs#L49>)
+- [listModelRuns](<../electron/ai/run-store.cjs.md#s-a86530240ff2b311>) — [scripts/m72-live-proof.cjs:49](<../../../../../scripts/m72-live-proof.cjs#L49>)
 
 **Called by (statically resolved):**
 
@@ -179,7 +179,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [createModelRun](<../electron/ai/run-store.cjs.md#s-0abf05c0db6341b7>) — [scripts/m72-live-proof.cjs:35](<../../../../../scripts/m72-live-proof.cjs#L35>)
+- [createModelRun](<../electron/ai/run-store.cjs.md#s-a3b34d1f7c7ffa08>) — [scripts/m72-live-proof.cjs:35](<../../../../../scripts/m72-live-proof.cjs#L35>)
 
 **Called by (statically resolved):**
 

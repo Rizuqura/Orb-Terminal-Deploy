@@ -9,18 +9,15 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 - [electron/ai/agents/entity-agent-protocol.cjs](<entity-agent-protocol.cjs.md#s-f770a0e0024db4e4>) (Module)
 - [identifier](<entity-agent-protocol.cjs.md#s-80b93c975cefbbb6>) (SchemaBinding)
 - [hash](<entity-agent-protocol.cjs.md#s-438b30ce597f8c49>) (SchemaBinding)
-- [fields](<entity-agent-protocol.cjs.md#s-80c4809e749d3cb4>) (SchemaBinding)
-- [proposalSchema](<entity-agent-protocol.cjs.md#s-94a1ca9c4e55965a>) (SchemaBinding)
-- [responseFormat](<entity-agent-protocol.cjs.md#s-b5b9946d444095ac>) (SchemaBinding)
-- [contracts](<entity-agent-protocol.cjs.md#s-2b94e6560a124e70>) (SchemaBinding)
-- [instruction](<entity-agent-protocol.cjs.md#s-3edbf301152a741a>) (VariableDeclaration)
-- [isEntityProtocolFormat](<entity-agent-protocol.cjs.md#s-72db01d3c7bc580d>) (FunctionDeclaration)
-- [parseAction](<entity-agent-protocol.cjs.md#s-6c6eda665c0d306a>) (FunctionDeclaration)
-- [parseAction.&lt;anonymous@136:41&gt;](<entity-agent-protocol.cjs.md#s-aa41eece2b60ff07>) (ArrowFunction)
-- [runEntityProtocol](<entity-agent-protocol.cjs.md#s-5093e0259461bc43>) (FunctionDeclaration)
-- [priceEvidence](<entity-agent-protocol.cjs.md#s-db43e3ad616645c2>) (FunctionDeclaration)
-- [priceEvidence.validated](<entity-agent-protocol.cjs.md#s-a363e2c6f8c99552>) (SchemaBinding)
-- [isApproval](<entity-agent-protocol.cjs.md#s-645d1351c7efd68d>) (FunctionDeclaration)
+- [fields](<entity-agent-protocol.cjs.md#s-4c4bcebe95a05d7a>) (SchemaBinding)
+- [proposalSchema](<entity-agent-protocol.cjs.md#s-62d334060e3787e8>) (SchemaBinding)
+- [responseFormat](<entity-agent-protocol.cjs.md#s-0c60f9e9feda298f>) (SchemaBinding)
+- [contracts](<entity-agent-protocol.cjs.md#s-804e5484fb9de8e4>) (SchemaBinding)
+- [instruction](<entity-agent-protocol.cjs.md#s-e28c4b7ad5062610>) (VariableDeclaration)
+- [isEntityProtocolFormat](<entity-agent-protocol.cjs.md#s-2fa7fd8eafff2d5a>) (FunctionDeclaration)
+- [parseAction](<entity-agent-protocol.cjs.md#s-5d522778695a1a73>) (FunctionDeclaration)
+- [parseAction.&lt;anonymous@111:41&gt;](<entity-agent-protocol.cjs.md#s-0131f827f31d51df>) (ArrowFunction)
+- [runEntityProtocol](<entity-agent-protocol.cjs.md#s-2571354a353c1651>) (FunctionDeclaration)
 
 <a id="s-f770a0e0024db4e4"></a>
 
@@ -48,9 +45,10 @@ Unresolved / external call sites: 3.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:6](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/ai/providers/gemini-provider.test.cjs:14](<../../../../../../../electron/ai/providers/gemini-provider.test.cjs#L14>) — file-import-only; coverage not established.
 - [electron/ai/providers/nvidia-provider.test.cjs:13](<../../../../../../../electron/ai/providers/nvidia-provider.test.cjs#L13>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:102](<../../../../../../../tests/integration/architecture-contract.test.cjs#L102>) — file-import-only; coverage not established.
 
 <a id="s-80b93c975cefbbb6"></a>
 
@@ -81,9 +79,10 @@ Unresolved / external call sites: 2.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:6](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/ai/providers/gemini-provider.test.cjs:14](<../../../../../../../electron/ai/providers/gemini-provider.test.cjs#L14>) — file-import-only; coverage not established.
 - [electron/ai/providers/nvidia-provider.test.cjs:13](<../../../../../../../electron/ai/providers/nvidia-provider.test.cjs#L13>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:102](<../../../../../../../tests/integration/architecture-contract.test.cjs#L102>) — file-import-only; coverage not established.
 
 <a id="s-438b30ce597f8c49"></a>
 
@@ -114,15 +113,16 @@ Unresolved / external call sites: 2.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:6](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/ai/providers/gemini-provider.test.cjs:14](<../../../../../../../electron/ai/providers/gemini-provider.test.cjs#L14>) — file-import-only; coverage not established.
 - [electron/ai/providers/nvidia-provider.test.cjs:13](<../../../../../../../electron/ai/providers/nvidia-provider.test.cjs#L13>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:102](<../../../../../../../tests/integration/architecture-contract.test.cjs#L102>) — file-import-only; coverage not established.
 
-<a id="s-80c4809e749d3cb4"></a>
+<a id="s-4c4bcebe95a05d7a"></a>
 
 ## fields
 
-[electron/ai/agents/entity-agent-protocol.cjs:16](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L16>) · SchemaBinding · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
+[electron/ai/agents/entity-agent-protocol.cjs:14](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L14>) · SchemaBinding · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -140,29 +140,30 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 28.
+Unresolved / external call sites: 18.
 
-- z.enum — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:17](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L17>)
-- z.string().max(100000).optional — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:18](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L18>)
-- z.string().max — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:18](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L18>)
-- z.string — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:18](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L18>)
-- identifier.optional — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:19](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L19>)
-- hash.optional — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:20](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L20>)
-- z.string().uuid().optional — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:21](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L21>)
-- z.string().uuid — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:21](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L21>)
-- 20 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
+- z.enum — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:15](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L15>)
+- z.string().max(100000).optional — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:16](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L16>)
+- z.string().max — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:16](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L16>)
+- z.string — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:16](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L16>)
+- z.string().max(200).optional — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:17](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L17>)
+- z.string().max — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:17](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L17>)
+- z.string — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:17](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L17>)
+- hash.optional — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:18](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L18>)
+- 10 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:6](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/ai/providers/gemini-provider.test.cjs:14](<../../../../../../../electron/ai/providers/gemini-provider.test.cjs#L14>) — file-import-only; coverage not established.
 - [electron/ai/providers/nvidia-provider.test.cjs:13](<../../../../../../../electron/ai/providers/nvidia-provider.test.cjs#L13>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:102](<../../../../../../../tests/integration/architecture-contract.test.cjs#L102>) — file-import-only; coverage not established.
 
-<a id="s-94a1ca9c4e55965a"></a>
+<a id="s-62d334060e3787e8"></a>
 
 ## proposalSchema
 
-[electron/ai/agents/entity-agent-protocol.cjs:28](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L28>) · SchemaBinding · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
+[electron/ai/agents/entity-agent-protocol.cjs:22](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L22>) · SchemaBinding · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -182,20 +183,21 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- z.object(fields).strict — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:28](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L28>)
-- z.object — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:28](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L28>)
+- z.object(fields).strict — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:22](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L22>)
+- z.object — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:22](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L22>)
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:6](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/ai/providers/gemini-provider.test.cjs:14](<../../../../../../../electron/ai/providers/gemini-provider.test.cjs#L14>) — file-import-only; coverage not established.
 - [electron/ai/providers/nvidia-provider.test.cjs:13](<../../../../../../../electron/ai/providers/nvidia-provider.test.cjs#L13>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:102](<../../../../../../../tests/integration/architecture-contract.test.cjs#L102>) — file-import-only; coverage not established.
 
-<a id="s-b5b9946d444095ac"></a>
+<a id="s-0c60f9e9feda298f"></a>
 
 ## responseFormat
 
-[electron/ai/agents/entity-agent-protocol.cjs:29](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L29>) · SchemaBinding · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
+[electron/ai/agents/entity-agent-protocol.cjs:23](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L23>) · SchemaBinding · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -217,19 +219,20 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- z.toJSONSchema — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:29](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L29>)
+- z.toJSONSchema — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:23](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L23>)
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:6](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/ai/providers/gemini-provider.test.cjs:14](<../../../../../../../electron/ai/providers/gemini-provider.test.cjs#L14>) — file-import-only; coverage not established.
 - [electron/ai/providers/nvidia-provider.test.cjs:13](<../../../../../../../electron/ai/providers/nvidia-provider.test.cjs#L13>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:102](<../../../../../../../tests/integration/architecture-contract.test.cjs#L102>) — file-import-only; coverage not established.
 
-<a id="s-2b94e6560a124e70"></a>
+<a id="s-804e5484fb9de8e4"></a>
 
 ## contracts
 
-[electron/ai/agents/entity-agent-protocol.cjs:30](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L30>) · SchemaBinding · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
+[electron/ai/agents/entity-agent-protocol.cjs:24](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L24>) · SchemaBinding · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -247,29 +250,30 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 54.
+Unresolved / external call sites: 36.
 
-- z .object({ action: z.literal("connectors.list") }) .strict — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:31](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L31>)
-- z .object — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:31](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L31>)
-- z.literal — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:32](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L32>)
-- z .object({ action: z.literal("answer"), answer: z.string().trim().min(1).max(100000), }) .strict — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:34](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L34>)
-- z .object — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:34](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L34>)
-- z.literal — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:36](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L36>)
-- z.string().trim().min(1).max — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:37](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L37>)
-- z.string().trim().min — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:37](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L37>)
-- 46 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
+- z .object({ action: z.literal("connectors.list") }) .strict — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:25](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L25>)
+- z .object — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:25](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L25>)
+- z.literal — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:26](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L26>)
+- z .object({ action: z.literal("answer"), answer: z.string().trim().min(1).max(100000), }) .strict — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:28](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L28>)
+- z .object — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:28](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L28>)
+- z.literal — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:30](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L30>)
+- z.string().trim().min(1).max — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:31](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L31>)
+- z.string().trim().min — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:31](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L31>)
+- 28 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:6](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/ai/providers/gemini-provider.test.cjs:14](<../../../../../../../electron/ai/providers/gemini-provider.test.cjs#L14>) — file-import-only; coverage not established.
 - [electron/ai/providers/nvidia-provider.test.cjs:13](<../../../../../../../electron/ai/providers/nvidia-provider.test.cjs#L13>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:102](<../../../../../../../tests/integration/architecture-contract.test.cjs#L102>) — file-import-only; coverage not established.
 
-<a id="s-3edbf301152a741a"></a>
+<a id="s-e28c4b7ad5062610"></a>
 
 ## instruction
 
-[electron/ai/agents/entity-agent-protocol.cjs:75](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L75>) · VariableDeclaration · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
+[electron/ai/agents/entity-agent-protocol.cjs:53](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L53>) · VariableDeclaration · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -289,19 +293,20 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- &#91; "You are an Assigned Agent answering the human directly for exactly one assigned Entity. The host derives your jurisdiction from the saved assignment and applied construction gra — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:75](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L75>)
+- &#91; "You are an Assigned Agent answering the human directly for exactly one assigned Entity. The host derives your jurisdiction from the saved assignment and applied construction gra — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:53](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L53>)
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:6](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/ai/providers/gemini-provider.test.cjs:14](<../../../../../../../electron/ai/providers/gemini-provider.test.cjs#L14>) — file-import-only; coverage not established.
 - [electron/ai/providers/nvidia-provider.test.cjs:13](<../../../../../../../electron/ai/providers/nvidia-provider.test.cjs#L13>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:102](<../../../../../../../tests/integration/architecture-contract.test.cjs#L102>) — file-import-only; coverage not established.
 
-<a id="s-72db01d3c7bc580d"></a>
+<a id="s-2fa7fd8eafff2d5a"></a>
 
 ## isEntityProtocolFormat
 
-[electron/ai/agents/entity-agent-protocol.cjs:89](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L89>) · FunctionDeclaration · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
+[electron/ai/agents/entity-agent-protocol.cjs:64](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L64>) · FunctionDeclaration · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
 
 Identifies only this host-owned protocol schema so provider adapters can support it alongside their existing answer formats.
 
@@ -328,20 +333,21 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- format?.properties?.action?.enum?.join — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:91](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L91>)
-- actions.join — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:91](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L91>)
+- format?.properties?.action?.enum?.join — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:66](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L66>)
+- actions.join — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:66](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L66>)
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:6](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/ai/providers/gemini-provider.test.cjs:14](<../../../../../../../electron/ai/providers/gemini-provider.test.cjs#L14>) — file-import-only; coverage not established.
 - [electron/ai/providers/nvidia-provider.test.cjs:13](<../../../../../../../electron/ai/providers/nvidia-provider.test.cjs#L13>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:102](<../../../../../../../tests/integration/architecture-contract.test.cjs#L102>) — file-import-only; coverage not established.
 
-<a id="s-6c6eda665c0d306a"></a>
+<a id="s-5d522778695a1a73"></a>
 
 ## parseAction
 
-[electron/ai/agents/entity-agent-protocol.cjs:97](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L97>) · FunctionDeclaration · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
+[electron/ai/agents/entity-agent-protocol.cjs:72](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L72>) · FunctionDeclaration · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
 
 Parses exact JSON actions with action-specific schemas. Prose is accepted only as an ordinary final answer and can never trigger backend work.
 
@@ -359,50 +365,53 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/agents/entity-agent-protocol.cjs:99](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L99>)
-- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/agents/entity-agent-protocol.cjs:115](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L115>)
-- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/agents/entity-agent-protocol.cjs:125](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L125>)
-- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/agents/entity-agent-protocol.cjs:131](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L131>)
+- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/agents/entity-agent-protocol.cjs:74](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L74>)
+- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/agents/entity-agent-protocol.cjs:90](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L90>)
+- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/agents/entity-agent-protocol.cjs:100](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L100>)
+- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/agents/entity-agent-protocol.cjs:106](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L106>)
 
 **Called by (statically resolved):**
 
-- [runEntityProtocol](<entity-agent-protocol.cjs.md#s-5093e0259461bc43>) — [electron/ai/agents/entity-agent-protocol.cjs:193](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L193>)
-- [&lt;anonymous@15:102&gt;.&lt;anonymous@29:19&gt;](<entity-agent-protocol.test.cjs.md#s-a796e0229891c4e8>) — [electron/ai/agents/entity-agent-protocol.test.cjs:29](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L29>)
-- [&lt;anonymous@15:102&gt;.&lt;anonymous@33:5&gt;](<entity-agent-protocol.test.cjs.md#s-7b46e5a3a53a305d>) — [electron/ai/agents/entity-agent-protocol.test.cjs:33](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L33>)
-- [&lt;anonymous@15:102&gt;.&lt;anonymous@36:17&gt;](<entity-agent-protocol.test.cjs.md#s-36f6b49220460e52>) — [electron/ai/agents/entity-agent-protocol.test.cjs:36](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L36>)
-- [&lt;anonymous@112:85&gt;.&lt;anonymous@124:19&gt;](<entity-agent-protocol.test.cjs.md#s-826b93b02d922293>) — [electron/ai/agents/entity-agent-protocol.test.cjs:124](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L124>)
+- [runEntityProtocol](<entity-agent-protocol.cjs.md#s-2571354a353c1651>) — [electron/ai/agents/entity-agent-protocol.cjs:168](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L168>)
+- [&lt;anonymous@14:102&gt;.&lt;anonymous@28:19&gt;](<entity-agent-protocol.test.cjs.md#s-ce464ae0e0549b5e>) — [electron/ai/agents/entity-agent-protocol.test.cjs:28](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L28>)
+- [&lt;anonymous@14:102&gt;.&lt;anonymous@32:5&gt;](<entity-agent-protocol.test.cjs.md#s-b0325c706530643f>) — [electron/ai/agents/entity-agent-protocol.test.cjs:32](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L32>)
+- [&lt;anonymous@14:102&gt;.&lt;anonymous@35:17&gt;](<entity-agent-protocol.test.cjs.md#s-d69875d22be44972>) — [electron/ai/agents/entity-agent-protocol.test.cjs:35](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L35>)
+- [&lt;anonymous@74:85&gt;.&lt;anonymous@86:19&gt;](<entity-agent-protocol.test.cjs.md#s-9f47a97b591f9ac1>) — [electron/ai/agents/entity-agent-protocol.test.cjs:86](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L86>)
+- [&lt;anonymous@90:87&gt;.&lt;anonymous@104:5&gt;](<../../../tests/integration/architecture-contract.test.cjs.md#s-18ea722eb69349bd>) — [tests/integration/architecture-contract.test.cjs:105](<../../../../../../../tests/integration/architecture-contract.test.cjs#L105>)
 
 Unresolved / external call sites: 7.
 
-- JSON.parse — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:105](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L105>)
-- Object.keys — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:106](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L106>)
-- JSON.parse — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:108](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L108>)
-- /^\\s*&#91;{&#91;&#93;/.test — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:114](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L114>)
-- Object.hasOwn — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:121](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L121>)
-- schema.safeParse — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:129](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L129>)
-- parsed.error.issues.map — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:136](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L136>)
+- JSON.parse — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:80](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L80>)
+- Object.keys — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:81](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L81>)
+- JSON.parse — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:83](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L83>)
+- /^\\s*&#91;{&#91;&#93;/.test — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:89](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L89>)
+- Object.hasOwn — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:96](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L96>)
+- schema.safeParse — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:104](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L104>)
+- parsed.error.issues.map — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:111](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L111>)
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agent-protocol.test.cjs:29](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L29>) — static-call-site; coverage not established.
-- [electron/ai/agents/entity-agent-protocol.test.cjs:33](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L33>) — static-call-site; coverage not established.
-- [electron/ai/agents/entity-agent-protocol.test.cjs:36](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L36>) — static-call-site; coverage not established.
-- [electron/ai/agents/entity-agent-protocol.test.cjs:124](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L124>) — static-call-site; coverage not established.
-- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:28](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L28>) — static-call-site; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:32](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L32>) — static-call-site; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:35](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L35>) — static-call-site; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:86](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L86>) — static-call-site; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:105](<../../../../../../../tests/integration/architecture-contract.test.cjs#L105>) — static-call-site; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:6](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/ai/providers/gemini-provider.test.cjs:14](<../../../../../../../electron/ai/providers/gemini-provider.test.cjs#L14>) — file-import-only; coverage not established.
 - [electron/ai/providers/nvidia-provider.test.cjs:13](<../../../../../../../electron/ai/providers/nvidia-provider.test.cjs#L13>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:102](<../../../../../../../tests/integration/architecture-contract.test.cjs#L102>) — file-import-only; coverage not established.
 
-<a id="s-aa41eece2b60ff07"></a>
+<a id="s-0131f827f31d51df"></a>
 
-## parseAction.&lt;anonymous@136:41&gt;
+## parseAction.&lt;anonymous@111:41&gt;
 
-[electron/ai/agents/entity-agent-protocol.cjs:136](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L136>) · ArrowFunction · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
+[electron/ai/agents/entity-agent-protocol.cjs:111](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L111>) · ArrowFunction · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [parseAction](<entity-agent-protocol.cjs.md#s-6c6eda665c0d306a>).
+Lexical owner: [parseAction](<entity-agent-protocol.cjs.md#s-5d522778695a1a73>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -423,17 +432,18 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:6](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/ai/providers/gemini-provider.test.cjs:14](<../../../../../../../electron/ai/providers/gemini-provider.test.cjs#L14>) — file-import-only; coverage not established.
 - [electron/ai/providers/nvidia-provider.test.cjs:13](<../../../../../../../electron/ai/providers/nvidia-provider.test.cjs#L13>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:102](<../../../../../../../tests/integration/architecture-contract.test.cjs#L102>) — file-import-only; coverage not established.
 
-<a id="s-5093e0259461bc43"></a>
+<a id="s-2571354a353c1651"></a>
 
 ## runEntityProtocol
 
-[electron/ai/agents/entity-agent-protocol.cjs:148](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L148>) · FunctionDeclaration · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
+[electron/ai/agents/entity-agent-protocol.cjs:123](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L123>) · FunctionDeclaration · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
 
-Runs a bounded proposal/knowledge/answer loop using the existing provider completion API. Only backend-confirmed pending requests pause for approval.
+Runs a bounded knowledge/answer loop using the existing provider completion API.
 
 Purpose evidence: jsdoc.
 
@@ -449,161 +459,33 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [budgetHistory](<../history-budget.cjs.md#s-0c3553c9658a4cf5>) — [electron/ai/agents/entity-agent-protocol.cjs:179](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L179>)
-- [parseAction](<entity-agent-protocol.cjs.md#s-6c6eda665c0d306a>) — [electron/ai/agents/entity-agent-protocol.cjs:193](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L193>)
-- [budgetHistory](<../history-budget.cjs.md#s-0c3553c9658a4cf5>) — [electron/ai/agents/entity-agent-protocol.cjs:213](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L213>)
-- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/agents/entity-agent-protocol.cjs:223](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L223>)
-- [budgetHistory](<../history-budget.cjs.md#s-0c3553c9658a4cf5>) — [electron/ai/agents/entity-agent-protocol.cjs:250](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L250>)
-- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/agents/entity-agent-protocol.cjs:253](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L253>)
+- [budgetHistory](<../history-budget.cjs.md#s-0c3553c9658a4cf5>) — [electron/ai/agents/entity-agent-protocol.cjs:154](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L154>)
+- [parseAction](<entity-agent-protocol.cjs.md#s-5d522778695a1a73>) — [electron/ai/agents/entity-agent-protocol.cjs:168](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L168>)
+- [budgetHistory](<../history-budget.cjs.md#s-0c3553c9658a4cf5>) — [electron/ai/agents/entity-agent-protocol.cjs:188](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L188>)
+- [budgetHistory](<../history-budget.cjs.md#s-0c3553c9658a4cf5>) — [electron/ai/agents/entity-agent-protocol.cjs:211](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L211>)
+- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/agents/entity-agent-protocol.cjs:214](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L214>)
 
 **Called by (statically resolved):**
 
 - [runAssignedTurn](<assigned-chat.cjs.md#s-d49a3f162aa849c6>) — [electron/ai/agents/assigned-chat.cjs:224](<../../../../../../../electron/ai/agents/assigned-chat.cjs#L224>)
-- [&lt;anonymous@41:92&gt;](<entity-agent-protocol.test.cjs.md#s-d720f35c9c23703a>) — [electron/ai/agents/entity-agent-protocol.test.cjs:44](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L44>)
-- [&lt;anonymous@67:91&gt;](<entity-agent-protocol.test.cjs.md#s-377a95377909a16b>) — [electron/ai/agents/entity-agent-protocol.test.cjs:74](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L74>)
+- [&lt;anonymous@40:91&gt;](<entity-agent-protocol.test.cjs.md#s-9f0dcb134e08d6e8>) — [electron/ai/agents/entity-agent-protocol.test.cjs:47](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L47>)
 
-Unresolved / external call sites: 18.
+Unresolved / external call sites: 16.
 
-- messages.slice — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:158](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L158>)
-- runtime.prepare — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:162](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L162>)
-- prepared.results.slice — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:169](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L169>)
-- Math.max — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:170](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L170>)
-- JSON.stringify — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:177](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L177>)
-- exchanges.push — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:180](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L180>)
-- signal.throwIfAborted — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:185](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L185>)
-- complete — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:186](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L186>)
-- 10 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
-
-**Related tests / acceptance harnesses:**
-
-- [electron/ai/agents/entity-agent-protocol.test.cjs:44](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L44>) — static-call-site; coverage not established.
-- [electron/ai/agents/entity-agent-protocol.test.cjs:74](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L74>) — static-call-site; coverage not established.
-- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/ai/providers/gemini-provider.test.cjs:14](<../../../../../../../electron/ai/providers/gemini-provider.test.cjs#L14>) — file-import-only; coverage not established.
-- [electron/ai/providers/nvidia-provider.test.cjs:13](<../../../../../../../electron/ai/providers/nvidia-provider.test.cjs#L13>) — file-import-only; coverage not established.
-
-<a id="s-db43e3ad616645c2"></a>
-
-## priceEvidence
-
-[electron/ai/agents/entity-agent-protocol.cjs:260](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L260>) · FunctionDeclaration · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
-
-Normalizes positive provider prices into compact evidence; historical marks reads of previous executions without changing their saved raw results. Invalid snapshots throw before successful auditing.
-
-Purpose evidence: jsdoc.
-
-Exported as: priceEvidence ([electron/ai/agents/entity-agent-protocol.cjs:1](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L1>)).
-
-Lexical owner: [electron/ai/agents/entity-agent-protocol.cjs](<entity-agent-protocol.cjs.md#s-f770a0e0024db4e4>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| execution | any | compiler-inferred | required |
-| raw | any | compiler-inferred | required |
-| historical | boolean | compiler-inferred | optional, default present |
-
-Returns: { executionId: any; engineId: any; operation: any; status: string; symbol: any; price: any; currency: any; priceType: string; marketTimestamp: any; retrievedAt: any; source: any; marketState: any; delayMinutes: any; cached: any; stale: any; origin: string; warning: any; } (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/agents/entity-agent-protocol.cjs:274](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L274>)
-- [quoteOrigin](<../quote-origin.cjs.md#s-d2bb16ed0ae1f043>) — [electron/ai/agents/entity-agent-protocol.cjs:296](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L296>)
-
-**Called by (statically resolved):**
-
-- [EntityAgentService.recentResults](<entity-agents.cjs.md#s-8a9788a3c797a765>) — [electron/ai/agents/entity-agents.cjs:817](<../../../../../../../electron/ai/agents/entity-agents.cjs#L817>)
-- [EntityAgentService.executeBound](<entity-agents.cjs.md#s-23dd00b1b12e2790>) — [electron/ai/agents/entity-agents.cjs:2027](<../../../../../../../electron/ai/agents/entity-agents.cjs#L2027>)
-
-Unresolved / external call sites: 1.
-
-- require — module-loader; [electron/ai/agents/entity-agent-protocol.cjs:296](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L296>)
+- messages.slice — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:133](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L133>)
+- runtime.prepare — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:137](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L137>)
+- prepared.results.slice — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:144](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L144>)
+- Math.max — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:145](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L145>)
+- JSON.stringify — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:152](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L152>)
+- exchanges.push — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:155](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L155>)
+- signal.throwIfAborted — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:160](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L160>)
+- complete — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:161](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L161>)
+- 8 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:47](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L47>) — static-call-site; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:6](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/ai/providers/gemini-provider.test.cjs:14](<../../../../../../../electron/ai/providers/gemini-provider.test.cjs#L14>) — file-import-only; coverage not established.
 - [electron/ai/providers/nvidia-provider.test.cjs:13](<../../../../../../../electron/ai/providers/nvidia-provider.test.cjs#L13>) — file-import-only; coverage not established.
-
-<a id="s-a363e2c6f8c99552"></a>
-
-## priceEvidence.validated
-
-[electron/ai/agents/entity-agent-protocol.cjs:263](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L263>) · SchemaBinding · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [priceEvidence](<entity-agent-protocol.cjs.md#s-db43e3ad616645c2>).
-
-Contract evidence: zod-syntax-candidate. [Full declaration index](<../../../../../contracts/contract-index.json>).
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 8.
-
-- z .object({ snapshot: require("../../engines/contracts/yahoo-legacy/daily.cjs") .snapshotSchema, cached: z.boolean(), stale: z.boolean(), warning: z.string().nullable(), }) .passth — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:263](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L263>)
-- z .object({ snapshot: require("../../engines/contracts/yahoo-legacy/daily.cjs") .snapshotSchema, cached: z.boolean(), stale: z.boolean(), warning: z.string().nullable(), }) .passth — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:263](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L263>)
-- z .object — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:263](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L263>)
-- require — module-loader; [electron/ai/agents/entity-agent-protocol.cjs:265](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L265>)
-- z.boolean — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:267](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L267>)
-- z.boolean — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:268](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L268>)
-- z.string().nullable — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:269](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L269>)
-- z.string — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:269](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L269>)
-
-**Related tests / acceptance harnesses:**
-
-- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/ai/providers/gemini-provider.test.cjs:14](<../../../../../../../electron/ai/providers/gemini-provider.test.cjs#L14>) — file-import-only; coverage not established.
-- [electron/ai/providers/nvidia-provider.test.cjs:13](<../../../../../../../electron/ai/providers/nvidia-provider.test.cjs#L13>) — file-import-only; coverage not established.
-
-<a id="s-645d1351c7efd68d"></a>
-
-## isApproval
-
-[electron/ai/agents/entity-agent-protocol.cjs:302](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L302>) · FunctionDeclaration · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
-
-Recognizes only an unambiguous whole-message approval for one existing pending request. Arbitrary conversation text carries no permission.
-
-Purpose evidence: jsdoc.
-
-Exported as: isApproval ([electron/ai/agents/entity-agent-protocol.cjs:1](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L1>)).
-
-Lexical owner: [electron/ai/agents/entity-agent-protocol.cjs](<entity-agent-protocol.cjs.md#s-f770a0e0024db4e4>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| message | any | compiler-inferred | required |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-- [&lt;anonymous@101:81&gt;](<entity-agent-protocol.test.cjs.md#s-e985ff582724167f>) — [electron/ai/agents/entity-agent-protocol.test.cjs:103](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L103>)
-- [&lt;anonymous@101:81&gt;](<entity-agent-protocol.test.cjs.md#s-e985ff582724167f>) — [electron/ai/agents/entity-agent-protocol.test.cjs:110](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L110>)
-- [EntityAgentService.sendTurn](<entity-agents.cjs.md#s-680c60784ebeb982>) — [electron/ai/agents/entity-agents.cjs:1616](<../../../../../../../electron/ai/agents/entity-agents.cjs#L1616>)
-- [EntityAgentService.sendTurn](<entity-agents.cjs.md#s-680c60784ebeb982>) — [electron/ai/agents/entity-agents.cjs:1623](<../../../../../../../electron/ai/agents/entity-agents.cjs#L1623>)
-- [EntityAgentService.sendTurn](<entity-agents.cjs.md#s-680c60784ebeb982>) — [electron/ai/agents/entity-agents.cjs:1635](<../../../../../../../electron/ai/agents/entity-agents.cjs#L1635>)
-
-Unresolved / external call sites: 2.
-
-- /^(?:yes(?:&#91;, &#93;+please&#124;&#91;, &#93;+pls)?&#124;yes pls&#124;approve&#124;approved&#124;go ahead&#124;please proceed)&#91;.!\\s&#93;*$/i.test — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:303](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L303>)
-- message.trim — external-or-dynamic-dispatch; [electron/ai/agents/entity-agent-protocol.cjs:304](<../../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L304>)
-
-**Related tests / acceptance harnesses:**
-
-- [electron/ai/agents/entity-agent-protocol.test.cjs:103](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L103>) — static-call-site; coverage not established.
-- [electron/ai/agents/entity-agent-protocol.test.cjs:110](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L110>) — static-call-site; coverage not established.
-- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/ai/providers/gemini-provider.test.cjs:14](<../../../../../../../electron/ai/providers/gemini-provider.test.cjs#L14>) — file-import-only; coverage not established.
-- [electron/ai/providers/nvidia-provider.test.cjs:13](<../../../../../../../electron/ai/providers/nvidia-provider.test.cjs#L13>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:102](<../../../../../../../tests/integration/architecture-contract.test.cjs#L102>) — file-import-only; coverage not established.

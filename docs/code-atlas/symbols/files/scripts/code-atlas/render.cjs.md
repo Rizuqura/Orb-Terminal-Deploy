@@ -48,17 +48,17 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 - [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) (FunctionDeclaration)
 - [architecturePage.evidence.&lt;anonymous@387:7&gt;](<render.cjs.md#s-38063b8972ff0948>) (ArrowFunction)
 - [architecturePage.&lt;anonymous@396:5&gt;](<render.cjs.md#s-3afa69d2cbaa4d4c>) (ArrowFunction)
-- [architecturePage.&lt;anonymous@481:109&gt;](<render.cjs.md#s-1d8ee74e8a3aed6c>) (ArrowFunction)
-- [formatPage](<render.cjs.md#s-af73a0171992830d>) (FunctionDeclaration)
-- [render](<render.cjs.md#s-795102933500a447>) (FunctionDeclaration)
-- [render.&lt;anonymous@570:13&gt;](<render.cjs.md#s-8fa47ec970c160b6>) (ArrowFunction)
-- [render.&lt;anonymous@571:10&gt;](<render.cjs.md#s-400b5418ed6f61cf>) (ArrowFunction)
-- [render.&lt;anonymous@616:40&gt;](<render.cjs.md#s-983d47f28c908432>) (ArrowFunction)
-- [render.&lt;anonymous@616:40&gt;.&lt;anonymous@618:7&gt;](<render.cjs.md#s-1a106ec423fc432f>) (ArrowFunction)
-- [render.&lt;anonymous@660:44&gt;](<render.cjs.md#s-3e12fb61e1f4e8eb>) (ArrowFunction)
-- [render.&lt;anonymous@666:45&gt;](<render.cjs.md#s-c961e08067da069e>) (ArrowFunction)
-- [render.&lt;anonymous@668:5&gt;](<render.cjs.md#s-13f1cb4cf4628af2>) (ArrowFunction)
-- [render.&lt;anonymous@696:125&gt;](<render.cjs.md#s-3687edc41b12486b>) (ArrowFunction)
+- [architecturePage.&lt;anonymous@468:109&gt;](<render.cjs.md#s-638eaef4b4f6c624>) (ArrowFunction)
+- [formatPage](<render.cjs.md#s-0f23aee03cd6f9d6>) (FunctionDeclaration)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) (FunctionDeclaration)
+- [render.&lt;anonymous@556:13&gt;](<render.cjs.md#s-c182ebe4f00c1261>) (ArrowFunction)
+- [render.&lt;anonymous@557:10&gt;](<render.cjs.md#s-31bfd6ff619dacef>) (ArrowFunction)
+- [render.&lt;anonymous@602:40&gt;](<render.cjs.md#s-b3ec34106cdeed36>) (ArrowFunction)
+- [render.&lt;anonymous@602:40&gt;.&lt;anonymous@604:7&gt;](<render.cjs.md#s-26ecd51c87662f49>) (ArrowFunction)
+- [render.&lt;anonymous@646:44&gt;](<render.cjs.md#s-d801785e00787da0>) (ArrowFunction)
+- [render.&lt;anonymous@652:45&gt;](<render.cjs.md#s-997526042bbec6c5>) (ArrowFunction)
+- [render.&lt;anonymous@654:5&gt;](<render.cjs.md#s-b97a0a93b5efb3cc>) (ArrowFunction)
+- [render.&lt;anonymous@682:125&gt;](<render.cjs.md#s-91990ea10c4f1b2f>) (ArrowFunction)
 
 <a id="s-d89b48e6dca58cd5"></a>
 
@@ -126,9 +126,9 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 - [symbolPages](<render.cjs.md#s-cdf0d1b6d95dccf6>) — [scripts/code-atlas/render.cjs:215](<../../../../../../scripts/code-atlas/render.cjs#L215>)
 - [ipcPage](<render.cjs.md#s-2af97a1f4a7005af>) — [scripts/code-atlas/render.cjs:363](<../../../../../../scripts/code-atlas/render.cjs#L363>)
 - [ipcPage](<render.cjs.md#s-2af97a1f4a7005af>) — [scripts/code-atlas/render.cjs:376](<../../../../../../scripts/code-atlas/render.cjs#L376>)
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:651](<../../../../../../scripts/code-atlas/render.cjs#L651>)
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:746](<../../../../../../scripts/code-atlas/render.cjs#L746>)
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:746](<../../../../../../scripts/code-atlas/render.cjs#L746>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:637](<../../../../../../scripts/code-atlas/render.cjs#L637>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:732](<../../../../../../scripts/code-atlas/render.cjs#L732>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:732](<../../../../../../scripts/code-atlas/render.cjs#L732>)
 
 Unresolved / external call sites: 9.
 
@@ -189,44 +189,41 @@ Returns: string (compiler-inferred). Implementation present.
 - [modulePages](<render.cjs.md#s-1908fac4bb4320d4>) — [scripts/code-atlas/render.cjs:307](<../../../../../../scripts/code-atlas/render.cjs#L307>)
 - [ipcPage](<render.cjs.md#s-2af97a1f4a7005af>) — [scripts/code-atlas/render.cjs:346](<../../../../../../scripts/code-atlas/render.cjs#L346>)
 - [ipcPage](<render.cjs.md#s-2af97a1f4a7005af>) — [scripts/code-atlas/render.cjs:346](<../../../../../../scripts/code-atlas/render.cjs#L346>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:447](<../../../../../../scripts/code-atlas/render.cjs#L447>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:447](<../../../../../../scripts/code-atlas/render.cjs#L447>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:447](<../../../../../../scripts/code-atlas/render.cjs#L447>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:457](<../../../../../../scripts/code-atlas/render.cjs#L457>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:459](<../../../../../../scripts/code-atlas/render.cjs#L459>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:471](<../../../../../../scripts/code-atlas/render.cjs#L471>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:471](<../../../../../../scripts/code-atlas/render.cjs#L471>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:471](<../../../../../../scripts/code-atlas/render.cjs#L471>)
-- [formatPage](<render.cjs.md#s-af73a0171992830d>) — [scripts/code-atlas/render.cjs:512](<../../../../../../scripts/code-atlas/render.cjs#L512>)
-- [formatPage](<render.cjs.md#s-af73a0171992830d>) — [scripts/code-atlas/render.cjs:512](<../../../../../../scripts/code-atlas/render.cjs#L512>)
-- [formatPage](<render.cjs.md#s-af73a0171992830d>) — [scripts/code-atlas/render.cjs:539](<../../../../../../scripts/code-atlas/render.cjs#L539>)
-- [formatPage](<render.cjs.md#s-af73a0171992830d>) — [scripts/code-atlas/render.cjs:540](<../../../../../../scripts/code-atlas/render.cjs#L540>)
-- [formatPage](<render.cjs.md#s-af73a0171992830d>) — [scripts/code-atlas/render.cjs:541](<../../../../../../scripts/code-atlas/render.cjs#L541>)
-- [formatPage](<render.cjs.md#s-af73a0171992830d>) — [scripts/code-atlas/render.cjs:542](<../../../../../../scripts/code-atlas/render.cjs#L542>)
-- [formatPage](<render.cjs.md#s-af73a0171992830d>) — [scripts/code-atlas/render.cjs:543](<../../../../../../scripts/code-atlas/render.cjs#L543>)
-- [formatPage](<render.cjs.md#s-af73a0171992830d>) — [scripts/code-atlas/render.cjs:544](<../../../../../../scripts/code-atlas/render.cjs#L544>)
-- [formatPage](<render.cjs.md#s-af73a0171992830d>) — [scripts/code-atlas/render.cjs:545](<../../../../../../scripts/code-atlas/render.cjs#L545>)
-- [formatPage](<render.cjs.md#s-af73a0171992830d>) — [scripts/code-atlas/render.cjs:545](<../../../../../../scripts/code-atlas/render.cjs#L545>)
-- [formatPage](<render.cjs.md#s-af73a0171992830d>) — [scripts/code-atlas/render.cjs:554](<../../../../../../scripts/code-atlas/render.cjs#L554>)
-- [formatPage](<render.cjs.md#s-af73a0171992830d>) — [scripts/code-atlas/render.cjs:554](<../../../../../../scripts/code-atlas/render.cjs#L554>)
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:640](<../../../../../../scripts/code-atlas/render.cjs#L640>)
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:640](<../../../../../../scripts/code-atlas/render.cjs#L640>)
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:644](<../../../../../../scripts/code-atlas/render.cjs#L644>)
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:644](<../../../../../../scripts/code-atlas/render.cjs#L644>)
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:651](<../../../../../../scripts/code-atlas/render.cjs#L651>)
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:675](<../../../../../../scripts/code-atlas/render.cjs#L675>)
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:676](<../../../../../../scripts/code-atlas/render.cjs#L676>)
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:676](<../../../../../../scripts/code-atlas/render.cjs#L676>)
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:677](<../../../../../../scripts/code-atlas/render.cjs#L677>)
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:678](<../../../../../../scripts/code-atlas/render.cjs#L678>)
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:678](<../../../../../../scripts/code-atlas/render.cjs#L678>)
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:679](<../../../../../../scripts/code-atlas/render.cjs#L679>)
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:680](<../../../../../../scripts/code-atlas/render.cjs#L680>)
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:732](<../../../../../../scripts/code-atlas/render.cjs#L732>)
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:732](<../../../../../../scripts/code-atlas/render.cjs#L732>)
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:750](<../../../../../../scripts/code-atlas/render.cjs#L750>)
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:750](<../../../../../../scripts/code-atlas/render.cjs#L750>)
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:750](<../../../../../../scripts/code-atlas/render.cjs#L750>)
+- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:442](<../../../../../../scripts/code-atlas/render.cjs#L442>)
+- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:442](<../../../../../../scripts/code-atlas/render.cjs#L442>)
+- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:442](<../../../../../../scripts/code-atlas/render.cjs#L442>)
+- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:452](<../../../../../../scripts/code-atlas/render.cjs#L452>)
+- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:454](<../../../../../../scripts/code-atlas/render.cjs#L454>)
+- [formatPage](<render.cjs.md#s-0f23aee03cd6f9d6>) — [scripts/code-atlas/render.cjs:498](<../../../../../../scripts/code-atlas/render.cjs#L498>)
+- [formatPage](<render.cjs.md#s-0f23aee03cd6f9d6>) — [scripts/code-atlas/render.cjs:498](<../../../../../../scripts/code-atlas/render.cjs#L498>)
+- [formatPage](<render.cjs.md#s-0f23aee03cd6f9d6>) — [scripts/code-atlas/render.cjs:525](<../../../../../../scripts/code-atlas/render.cjs#L525>)
+- [formatPage](<render.cjs.md#s-0f23aee03cd6f9d6>) — [scripts/code-atlas/render.cjs:526](<../../../../../../scripts/code-atlas/render.cjs#L526>)
+- [formatPage](<render.cjs.md#s-0f23aee03cd6f9d6>) — [scripts/code-atlas/render.cjs:527](<../../../../../../scripts/code-atlas/render.cjs#L527>)
+- [formatPage](<render.cjs.md#s-0f23aee03cd6f9d6>) — [scripts/code-atlas/render.cjs:528](<../../../../../../scripts/code-atlas/render.cjs#L528>)
+- [formatPage](<render.cjs.md#s-0f23aee03cd6f9d6>) — [scripts/code-atlas/render.cjs:529](<../../../../../../scripts/code-atlas/render.cjs#L529>)
+- [formatPage](<render.cjs.md#s-0f23aee03cd6f9d6>) — [scripts/code-atlas/render.cjs:530](<../../../../../../scripts/code-atlas/render.cjs#L530>)
+- [formatPage](<render.cjs.md#s-0f23aee03cd6f9d6>) — [scripts/code-atlas/render.cjs:531](<../../../../../../scripts/code-atlas/render.cjs#L531>)
+- [formatPage](<render.cjs.md#s-0f23aee03cd6f9d6>) — [scripts/code-atlas/render.cjs:531](<../../../../../../scripts/code-atlas/render.cjs#L531>)
+- [formatPage](<render.cjs.md#s-0f23aee03cd6f9d6>) — [scripts/code-atlas/render.cjs:540](<../../../../../../scripts/code-atlas/render.cjs#L540>)
+- [formatPage](<render.cjs.md#s-0f23aee03cd6f9d6>) — [scripts/code-atlas/render.cjs:540](<../../../../../../scripts/code-atlas/render.cjs#L540>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:626](<../../../../../../scripts/code-atlas/render.cjs#L626>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:626](<../../../../../../scripts/code-atlas/render.cjs#L626>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:630](<../../../../../../scripts/code-atlas/render.cjs#L630>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:630](<../../../../../../scripts/code-atlas/render.cjs#L630>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:637](<../../../../../../scripts/code-atlas/render.cjs#L637>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:661](<../../../../../../scripts/code-atlas/render.cjs#L661>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:662](<../../../../../../scripts/code-atlas/render.cjs#L662>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:662](<../../../../../../scripts/code-atlas/render.cjs#L662>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:663](<../../../../../../scripts/code-atlas/render.cjs#L663>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:664](<../../../../../../scripts/code-atlas/render.cjs#L664>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:664](<../../../../../../scripts/code-atlas/render.cjs#L664>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:665](<../../../../../../scripts/code-atlas/render.cjs#L665>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:666](<../../../../../../scripts/code-atlas/render.cjs#L666>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:718](<../../../../../../scripts/code-atlas/render.cjs#L718>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:718](<../../../../../../scripts/code-atlas/render.cjs#L718>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:736](<../../../../../../scripts/code-atlas/render.cjs#L736>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:736](<../../../../../../scripts/code-atlas/render.cjs#L736>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:736](<../../../../../../scripts/code-atlas/render.cjs#L736>)
 
 Unresolved / external call sites: 2.
 
@@ -271,8 +268,8 @@ Returns: string (compiler-inferred). Implementation present.
 - [modulePages](<render.cjs.md#s-1908fac4bb4320d4>) — [scripts/code-atlas/render.cjs:319](<../../../../../../scripts/code-atlas/render.cjs#L319>)
 - [ipcPage](<render.cjs.md#s-2af97a1f4a7005af>) — [scripts/code-atlas/render.cjs:363](<../../../../../../scripts/code-atlas/render.cjs#L363>)
 - [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:393](<../../../../../../scripts/code-atlas/render.cjs#L393>)
-- [architecturePage.&lt;anonymous@481:109&gt;](<render.cjs.md#s-1d8ee74e8a3aed6c>) — [scripts/code-atlas/render.cjs:481](<../../../../../../scripts/code-atlas/render.cjs#L481>)
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:662](<../../../../../../scripts/code-atlas/render.cjs#L662>)
+- [architecturePage.&lt;anonymous@468:109&gt;](<render.cjs.md#s-638eaef4b4f6c624>) — [scripts/code-atlas/render.cjs:468](<../../../../../../scripts/code-atlas/render.cjs#L468>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:648](<../../../../../../scripts/code-atlas/render.cjs#L648>)
 
 Unresolved / external call sites: 0.
 
@@ -351,7 +348,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:597](<../../../../../../scripts/code-atlas/render.cjs#L597>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:583](<../../../../../../scripts/code-atlas/render.cjs#L583>)
 
 Unresolved / external call sites: 1.
 
@@ -385,9 +382,9 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:581](<../../../../../../scripts/code-atlas/render.cjs#L581>)
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:584](<../../../../../../scripts/code-atlas/render.cjs#L584>)
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:606](<../../../../../../scripts/code-atlas/render.cjs#L606>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:567](<../../../../../../scripts/code-atlas/render.cjs#L567>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:570](<../../../../../../scripts/code-atlas/render.cjs#L570>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:592](<../../../../../../scripts/code-atlas/render.cjs#L592>)
 
 Unresolved / external call sites: 3.
 
@@ -497,7 +494,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:568](<../../../../../../scripts/code-atlas/render.cjs#L568>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:554](<../../../../../../scripts/code-atlas/render.cjs#L554>)
 
 Unresolved / external call sites: 10.
 
@@ -629,9 +626,9 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:627](<../../../../../../scripts/code-atlas/render.cjs#L627>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:613](<../../../../../../scripts/code-atlas/render.cjs#L613>)
 
-Unresolved / external call sites: 40.
+Unresolved / external call sites: 41.
 
 - Map — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:96](<../../../../../../scripts/code-atlas/render.cjs#L96>)
 - data.symbols.map — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:96](<../../../../../../scripts/code-atlas/render.cjs#L96>)
@@ -641,7 +638,7 @@ Unresolved / external call sites: 40.
 - unresolvedByOwner.set — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:101](<../../../../../../scripts/code-atlas/render.cjs#L101>)
 - data.symbols.filter — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:105](<../../../../../../scripts/code-atlas/render.cjs#L105>)
 - data.files.filter — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:118](<../../../../../../scripts/code-atlas/render.cjs#L118>)
-- 32 additional sites in [symbol-index.json](<../../../symbol-index.json>).
+- 33 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
@@ -912,7 +909,7 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:626](<../../../../../../scripts/code-atlas/render.cjs#L626>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:612](<../../../../../../scripts/code-atlas/render.cjs#L612>)
 
 Unresolved / external call sites: 25.
 
@@ -1358,7 +1355,7 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:628](<../../../../../../scripts/code-atlas/render.cjs#L628>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:614](<../../../../../../scripts/code-atlas/render.cjs#L614>)
 
 Unresolved / external call sites: 14.
 
@@ -1536,58 +1533,47 @@ Returns: void (compiler-inferred). Implementation present.
 - [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:411](<../../../../../../scripts/code-atlas/render.cjs#L411>)
 - [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:412](<../../../../../../scripts/code-atlas/render.cjs#L412>)
 - [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:416](<../../../../../../scripts/code-atlas/render.cjs#L416>)
-- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:417](<../../../../../../scripts/code-atlas/render.cjs#L417>)
+- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:420](<../../../../../../scripts/code-atlas/render.cjs#L420>)
 - [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:421](<../../../../../../scripts/code-atlas/render.cjs#L421>)
-- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:425](<../../../../../../scripts/code-atlas/render.cjs#L425>)
+- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:422](<../../../../../../scripts/code-atlas/render.cjs#L422>)
 - [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:426](<../../../../../../scripts/code-atlas/render.cjs#L426>)
 - [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:427](<../../../../../../scripts/code-atlas/render.cjs#L427>)
 - [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:431](<../../../../../../scripts/code-atlas/render.cjs#L431>)
-- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:432](<../../../../../../scripts/code-atlas/render.cjs#L432>)
-- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:436](<../../../../../../scripts/code-atlas/render.cjs#L436>)
-- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:440](<../../../../../../scripts/code-atlas/render.cjs#L440>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:447](<../../../../../../scripts/code-atlas/render.cjs#L447>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:447](<../../../../../../scripts/code-atlas/render.cjs#L447>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:447](<../../../../../../scripts/code-atlas/render.cjs#L447>)
-- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:453](<../../../../../../scripts/code-atlas/render.cjs#L453>)
-- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:453](<../../../../../../scripts/code-atlas/render.cjs#L453>)
-- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:457](<../../../../../../scripts/code-atlas/render.cjs#L457>)
-- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:457](<../../../../../../scripts/code-atlas/render.cjs#L457>)
-- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:457](<../../../../../../scripts/code-atlas/render.cjs#L457>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:457](<../../../../../../scripts/code-atlas/render.cjs#L457>)
-- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:459](<../../../../../../scripts/code-atlas/render.cjs#L459>)
-- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:459](<../../../../../../scripts/code-atlas/render.cjs#L459>)
-- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:459](<../../../../../../scripts/code-atlas/render.cjs#L459>)
-- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:459](<../../../../../../scripts/code-atlas/render.cjs#L459>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:459](<../../../../../../scripts/code-atlas/render.cjs#L459>)
-- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:461](<../../../../../../scripts/code-atlas/render.cjs#L461>)
-- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:461](<../../../../../../scripts/code-atlas/render.cjs#L461>)
-- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:463](<../../../../../../scripts/code-atlas/render.cjs#L463>)
-- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:463](<../../../../../../scripts/code-atlas/render.cjs#L463>)
-- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:467](<../../../../../../scripts/code-atlas/render.cjs#L467>)
-- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:467](<../../../../../../scripts/code-atlas/render.cjs#L467>)
-- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:467](<../../../../../../scripts/code-atlas/render.cjs#L467>)
-- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:469](<../../../../../../scripts/code-atlas/render.cjs#L469>)
-- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:469](<../../../../../../scripts/code-atlas/render.cjs#L469>)
-- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:469](<../../../../../../scripts/code-atlas/render.cjs#L469>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:471](<../../../../../../scripts/code-atlas/render.cjs#L471>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:471](<../../../../../../scripts/code-atlas/render.cjs#L471>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:471](<../../../../../../scripts/code-atlas/render.cjs#L471>)
-- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:475](<../../../../../../scripts/code-atlas/render.cjs#L475>)
-- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:475](<../../../../../../scripts/code-atlas/render.cjs#L475>)
-- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:481](<../../../../../../scripts/code-atlas/render.cjs#L481>)
-- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:481](<../../../../../../scripts/code-atlas/render.cjs#L481>)
+- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:435](<../../../../../../scripts/code-atlas/render.cjs#L435>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:442](<../../../../../../scripts/code-atlas/render.cjs#L442>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:442](<../../../../../../scripts/code-atlas/render.cjs#L442>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:442](<../../../../../../scripts/code-atlas/render.cjs#L442>)
+- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:448](<../../../../../../scripts/code-atlas/render.cjs#L448>)
+- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:448](<../../../../../../scripts/code-atlas/render.cjs#L448>)
+- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:452](<../../../../../../scripts/code-atlas/render.cjs#L452>)
+- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:452](<../../../../../../scripts/code-atlas/render.cjs#L452>)
+- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:452](<../../../../../../scripts/code-atlas/render.cjs#L452>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:452](<../../../../../../scripts/code-atlas/render.cjs#L452>)
+- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:454](<../../../../../../scripts/code-atlas/render.cjs#L454>)
+- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:454](<../../../../../../scripts/code-atlas/render.cjs#L454>)
+- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:454](<../../../../../../scripts/code-atlas/render.cjs#L454>)
+- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:454](<../../../../../../scripts/code-atlas/render.cjs#L454>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:454](<../../../../../../scripts/code-atlas/render.cjs#L454>)
+- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:456](<../../../../../../scripts/code-atlas/render.cjs#L456>)
+- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:456](<../../../../../../scripts/code-atlas/render.cjs#L456>)
+- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:458](<../../../../../../scripts/code-atlas/render.cjs#L458>)
+- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:458](<../../../../../../scripts/code-atlas/render.cjs#L458>)
+- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:462](<../../../../../../scripts/code-atlas/render.cjs#L462>)
+- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:462](<../../../../../../scripts/code-atlas/render.cjs#L462>)
+- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:468](<../../../../../../scripts/code-atlas/render.cjs#L468>)
+- [architecturePage.evidence](<render.cjs.md#s-20bd6ffeb875c9af>) — [scripts/code-atlas/render.cjs:468](<../../../../../../scripts/code-atlas/render.cjs#L468>)
 
 **Called by (statically resolved):**
 
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:630](<../../../../../../scripts/code-atlas/render.cjs#L630>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:616](<../../../../../../scripts/code-atlas/render.cjs#L616>)
 
 Unresolved / external call sites: 5.
 
 - data.symbols.filter — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:395](<../../../../../../scripts/code-atlas/render.cjs#L395>)
-- output.set — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:442](<../../../../../../scripts/code-atlas/render.cjs#L442>)
-- &#91; "# Architecture map and findings", "", &#96;${link(doc, "docs/code-atlas/README.md", "Atlas")} / ${link(doc, "docs/code-atlas/graphs/module-dependencies.svg", "Dependency graph")} /  — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:444](<../../../../../../scripts/code-atlas/render.cjs#L444>)
-- dashboardCandidates.map((symbol) =&gt; symbolLink(doc, symbol)).join — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:481](<../../../../../../scripts/code-atlas/render.cjs#L481>)
-- dashboardCandidates.map — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:481](<../../../../../../scripts/code-atlas/render.cjs#L481>)
+- output.set — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:437](<../../../../../../scripts/code-atlas/render.cjs#L437>)
+- &#91; "# Architecture map and findings", "", &#96;${link(doc, "docs/code-atlas/README.md", "Atlas")} / ${link(doc, "docs/code-atlas/graphs/module-dependencies.svg", "Dependency graph")} /  — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:439](<../../../../../../scripts/code-atlas/render.cjs#L439>)
+- dashboardCandidates.map((symbol) =&gt; symbolLink(doc, symbol)).join — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:468](<../../../../../../scripts/code-atlas/render.cjs#L468>)
+- dashboardCandidates.map — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:468](<../../../../../../scripts/code-atlas/render.cjs#L468>)
 
 **Related tests / acceptance harnesses:**
 
@@ -1626,38 +1612,30 @@ Returns: string (compiler-inferred). Implementation present.
 - [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:411](<../../../../../../scripts/code-atlas/render.cjs#L411>)
 - [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:412](<../../../../../../scripts/code-atlas/render.cjs#L412>)
 - [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:416](<../../../../../../scripts/code-atlas/render.cjs#L416>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:417](<../../../../../../scripts/code-atlas/render.cjs#L417>)
+- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:420](<../../../../../../scripts/code-atlas/render.cjs#L420>)
 - [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:421](<../../../../../../scripts/code-atlas/render.cjs#L421>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:425](<../../../../../../scripts/code-atlas/render.cjs#L425>)
+- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:422](<../../../../../../scripts/code-atlas/render.cjs#L422>)
 - [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:426](<../../../../../../scripts/code-atlas/render.cjs#L426>)
 - [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:427](<../../../../../../scripts/code-atlas/render.cjs#L427>)
 - [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:431](<../../../../../../scripts/code-atlas/render.cjs#L431>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:432](<../../../../../../scripts/code-atlas/render.cjs#L432>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:436](<../../../../../../scripts/code-atlas/render.cjs#L436>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:440](<../../../../../../scripts/code-atlas/render.cjs#L440>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:453](<../../../../../../scripts/code-atlas/render.cjs#L453>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:453](<../../../../../../scripts/code-atlas/render.cjs#L453>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:457](<../../../../../../scripts/code-atlas/render.cjs#L457>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:457](<../../../../../../scripts/code-atlas/render.cjs#L457>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:457](<../../../../../../scripts/code-atlas/render.cjs#L457>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:459](<../../../../../../scripts/code-atlas/render.cjs#L459>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:459](<../../../../../../scripts/code-atlas/render.cjs#L459>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:459](<../../../../../../scripts/code-atlas/render.cjs#L459>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:459](<../../../../../../scripts/code-atlas/render.cjs#L459>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:461](<../../../../../../scripts/code-atlas/render.cjs#L461>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:461](<../../../../../../scripts/code-atlas/render.cjs#L461>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:463](<../../../../../../scripts/code-atlas/render.cjs#L463>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:463](<../../../../../../scripts/code-atlas/render.cjs#L463>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:467](<../../../../../../scripts/code-atlas/render.cjs#L467>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:467](<../../../../../../scripts/code-atlas/render.cjs#L467>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:467](<../../../../../../scripts/code-atlas/render.cjs#L467>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:469](<../../../../../../scripts/code-atlas/render.cjs#L469>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:469](<../../../../../../scripts/code-atlas/render.cjs#L469>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:469](<../../../../../../scripts/code-atlas/render.cjs#L469>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:475](<../../../../../../scripts/code-atlas/render.cjs#L475>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:475](<../../../../../../scripts/code-atlas/render.cjs#L475>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:481](<../../../../../../scripts/code-atlas/render.cjs#L481>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:481](<../../../../../../scripts/code-atlas/render.cjs#L481>)
+- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:435](<../../../../../../scripts/code-atlas/render.cjs#L435>)
+- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:448](<../../../../../../scripts/code-atlas/render.cjs#L448>)
+- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:448](<../../../../../../scripts/code-atlas/render.cjs#L448>)
+- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:452](<../../../../../../scripts/code-atlas/render.cjs#L452>)
+- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:452](<../../../../../../scripts/code-atlas/render.cjs#L452>)
+- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:452](<../../../../../../scripts/code-atlas/render.cjs#L452>)
+- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:454](<../../../../../../scripts/code-atlas/render.cjs#L454>)
+- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:454](<../../../../../../scripts/code-atlas/render.cjs#L454>)
+- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:454](<../../../../../../scripts/code-atlas/render.cjs#L454>)
+- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:454](<../../../../../../scripts/code-atlas/render.cjs#L454>)
+- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:456](<../../../../../../scripts/code-atlas/render.cjs#L456>)
+- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:456](<../../../../../../scripts/code-atlas/render.cjs#L456>)
+- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:458](<../../../../../../scripts/code-atlas/render.cjs#L458>)
+- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:458](<../../../../../../scripts/code-atlas/render.cjs#L458>)
+- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:462](<../../../../../../scripts/code-atlas/render.cjs#L462>)
+- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:462](<../../../../../../scripts/code-atlas/render.cjs#L462>)
+- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:468](<../../../../../../scripts/code-atlas/render.cjs#L468>)
+- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:468](<../../../../../../scripts/code-atlas/render.cjs#L468>)
 
 Unresolved / external call sites: 2.
 
@@ -1735,11 +1713,11 @@ Unresolved / external call sites: 1.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-1d8ee74e8a3aed6c"></a>
+<a id="s-638eaef4b4f6c624"></a>
 
-## architecturePage.&lt;anonymous@481:109&gt;
+## architecturePage.&lt;anonymous@468:109&gt;
 
-[scripts/code-atlas/render.cjs:481](<../../../../../../scripts/code-atlas/render.cjs#L481>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/code-atlas/render.cjs:468](<../../../../../../scripts/code-atlas/render.cjs#L468>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1755,7 +1733,7 @@ Returns: string (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [symbolLink](<render.cjs.md#s-b2b5ff115b311531>) — [scripts/code-atlas/render.cjs:481](<../../../../../../scripts/code-atlas/render.cjs#L481>)
+- [symbolLink](<render.cjs.md#s-b2b5ff115b311531>) — [scripts/code-atlas/render.cjs:468](<../../../../../../scripts/code-atlas/render.cjs#L468>)
 
 **Called by (statically resolved):**
 
@@ -1768,11 +1746,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-af73a0171992830d"></a>
+<a id="s-0f23aee03cd6f9d6"></a>
 
 ## formatPage
 
-[scripts/code-atlas/render.cjs:505](<../../../../../../scripts/code-atlas/render.cjs#L505>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/code-atlas/render.cjs:491](<../../../../../../scripts/code-atlas/render.cjs#L491>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 Documents the generated data contracts and maintenance path without treating static analysis as runtime evidence.
 
@@ -1788,37 +1766,37 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:512](<../../../../../../scripts/code-atlas/render.cjs#L512>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:512](<../../../../../../scripts/code-atlas/render.cjs#L512>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:539](<../../../../../../scripts/code-atlas/render.cjs#L539>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:498](<../../../../../../scripts/code-atlas/render.cjs#L498>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:498](<../../../../../../scripts/code-atlas/render.cjs#L498>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:525](<../../../../../../scripts/code-atlas/render.cjs#L525>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:526](<../../../../../../scripts/code-atlas/render.cjs#L526>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:527](<../../../../../../scripts/code-atlas/render.cjs#L527>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:528](<../../../../../../scripts/code-atlas/render.cjs#L528>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:529](<../../../../../../scripts/code-atlas/render.cjs#L529>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:530](<../../../../../../scripts/code-atlas/render.cjs#L530>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:531](<../../../../../../scripts/code-atlas/render.cjs#L531>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:531](<../../../../../../scripts/code-atlas/render.cjs#L531>)
 - [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:540](<../../../../../../scripts/code-atlas/render.cjs#L540>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:541](<../../../../../../scripts/code-atlas/render.cjs#L541>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:542](<../../../../../../scripts/code-atlas/render.cjs#L542>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:543](<../../../../../../scripts/code-atlas/render.cjs#L543>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:544](<../../../../../../scripts/code-atlas/render.cjs#L544>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:545](<../../../../../../scripts/code-atlas/render.cjs#L545>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:545](<../../../../../../scripts/code-atlas/render.cjs#L545>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:554](<../../../../../../scripts/code-atlas/render.cjs#L554>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:554](<../../../../../../scripts/code-atlas/render.cjs#L554>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:540](<../../../../../../scripts/code-atlas/render.cjs#L540>)
 
 **Called by (statically resolved):**
 
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:629](<../../../../../../scripts/code-atlas/render.cjs#L629>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:615](<../../../../../../scripts/code-atlas/render.cjs#L615>)
 
 Unresolved / external call sites: 2.
 
-- output.set — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:507](<../../../../../../scripts/code-atlas/render.cjs#L507>)
-- &#91; "# Atlas data format and maintenance", "", &#96;${link(doc, "docs/code-atlas/README.md", "Atlas")} / ${link(doc, "docs/code-atlas/symbols/symbol-index.json", "Symbol index")}&#96;, "", " — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:509](<../../../../../../scripts/code-atlas/render.cjs#L509>)
+- output.set — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:493](<../../../../../../scripts/code-atlas/render.cjs#L493>)
+- &#91; "# Atlas data format and maintenance", "", &#96;${link(doc, "docs/code-atlas/README.md", "Atlas")} / ${link(doc, "docs/code-atlas/symbols/symbol-index.json", "Symbol index")}&#96;, "", " — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:495](<../../../../../../scripts/code-atlas/render.cjs#L495>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-795102933500a447"></a>
+<a id="s-3ce6b06b955629ed"></a>
 
 ## render
 
-[scripts/code-atlas/render.cjs:566](<../../../../../../scripts/code-atlas/render.cjs#L566>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/code-atlas/render.cjs:552](<../../../../../../scripts/code-atlas/render.cjs#L552>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 Renders every owned artifact in memory, allowing check mode to compare without writes.
 
@@ -1838,73 +1816,73 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [moduleEdges](<render.cjs.md#s-ebbb722ed10e381c>) — [scripts/code-atlas/render.cjs:568](<../../../../../../scripts/code-atlas/render.cjs#L568>)
-- [recordJson](<render.cjs.md#s-b2d1c5a0a6f36902>) — [scripts/code-atlas/render.cjs:581](<../../../../../../scripts/code-atlas/render.cjs#L581>)
-- [recordJson](<render.cjs.md#s-b2d1c5a0a6f36902>) — [scripts/code-atlas/render.cjs:584](<../../../../../../scripts/code-atlas/render.cjs#L584>)
-- [json](<render.cjs.md#s-631672aa103e9ac7>) — [scripts/code-atlas/render.cjs:597](<../../../../../../scripts/code-atlas/render.cjs#L597>)
-- [selectCallEdges](<graphs.cjs.md#s-b19bd635a203dc1c>) — [scripts/code-atlas/render.cjs:603](<../../../../../../scripts/code-atlas/render.cjs#L603>)
-- [recordJson](<render.cjs.md#s-b2d1c5a0a6f36902>) — [scripts/code-atlas/render.cjs:606](<../../../../../../scripts/code-atlas/render.cjs#L606>)
-- [dependencySvg](<graphs.cjs.md#s-6f46d2d1d02212ec>) — [scripts/code-atlas/render.cjs:623](<../../../../../../scripts/code-atlas/render.cjs#L623>)
-- [callSvg](<graphs.cjs.md#s-93adb049c008bf52>) — [scripts/code-atlas/render.cjs:625](<../../../../../../scripts/code-atlas/render.cjs#L625>)
-- [modulePages](<render.cjs.md#s-1908fac4bb4320d4>) — [scripts/code-atlas/render.cjs:626](<../../../../../../scripts/code-atlas/render.cjs#L626>)
-- [symbolPages](<render.cjs.md#s-cdf0d1b6d95dccf6>) — [scripts/code-atlas/render.cjs:627](<../../../../../../scripts/code-atlas/render.cjs#L627>)
-- [ipcPage](<render.cjs.md#s-2af97a1f4a7005af>) — [scripts/code-atlas/render.cjs:628](<../../../../../../scripts/code-atlas/render.cjs#L628>)
-- [formatPage](<render.cjs.md#s-af73a0171992830d>) — [scripts/code-atlas/render.cjs:629](<../../../../../../scripts/code-atlas/render.cjs#L629>)
-- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:630](<../../../../../../scripts/code-atlas/render.cjs#L630>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:640](<../../../../../../scripts/code-atlas/render.cjs#L640>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:640](<../../../../../../scripts/code-atlas/render.cjs#L640>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:644](<../../../../../../scripts/code-atlas/render.cjs#L644>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:644](<../../../../../../scripts/code-atlas/render.cjs#L644>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:651](<../../../../../../scripts/code-atlas/render.cjs#L651>)
-- [md](<render.cjs.md#s-95843513dd72c107>) — [scripts/code-atlas/render.cjs:651](<../../../../../../scripts/code-atlas/render.cjs#L651>)
-- [symbolLink](<render.cjs.md#s-b2b5ff115b311531>) — [scripts/code-atlas/render.cjs:662](<../../../../../../scripts/code-atlas/render.cjs#L662>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:675](<../../../../../../scripts/code-atlas/render.cjs#L675>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:676](<../../../../../../scripts/code-atlas/render.cjs#L676>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:676](<../../../../../../scripts/code-atlas/render.cjs#L676>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:677](<../../../../../../scripts/code-atlas/render.cjs#L677>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:678](<../../../../../../scripts/code-atlas/render.cjs#L678>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:678](<../../../../../../scripts/code-atlas/render.cjs#L678>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:679](<../../../../../../scripts/code-atlas/render.cjs#L679>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:680](<../../../../../../scripts/code-atlas/render.cjs#L680>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:732](<../../../../../../scripts/code-atlas/render.cjs#L732>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:732](<../../../../../../scripts/code-atlas/render.cjs#L732>)
-- [md](<render.cjs.md#s-95843513dd72c107>) — [scripts/code-atlas/render.cjs:746](<../../../../../../scripts/code-atlas/render.cjs#L746>)
-- [md](<render.cjs.md#s-95843513dd72c107>) — [scripts/code-atlas/render.cjs:746](<../../../../../../scripts/code-atlas/render.cjs#L746>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:750](<../../../../../../scripts/code-atlas/render.cjs#L750>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:750](<../../../../../../scripts/code-atlas/render.cjs#L750>)
-- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:750](<../../../../../../scripts/code-atlas/render.cjs#L750>)
+- [moduleEdges](<render.cjs.md#s-ebbb722ed10e381c>) — [scripts/code-atlas/render.cjs:554](<../../../../../../scripts/code-atlas/render.cjs#L554>)
+- [recordJson](<render.cjs.md#s-b2d1c5a0a6f36902>) — [scripts/code-atlas/render.cjs:567](<../../../../../../scripts/code-atlas/render.cjs#L567>)
+- [recordJson](<render.cjs.md#s-b2d1c5a0a6f36902>) — [scripts/code-atlas/render.cjs:570](<../../../../../../scripts/code-atlas/render.cjs#L570>)
+- [json](<render.cjs.md#s-631672aa103e9ac7>) — [scripts/code-atlas/render.cjs:583](<../../../../../../scripts/code-atlas/render.cjs#L583>)
+- [selectCallEdges](<graphs.cjs.md#s-b19bd635a203dc1c>) — [scripts/code-atlas/render.cjs:589](<../../../../../../scripts/code-atlas/render.cjs#L589>)
+- [recordJson](<render.cjs.md#s-b2d1c5a0a6f36902>) — [scripts/code-atlas/render.cjs:592](<../../../../../../scripts/code-atlas/render.cjs#L592>)
+- [dependencySvg](<graphs.cjs.md#s-6f46d2d1d02212ec>) — [scripts/code-atlas/render.cjs:609](<../../../../../../scripts/code-atlas/render.cjs#L609>)
+- [callSvg](<graphs.cjs.md#s-3a0a7b8834ba1aa4>) — [scripts/code-atlas/render.cjs:611](<../../../../../../scripts/code-atlas/render.cjs#L611>)
+- [modulePages](<render.cjs.md#s-1908fac4bb4320d4>) — [scripts/code-atlas/render.cjs:612](<../../../../../../scripts/code-atlas/render.cjs#L612>)
+- [symbolPages](<render.cjs.md#s-cdf0d1b6d95dccf6>) — [scripts/code-atlas/render.cjs:613](<../../../../../../scripts/code-atlas/render.cjs#L613>)
+- [ipcPage](<render.cjs.md#s-2af97a1f4a7005af>) — [scripts/code-atlas/render.cjs:614](<../../../../../../scripts/code-atlas/render.cjs#L614>)
+- [formatPage](<render.cjs.md#s-0f23aee03cd6f9d6>) — [scripts/code-atlas/render.cjs:615](<../../../../../../scripts/code-atlas/render.cjs#L615>)
+- [architecturePage](<render.cjs.md#s-4e22f174f12cca1b>) — [scripts/code-atlas/render.cjs:616](<../../../../../../scripts/code-atlas/render.cjs#L616>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:626](<../../../../../../scripts/code-atlas/render.cjs#L626>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:626](<../../../../../../scripts/code-atlas/render.cjs#L626>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:630](<../../../../../../scripts/code-atlas/render.cjs#L630>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:630](<../../../../../../scripts/code-atlas/render.cjs#L630>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:637](<../../../../../../scripts/code-atlas/render.cjs#L637>)
+- [md](<render.cjs.md#s-95843513dd72c107>) — [scripts/code-atlas/render.cjs:637](<../../../../../../scripts/code-atlas/render.cjs#L637>)
+- [symbolLink](<render.cjs.md#s-b2b5ff115b311531>) — [scripts/code-atlas/render.cjs:648](<../../../../../../scripts/code-atlas/render.cjs#L648>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:661](<../../../../../../scripts/code-atlas/render.cjs#L661>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:662](<../../../../../../scripts/code-atlas/render.cjs#L662>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:662](<../../../../../../scripts/code-atlas/render.cjs#L662>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:663](<../../../../../../scripts/code-atlas/render.cjs#L663>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:664](<../../../../../../scripts/code-atlas/render.cjs#L664>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:664](<../../../../../../scripts/code-atlas/render.cjs#L664>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:665](<../../../../../../scripts/code-atlas/render.cjs#L665>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:666](<../../../../../../scripts/code-atlas/render.cjs#L666>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:718](<../../../../../../scripts/code-atlas/render.cjs#L718>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:718](<../../../../../../scripts/code-atlas/render.cjs#L718>)
+- [md](<render.cjs.md#s-95843513dd72c107>) — [scripts/code-atlas/render.cjs:732](<../../../../../../scripts/code-atlas/render.cjs#L732>)
+- [md](<render.cjs.md#s-95843513dd72c107>) — [scripts/code-atlas/render.cjs:732](<../../../../../../scripts/code-atlas/render.cjs#L732>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:736](<../../../../../../scripts/code-atlas/render.cjs#L736>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:736](<../../../../../../scripts/code-atlas/render.cjs#L736>)
+- [link](<render.cjs.md#s-b5d07d207706a7ec>) — [scripts/code-atlas/render.cjs:736](<../../../../../../scripts/code-atlas/render.cjs#L736>)
 
 **Called by (statically resolved):**
 
-- [buildAtlas](<generate.cjs.md#s-5686d6c95fadcfb1>) — [scripts/code-atlas/generate.cjs:135](<../../../../../../scripts/code-atlas/generate.cjs#L135>)
+- [buildAtlas](<generate.cjs.md#s-5686d6c95fadcfb1>) — [scripts/code-atlas/generate.cjs:121](<../../../../../../scripts/code-atlas/generate.cjs#L121>)
 
 Unresolved / external call sites: 28.
 
-- Map — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:567](<../../../../../../scripts/code-atlas/render.cjs#L567>)
-- data.symbols .filter((symbol) =&gt; symbol.contract) .map — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:569](<../../../../../../scripts/code-atlas/render.cjs#L569>)
-- data.symbols .filter — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:569](<../../../../../../scripts/code-atlas/render.cjs#L569>)
+- Map — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:553](<../../../../../../scripts/code-atlas/render.cjs#L553>)
+- data.symbols .filter((symbol) =&gt; symbol.contract) .map — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:555](<../../../../../../scripts/code-atlas/render.cjs#L555>)
+- data.symbols .filter — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:555](<../../../../../../scripts/code-atlas/render.cjs#L555>)
+- output.set — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:567](<../../../../../../scripts/code-atlas/render.cjs#L567>)
+- output.set — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:568](<../../../../../../scripts/code-atlas/render.cjs#L568>)
 - output.set — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:581](<../../../../../../scripts/code-atlas/render.cjs#L581>)
-- output.set — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:582](<../../../../../../scripts/code-atlas/render.cjs#L582>)
-- output.set — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:595](<../../../../../../scripts/code-atlas/render.cjs#L595>)
-- output.set — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:604](<../../../../../../scripts/code-atlas/render.cjs#L604>)
-- MODULES.filter — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:616](<../../../../../../scripts/code-atlas/render.cjs#L616>)
+- output.set — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:590](<../../../../../../scripts/code-atlas/render.cjs#L590>)
+- MODULES.filter — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:602](<../../../../../../scripts/code-atlas/render.cjs#L602>)
 - 20 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-8fa47ec970c160b6"></a>
+<a id="s-c182ebe4f00c1261"></a>
 
-## render.&lt;anonymous@570:13&gt;
+## render.&lt;anonymous@556:13&gt;
 
-[scripts/code-atlas/render.cjs:570](<../../../../../../scripts/code-atlas/render.cjs#L570>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/code-atlas/render.cjs:556](<../../../../../../scripts/code-atlas/render.cjs#L556>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [render](<render.cjs.md#s-795102933500a447>).
+Lexical owner: [render](<render.cjs.md#s-3ce6b06b955629ed>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1927,17 +1905,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-400b5418ed6f61cf"></a>
+<a id="s-31bfd6ff619dacef"></a>
 
-## render.&lt;anonymous@571:10&gt;
+## render.&lt;anonymous@557:10&gt;
 
-[scripts/code-atlas/render.cjs:571](<../../../../../../scripts/code-atlas/render.cjs#L571>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/code-atlas/render.cjs:557](<../../../../../../scripts/code-atlas/render.cjs#L557>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [render](<render.cjs.md#s-795102933500a447>).
+Lexical owner: [render](<render.cjs.md#s-3ce6b06b955629ed>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1960,17 +1938,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-983d47f28c908432"></a>
+<a id="s-b3ec34106cdeed36"></a>
 
-## render.&lt;anonymous@616:40&gt;
+## render.&lt;anonymous@602:40&gt;
 
-[scripts/code-atlas/render.cjs:616](<../../../../../../scripts/code-atlas/render.cjs#L616>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/code-atlas/render.cjs:602](<../../../../../../scripts/code-atlas/render.cjs#L602>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [render](<render.cjs.md#s-795102933500a447>).
+Lexical owner: [render](<render.cjs.md#s-3ce6b06b955629ed>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1988,23 +1966,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- data.files.some — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:617](<../../../../../../scripts/code-atlas/render.cjs#L617>)
+- data.files.some — external-or-dynamic-dispatch; [scripts/code-atlas/render.cjs:603](<../../../../../../scripts/code-atlas/render.cjs#L603>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-1a106ec423fc432f"></a>
+<a id="s-26ecd51c87662f49"></a>
 
-## render.&lt;anonymous@616:40&gt;.&lt;anonymous@618:7&gt;
+## render.&lt;anonymous@602:40&gt;.&lt;anonymous@604:7&gt;
 
-[scripts/code-atlas/render.cjs:618](<../../../../../../scripts/code-atlas/render.cjs#L618>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/code-atlas/render.cjs:604](<../../../../../../scripts/code-atlas/render.cjs#L604>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [render.&lt;anonymous@616:40&gt;](<render.cjs.md#s-983d47f28c908432>).
+Lexical owner: [render.&lt;anonymous@602:40&gt;](<render.cjs.md#s-b3ec34106cdeed36>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2027,17 +2005,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-3e12fb61e1f4e8eb"></a>
+<a id="s-d801785e00787da0"></a>
 
-## render.&lt;anonymous@660:44&gt;
+## render.&lt;anonymous@646:44&gt;
 
-[scripts/code-atlas/render.cjs:660](<../../../../../../scripts/code-atlas/render.cjs#L660>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/code-atlas/render.cjs:646](<../../../../../../scripts/code-atlas/render.cjs#L646>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [render](<render.cjs.md#s-795102933500a447>).
+Lexical owner: [render](<render.cjs.md#s-3ce6b06b955629ed>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2060,17 +2038,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-c961e08067da069e"></a>
+<a id="s-997526042bbec6c5"></a>
 
-## render.&lt;anonymous@666:45&gt;
+## render.&lt;anonymous@652:45&gt;
 
-[scripts/code-atlas/render.cjs:666](<../../../../../../scripts/code-atlas/render.cjs#L666>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/code-atlas/render.cjs:652](<../../../../../../scripts/code-atlas/render.cjs#L652>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [render](<render.cjs.md#s-795102933500a447>).
+Lexical owner: [render](<render.cjs.md#s-3ce6b06b955629ed>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2093,17 +2071,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-13f1cb4cf4628af2"></a>
+<a id="s-b97a0a93b5efb3cc"></a>
 
-## render.&lt;anonymous@668:5&gt;
+## render.&lt;anonymous@654:5&gt;
 
-[scripts/code-atlas/render.cjs:668](<../../../../../../scripts/code-atlas/render.cjs#L668>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/code-atlas/render.cjs:654](<../../../../../../scripts/code-atlas/render.cjs#L654>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [render](<render.cjs.md#s-795102933500a447>).
+Lexical owner: [render](<render.cjs.md#s-3ce6b06b955629ed>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2126,17 +2104,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-3687edc41b12486b"></a>
+<a id="s-91990ea10c4f1b2f"></a>
 
-## render.&lt;anonymous@696:125&gt;
+## render.&lt;anonymous@682:125&gt;
 
-[scripts/code-atlas/render.cjs:696](<../../../../../../scripts/code-atlas/render.cjs#L696>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/code-atlas/render.cjs:682](<../../../../../../scripts/code-atlas/render.cjs#L682>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [render](<render.cjs.md#s-795102933500a447>).
+Lexical owner: [render](<render.cjs.md#s-3ce6b06b955629ed>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |

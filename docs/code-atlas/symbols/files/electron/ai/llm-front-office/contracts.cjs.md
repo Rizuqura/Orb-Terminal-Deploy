@@ -444,7 +444,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 - [&lt;anonymous@386:98&gt;.&lt;anonymous@407:19&gt;](<../front-office.test.cjs.md#s-f2fa67bdef4680b9>) — [electron/ai/front-office.test.cjs:407](<../../../../../../../electron/ai/front-office.test.cjs#L407>)
 - [validateExperimentalRun](<conversation-manager.cjs.md#s-ffc7705100d0fefb>) — [electron/ai/llm-front-office/conversation-manager.cjs:123](<../../../../../../../electron/ai/llm-front-office/conversation-manager.cjs#L123>)
 - [createBaselineObserver.snapshot](<observability.cjs.md#s-2f4730d6e87ce485>) — [electron/ai/llm-front-office/observability.cjs:322](<../../../../../../../electron/ai/llm-front-office/observability.cjs#L322>)
-- [FrontOfficeService.run.trace](<service.cjs.md#s-556246f1cd0e8466>) — [electron/ai/llm-front-office/service.cjs:281](<../../../../../../../electron/ai/llm-front-office/service.cjs#L281>)
+- [FrontOfficeService.run.trace](<service.cjs.md#s-27dba7a1f46aed4a>) — [electron/ai/llm-front-office/service.cjs:279](<../../../../../../../electron/ai/llm-front-office/service.cjs#L279>)
 - [recordTrace](<telemetry-store.cjs.md#s-42b043391a6c38c4>) — [electron/ai/llm-front-office/telemetry-store.cjs:40](<../../../../../../../electron/ai/llm-front-office/telemetry-store.cjs#L40>)
 
 Unresolved / external call sites: 2.

@@ -33,4 +33,4 @@ Unresolved / external call sites: 1.
 **Related tests / acceptance harnesses:**
 
 - [electron/domains/entity/worldview-store.test.cjs:6](<../../../../../../electron/domains/entity/worldview-store.test.cjs#L6>) — file-import-only; coverage not established.
-- [tests/integration/architecture-contract.test.cjs:220](<../../../../../../tests/integration/architecture-contract.test.cjs#L220>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:235](<../../../../../../tests/integration/architecture-contract.test.cjs#L235>) — file-import-only; coverage not established.

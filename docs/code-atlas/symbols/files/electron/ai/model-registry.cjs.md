@@ -55,8 +55,8 @@ Unresolved / external call sites: 6.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agent-protocol.test.cjs:8](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L8>) — file-import-only; coverage not established.
-- [electron/ai/agents/entity-agents.test.cjs:11](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L11>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:9](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L9>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:8](<../../../../../../electron/ai/backend-reset.test.cjs#L8>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:37](<../../../../../../electron/ai/backend-reset.test.cjs#L37>) — file-import-only; coverage not established.
 - [electron/ai/context-limits.test.cjs:8](<../../../../../../electron/ai/context-limits.test.cjs#L8>) — file-import-only; coverage not established.
@@ -66,7 +66,7 @@ Unresolved / external call sites: 6.
 - [electron/ai/providers/ollama-stream.test.cjs:5](<../../../../../../electron/ai/providers/ollama-stream.test.cjs#L5>) — file-import-only; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:4](<../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L4>) — file-import-only; coverage not established.
 - [electron/ai/request-logger.test.cjs:7](<../../../../../../electron/ai/request-logger.test.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-backend-reset-smoke.cjs:97](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L97>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-backend-reset-smoke.cjs:67](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L67>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:7](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:8](<../../../../../../scripts/chat-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:8](<../../../../../../scripts/dataset-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
@@ -100,8 +100,8 @@ Unresolved / external call sites: 1.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agent-protocol.test.cjs:8](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L8>) — file-import-only; coverage not established.
-- [electron/ai/agents/entity-agents.test.cjs:11](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L11>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:9](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L9>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:8](<../../../../../../electron/ai/backend-reset.test.cjs#L8>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:37](<../../../../../../electron/ai/backend-reset.test.cjs#L37>) — file-import-only; coverage not established.
 - [electron/ai/context-limits.test.cjs:8](<../../../../../../electron/ai/context-limits.test.cjs#L8>) — file-import-only; coverage not established.
@@ -111,7 +111,7 @@ Unresolved / external call sites: 1.
 - [electron/ai/providers/ollama-stream.test.cjs:5](<../../../../../../electron/ai/providers/ollama-stream.test.cjs#L5>) — file-import-only; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:4](<../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L4>) — file-import-only; coverage not established.
 - [electron/ai/request-logger.test.cjs:7](<../../../../../../electron/ai/request-logger.test.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-backend-reset-smoke.cjs:97](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L97>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-backend-reset-smoke.cjs:67](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L67>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:7](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:8](<../../../../../../scripts/chat-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:8](<../../../../../../scripts/dataset-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
@@ -147,7 +147,7 @@ Returns: any (compiler-inferred). Implementation present.
 - [&lt;anonymous@12:85&gt;.&lt;anonymous@19:17&gt;](<context-limits.test.cjs.md#s-ead596f7940e4dc5>) — [electron/ai/context-limits.test.cjs:19](<../../../../../../electron/ai/context-limits.test.cjs#L19>)
 - [ModelRegistry.save.&lt;anonymous@140:23&gt;](<model-registry.cjs.md#s-cfa467e587954c2f>) — [electron/ai/model-registry.cjs:146](<../../../../../../electron/ai/model-registry.cjs#L146>)
 - [ModelRegistry.validateSelection](<model-registry.cjs.md#s-125d10d68364d877>) — [electron/ai/model-registry.cjs:153](<../../../../../../electron/ai/model-registry.cjs#L153>)
-- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:156](<../../../../../../electron/ai/run-store.cjs#L156>)
+- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:123](<../../../../../../electron/ai/run-store.cjs#L123>)
 
 Unresolved / external call sites: 0.
 
@@ -155,8 +155,8 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/context-limits.test.cjs:19](<../../../../../../electron/ai/context-limits.test.cjs#L19>) — static-call-site; coverage not established.
-- [electron/ai/agents/entity-agent-protocol.test.cjs:8](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L8>) — file-import-only; coverage not established.
-- [electron/ai/agents/entity-agents.test.cjs:11](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L11>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:9](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L9>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:8](<../../../../../../electron/ai/backend-reset.test.cjs#L8>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:37](<../../../../../../electron/ai/backend-reset.test.cjs#L37>) — file-import-only; coverage not established.
 - [electron/ai/context-limits.test.cjs:8](<../../../../../../electron/ai/context-limits.test.cjs#L8>) — file-import-only; coverage not established.
@@ -166,7 +166,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/providers/ollama-stream.test.cjs:5](<../../../../../../electron/ai/providers/ollama-stream.test.cjs#L5>) — file-import-only; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:4](<../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L4>) — file-import-only; coverage not established.
 - [electron/ai/request-logger.test.cjs:7](<../../../../../../electron/ai/request-logger.test.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-backend-reset-smoke.cjs:97](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L97>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-backend-reset-smoke.cjs:67](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L67>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:7](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:8](<../../../../../../scripts/chat-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:8](<../../../../../../scripts/dataset-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
@@ -199,8 +199,8 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agent-protocol.test.cjs:8](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L8>) — file-import-only; coverage not established.
-- [electron/ai/agents/entity-agents.test.cjs:11](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L11>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:9](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L9>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:8](<../../../../../../electron/ai/backend-reset.test.cjs#L8>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:37](<../../../../../../electron/ai/backend-reset.test.cjs#L37>) — file-import-only; coverage not established.
 - [electron/ai/context-limits.test.cjs:8](<../../../../../../electron/ai/context-limits.test.cjs#L8>) — file-import-only; coverage not established.
@@ -210,7 +210,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/providers/ollama-stream.test.cjs:5](<../../../../../../electron/ai/providers/ollama-stream.test.cjs#L5>) — file-import-only; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:4](<../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L4>) — file-import-only; coverage not established.
 - [electron/ai/request-logger.test.cjs:7](<../../../../../../electron/ai/request-logger.test.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-backend-reset-smoke.cjs:97](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L97>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-backend-reset-smoke.cjs:67](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L67>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:7](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:8](<../../../../../../scripts/chat-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:8](<../../../../../../scripts/dataset-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
@@ -242,12 +242,11 @@ Returns: ModelRegistry (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@157:79&gt;](<backend-reset.test.cjs.md#s-041bcaccc44bab10>) — [electron/ai/backend-reset.test.cjs:158](<../../../../../../electron/ai/backend-reset.test.cjs#L158>)
+- [&lt;anonymous@154:79&gt;](<backend-reset.test.cjs.md#s-40fe439fa2f64e39>) — [electron/ai/backend-reset.test.cjs:155](<../../../../../../electron/ai/backend-reset.test.cjs#L155>)
 - [&lt;anonymous@22:77&gt;](<context-limits.test.cjs.md#s-e7c5cbcc1791f23f>) — [electron/ai/context-limits.test.cjs:27](<../../../../../../electron/ai/context-limits.test.cjs#L27>)
 - [&lt;anonymous@163:22&gt;](<../main.cjs.md#s-2232a6bfcb723f81>) — [electron/main.cjs:228](<../../../../../../electron/main.cjs#L228>)
 - [main](<../../scripts/chat-live-acceptance.cjs.md#s-37e0176fb42530c3>) — [scripts/chat-live-acceptance.cjs:58](<../../../../../../scripts/chat-live-acceptance.cjs#L58>)
 - [main](<../../scripts/dataset-live-acceptance.cjs.md#s-926d3fce0595b737>) — [scripts/dataset-live-acceptance.cjs:18](<../../../../../../scripts/dataset-live-acceptance.cjs#L18>)
-- [main](<../../scripts/engine-chat-live.cjs.md#s-d9d25d752f6311a1>) — [scripts/engine-chat-live.cjs:59](<../../../../../../scripts/engine-chat-live.cjs#L59>)
 - [&lt;anonymous@14:2&gt;](<../../scripts/statistics-live-acceptance.cjs.md#s-771764a0f9e6c967>) — [scripts/statistics-live-acceptance.cjs:18](<../../../../../../scripts/statistics-live-acceptance.cjs#L18>)
 
 Unresolved / external call sites: 1.
@@ -256,13 +255,13 @@ Unresolved / external call sites: 1.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/backend-reset.test.cjs:158](<../../../../../../electron/ai/backend-reset.test.cjs#L158>) — static-call-site; coverage not established.
+- [electron/ai/backend-reset.test.cjs:155](<../../../../../../electron/ai/backend-reset.test.cjs#L155>) — static-call-site; coverage not established.
 - [electron/ai/context-limits.test.cjs:27](<../../../../../../electron/ai/context-limits.test.cjs#L27>) — static-call-site; coverage not established.
 - [scripts/chat-live-acceptance.cjs:58](<../../../../../../scripts/chat-live-acceptance.cjs#L58>) — static-call-site; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:18](<../../../../../../scripts/dataset-live-acceptance.cjs#L18>) — static-call-site; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:18](<../../../../../../scripts/statistics-live-acceptance.cjs#L18>) — static-call-site; coverage not established.
-- [electron/ai/agents/entity-agent-protocol.test.cjs:8](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L8>) — file-import-only; coverage not established.
-- [electron/ai/agents/entity-agents.test.cjs:11](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L11>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:9](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L9>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:8](<../../../../../../electron/ai/backend-reset.test.cjs#L8>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:37](<../../../../../../electron/ai/backend-reset.test.cjs#L37>) — file-import-only; coverage not established.
 - [electron/ai/context-limits.test.cjs:8](<../../../../../../electron/ai/context-limits.test.cjs#L8>) — file-import-only; coverage not established.
@@ -272,7 +271,7 @@ Unresolved / external call sites: 1.
 - [electron/ai/providers/ollama-stream.test.cjs:5](<../../../../../../electron/ai/providers/ollama-stream.test.cjs#L5>) — file-import-only; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:4](<../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L4>) — file-import-only; coverage not established.
 - [electron/ai/request-logger.test.cjs:7](<../../../../../../electron/ai/request-logger.test.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-backend-reset-smoke.cjs:97](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L97>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-backend-reset-smoke.cjs:67](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L67>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:7](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:8](<../../../../../../scripts/chat-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:8](<../../../../../../scripts/dataset-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
@@ -303,7 +302,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@157:79&gt;](<backend-reset.test.cjs.md#s-041bcaccc44bab10>) — [electron/ai/backend-reset.test.cjs:166](<../../../../../../electron/ai/backend-reset.test.cjs#L166>)
+- [&lt;anonymous@154:79&gt;](<backend-reset.test.cjs.md#s-40fe439fa2f64e39>) — [electron/ai/backend-reset.test.cjs:163](<../../../../../../electron/ai/backend-reset.test.cjs#L163>)
 - [ModelRegistry.state](<model-registry.cjs.md#s-a10ce2395e5d46a8>) — [electron/ai/model-registry.cjs:53](<../../../../../../electron/ai/model-registry.cjs#L53>)
 - [ModelRegistry.save.&lt;anonymous@140:23&gt;](<model-registry.cjs.md#s-cfa467e587954c2f>) — [electron/ai/model-registry.cjs:146](<../../../../../../electron/ai/model-registry.cjs#L146>)
 
@@ -312,9 +311,9 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/backend-reset.test.cjs:166](<../../../../../../electron/ai/backend-reset.test.cjs#L166>) — static-call-site; coverage not established.
-- [electron/ai/agents/entity-agent-protocol.test.cjs:8](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L8>) — file-import-only; coverage not established.
-- [electron/ai/agents/entity-agents.test.cjs:11](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L11>) — file-import-only; coverage not established.
+- [electron/ai/backend-reset.test.cjs:163](<../../../../../../electron/ai/backend-reset.test.cjs#L163>) — static-call-site; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:9](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L9>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:8](<../../../../../../electron/ai/backend-reset.test.cjs#L8>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:37](<../../../../../../electron/ai/backend-reset.test.cjs#L37>) — file-import-only; coverage not established.
 - [electron/ai/context-limits.test.cjs:8](<../../../../../../electron/ai/context-limits.test.cjs#L8>) — file-import-only; coverage not established.
@@ -324,7 +323,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/providers/ollama-stream.test.cjs:5](<../../../../../../electron/ai/providers/ollama-stream.test.cjs#L5>) — file-import-only; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:4](<../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L4>) — file-import-only; coverage not established.
 - [electron/ai/request-logger.test.cjs:7](<../../../../../../electron/ai/request-logger.test.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-backend-reset-smoke.cjs:97](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L97>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-backend-reset-smoke.cjs:67](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L67>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:7](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:8](<../../../../../../scripts/chat-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:8](<../../../../../../scripts/dataset-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
@@ -370,8 +369,8 @@ Unresolved / external call sites: 7.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agent-protocol.test.cjs:8](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L8>) — file-import-only; coverage not established.
-- [electron/ai/agents/entity-agents.test.cjs:11](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L11>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:9](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L9>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:8](<../../../../../../electron/ai/backend-reset.test.cjs#L8>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:37](<../../../../../../electron/ai/backend-reset.test.cjs#L37>) — file-import-only; coverage not established.
 - [electron/ai/context-limits.test.cjs:8](<../../../../../../electron/ai/context-limits.test.cjs#L8>) — file-import-only; coverage not established.
@@ -381,7 +380,7 @@ Unresolved / external call sites: 7.
 - [electron/ai/providers/ollama-stream.test.cjs:5](<../../../../../../electron/ai/providers/ollama-stream.test.cjs#L5>) — file-import-only; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:4](<../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L4>) — file-import-only; coverage not established.
 - [electron/ai/request-logger.test.cjs:7](<../../../../../../electron/ai/request-logger.test.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-backend-reset-smoke.cjs:97](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L97>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-backend-reset-smoke.cjs:67](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L67>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:7](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:8](<../../../../../../scripts/chat-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:8](<../../../../../../scripts/dataset-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
@@ -419,8 +418,8 @@ Unresolved / external call sites: 1.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agent-protocol.test.cjs:8](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L8>) — file-import-only; coverage not established.
-- [electron/ai/agents/entity-agents.test.cjs:11](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L11>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:9](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L9>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:8](<../../../../../../electron/ai/backend-reset.test.cjs#L8>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:37](<../../../../../../electron/ai/backend-reset.test.cjs#L37>) — file-import-only; coverage not established.
 - [electron/ai/context-limits.test.cjs:8](<../../../../../../electron/ai/context-limits.test.cjs#L8>) — file-import-only; coverage not established.
@@ -430,7 +429,7 @@ Unresolved / external call sites: 1.
 - [electron/ai/providers/ollama-stream.test.cjs:5](<../../../../../../electron/ai/providers/ollama-stream.test.cjs#L5>) — file-import-only; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:4](<../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L4>) — file-import-only; coverage not established.
 - [electron/ai/request-logger.test.cjs:7](<../../../../../../electron/ai/request-logger.test.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-backend-reset-smoke.cjs:97](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L97>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-backend-reset-smoke.cjs:67](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L67>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:7](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:8](<../../../../../../scripts/chat-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:8](<../../../../../../scripts/dataset-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
@@ -468,8 +467,8 @@ Unresolved / external call sites: 1.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agent-protocol.test.cjs:8](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L8>) — file-import-only; coverage not established.
-- [electron/ai/agents/entity-agents.test.cjs:11](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L11>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:9](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L9>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:8](<../../../../../../electron/ai/backend-reset.test.cjs#L8>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:37](<../../../../../../electron/ai/backend-reset.test.cjs#L37>) — file-import-only; coverage not established.
 - [electron/ai/context-limits.test.cjs:8](<../../../../../../electron/ai/context-limits.test.cjs#L8>) — file-import-only; coverage not established.
@@ -479,7 +478,7 @@ Unresolved / external call sites: 1.
 - [electron/ai/providers/ollama-stream.test.cjs:5](<../../../../../../electron/ai/providers/ollama-stream.test.cjs#L5>) — file-import-only; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:4](<../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L4>) — file-import-only; coverage not established.
 - [electron/ai/request-logger.test.cjs:7](<../../../../../../electron/ai/request-logger.test.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-backend-reset-smoke.cjs:97](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L97>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-backend-reset-smoke.cjs:67](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L67>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:7](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:8](<../../../../../../scripts/chat-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:8](<../../../../../../scripts/dataset-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
@@ -516,8 +515,8 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agent-protocol.test.cjs:8](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L8>) — file-import-only; coverage not established.
-- [electron/ai/agents/entity-agents.test.cjs:11](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L11>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:9](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L9>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:8](<../../../../../../electron/ai/backend-reset.test.cjs#L8>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:37](<../../../../../../electron/ai/backend-reset.test.cjs#L37>) — file-import-only; coverage not established.
 - [electron/ai/context-limits.test.cjs:8](<../../../../../../electron/ai/context-limits.test.cjs#L8>) — file-import-only; coverage not established.
@@ -527,7 +526,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/providers/ollama-stream.test.cjs:5](<../../../../../../electron/ai/providers/ollama-stream.test.cjs#L5>) — file-import-only; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:4](<../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L4>) — file-import-only; coverage not established.
 - [electron/ai/request-logger.test.cjs:7](<../../../../../../electron/ai/request-logger.test.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-backend-reset-smoke.cjs:97](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L97>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-backend-reset-smoke.cjs:67](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L67>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:7](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:8](<../../../../../../scripts/chat-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:8](<../../../../../../scripts/dataset-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
@@ -564,8 +563,8 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agent-protocol.test.cjs:8](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L8>) — file-import-only; coverage not established.
-- [electron/ai/agents/entity-agents.test.cjs:11](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L11>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:9](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L9>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:8](<../../../../../../electron/ai/backend-reset.test.cjs#L8>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:37](<../../../../../../electron/ai/backend-reset.test.cjs#L37>) — file-import-only; coverage not established.
 - [electron/ai/context-limits.test.cjs:8](<../../../../../../electron/ai/context-limits.test.cjs#L8>) — file-import-only; coverage not established.
@@ -575,7 +574,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/providers/ollama-stream.test.cjs:5](<../../../../../../electron/ai/providers/ollama-stream.test.cjs#L5>) — file-import-only; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:4](<../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L4>) — file-import-only; coverage not established.
 - [electron/ai/request-logger.test.cjs:7](<../../../../../../electron/ai/request-logger.test.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-backend-reset-smoke.cjs:97](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L97>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-backend-reset-smoke.cjs:67](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L67>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:7](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:8](<../../../../../../scripts/chat-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:8](<../../../../../../scripts/dataset-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
@@ -612,8 +611,8 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agent-protocol.test.cjs:8](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L8>) — file-import-only; coverage not established.
-- [electron/ai/agents/entity-agents.test.cjs:11](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L11>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:9](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L9>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:8](<../../../../../../electron/ai/backend-reset.test.cjs#L8>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:37](<../../../../../../electron/ai/backend-reset.test.cjs#L37>) — file-import-only; coverage not established.
 - [electron/ai/context-limits.test.cjs:8](<../../../../../../electron/ai/context-limits.test.cjs#L8>) — file-import-only; coverage not established.
@@ -623,7 +622,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/providers/ollama-stream.test.cjs:5](<../../../../../../electron/ai/providers/ollama-stream.test.cjs#L5>) — file-import-only; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:4](<../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L4>) — file-import-only; coverage not established.
 - [electron/ai/request-logger.test.cjs:7](<../../../../../../electron/ai/request-logger.test.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-backend-reset-smoke.cjs:97](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L97>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-backend-reset-smoke.cjs:67](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L67>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:7](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:8](<../../../../../../scripts/chat-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:8](<../../../../../../scripts/dataset-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
@@ -660,8 +659,8 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agent-protocol.test.cjs:8](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L8>) — file-import-only; coverage not established.
-- [electron/ai/agents/entity-agents.test.cjs:11](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L11>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:9](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L9>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:8](<../../../../../../electron/ai/backend-reset.test.cjs#L8>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:37](<../../../../../../electron/ai/backend-reset.test.cjs#L37>) — file-import-only; coverage not established.
 - [electron/ai/context-limits.test.cjs:8](<../../../../../../electron/ai/context-limits.test.cjs#L8>) — file-import-only; coverage not established.
@@ -671,7 +670,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/providers/ollama-stream.test.cjs:5](<../../../../../../electron/ai/providers/ollama-stream.test.cjs#L5>) — file-import-only; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:4](<../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L4>) — file-import-only; coverage not established.
 - [electron/ai/request-logger.test.cjs:7](<../../../../../../electron/ai/request-logger.test.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-backend-reset-smoke.cjs:97](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L97>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-backend-reset-smoke.cjs:67](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L67>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:7](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:8](<../../../../../../scripts/chat-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:8](<../../../../../../scripts/dataset-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
@@ -708,8 +707,8 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agent-protocol.test.cjs:8](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L8>) — file-import-only; coverage not established.
-- [electron/ai/agents/entity-agents.test.cjs:11](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L11>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:9](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L9>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:8](<../../../../../../electron/ai/backend-reset.test.cjs#L8>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:37](<../../../../../../electron/ai/backend-reset.test.cjs#L37>) — file-import-only; coverage not established.
 - [electron/ai/context-limits.test.cjs:8](<../../../../../../electron/ai/context-limits.test.cjs#L8>) — file-import-only; coverage not established.
@@ -719,7 +718,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/providers/ollama-stream.test.cjs:5](<../../../../../../electron/ai/providers/ollama-stream.test.cjs#L5>) — file-import-only; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:4](<../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L4>) — file-import-only; coverage not established.
 - [electron/ai/request-logger.test.cjs:7](<../../../../../../electron/ai/request-logger.test.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-backend-reset-smoke.cjs:97](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L97>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-backend-reset-smoke.cjs:67](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L67>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:7](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:8](<../../../../../../scripts/chat-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:8](<../../../../../../scripts/dataset-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
@@ -749,7 +748,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@157:79&gt;.&lt;anonymous@167:17&gt;](<backend-reset.test.cjs.md#s-8729255824b176db>) — [electron/ai/backend-reset.test.cjs:167](<../../../../../../electron/ai/backend-reset.test.cjs#L167>)
+- [&lt;anonymous@154:79&gt;.&lt;anonymous@164:17&gt;](<backend-reset.test.cjs.md#s-d745a3a4d0733d8d>) — [electron/ai/backend-reset.test.cjs:164](<../../../../../../electron/ai/backend-reset.test.cjs#L164>)
 - [ModelRegistry.validateSelection](<model-registry.cjs.md#s-125d10d68364d877>) — [electron/ai/model-registry.cjs:159](<../../../../../../electron/ai/model-registry.cjs#L159>)
 
 Unresolved / external call sites: 0.
@@ -757,9 +756,9 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/backend-reset.test.cjs:167](<../../../../../../electron/ai/backend-reset.test.cjs#L167>) — static-call-site; coverage not established.
-- [electron/ai/agents/entity-agent-protocol.test.cjs:8](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L8>) — file-import-only; coverage not established.
-- [electron/ai/agents/entity-agents.test.cjs:11](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L11>) — file-import-only; coverage not established.
+- [electron/ai/backend-reset.test.cjs:164](<../../../../../../electron/ai/backend-reset.test.cjs#L164>) — static-call-site; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:9](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L9>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:8](<../../../../../../electron/ai/backend-reset.test.cjs#L8>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:37](<../../../../../../electron/ai/backend-reset.test.cjs#L37>) — file-import-only; coverage not established.
 - [electron/ai/context-limits.test.cjs:8](<../../../../../../electron/ai/context-limits.test.cjs#L8>) — file-import-only; coverage not established.
@@ -769,7 +768,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/providers/ollama-stream.test.cjs:5](<../../../../../../electron/ai/providers/ollama-stream.test.cjs#L5>) — file-import-only; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:4](<../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L4>) — file-import-only; coverage not established.
 - [electron/ai/request-logger.test.cjs:7](<../../../../../../electron/ai/request-logger.test.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-backend-reset-smoke.cjs:97](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L97>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-backend-reset-smoke.cjs:67](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L67>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:7](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:8](<../../../../../../scripts/chat-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:8](<../../../../../../scripts/dataset-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
@@ -806,7 +805,6 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 - [main](<../../scripts/chat-live-acceptance.cjs.md#s-37e0176fb42530c3>) — [scripts/chat-live-acceptance.cjs:221](<../../../../../../scripts/chat-live-acceptance.cjs#L221>)
 - [main](<../../scripts/chat-live-acceptance.cjs.md#s-37e0176fb42530c3>) — [scripts/chat-live-acceptance.cjs:227](<../../../../../../scripts/chat-live-acceptance.cjs#L227>)
 - [main](<../../scripts/dataset-live-acceptance.cjs.md#s-926d3fce0595b737>) — [scripts/dataset-live-acceptance.cjs:20](<../../../../../../scripts/dataset-live-acceptance.cjs#L20>)
-- [main](<../../scripts/engine-chat-live.cjs.md#s-d9d25d752f6311a1>) — [scripts/engine-chat-live.cjs:60](<../../../../../../scripts/engine-chat-live.cjs#L60>)
 - [&lt;anonymous@14:2&gt;](<../../scripts/statistics-live-acceptance.cjs.md#s-771764a0f9e6c967>) — [scripts/statistics-live-acceptance.cjs:22](<../../../../../../scripts/statistics-live-acceptance.cjs#L22>)
 
 Unresolved / external call sites: 1.
@@ -822,8 +820,8 @@ Unresolved / external call sites: 1.
 - [scripts/chat-live-acceptance.cjs:227](<../../../../../../scripts/chat-live-acceptance.cjs#L227>) — static-call-site; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:20](<../../../../../../scripts/dataset-live-acceptance.cjs#L20>) — static-call-site; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:22](<../../../../../../scripts/statistics-live-acceptance.cjs#L22>) — static-call-site; coverage not established.
-- [electron/ai/agents/entity-agent-protocol.test.cjs:8](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L8>) — file-import-only; coverage not established.
-- [electron/ai/agents/entity-agents.test.cjs:11](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L11>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:9](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L9>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:8](<../../../../../../electron/ai/backend-reset.test.cjs#L8>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:37](<../../../../../../electron/ai/backend-reset.test.cjs#L37>) — file-import-only; coverage not established.
 - [electron/ai/context-limits.test.cjs:8](<../../../../../../electron/ai/context-limits.test.cjs#L8>) — file-import-only; coverage not established.
@@ -833,7 +831,7 @@ Unresolved / external call sites: 1.
 - [electron/ai/providers/ollama-stream.test.cjs:5](<../../../../../../electron/ai/providers/ollama-stream.test.cjs#L5>) — file-import-only; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:4](<../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L4>) — file-import-only; coverage not established.
 - [electron/ai/request-logger.test.cjs:7](<../../../../../../electron/ai/request-logger.test.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-backend-reset-smoke.cjs:97](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L97>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-backend-reset-smoke.cjs:67](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L67>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:7](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:8](<../../../../../../scripts/chat-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:8](<../../../../../../scripts/dataset-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
@@ -875,8 +873,8 @@ Unresolved / external call sites: 1.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agent-protocol.test.cjs:8](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L8>) — file-import-only; coverage not established.
-- [electron/ai/agents/entity-agents.test.cjs:11](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L11>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:9](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L9>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:8](<../../../../../../electron/ai/backend-reset.test.cjs#L8>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:37](<../../../../../../electron/ai/backend-reset.test.cjs#L37>) — file-import-only; coverage not established.
 - [electron/ai/context-limits.test.cjs:8](<../../../../../../electron/ai/context-limits.test.cjs#L8>) — file-import-only; coverage not established.
@@ -886,7 +884,7 @@ Unresolved / external call sites: 1.
 - [electron/ai/providers/ollama-stream.test.cjs:5](<../../../../../../electron/ai/providers/ollama-stream.test.cjs#L5>) — file-import-only; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:4](<../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L4>) — file-import-only; coverage not established.
 - [electron/ai/request-logger.test.cjs:7](<../../../../../../electron/ai/request-logger.test.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-backend-reset-smoke.cjs:97](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L97>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-backend-reset-smoke.cjs:67](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L67>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:7](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:8](<../../../../../../scripts/chat-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:8](<../../../../../../scripts/dataset-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
@@ -942,8 +940,8 @@ Unresolved / external call sites: 4.
 - [electron/ai/context-limits.test.cjs:39](<../../../../../../electron/ai/context-limits.test.cjs#L39>) — static-call-site; coverage not established.
 - [electron/ai/context-limits.test.cjs:43](<../../../../../../electron/ai/context-limits.test.cjs#L43>) — static-call-site; coverage not established.
 - [electron/ai/context-limits.test.cjs:47](<../../../../../../electron/ai/context-limits.test.cjs#L47>) — static-call-site; coverage not established.
-- [electron/ai/agents/entity-agent-protocol.test.cjs:8](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L8>) — file-import-only; coverage not established.
-- [electron/ai/agents/entity-agents.test.cjs:11](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L11>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:9](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L9>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:8](<../../../../../../electron/ai/backend-reset.test.cjs#L8>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:37](<../../../../../../electron/ai/backend-reset.test.cjs#L37>) — file-import-only; coverage not established.
 - [electron/ai/context-limits.test.cjs:8](<../../../../../../electron/ai/context-limits.test.cjs#L8>) — file-import-only; coverage not established.
@@ -953,7 +951,7 @@ Unresolved / external call sites: 4.
 - [electron/ai/providers/ollama-stream.test.cjs:5](<../../../../../../electron/ai/providers/ollama-stream.test.cjs#L5>) — file-import-only; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:4](<../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L4>) — file-import-only; coverage not established.
 - [electron/ai/request-logger.test.cjs:7](<../../../../../../electron/ai/request-logger.test.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-backend-reset-smoke.cjs:97](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L97>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-backend-reset-smoke.cjs:67](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L67>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:7](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:8](<../../../../../../scripts/chat-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:8](<../../../../../../scripts/dataset-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
@@ -990,8 +988,8 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agent-protocol.test.cjs:8](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L8>) — file-import-only; coverage not established.
-- [electron/ai/agents/entity-agents.test.cjs:11](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L11>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agent-protocol.test.cjs:7](<../../../../../../electron/ai/agents/entity-agent-protocol.test.cjs#L7>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:9](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L9>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:8](<../../../../../../electron/ai/backend-reset.test.cjs#L8>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:37](<../../../../../../electron/ai/backend-reset.test.cjs#L37>) — file-import-only; coverage not established.
 - [electron/ai/context-limits.test.cjs:8](<../../../../../../electron/ai/context-limits.test.cjs#L8>) — file-import-only; coverage not established.
@@ -1001,7 +999,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/providers/ollama-stream.test.cjs:5](<../../../../../../electron/ai/providers/ollama-stream.test.cjs#L5>) — file-import-only; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:4](<../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L4>) — file-import-only; coverage not established.
 - [electron/ai/request-logger.test.cjs:7](<../../../../../../electron/ai/request-logger.test.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-backend-reset-smoke.cjs:97](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L97>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-backend-reset-smoke.cjs:67](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L67>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:7](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:8](<../../../../../../scripts/chat-live-acceptance.cjs#L8>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:8](<../../../../../../scripts/dataset-live-acceptance.cjs#L8>) — file-import-only; coverage not established.

@@ -10,7 +10,6 @@ const { verifyManualIndex } = require("./worldview-phase05-check.cjs");
 const { verifyUniversalConnectors } = require("./worldview-phase06-check.cjs");
 const { verifyWorldTagSearch } = require("./worldview-phase07-check.cjs");
 const { verifyImageCarousels } = require("./worldview-phase08-check.cjs");
-const { verifyExcelPreview } = require("./worldview-excel-check.cjs");
 const { verifyDailyPrices } = require("./worldview-price-check.cjs");
 const digest = (value) => createHash("sha256").update(value).digest("hex");
 
@@ -1240,19 +1239,7 @@ async function main() {
       createChip,
       readChips,
     });
-    const excel = await verifyExcelPreview({
-      app,
-      page,
-      vault,
-      createChip,
-      readChips,
-    });
-    const dailyPrices = await verifyDailyPrices({
-      app,
-      page,
-      vault,
-      createChip,
-    });
+    const retiredMarkets = await verifyDailyPrices();
     const deletion = await verifyChipDeletion(page, emptyGrid);
     assert.equal(
       await page
@@ -1428,8 +1415,7 @@ async function main() {
           generatedMetadata,
           tagSearch,
           imageCarousels,
-          excel,
-          dailyPrices,
+          retiredMarkets,
           deletion,
           worldview:
             "isometric grid; four-direction pan without drift; cursor zoom; limits; reset; resize; legacy-state isolation",

@@ -15,13 +15,14 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 - [&lt;anonymous@30:95&gt;.&lt;anonymous@68:7&gt;](<architecture-contract.test.cjs.md#s-9f81ac982ccbdd3d>) (ArrowFunction)
 - [&lt;anonymous@30:95&gt;.&lt;anonymous@75:7&gt;](<architecture-contract.test.cjs.md#s-ec073bfb65c9d3aa>) (ArrowFunction)
 - [&lt;anonymous@81:84&gt;](<architecture-contract.test.cjs.md#s-74a1e39944bdcee9>) (ArrowFunction)
-- [&lt;anonymous@90:100&gt;](<architecture-contract.test.cjs.md#s-e044f3f9f8c446da>) (ArrowFunction)
-- [&lt;anonymous@108:96&gt;](<architecture-contract.test.cjs.md#s-935f5f830abc451f>) (ArrowFunction)
-- [&lt;anonymous@108:96&gt;.coreOnly](<architecture-contract.test.cjs.md#s-4bc8fbf2436627df>) (FunctionDeclaration)
-- [&lt;anonymous@108:96&gt;.coreOnly.&lt;anonymous@113:20&gt;](<architecture-contract.test.cjs.md#s-0ea5603f9e1f32a7>) (FunctionExpression)
-- [&lt;anonymous@108:96&gt;.coreOnly.&lt;anonymous@123:24&gt;](<architecture-contract.test.cjs.md#s-59b079334d374ab0>) (ArrowFunction)
-- [&lt;anonymous@108:96&gt;.coreOnly.authorize](<architecture-contract.test.cjs.md#s-a38b50ae8338526a>) (ArrowFunction)
-- [&lt;anonymous@214:92&gt;](<architecture-contract.test.cjs.md#s-be4d714c32a1b9a9>) (ArrowFunction)
+- [&lt;anonymous@90:87&gt;](<architecture-contract.test.cjs.md#s-a227979c37d0a340>) (ArrowFunction)
+- [&lt;anonymous@90:87&gt;.&lt;anonymous@104:5&gt;](<architecture-contract.test.cjs.md#s-18ea722eb69349bd>) (ArrowFunction)
+- [&lt;anonymous@117:96&gt;](<architecture-contract.test.cjs.md#s-9d3ec943065aba21>) (ArrowFunction)
+- [&lt;anonymous@117:96&gt;.coreOnly](<architecture-contract.test.cjs.md#s-7c8ad5217a2c4ba6>) (FunctionDeclaration)
+- [&lt;anonymous@117:96&gt;.coreOnly.&lt;anonymous@122:20&gt;](<architecture-contract.test.cjs.md#s-7d48ea9b089c18ad>) (FunctionExpression)
+- [&lt;anonymous@117:96&gt;.coreOnly.&lt;anonymous@132:24&gt;](<architecture-contract.test.cjs.md#s-af81180e999fcf56>) (ArrowFunction)
+- [&lt;anonymous@117:96&gt;.coreOnly.authorize](<architecture-contract.test.cjs.md#s-52cd0d82e438e235>) (ArrowFunction)
+- [&lt;anonymous@229:92&gt;](<architecture-contract.test.cjs.md#s-e2f58e4a3fc39397>) (ArrowFunction)
 
 <a id="s-a2aed19de4f3ba5b"></a>
 
@@ -348,9 +349,9 @@ Unresolved / external call sites: 5.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-e044f3f9f8c446da"></a>
+<a id="s-a227979c37d0a340"></a>
 
-## &lt;anonymous@90:100&gt;
+## &lt;anonymous@90:87&gt;
 
 [tests/integration/architecture-contract.test.cjs:90](<../../../../../../tests/integration/architecture-contract.test.cjs#L90>) · ArrowFunction · test · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
@@ -368,30 +369,68 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [executeNativeEngine](<../../electron/engines/native.cjs.md#s-acb52912a7e235f5>) — [tests/integration/architecture-contract.test.cjs:97](<../../../../../../tests/integration/architecture-contract.test.cjs#L97>)
-- [executeNativeEngine](<../../electron/engines/native.cjs.md#s-acb52912a7e235f5>) — [tests/integration/architecture-contract.test.cjs:101](<../../../../../../tests/integration/architecture-contract.test.cjs#L101>)
+No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 5.
+Unresolved / external call sites: 12.
 
 - require — module-loader; [tests/integration/architecture-contract.test.cjs:91](<../../../../../../tests/integration/architecture-contract.test.cjs#L91>)
-- assert.equal — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:92](<../../../../../../tests/integration/architecture-contract.test.cjs#L92>)
-- require — module-loader; [tests/integration/architecture-contract.test.cjs:93](<../../../../../../tests/integration/architecture-contract.test.cjs#L93>)
+- path.resolve — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:92](<../../../../../../tests/integration/architecture-contract.test.cjs#L92>)
+- assert.rejects — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:93](<../../../../../../tests/integration/architecture-contract.test.cjs#L93>)
+- fs.access — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:94](<../../../../../../tests/integration/architecture-contract.test.cjs#L94>)
+- path.join — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:94](<../../../../../../tests/integration/architecture-contract.test.cjs#L94>)
 - assert.rejects — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:96](<../../../../../../tests/integration/architecture-contract.test.cjs#L96>)
-- assert.rejects — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:100](<../../../../../../tests/integration/architecture-contract.test.cjs#L100>)
+- fs.access — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:96](<../../../../../../tests/integration/architecture-contract.test.cjs#L96>)
+- path.join — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:96](<../../../../../../tests/integration/architecture-contract.test.cjs#L96>)
+- 4 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-935f5f830abc451f"></a>
+<a id="s-18ea722eb69349bd"></a>
 
-## &lt;anonymous@108:96&gt;
+## &lt;anonymous@90:87&gt;.&lt;anonymous@104:5&gt;
 
-[tests/integration/architecture-contract.test.cjs:108](<../../../../../../tests/integration/architecture-contract.test.cjs#L108>) · ArrowFunction · test · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[tests/integration/architecture-contract.test.cjs:104](<../../../../../../tests/integration/architecture-contract.test.cjs#L104>) · ArrowFunction · test · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [&lt;anonymous@90:87&gt;](<architecture-contract.test.cjs.md#s-a227979c37d0a340>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| (none) | — | source syntax | — |
+
+Returns: any (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+- [parseAction](<../../electron/ai/agents/entity-agent-protocol.cjs.md#s-5d522778695a1a73>) — [tests/integration/architecture-contract.test.cjs:105](<../../../../../../tests/integration/architecture-contract.test.cjs#L105>)
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 2.
+
+- JSON.stringify — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:106](<../../../../../../tests/integration/architecture-contract.test.cjs#L106>)
+- "a".repeat — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:109](<../../../../../../tests/integration/architecture-contract.test.cjs#L109>)
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-9d3ec943065aba21"></a>
+
+## &lt;anonymous@117:96&gt;
+
+[tests/integration/architecture-contract.test.cjs:117](<../../../../../../tests/integration/architecture-contract.test.cjs#L117>) · ArrowFunction · test · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -415,28 +454,28 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 6.
 
-- promisify(execFile) — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:194](<../../../../../../tests/integration/architecture-contract.test.cjs#L194>)
-- promisify — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:194](<../../../../../../tests/integration/architecture-contract.test.cjs#L194>)
-- coreOnly.toString — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:199](<../../../../../../tests/integration/architecture-contract.test.cjs#L199>)
-- path.resolve — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:203](<../../../../../../tests/integration/architecture-contract.test.cjs#L203>)
-- assert.deepEqual — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:208](<../../../../../../tests/integration/architecture-contract.test.cjs#L208>)
-- JSON.parse — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:208](<../../../../../../tests/integration/architecture-contract.test.cjs#L208>)
+- promisify(execFile) — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:209](<../../../../../../tests/integration/architecture-contract.test.cjs#L209>)
+- promisify — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:209](<../../../../../../tests/integration/architecture-contract.test.cjs#L209>)
+- coreOnly.toString — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:214](<../../../../../../tests/integration/architecture-contract.test.cjs#L214>)
+- path.resolve — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:218](<../../../../../../tests/integration/architecture-contract.test.cjs#L218>)
+- assert.deepEqual — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:223](<../../../../../../tests/integration/architecture-contract.test.cjs#L223>)
+- JSON.parse — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:223](<../../../../../../tests/integration/architecture-contract.test.cjs#L223>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-4bc8fbf2436627df"></a>
+<a id="s-7c8ad5217a2c4ba6"></a>
 
-## &lt;anonymous@108:96&gt;.coreOnly
+## &lt;anonymous@117:96&gt;.coreOnly
 
-[tests/integration/architecture-contract.test.cjs:110](<../../../../../../tests/integration/architecture-contract.test.cjs#L110>) · FunctionDeclaration · test · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[tests/integration/architecture-contract.test.cjs:119](<../../../../../../tests/integration/architecture-contract.test.cjs#L119>) · FunctionDeclaration · test · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 Runs real local stores/compiler in a fresh process; denies AI entry points and all fetch requests before loading core modules.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [&lt;anonymous@108:96&gt;](<architecture-contract.test.cjs.md#s-935f5f830abc451f>).
+Lexical owner: [&lt;anonymous@117:96&gt;](<architecture-contract.test.cjs.md#s-9d3ec943065aba21>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -452,33 +491,33 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 38.
+Unresolved / external call sites: 40.
 
-- require — module-loader; [tests/integration/architecture-contract.test.cjs:111](<../../../../../../tests/integration/architecture-contract.test.cjs#L111>)
-- require — module-loader; [tests/integration/architecture-contract.test.cjs:126](<../../../../../../tests/integration/architecture-contract.test.cjs#L126>)
-- require — module-loader; [tests/integration/architecture-contract.test.cjs:127](<../../../../../../tests/integration/architecture-contract.test.cjs#L127>)
-- require — module-loader; [tests/integration/architecture-contract.test.cjs:128](<../../../../../../tests/integration/architecture-contract.test.cjs#L128>)
-- require — module-loader; [tests/integration/architecture-contract.test.cjs:129](<../../../../../../tests/integration/architecture-contract.test.cjs#L129>)
-- fs.mkdtemp — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:130](<../../../../../../tests/integration/architecture-contract.test.cjs#L130>)
-- path.join — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:131](<../../../../../../tests/integration/architecture-contract.test.cjs#L131>)
-- os.tmpdir — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:131](<../../../../../../tests/integration/architecture-contract.test.cjs#L131>)
-- 30 additional sites in [symbol-index.json](<../../../symbol-index.json>).
+- require — module-loader; [tests/integration/architecture-contract.test.cjs:120](<../../../../../../tests/integration/architecture-contract.test.cjs#L120>)
+- require — module-loader; [tests/integration/architecture-contract.test.cjs:135](<../../../../../../tests/integration/architecture-contract.test.cjs#L135>)
+- require — module-loader; [tests/integration/architecture-contract.test.cjs:136](<../../../../../../tests/integration/architecture-contract.test.cjs#L136>)
+- require — module-loader; [tests/integration/architecture-contract.test.cjs:137](<../../../../../../tests/integration/architecture-contract.test.cjs#L137>)
+- require — module-loader; [tests/integration/architecture-contract.test.cjs:138](<../../../../../../tests/integration/architecture-contract.test.cjs#L138>)
+- fs.mkdtemp — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:139](<../../../../../../tests/integration/architecture-contract.test.cjs#L139>)
+- path.join — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:140](<../../../../../../tests/integration/architecture-contract.test.cjs#L140>)
+- os.tmpdir — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:140](<../../../../../../tests/integration/architecture-contract.test.cjs#L140>)
+- 32 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-0ea5603f9e1f32a7"></a>
+<a id="s-7d48ea9b089c18ad"></a>
 
-## &lt;anonymous@108:96&gt;.coreOnly.&lt;anonymous@113:20&gt;
+## &lt;anonymous@117:96&gt;.coreOnly.&lt;anonymous@122:20&gt;
 
-[tests/integration/architecture-contract.test.cjs:113](<../../../../../../tests/integration/architecture-contract.test.cjs#L113>) · FunctionExpression · test · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[tests/integration/architecture-contract.test.cjs:122](<../../../../../../tests/integration/architecture-contract.test.cjs#L122>) · FunctionExpression · test · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@108:96&gt;.coreOnly](<architecture-contract.test.cjs.md#s-4bc8fbf2436627df>).
+Lexical owner: [&lt;anonymous@117:96&gt;.coreOnly](<architecture-contract.test.cjs.md#s-7c8ad5217a2c4ba6>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -498,27 +537,27 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 5.
 
-- Module._resolveFilename( request, parent, main, ).replaceAll — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:114](<../../../../../../tests/integration/architecture-contract.test.cjs#L114>)
-- Module._resolveFilename — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:114](<../../../../../../tests/integration/architecture-contract.test.cjs#L114>)
-- resolved.split — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:119](<../../../../../../tests/integration/architecture-contract.test.cjs#L119>)
-- Error — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:120](<../../../../../../tests/integration/architecture-contract.test.cjs#L120>)
-- original.apply — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:121](<../../../../../../tests/integration/architecture-contract.test.cjs#L121>)
+- Module._resolveFilename( request, parent, main, ).replaceAll — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:123](<../../../../../../tests/integration/architecture-contract.test.cjs#L123>)
+- Module._resolveFilename — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:123](<../../../../../../tests/integration/architecture-contract.test.cjs#L123>)
+- resolved.split — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:128](<../../../../../../tests/integration/architecture-contract.test.cjs#L128>)
+- Error — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:129](<../../../../../../tests/integration/architecture-contract.test.cjs#L129>)
+- original.apply — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:130](<../../../../../../tests/integration/architecture-contract.test.cjs#L130>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-59b079334d374ab0"></a>
+<a id="s-af81180e999fcf56"></a>
 
-## &lt;anonymous@108:96&gt;.coreOnly.&lt;anonymous@123:24&gt;
+## &lt;anonymous@117:96&gt;.coreOnly.&lt;anonymous@132:24&gt;
 
-[tests/integration/architecture-contract.test.cjs:123](<../../../../../../tests/integration/architecture-contract.test.cjs#L123>) · ArrowFunction · test · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[tests/integration/architecture-contract.test.cjs:132](<../../../../../../tests/integration/architecture-contract.test.cjs#L132>) · ArrowFunction · test · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@108:96&gt;.coreOnly](<architecture-contract.test.cjs.md#s-4bc8fbf2436627df>).
+Lexical owner: [&lt;anonymous@117:96&gt;.coreOnly](<architecture-contract.test.cjs.md#s-7c8ad5217a2c4ba6>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -536,23 +575,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- Error — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:124](<../../../../../../tests/integration/architecture-contract.test.cjs#L124>)
+- Error — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:133](<../../../../../../tests/integration/architecture-contract.test.cjs#L133>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-a38b50ae8338526a"></a>
+<a id="s-52cd0d82e438e235"></a>
 
-## &lt;anonymous@108:96&gt;.coreOnly.authorize
+## &lt;anonymous@117:96&gt;.coreOnly.authorize
 
-[tests/integration/architecture-contract.test.cjs:167](<../../../../../../tests/integration/architecture-contract.test.cjs#L167>) · ArrowFunction · test · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[tests/integration/architecture-contract.test.cjs:174](<../../../../../../tests/integration/architecture-contract.test.cjs#L174>) · ArrowFunction · test · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@108:96&gt;.coreOnly](<architecture-contract.test.cjs.md#s-4bc8fbf2436627df>).
+Lexical owner: [&lt;anonymous@117:96&gt;.coreOnly](<architecture-contract.test.cjs.md#s-7c8ad5217a2c4ba6>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -570,17 +609,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- &#91;"entity:read", "knowledge:read", "identity:compile"&#93;.includes — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:169](<../../../../../../tests/integration/architecture-contract.test.cjs#L169>)
+- &#91;"entity:read", "knowledge:read", "identity:compile"&#93;.includes — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:176](<../../../../../../tests/integration/architecture-contract.test.cjs#L176>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-be4d714c32a1b9a9"></a>
+<a id="s-e2f58e4a3fc39397"></a>
 
-## &lt;anonymous@214:92&gt;
+## &lt;anonymous@229:92&gt;
 
-[tests/integration/architecture-contract.test.cjs:214](<../../../../../../tests/integration/architecture-contract.test.cjs#L214>) · ArrowFunction · test · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[tests/integration/architecture-contract.test.cjs:229](<../../../../../../tests/integration/architecture-contract.test.cjs#L229>) · ArrowFunction · test · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -604,14 +643,14 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 18.
 
-- assert.equal — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:215](<../../../../../../tests/integration/architecture-contract.test.cjs#L215>)
-- require — module-loader; [tests/integration/architecture-contract.test.cjs:216](<../../../../../../tests/integration/architecture-contract.test.cjs#L216>)
-- require — module-loader; [tests/integration/architecture-contract.test.cjs:217](<../../../../../../tests/integration/architecture-contract.test.cjs#L217>)
-- assert.equal — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:219](<../../../../../../tests/integration/architecture-contract.test.cjs#L219>)
-- require — module-loader; [tests/integration/architecture-contract.test.cjs:220](<../../../../../../tests/integration/architecture-contract.test.cjs#L220>)
-- require — module-loader; [tests/integration/architecture-contract.test.cjs:221](<../../../../../../tests/integration/architecture-contract.test.cjs#L221>)
-- assert.equal — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:223](<../../../../../../tests/integration/architecture-contract.test.cjs#L223>)
-- require — module-loader; [tests/integration/architecture-contract.test.cjs:224](<../../../../../../tests/integration/architecture-contract.test.cjs#L224>)
+- assert.equal — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:230](<../../../../../../tests/integration/architecture-contract.test.cjs#L230>)
+- require — module-loader; [tests/integration/architecture-contract.test.cjs:231](<../../../../../../tests/integration/architecture-contract.test.cjs#L231>)
+- require — module-loader; [tests/integration/architecture-contract.test.cjs:232](<../../../../../../tests/integration/architecture-contract.test.cjs#L232>)
+- assert.equal — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:234](<../../../../../../tests/integration/architecture-contract.test.cjs#L234>)
+- require — module-loader; [tests/integration/architecture-contract.test.cjs:235](<../../../../../../tests/integration/architecture-contract.test.cjs#L235>)
+- require — module-loader; [tests/integration/architecture-contract.test.cjs:236](<../../../../../../tests/integration/architecture-contract.test.cjs#L236>)
+- assert.equal — external-or-dynamic-dispatch; [tests/integration/architecture-contract.test.cjs:238](<../../../../../../tests/integration/architecture-contract.test.cjs#L238>)
+- require — module-loader; [tests/integration/architecture-contract.test.cjs:239](<../../../../../../tests/integration/architecture-contract.test.cjs#L239>)
 - 10 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**

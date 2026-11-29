@@ -446,7 +446,6 @@ Returns: OllamaProvider (compiler-inferred). Implementation present.
 - [&lt;anonymous@154:111&gt;](<../request-logger.test.cjs.md#s-af56a97d64a0db63>) — [electron/ai/request-logger.test.cjs:217](<../../../../../../../electron/ai/request-logger.test.cjs#L217>)
 - [main](<../../../scripts/chat-live-acceptance.cjs.md#s-37e0176fb42530c3>) — [scripts/chat-live-acceptance.cjs:48](<../../../../../../../scripts/chat-live-acceptance.cjs#L48>)
 - [main](<../../../scripts/dataset-live-acceptance.cjs.md#s-926d3fce0595b737>) — [scripts/dataset-live-acceptance.cjs:17](<../../../../../../../scripts/dataset-live-acceptance.cjs#L17>)
-- [main](<../../../scripts/engine-chat-live.cjs.md#s-d9d25d752f6311a1>) — [scripts/engine-chat-live.cjs:30](<../../../../../../../scripts/engine-chat-live.cjs#L30>)
 - [main](<../../../scripts/m72-live-proof.cjs.md#s-1bf125f268bf686d>) — [scripts/m72-live-proof.cjs:34](<../../../../../../../scripts/m72-live-proof.cjs#L34>)
 - [&lt;anonymous@14:2&gt;](<../../../scripts/statistics-live-acceptance.cjs.md#s-771764a0f9e6c967>) — [scripts/statistics-live-acceptance.cjs:17](<../../../../../../../scripts/statistics-live-acceptance.cjs#L17>)
 
@@ -504,7 +503,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 - [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/providers/ollama-provider.cjs:167](<../../../../../../../electron/ai/providers/ollama-provider.cjs#L167>)
 - [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/providers/ollama-provider.cjs:172](<../../../../../../../electron/ai/providers/ollama-provider.cjs#L172>)
 - [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/providers/ollama-provider.cjs:177](<../../../../../../../electron/ai/providers/ollama-provider.cjs#L177>)
-- [readJson](<../engine-chat.cjs.md#s-ac61e6dbcf3b2c61>) — [electron/ai/providers/ollama-provider.cjs:186](<../../../../../../../electron/ai/providers/ollama-provider.cjs#L186>)
+- [readLimitedJson](<../read-limited-json.cjs.md#s-85c322ae948c54f1>) — [electron/ai/providers/ollama-provider.cjs:186](<../../../../../../../electron/ai/providers/ollama-provider.cjs#L186>)
 - [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/providers/ollama-provider.cjs:190](<../../../../../../../electron/ai/providers/ollama-provider.cjs#L190>)
 - [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/providers/ollama-provider.cjs:195](<../../../../../../../electron/ai/providers/ollama-provider.cjs#L195>)
 - [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/providers/ollama-provider.cjs:199](<../../../../../../../electron/ai/providers/ollama-provider.cjs#L199>)

@@ -1,65 +1,63 @@
 # features/model-settings/model-settings.tsx: symbols
 
-[Atlas](<../../../../README.md>) / [Settings and Engine list](<../../../../modules/portal-settings.md>) / [features/model-settings/model-settings.tsx:1](<../../../../../../features/model-settings/model-settings.tsx#L1>)
+[Atlas](<../../../../README.md>) / [Model settings](<../../../../modules/portal-settings.md>) / [features/model-settings/model-settings.tsx:1](<../../../../../../features/model-settings/model-settings.tsx#L1>)
 
 Compiler-inferred contracts exclude external/global types. No static relationship establishes execution, authorization or coverage.
 
 ## Declarations
 
 - [features/model-settings/model-settings.tsx](<model-settings.tsx.md#s-bd83c16279102658>) (Module)
-- [ModelSettings](<model-settings.tsx.md#s-16039570502f8872>) (FunctionDeclaration)
-- [ModelSettings.&lt;anonymous@30:12&gt;](<model-settings.tsx.md#s-e5561be0c7720618>) (FunctionType)
-- [ModelSettings.&lt;anonymous@33:18&gt;](<model-settings.tsx.md#s-c7d969c3c458491f>) (FunctionType)
-- [ModelSettings.&lt;anonymous@45:13&gt;](<model-settings.tsx.md#s-a8f2e167d16f6bd0>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@45:13&gt;.&lt;anonymous@51:15&gt;](<model-settings.tsx.md#s-3160adae116b7900>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@45:13&gt;.&lt;anonymous@54:16&gt;](<model-settings.tsx.md#s-5b328a41020d799f>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@45:13&gt;.&lt;anonymous@60:12&gt;](<model-settings.tsx.md#s-dff8103478da97ba>) (ArrowFunction)
-- [ModelSettings.toggleFavorite](<model-settings.tsx.md#s-d9ab30af21fc3a89>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@94:5&gt;](<model-settings.tsx.md#s-69ca7a4389423285>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@99:5&gt;](<model-settings.tsx.md#s-163c51441c3cafc3>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@108:5&gt;](<model-settings.tsx.md#s-f3556dfa40695b8b>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@111:5&gt;](<model-settings.tsx.md#s-e25aad3c0798157d>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@116:35&gt;](<model-settings.tsx.md#s-9d4616a538b1c503>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@121:13&gt;](<model-settings.tsx.md#s-cbc5f6c5713b5b1c>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@126:11&gt;](<model-settings.tsx.md#s-e9c4edde2b3936ad>) (ArrowFunction)
-- [ModelSettings.useModel](<model-settings.tsx.md#s-ef618ac89a30b727>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@169:22&gt;](<model-settings.tsx.md#s-51a115fd8b2df210>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@175:22&gt;](<model-settings.tsx.md#s-bb1c965626db0c03>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@249:28&gt;](<model-settings.tsx.md#s-1f2b5f1879b0b9a9>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@257:26&gt;](<model-settings.tsx.md#s-5cc8b8a197cf16d4>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@263:26&gt;](<model-settings.tsx.md#s-e7c5d911c0c417f6>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@306:33&gt;](<model-settings.tsx.md#s-f1294844dea590cf>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@316:33&gt;](<model-settings.tsx.md#s-89c543d2984dc372>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@316:33&gt;.&lt;anonymous@326:33&gt;](<model-settings.tsx.md#s-eeda60168c5af6e2>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@316:33&gt;.&lt;anonymous@337:55&gt;](<model-settings.tsx.md#s-d8dcef7958f66309>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@316:33&gt;.&lt;anonymous@401:42&gt;](<model-settings.tsx.md#s-b9eac08a6c29f545>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@316:33&gt;.&lt;anonymous@414:44&gt;](<model-settings.tsx.md#s-7f88c1ba0a73e8f3>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@316:33&gt;.&lt;anonymous@439:40&gt;](<model-settings.tsx.md#s-379f617056198851>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@466:33&gt;](<model-settings.tsx.md#s-798730a133efc8cd>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@483:25&gt;](<model-settings.tsx.md#s-0e11f35023e28ec9>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@486:28&gt;](<model-settings.tsx.md#s-e930fe0650ec834b>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@486:28&gt;.&lt;anonymous@491:27&gt;](<model-settings.tsx.md#s-2bef29df8ee975df>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@486:28&gt;.&lt;anonymous@522:42&gt;](<model-settings.tsx.md#s-2bcda8e8fdba9d2c>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@486:28&gt;.&lt;anonymous@530:42&gt;](<model-settings.tsx.md#s-89e71b87e5a70737>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@542:23&gt;](<model-settings.tsx.md#s-42c685bda6ae9dd2>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@556:37&gt;](<model-settings.tsx.md#s-836756ecd6de5fd9>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@564:34&gt;](<model-settings.tsx.md#s-9ae96abccf9eeeee>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@571:37&gt;](<model-settings.tsx.md#s-2d08986012a1e63e>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@571:37&gt;.&lt;anonymous@601:44&gt;](<model-settings.tsx.md#s-efe2bfe583f1df9f>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@615:29&gt;](<model-settings.tsx.md#s-d618c4bd94eb2da9>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@637:27&gt;](<model-settings.tsx.md#s-3b0064059bceaf43>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@637:27&gt;.&lt;anonymous@646:37&gt;](<model-settings.tsx.md#s-6db961f81cd3eb37>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@659:35&gt;](<model-settings.tsx.md#s-1f2bf3ff1b622204>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@689:39&gt;](<model-settings.tsx.md#s-205c40c4fead7ea2>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@709:27&gt;](<model-settings.tsx.md#s-2fae15e7fbe3fad1>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@713:30&gt;](<model-settings.tsx.md#s-88a89cb43ed5a7d8>) (ArrowFunction)
-- [ModelSettings.&lt;anonymous@713:30&gt;.&lt;anonymous@721:41&gt;](<model-settings.tsx.md#s-748e2f9e1db25f36>) (ArrowFunction)
+- [ModelSettings](<model-settings.tsx.md#s-d1d62d1d281332bd>) (FunctionDeclaration)
+- [ModelSettings.&lt;anonymous@29:12&gt;](<model-settings.tsx.md#s-9e637d214b98a473>) (FunctionType)
+- [ModelSettings.&lt;anonymous@32:18&gt;](<model-settings.tsx.md#s-6a0227ead646241b>) (FunctionType)
+- [ModelSettings.&lt;anonymous@43:13&gt;](<model-settings.tsx.md#s-17f56a646e2199a8>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@43:13&gt;.&lt;anonymous@49:15&gt;](<model-settings.tsx.md#s-b7f204f55f1d265b>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@43:13&gt;.&lt;anonymous@52:16&gt;](<model-settings.tsx.md#s-3844651fd340f8cd>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@43:13&gt;.&lt;anonymous@58:12&gt;](<model-settings.tsx.md#s-afd0baef266b15f8>) (ArrowFunction)
+- [ModelSettings.toggleFavorite](<model-settings.tsx.md#s-a3cc1ce5c6dfaf60>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@92:5&gt;](<model-settings.tsx.md#s-bb814a98b0a224d2>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@97:5&gt;](<model-settings.tsx.md#s-838bf6f04c1f70f2>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@106:5&gt;](<model-settings.tsx.md#s-de9f5d867445c041>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@109:5&gt;](<model-settings.tsx.md#s-35ba366218d9b936>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@114:35&gt;](<model-settings.tsx.md#s-dcae8edd615ce1fe>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@119:13&gt;](<model-settings.tsx.md#s-d15b4310c01ad040>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@124:11&gt;](<model-settings.tsx.md#s-f00749d81cf695b5>) (ArrowFunction)
+- [ModelSettings.useModel](<model-settings.tsx.md#s-82ea3c51ccc8a79e>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@230:28&gt;](<model-settings.tsx.md#s-13527ffbdaeb60e1>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@238:26&gt;](<model-settings.tsx.md#s-e16c8d85f9a405b2>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@244:26&gt;](<model-settings.tsx.md#s-fd7cd90e289c3298>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@287:33&gt;](<model-settings.tsx.md#s-2e12afbe2de0d3be>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@297:33&gt;](<model-settings.tsx.md#s-aa99b1b83ee4de36>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@297:33&gt;.&lt;anonymous@307:33&gt;](<model-settings.tsx.md#s-0566d2f2090f70a2>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@297:33&gt;.&lt;anonymous@318:55&gt;](<model-settings.tsx.md#s-680039f5f667cdb1>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@297:33&gt;.&lt;anonymous@382:42&gt;](<model-settings.tsx.md#s-af63b50c90e6c5fa>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@297:33&gt;.&lt;anonymous@395:44&gt;](<model-settings.tsx.md#s-1e1c5699c04a416e>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@297:33&gt;.&lt;anonymous@420:40&gt;](<model-settings.tsx.md#s-1ccd1fab0d09e6f1>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@447:33&gt;](<model-settings.tsx.md#s-8fda869f8499e8bf>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@464:25&gt;](<model-settings.tsx.md#s-b80bd66053b8360d>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@467:28&gt;](<model-settings.tsx.md#s-647cb9bd2db1ac51>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@467:28&gt;.&lt;anonymous@472:27&gt;](<model-settings.tsx.md#s-65eb131b68645b80>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@467:28&gt;.&lt;anonymous@503:42&gt;](<model-settings.tsx.md#s-b72c67219bce1237>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@467:28&gt;.&lt;anonymous@511:42&gt;](<model-settings.tsx.md#s-74b5dd50eba16b74>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@523:23&gt;](<model-settings.tsx.md#s-74b127c61fad7970>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@537:37&gt;](<model-settings.tsx.md#s-32c8e663e642edf7>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@545:34&gt;](<model-settings.tsx.md#s-6a1babdcf032a8bc>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@552:37&gt;](<model-settings.tsx.md#s-df16f8d47a084539>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@552:37&gt;.&lt;anonymous@582:44&gt;](<model-settings.tsx.md#s-28a86e5697a05a3c>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@596:29&gt;](<model-settings.tsx.md#s-e3eb34a4467613dd>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@618:27&gt;](<model-settings.tsx.md#s-752f883bea964a70>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@618:27&gt;.&lt;anonymous@627:37&gt;](<model-settings.tsx.md#s-1a96436e7500f157>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@640:35&gt;](<model-settings.tsx.md#s-a982d099de6fa616>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@670:39&gt;](<model-settings.tsx.md#s-bbe729cfbd78686b>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@690:27&gt;](<model-settings.tsx.md#s-26947b5e2c5c63b6>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@694:30&gt;](<model-settings.tsx.md#s-6bc415902dc8a632>) (ArrowFunction)
+- [ModelSettings.&lt;anonymous@694:30&gt;.&lt;anonymous@702:41&gt;](<model-settings.tsx.md#s-4b9a308b27e35df6>) (ArrowFunction)
 
 <a id="s-bd83c16279102658"></a>
 
 ## features/model-settings/model-settings.tsx
 
-[features/model-settings/model-settings.tsx:1](<../../../../../../features/model-settings/model-settings.tsx#L1>) · Module · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:1](<../../../../../../features/model-settings/model-settings.tsx#L1>) · Module · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 Source-file initialization scope; call edges here describe top-level expressions.
 
@@ -80,13 +78,13 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-16039570502f8872"></a>
+<a id="s-d1d62d1d281332bd"></a>
 
 ## ModelSettings
 
-[features/model-settings/model-settings.tsx:22](<../../../../../../features/model-settings/model-settings.tsx#L22>) · FunctionDeclaration · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:21](<../../../../../../features/model-settings/model-settings.tsx#L21>) · FunctionDeclaration · production · [Model settings](<../../../../modules/portal-settings.md>)
 
-Manages shared provider/model preferences and read-only Engine discovery. Settings navigation never changes agent routing or grants execution authority.
+Manages shared provider/model preferences.
 
 Purpose evidence: jsdoc.
 
@@ -102,39 +100,39 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [contextLimit](<../../electron/shared/context-limits.cjs.md#s-cb06ea768ce0bca3>) — [features/model-settings/model-settings.tsx:103](<../../../../../../features/model-settings/model-settings.tsx#L103>)
+- [contextLimit](<../../electron/shared/context-limits.cjs.md#s-cb06ea768ce0bca3>) — [features/model-settings/model-settings.tsx:101](<../../../../../../features/model-settings/model-settings.tsx#L101>)
 
 **Called by (statically resolved):**
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 29.
+Unresolved / external call sites: 28.
 
+- useState — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:34](<../../../../../../features/model-settings/model-settings.tsx#L34>)
 - useState — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:35](<../../../../../../features/model-settings/model-settings.tsx#L35>)
 - useState — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:36](<../../../../../../features/model-settings/model-settings.tsx#L36>)
-- useState — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:37](<../../../../../../features/model-settings/model-settings.tsx#L37>)
-- useState — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:38](<../../../../../../features/model-settings/model-settings.tsx#L38>)
+- useState — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:39](<../../../../../../features/model-settings/model-settings.tsx#L39>)
+- useState — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:40](<../../../../../../features/model-settings/model-settings.tsx#L40>)
 - useState — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:41](<../../../../../../features/model-settings/model-settings.tsx#L41>)
 - useState — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:42](<../../../../../../features/model-settings/model-settings.tsx#L42>)
-- useState — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:43](<../../../../../../features/model-settings/model-settings.tsx#L43>)
-- useState — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:44](<../../../../../../features/model-settings/model-settings.tsx#L44>)
-- 21 additional sites in [symbol-index.json](<../../../symbol-index.json>).
+- useEffect — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:43](<../../../../../../features/model-settings/model-settings.tsx#L43>)
+- 20 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-e5561be0c7720618"></a>
+<a id="s-9e637d214b98a473"></a>
 
-## ModelSettings.&lt;anonymous@30:12&gt;
+## ModelSettings.&lt;anonymous@29:12&gt;
 
-[features/model-settings/model-settings.tsx:30](<../../../../../../features/model-settings/model-settings.tsx#L30>) · FunctionType · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:29](<../../../../../../features/model-settings/model-settings.tsx#L29>) · FunctionType · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings](<model-settings.tsx.md#s-16039570502f8872>).
+Lexical owner: [ModelSettings](<model-settings.tsx.md#s-d1d62d1d281332bd>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -157,17 +155,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-c7d969c3c458491f"></a>
+<a id="s-6a0227ead646241b"></a>
 
-## ModelSettings.&lt;anonymous@33:18&gt;
+## ModelSettings.&lt;anonymous@32:18&gt;
 
-[features/model-settings/model-settings.tsx:33](<../../../../../../features/model-settings/model-settings.tsx#L33>) · FunctionType · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:32](<../../../../../../features/model-settings/model-settings.tsx#L32>) · FunctionType · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings](<model-settings.tsx.md#s-16039570502f8872>).
+Lexical owner: [ModelSettings](<model-settings.tsx.md#s-d1d62d1d281332bd>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -190,17 +188,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-a8f2e167d16f6bd0"></a>
+<a id="s-17f56a646e2199a8"></a>
 
-## ModelSettings.&lt;anonymous@45:13&gt;
+## ModelSettings.&lt;anonymous@43:13&gt;
 
-[features/model-settings/model-settings.tsx:45](<../../../../../../features/model-settings/model-settings.tsx#L45>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:43](<../../../../../../features/model-settings/model-settings.tsx#L43>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings](<model-settings.tsx.md#s-16039570502f8872>).
+Lexical owner: [ModelSettings](<model-settings.tsx.md#s-d1d62d1d281332bd>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -218,25 +216,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 3.
 
-- ai .modelFavorites() .then((values) =&gt; { if (!disposed) setFavorites(values); }) .catch — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:49](<../../../../../../features/model-settings/model-settings.tsx#L49>)
-- ai .modelFavorites() .then — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:49](<../../../../../../features/model-settings/model-settings.tsx#L49>)
-- ai .modelFavorites — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:49](<../../../../../../features/model-settings/model-settings.tsx#L49>)
+- ai .modelFavorites() .then((values) =&gt; { if (!disposed) setFavorites(values); }) .catch — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:47](<../../../../../../features/model-settings/model-settings.tsx#L47>)
+- ai .modelFavorites() .then — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:47](<../../../../../../features/model-settings/model-settings.tsx#L47>)
+- ai .modelFavorites — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:47](<../../../../../../features/model-settings/model-settings.tsx#L47>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-3160adae116b7900"></a>
+<a id="s-b7f204f55f1d265b"></a>
 
-## ModelSettings.&lt;anonymous@45:13&gt;.&lt;anonymous@51:15&gt;
+## ModelSettings.&lt;anonymous@43:13&gt;.&lt;anonymous@49:15&gt;
 
-[features/model-settings/model-settings.tsx:51](<../../../../../../features/model-settings/model-settings.tsx#L51>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:49](<../../../../../../features/model-settings/model-settings.tsx#L49>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings.&lt;anonymous@45:13&gt;](<model-settings.tsx.md#s-a8f2e167d16f6bd0>).
+Lexical owner: [ModelSettings.&lt;anonymous@43:13&gt;](<model-settings.tsx.md#s-17f56a646e2199a8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -254,23 +252,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setFavorites — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:52](<../../../../../../features/model-settings/model-settings.tsx#L52>)
+- setFavorites — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:50](<../../../../../../features/model-settings/model-settings.tsx#L50>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-5b328a41020d799f"></a>
+<a id="s-3844651fd340f8cd"></a>
 
-## ModelSettings.&lt;anonymous@45:13&gt;.&lt;anonymous@54:16&gt;
+## ModelSettings.&lt;anonymous@43:13&gt;.&lt;anonymous@52:16&gt;
 
-[features/model-settings/model-settings.tsx:54](<../../../../../../features/model-settings/model-settings.tsx#L54>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:52](<../../../../../../features/model-settings/model-settings.tsx#L52>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings.&lt;anonymous@45:13&gt;](<model-settings.tsx.md#s-a8f2e167d16f6bd0>).
+Lexical owner: [ModelSettings.&lt;anonymous@43:13&gt;](<model-settings.tsx.md#s-17f56a646e2199a8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -288,23 +286,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setFavoriteError — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:56](<../../../../../../features/model-settings/model-settings.tsx#L56>)
+- setFavoriteError — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:54](<../../../../../../features/model-settings/model-settings.tsx#L54>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-dff8103478da97ba"></a>
+<a id="s-afd0baef266b15f8"></a>
 
-## ModelSettings.&lt;anonymous@45:13&gt;.&lt;anonymous@60:12&gt;
+## ModelSettings.&lt;anonymous@43:13&gt;.&lt;anonymous@58:12&gt;
 
-[features/model-settings/model-settings.tsx:60](<../../../../../../features/model-settings/model-settings.tsx#L60>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:58](<../../../../../../features/model-settings/model-settings.tsx#L58>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings.&lt;anonymous@45:13&gt;](<model-settings.tsx.md#s-a8f2e167d16f6bd0>).
+Lexical owner: [ModelSettings.&lt;anonymous@43:13&gt;](<model-settings.tsx.md#s-17f56a646e2199a8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -327,17 +325,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-d9ab30af21fc3a89"></a>
+<a id="s-a3cc1ce5c6dfaf60"></a>
 
 ## ModelSettings.toggleFavorite
 
-[features/model-settings/model-settings.tsx:64](<../../../../../../features/model-settings/model-settings.tsx#L64>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:62](<../../../../../../features/model-settings/model-settings.tsx#L62>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings](<model-settings.tsx.md#s-16039570502f8872>).
+Lexical owner: [ModelSettings](<model-settings.tsx.md#s-d1d62d1d281332bd>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -351,35 +349,35 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [ModelSettings.&lt;anonymous@316:33&gt;.&lt;anonymous@401:42&gt;](<model-settings.tsx.md#s-b9eac08a6c29f545>) — [features/model-settings/model-settings.tsx:401](<../../../../../../features/model-settings/model-settings.tsx#L401>)
+- [ModelSettings.&lt;anonymous@297:33&gt;.&lt;anonymous@382:42&gt;](<model-settings.tsx.md#s-af63b50c90e6c5fa>) — [features/model-settings/model-settings.tsx:382](<../../../../../../features/model-settings/model-settings.tsx#L382>)
 
 Unresolved / external call sites: 9.
 
-- favorites.includes — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:76](<../../../../../../features/model-settings/model-settings.tsx#L76>)
-- setFavoriteBusy — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:77](<../../../../../../features/model-settings/model-settings.tsx#L77>)
-- setFavoriteError — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:78](<../../../../../../features/model-settings/model-settings.tsx#L78>)
-- ai.frontOfficeRefresh — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:82](<../../../../../../features/model-settings/model-settings.tsx#L82>)
-- ai.frontOfficeFavorite — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:83](<../../../../../../features/model-settings/model-settings.tsx#L83>)
-- setFavorites — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:84](<../../../../../../features/model-settings/model-settings.tsx#L84>)
-- ai.modelFavorites — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:84](<../../../../../../features/model-settings/model-settings.tsx#L84>)
-- setFavoriteError — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:86](<../../../../../../features/model-settings/model-settings.tsx#L86>)
+- favorites.includes — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:74](<../../../../../../features/model-settings/model-settings.tsx#L74>)
+- setFavoriteBusy — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:75](<../../../../../../features/model-settings/model-settings.tsx#L75>)
+- setFavoriteError — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:76](<../../../../../../features/model-settings/model-settings.tsx#L76>)
+- ai.frontOfficeRefresh — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:80](<../../../../../../features/model-settings/model-settings.tsx#L80>)
+- ai.frontOfficeFavorite — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:81](<../../../../../../features/model-settings/model-settings.tsx#L81>)
+- setFavorites — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:82](<../../../../../../features/model-settings/model-settings.tsx#L82>)
+- ai.modelFavorites — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:82](<../../../../../../features/model-settings/model-settings.tsx#L82>)
+- setFavoriteError — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:84](<../../../../../../features/model-settings/model-settings.tsx#L84>)
 - 1 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-69ca7a4389423285"></a>
+<a id="s-bb814a98b0a224d2"></a>
 
-## ModelSettings.&lt;anonymous@94:5&gt;
+## ModelSettings.&lt;anonymous@92:5&gt;
 
-[features/model-settings/model-settings.tsx:94](<../../../../../../features/model-settings/model-settings.tsx#L94>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:92](<../../../../../../features/model-settings/model-settings.tsx#L92>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings](<model-settings.tsx.md#s-16039570502f8872>).
+Lexical owner: [ModelSettings](<model-settings.tsx.md#s-d1d62d1d281332bd>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -397,23 +395,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setDraft — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:94](<../../../../../../features/model-settings/model-settings.tsx#L94>)
+- setDraft — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:92](<../../../../../../features/model-settings/model-settings.tsx#L92>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-163c51441c3cafc3"></a>
+<a id="s-838bf6f04c1f70f2"></a>
 
-## ModelSettings.&lt;anonymous@99:5&gt;
+## ModelSettings.&lt;anonymous@97:5&gt;
 
-[features/model-settings/model-settings.tsx:99](<../../../../../../features/model-settings/model-settings.tsx#L99>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:97](<../../../../../../features/model-settings/model-settings.tsx#L97>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings](<model-settings.tsx.md#s-16039570502f8872>).
+Lexical owner: [ModelSettings](<model-settings.tsx.md#s-d1d62d1d281332bd>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -436,17 +434,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-f3556dfa40695b8b"></a>
+<a id="s-de9f5d867445c041"></a>
 
-## ModelSettings.&lt;anonymous@108:5&gt;
+## ModelSettings.&lt;anonymous@106:5&gt;
 
-[features/model-settings/model-settings.tsx:108](<../../../../../../features/model-settings/model-settings.tsx#L108>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:106](<../../../../../../features/model-settings/model-settings.tsx#L106>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings](<model-settings.tsx.md#s-16039570502f8872>).
+Lexical owner: [ModelSettings](<model-settings.tsx.md#s-d1d62d1d281332bd>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -469,17 +467,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-e25aad3c0798157d"></a>
+<a id="s-35ba366218d9b936"></a>
 
-## ModelSettings.&lt;anonymous@111:5&gt;
+## ModelSettings.&lt;anonymous@109:5&gt;
 
-[features/model-settings/model-settings.tsx:111](<../../../../../../features/model-settings/model-settings.tsx#L111>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:109](<../../../../../../features/model-settings/model-settings.tsx#L109>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings](<model-settings.tsx.md#s-16039570502f8872>).
+Lexical owner: [ModelSettings](<model-settings.tsx.md#s-d1d62d1d281332bd>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -502,17 +500,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-9d4616a538b1c503"></a>
+<a id="s-dcae8edd615ce1fe"></a>
 
-## ModelSettings.&lt;anonymous@116:35&gt;
+## ModelSettings.&lt;anonymous@114:35&gt;
 
-[features/model-settings/model-settings.tsx:116](<../../../../../../features/model-settings/model-settings.tsx#L116>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:114](<../../../../../../features/model-settings/model-settings.tsx#L114>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings](<model-settings.tsx.md#s-16039570502f8872>).
+Lexical owner: [ModelSettings](<model-settings.tsx.md#s-d1d62d1d281332bd>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -535,17 +533,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-cbc5f6c5713b5b1c"></a>
+<a id="s-d15b4310c01ad040"></a>
 
-## ModelSettings.&lt;anonymous@121:13&gt;
+## ModelSettings.&lt;anonymous@119:13&gt;
 
-[features/model-settings/model-settings.tsx:121](<../../../../../../features/model-settings/model-settings.tsx#L121>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:119](<../../../../../../features/model-settings/model-settings.tsx#L119>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings](<model-settings.tsx.md#s-16039570502f8872>).
+Lexical owner: [ModelSettings](<model-settings.tsx.md#s-d1d62d1d281332bd>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -563,25 +561,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 3.
 
-- &#96;${model.providerId} ${model.displayName} ${model.modelId}&#96; .toLowerCase() .includes — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:122](<../../../../../../features/model-settings/model-settings.tsx#L122>)
-- &#96;${model.providerId} ${model.displayName} ${model.modelId}&#96; .toLowerCase — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:122](<../../../../../../features/model-settings/model-settings.tsx#L122>)
-- query.toLowerCase — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:124](<../../../../../../features/model-settings/model-settings.tsx#L124>)
+- &#96;${model.providerId} ${model.displayName} ${model.modelId}&#96; .toLowerCase() .includes — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:120](<../../../../../../features/model-settings/model-settings.tsx#L120>)
+- &#96;${model.providerId} ${model.displayName} ${model.modelId}&#96; .toLowerCase — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:120](<../../../../../../features/model-settings/model-settings.tsx#L120>)
+- query.toLowerCase — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:122](<../../../../../../features/model-settings/model-settings.tsx#L122>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-e9c4edde2b3936ad"></a>
+<a id="s-f00749d81cf695b5"></a>
 
-## ModelSettings.&lt;anonymous@126:11&gt;
+## ModelSettings.&lt;anonymous@124:11&gt;
 
-[features/model-settings/model-settings.tsx:126](<../../../../../../features/model-settings/model-settings.tsx#L126>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:124](<../../../../../../features/model-settings/model-settings.tsx#L124>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings](<model-settings.tsx.md#s-16039570502f8872>).
+Lexical owner: [ModelSettings](<model-settings.tsx.md#s-d1d62d1d281332bd>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -600,26 +598,26 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 4.
 
-- Number — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:130](<../../../../../../features/model-settings/model-settings.tsx#L130>)
-- Boolean — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:130](<../../../../../../features/model-settings/model-settings.tsx#L130>)
-- Number — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:130](<../../../../../../features/model-settings/model-settings.tsx#L130>)
-- Boolean — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:130](<../../../../../../features/model-settings/model-settings.tsx#L130>)
+- Number — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:128](<../../../../../../features/model-settings/model-settings.tsx#L128>)
+- Boolean — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:128](<../../../../../../features/model-settings/model-settings.tsx#L128>)
+- Number — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:128](<../../../../../../features/model-settings/model-settings.tsx#L128>)
+- Boolean — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:128](<../../../../../../features/model-settings/model-settings.tsx#L128>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-ef618ac89a30b727"></a>
+<a id="s-82ea3c51ccc8a79e"></a>
 
 ## ModelSettings.useModel
 
-[features/model-settings/model-settings.tsx:136](<../../../../../../features/model-settings/model-settings.tsx#L136>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:134](<../../../../../../features/model-settings/model-settings.tsx#L134>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings](<model-settings.tsx.md#s-16039570502f8872>).
+Lexical owner: [ModelSettings](<model-settings.tsx.md#s-d1d62d1d281332bd>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -629,101 +627,33 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [contextLimit](<../../electron/shared/context-limits.cjs.md#s-cb06ea768ce0bca3>) — [features/model-settings/model-settings.tsx:139](<../../../../../../features/model-settings/model-settings.tsx#L139>)
+- [contextLimit](<../../electron/shared/context-limits.cjs.md#s-cb06ea768ce0bca3>) — [features/model-settings/model-settings.tsx:137](<../../../../../../features/model-settings/model-settings.tsx#L137>)
 
 **Called by (statically resolved):**
 
-- [ModelSettings.&lt;anonymous@316:33&gt;.&lt;anonymous@439:40&gt;](<model-settings.tsx.md#s-379f617056198851>) — [features/model-settings/model-settings.tsx:439](<../../../../../../features/model-settings/model-settings.tsx#L439>)
+- [ModelSettings.&lt;anonymous@297:33&gt;.&lt;anonymous@420:40&gt;](<model-settings.tsx.md#s-1ccd1fab0d09e6f1>) — [features/model-settings/model-settings.tsx:420](<../../../../../../features/model-settings/model-settings.tsx#L420>)
 
 Unresolved / external call sites: 3.
 
-- Math.min — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:137](<../../../../../../features/model-settings/model-settings.tsx#L137>)
-- Math.min — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:141](<../../../../../../features/model-settings/model-settings.tsx#L141>)
-- chat.saveSettings — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:146](<../../../../../../features/model-settings/model-settings.tsx#L146>)
+- Math.min — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:135](<../../../../../../features/model-settings/model-settings.tsx#L135>)
+- Math.min — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:139](<../../../../../../features/model-settings/model-settings.tsx#L139>)
+- chat.saveSettings — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:144](<../../../../../../features/model-settings/model-settings.tsx#L144>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-51a115fd8b2df210"></a>
+<a id="s-13527ffbdaeb60e1"></a>
 
-## ModelSettings.&lt;anonymous@169:22&gt;
+## ModelSettings.&lt;anonymous@230:28&gt;
 
-[features/model-settings/model-settings.tsx:169](<../../../../../../features/model-settings/model-settings.tsx#L169>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [ModelSettings](<model-settings.tsx.md#s-16039570502f8872>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 1.
-
-- setSection — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:169](<../../../../../../features/model-settings/model-settings.tsx#L169>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-bb1c965626db0c03"></a>
-
-## ModelSettings.&lt;anonymous@175:22&gt;
-
-[features/model-settings/model-settings.tsx:175](<../../../../../../features/model-settings/model-settings.tsx#L175>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:230](<../../../../../../features/model-settings/model-settings.tsx#L230>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings](<model-settings.tsx.md#s-16039570502f8872>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 1.
-
-- setSection — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:175](<../../../../../../features/model-settings/model-settings.tsx#L175>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-1f2b5f1879b0b9a9"></a>
-
-## ModelSettings.&lt;anonymous@249:28&gt;
-
-[features/model-settings/model-settings.tsx:249](<../../../../../../features/model-settings/model-settings.tsx#L249>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [ModelSettings](<model-settings.tsx.md#s-16039570502f8872>).
+Lexical owner: [ModelSettings](<model-settings.tsx.md#s-d1d62d1d281332bd>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -741,24 +671,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- setCatalogTab — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:250](<../../../../../../features/model-settings/model-settings.tsx#L250>)
-- setQuery — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:251](<../../../../../../features/model-settings/model-settings.tsx#L251>)
+- setCatalogTab — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:231](<../../../../../../features/model-settings/model-settings.tsx#L231>)
+- setQuery — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:232](<../../../../../../features/model-settings/model-settings.tsx#L232>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-5cc8b8a197cf16d4"></a>
+<a id="s-e16c8d85f9a405b2"></a>
 
-## ModelSettings.&lt;anonymous@257:26&gt;
+## ModelSettings.&lt;anonymous@238:26&gt;
 
-[features/model-settings/model-settings.tsx:257](<../../../../../../features/model-settings/model-settings.tsx#L257>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:238](<../../../../../../features/model-settings/model-settings.tsx#L238>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings](<model-settings.tsx.md#s-16039570502f8872>).
+Lexical owner: [ModelSettings](<model-settings.tsx.md#s-d1d62d1d281332bd>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -776,23 +706,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setCatalogTab — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:257](<../../../../../../features/model-settings/model-settings.tsx#L257>)
+- setCatalogTab — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:238](<../../../../../../features/model-settings/model-settings.tsx#L238>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-e7c5d911c0c417f6"></a>
+<a id="s-fd7cd90e289c3298"></a>
 
-## ModelSettings.&lt;anonymous@263:26&gt;
+## ModelSettings.&lt;anonymous@244:26&gt;
 
-[features/model-settings/model-settings.tsx:263](<../../../../../../features/model-settings/model-settings.tsx#L263>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:244](<../../../../../../features/model-settings/model-settings.tsx#L244>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings](<model-settings.tsx.md#s-16039570502f8872>).
+Lexical owner: [ModelSettings](<model-settings.tsx.md#s-d1d62d1d281332bd>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -810,23 +740,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setCatalogTab — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:263](<../../../../../../features/model-settings/model-settings.tsx#L263>)
+- setCatalogTab — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:244](<../../../../../../features/model-settings/model-settings.tsx#L244>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-f1294844dea590cf"></a>
+<a id="s-2e12afbe2de0d3be"></a>
 
-## ModelSettings.&lt;anonymous@306:33&gt;
+## ModelSettings.&lt;anonymous@287:33&gt;
 
-[features/model-settings/model-settings.tsx:306](<../../../../../../features/model-settings/model-settings.tsx#L306>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:287](<../../../../../../features/model-settings/model-settings.tsx#L287>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings](<model-settings.tsx.md#s-16039570502f8872>).
+Lexical owner: [ModelSettings](<model-settings.tsx.md#s-d1d62d1d281332bd>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -844,23 +774,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setQuery — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:306](<../../../../../../features/model-settings/model-settings.tsx#L306>)
+- setQuery — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:287](<../../../../../../features/model-settings/model-settings.tsx#L287>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-89c543d2984dc372"></a>
+<a id="s-aa99b1b83ee4de36"></a>
 
-## ModelSettings.&lt;anonymous@316:33&gt;
+## ModelSettings.&lt;anonymous@297:33&gt;
 
-[features/model-settings/model-settings.tsx:316](<../../../../../../features/model-settings/model-settings.tsx#L316>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:297](<../../../../../../features/model-settings/model-settings.tsx#L297>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings](<model-settings.tsx.md#s-16039570502f8872>).
+Lexical owner: [ModelSettings](<model-settings.tsx.md#s-d1d62d1d281332bd>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -878,31 +808,31 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 9.
 
-- providers.find — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:325](<../../../../../../features/model-settings/model-settings.tsx#L325>)
-- model.capabilities.map — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:337](<../../../../../../features/model-settings/model-settings.tsx#L337>)
-- model.outputLimit?.toLocaleString — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:351](<../../../../../../features/model-settings/model-settings.tsx#L351>)
-- new Date(check.checkedAt).toLocaleString — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:371](<../../../../../../features/model-settings/model-settings.tsx#L371>)
-- Date — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:371](<../../../../../../features/model-settings/model-settings.tsx#L371>)
-- model.contextLength.toLocaleString — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:379](<../../../../../../features/model-settings/model-settings.tsx#L379>)
-- favorites?.includes — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:392](<../../../../../../features/model-settings/model-settings.tsx#L392>)
-- favorites?.includes — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:394](<../../../../../../features/model-settings/model-settings.tsx#L394>)
+- providers.find — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:306](<../../../../../../features/model-settings/model-settings.tsx#L306>)
+- model.capabilities.map — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:318](<../../../../../../features/model-settings/model-settings.tsx#L318>)
+- model.outputLimit?.toLocaleString — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:332](<../../../../../../features/model-settings/model-settings.tsx#L332>)
+- new Date(check.checkedAt).toLocaleString — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:352](<../../../../../../features/model-settings/model-settings.tsx#L352>)
+- Date — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:352](<../../../../../../features/model-settings/model-settings.tsx#L352>)
+- model.contextLength.toLocaleString — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:360](<../../../../../../features/model-settings/model-settings.tsx#L360>)
+- favorites?.includes — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:373](<../../../../../../features/model-settings/model-settings.tsx#L373>)
+- favorites?.includes — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:375](<../../../../../../features/model-settings/model-settings.tsx#L375>)
 - 1 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-eeda60168c5af6e2"></a>
+<a id="s-0566d2f2090f70a2"></a>
 
-## ModelSettings.&lt;anonymous@316:33&gt;.&lt;anonymous@326:33&gt;
+## ModelSettings.&lt;anonymous@297:33&gt;.&lt;anonymous@307:33&gt;
 
-[features/model-settings/model-settings.tsx:326](<../../../../../../features/model-settings/model-settings.tsx#L326>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:307](<../../../../../../features/model-settings/model-settings.tsx#L307>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings.&lt;anonymous@316:33&gt;](<model-settings.tsx.md#s-89c543d2984dc372>).
+Lexical owner: [ModelSettings.&lt;anonymous@297:33&gt;](<model-settings.tsx.md#s-aa99b1b83ee4de36>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -925,17 +855,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-d8dcef7958f66309"></a>
+<a id="s-680039f5f667cdb1"></a>
 
-## ModelSettings.&lt;anonymous@316:33&gt;.&lt;anonymous@337:55&gt;
+## ModelSettings.&lt;anonymous@297:33&gt;.&lt;anonymous@318:55&gt;
 
-[features/model-settings/model-settings.tsx:337](<../../../../../../features/model-settings/model-settings.tsx#L337>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:318](<../../../../../../features/model-settings/model-settings.tsx#L318>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings.&lt;anonymous@316:33&gt;](<model-settings.tsx.md#s-89c543d2984dc372>).
+Lexical owner: [ModelSettings.&lt;anonymous@297:33&gt;](<model-settings.tsx.md#s-aa99b1b83ee4de36>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -958,17 +888,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-b9eac08a6c29f545"></a>
+<a id="s-af63b50c90e6c5fa"></a>
 
-## ModelSettings.&lt;anonymous@316:33&gt;.&lt;anonymous@401:42&gt;
+## ModelSettings.&lt;anonymous@297:33&gt;.&lt;anonymous@382:42&gt;
 
-[features/model-settings/model-settings.tsx:401](<../../../../../../features/model-settings/model-settings.tsx#L401>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:382](<../../../../../../features/model-settings/model-settings.tsx#L382>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings.&lt;anonymous@316:33&gt;](<model-settings.tsx.md#s-89c543d2984dc372>).
+Lexical owner: [ModelSettings.&lt;anonymous@297:33&gt;](<model-settings.tsx.md#s-aa99b1b83ee4de36>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -978,7 +908,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [ModelSettings.toggleFavorite](<model-settings.tsx.md#s-d9ab30af21fc3a89>) — [features/model-settings/model-settings.tsx:401](<../../../../../../features/model-settings/model-settings.tsx#L401>)
+- [ModelSettings.toggleFavorite](<model-settings.tsx.md#s-a3cc1ce5c6dfaf60>) — [features/model-settings/model-settings.tsx:382](<../../../../../../features/model-settings/model-settings.tsx#L382>)
 
 **Called by (statically resolved):**
 
@@ -991,17 +921,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-7f88c1ba0a73e8f3"></a>
+<a id="s-1e1c5699c04a416e"></a>
 
-## ModelSettings.&lt;anonymous@316:33&gt;.&lt;anonymous@414:44&gt;
+## ModelSettings.&lt;anonymous@297:33&gt;.&lt;anonymous@395:44&gt;
 
-[features/model-settings/model-settings.tsx:414](<../../../../../../features/model-settings/model-settings.tsx#L414>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:395](<../../../../../../features/model-settings/model-settings.tsx#L395>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings.&lt;anonymous@316:33&gt;](<model-settings.tsx.md#s-89c543d2984dc372>).
+Lexical owner: [ModelSettings.&lt;anonymous@297:33&gt;](<model-settings.tsx.md#s-aa99b1b83ee4de36>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1019,23 +949,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- chat.checkModel — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:417](<../../../../../../features/model-settings/model-settings.tsx#L417>)
+- chat.checkModel — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:398](<../../../../../../features/model-settings/model-settings.tsx#L398>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-379f617056198851"></a>
+<a id="s-1ccd1fab0d09e6f1"></a>
 
-## ModelSettings.&lt;anonymous@316:33&gt;.&lt;anonymous@439:40&gt;
+## ModelSettings.&lt;anonymous@297:33&gt;.&lt;anonymous@420:40&gt;
 
-[features/model-settings/model-settings.tsx:439](<../../../../../../features/model-settings/model-settings.tsx#L439>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:420](<../../../../../../features/model-settings/model-settings.tsx#L420>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings.&lt;anonymous@316:33&gt;](<model-settings.tsx.md#s-89c543d2984dc372>).
+Lexical owner: [ModelSettings.&lt;anonymous@297:33&gt;](<model-settings.tsx.md#s-aa99b1b83ee4de36>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1045,7 +975,7 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [ModelSettings.useModel](<model-settings.tsx.md#s-ef618ac89a30b727>) — [features/model-settings/model-settings.tsx:439](<../../../../../../features/model-settings/model-settings.tsx#L439>)
+- [ModelSettings.useModel](<model-settings.tsx.md#s-82ea3c51ccc8a79e>) — [features/model-settings/model-settings.tsx:420](<../../../../../../features/model-settings/model-settings.tsx#L420>)
 
 **Called by (statically resolved):**
 
@@ -1058,17 +988,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-798730a133efc8cd"></a>
+<a id="s-8fda869f8499e8bf"></a>
 
-## ModelSettings.&lt;anonymous@466:33&gt;
+## ModelSettings.&lt;anonymous@447:33&gt;
 
-[features/model-settings/model-settings.tsx:466](<../../../../../../features/model-settings/model-settings.tsx#L466>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:447](<../../../../../../features/model-settings/model-settings.tsx#L447>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings](<model-settings.tsx.md#s-16039570502f8872>).
+Lexical owner: [ModelSettings](<model-settings.tsx.md#s-d1d62d1d281332bd>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1091,17 +1021,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-0e11f35023e28ec9"></a>
+<a id="s-b80bd66053b8360d"></a>
 
-## ModelSettings.&lt;anonymous@483:25&gt;
+## ModelSettings.&lt;anonymous@464:25&gt;
 
-[features/model-settings/model-settings.tsx:483](<../../../../../../features/model-settings/model-settings.tsx#L483>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:464](<../../../../../../features/model-settings/model-settings.tsx#L464>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings](<model-settings.tsx.md#s-16039570502f8872>).
+Lexical owner: [ModelSettings](<model-settings.tsx.md#s-d1d62d1d281332bd>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1124,17 +1054,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-e930fe0650ec834b"></a>
+<a id="s-647cb9bd2db1ac51"></a>
 
-## ModelSettings.&lt;anonymous@486:28&gt;
+## ModelSettings.&lt;anonymous@467:28&gt;
 
-[features/model-settings/model-settings.tsx:486](<../../../../../../features/model-settings/model-settings.tsx#L486>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:467](<../../../../../../features/model-settings/model-settings.tsx#L467>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings](<model-settings.tsx.md#s-16039570502f8872>).
+Lexical owner: [ModelSettings](<model-settings.tsx.md#s-d1d62d1d281332bd>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1152,23 +1082,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- providers.find — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:490](<../../../../../../features/model-settings/model-settings.tsx#L490>)
+- providers.find — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:471](<../../../../../../features/model-settings/model-settings.tsx#L471>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-2bef29df8ee975df"></a>
+<a id="s-65eb131b68645b80"></a>
 
-## ModelSettings.&lt;anonymous@486:28&gt;.&lt;anonymous@491:27&gt;
+## ModelSettings.&lt;anonymous@467:28&gt;.&lt;anonymous@472:27&gt;
 
-[features/model-settings/model-settings.tsx:491](<../../../../../../features/model-settings/model-settings.tsx#L491>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:472](<../../../../../../features/model-settings/model-settings.tsx#L472>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings.&lt;anonymous@486:28&gt;](<model-settings.tsx.md#s-e930fe0650ec834b>).
+Lexical owner: [ModelSettings.&lt;anonymous@467:28&gt;](<model-settings.tsx.md#s-647cb9bd2db1ac51>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1191,17 +1121,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-2bcda8e8fdba9d2c"></a>
+<a id="s-b72c67219bce1237"></a>
 
-## ModelSettings.&lt;anonymous@486:28&gt;.&lt;anonymous@522:42&gt;
+## ModelSettings.&lt;anonymous@467:28&gt;.&lt;anonymous@503:42&gt;
 
-[features/model-settings/model-settings.tsx:522](<../../../../../../features/model-settings/model-settings.tsx#L522>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:503](<../../../../../../features/model-settings/model-settings.tsx#L503>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings.&lt;anonymous@486:28&gt;](<model-settings.tsx.md#s-e930fe0650ec834b>).
+Lexical owner: [ModelSettings.&lt;anonymous@467:28&gt;](<model-settings.tsx.md#s-647cb9bd2db1ac51>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1219,23 +1149,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- chat.recheckModels — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:523](<../../../../../../features/model-settings/model-settings.tsx#L523>)
+- chat.recheckModels — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:504](<../../../../../../features/model-settings/model-settings.tsx#L504>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-89e71b87e5a70737"></a>
+<a id="s-74b5dd50eba16b74"></a>
 
-## ModelSettings.&lt;anonymous@486:28&gt;.&lt;anonymous@530:42&gt;
+## ModelSettings.&lt;anonymous@467:28&gt;.&lt;anonymous@511:42&gt;
 
-[features/model-settings/model-settings.tsx:530](<../../../../../../features/model-settings/model-settings.tsx#L530>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:511](<../../../../../../features/model-settings/model-settings.tsx#L511>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings.&lt;anonymous@486:28&gt;](<model-settings.tsx.md#s-e930fe0650ec834b>).
+Lexical owner: [ModelSettings.&lt;anonymous@467:28&gt;](<model-settings.tsx.md#s-647cb9bd2db1ac51>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1253,23 +1183,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- chat.removeCredential — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:531](<../../../../../../features/model-settings/model-settings.tsx#L531>)
+- chat.removeCredential — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:512](<../../../../../../features/model-settings/model-settings.tsx#L512>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-42c685bda6ae9dd2"></a>
+<a id="s-74b127c61fad7970"></a>
 
-## ModelSettings.&lt;anonymous@542:23&gt;
+## ModelSettings.&lt;anonymous@523:23&gt;
 
-[features/model-settings/model-settings.tsx:542](<../../../../../../features/model-settings/model-settings.tsx#L542>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:523](<../../../../../../features/model-settings/model-settings.tsx#L523>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings](<model-settings.tsx.md#s-16039570502f8872>).
+Lexical owner: [ModelSettings](<model-settings.tsx.md#s-d1d62d1d281332bd>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1292,17 +1222,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-836756ecd6de5fd9"></a>
+<a id="s-32c8e663e642edf7"></a>
 
-## ModelSettings.&lt;anonymous@556:37&gt;
+## ModelSettings.&lt;anonymous@537:37&gt;
 
-[features/model-settings/model-settings.tsx:556](<../../../../../../features/model-settings/model-settings.tsx#L556>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:537](<../../../../../../features/model-settings/model-settings.tsx#L537>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings](<model-settings.tsx.md#s-16039570502f8872>).
+Lexical owner: [ModelSettings](<model-settings.tsx.md#s-d1d62d1d281332bd>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1320,23 +1250,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setDownloadName — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:557](<../../../../../../features/model-settings/model-settings.tsx#L557>)
+- setDownloadName — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:538](<../../../../../../features/model-settings/model-settings.tsx#L538>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-9ae96abccf9eeeee"></a>
+<a id="s-6a1babdcf032a8bc"></a>
 
-## ModelSettings.&lt;anonymous@564:34&gt;
+## ModelSettings.&lt;anonymous@545:34&gt;
 
-[features/model-settings/model-settings.tsx:564](<../../../../../../features/model-settings/model-settings.tsx#L564>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:545](<../../../../../../features/model-settings/model-settings.tsx#L545>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings](<model-settings.tsx.md#s-16039570502f8872>).
+Lexical owner: [ModelSettings](<model-settings.tsx.md#s-d1d62d1d281332bd>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1354,24 +1284,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- chat.downloadModel — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:565](<../../../../../../features/model-settings/model-settings.tsx#L565>)
-- downloadName.trim — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:565](<../../../../../../features/model-settings/model-settings.tsx#L565>)
+- chat.downloadModel — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:546](<../../../../../../features/model-settings/model-settings.tsx#L546>)
+- downloadName.trim — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:546](<../../../../../../features/model-settings/model-settings.tsx#L546>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-2d08986012a1e63e"></a>
+<a id="s-df16f8d47a084539"></a>
 
-## ModelSettings.&lt;anonymous@571:37&gt;
+## ModelSettings.&lt;anonymous@552:37&gt;
 
-[features/model-settings/model-settings.tsx:571](<../../../../../../features/model-settings/model-settings.tsx#L571>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:552](<../../../../../../features/model-settings/model-settings.tsx#L552>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings](<model-settings.tsx.md#s-16039570502f8872>).
+Lexical owner: [ModelSettings](<model-settings.tsx.md#s-d1d62d1d281332bd>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1389,25 +1319,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 3.
 
-- (pull.progress.current / 1e9).toFixed — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:591](<../../../../../../features/model-settings/model-settings.tsx#L591>)
-- (pull.progress.total / 1e9).toFixed — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:592](<../../../../../../features/model-settings/model-settings.tsx#L592>)
-- Math.floor — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:593](<../../../../../../features/model-settings/model-settings.tsx#L593>)
+- (pull.progress.current / 1e9).toFixed — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:572](<../../../../../../features/model-settings/model-settings.tsx#L572>)
+- (pull.progress.total / 1e9).toFixed — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:573](<../../../../../../features/model-settings/model-settings.tsx#L573>)
+- Math.floor — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:574](<../../../../../../features/model-settings/model-settings.tsx#L574>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-efe2bfe583f1df9f"></a>
+<a id="s-28a86e5697a05a3c"></a>
 
-## ModelSettings.&lt;anonymous@571:37&gt;.&lt;anonymous@601:44&gt;
+## ModelSettings.&lt;anonymous@552:37&gt;.&lt;anonymous@582:44&gt;
 
-[features/model-settings/model-settings.tsx:601](<../../../../../../features/model-settings/model-settings.tsx#L601>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:582](<../../../../../../features/model-settings/model-settings.tsx#L582>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings.&lt;anonymous@571:37&gt;](<model-settings.tsx.md#s-2d08986012a1e63e>).
+Lexical owner: [ModelSettings.&lt;anonymous@552:37&gt;](<model-settings.tsx.md#s-df16f8d47a084539>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1425,23 +1355,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- chat.cancelPull — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:601](<../../../../../../features/model-settings/model-settings.tsx#L601>)
+- chat.cancelPull — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:582](<../../../../../../features/model-settings/model-settings.tsx#L582>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-d618c4bd94eb2da9"></a>
+<a id="s-e3eb34a4467613dd"></a>
 
-## ModelSettings.&lt;anonymous@615:29&gt;
+## ModelSettings.&lt;anonymous@596:29&gt;
 
-[features/model-settings/model-settings.tsx:615](<../../../../../../features/model-settings/model-settings.tsx#L615>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:596](<../../../../../../features/model-settings/model-settings.tsx#L596>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings](<model-settings.tsx.md#s-16039570502f8872>).
+Lexical owner: [ModelSettings](<model-settings.tsx.md#s-d1d62d1d281332bd>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1459,24 +1389,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- event.preventDefault — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:616](<../../../../../../features/model-settings/model-settings.tsx#L616>)
-- chat.saveSettings — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:617](<../../../../../../features/model-settings/model-settings.tsx#L617>)
+- event.preventDefault — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:597](<../../../../../../features/model-settings/model-settings.tsx#L597>)
+- chat.saveSettings — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:598](<../../../../../../features/model-settings/model-settings.tsx#L598>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-3b0064059bceaf43"></a>
+<a id="s-752f883bea964a70"></a>
 
-## ModelSettings.&lt;anonymous@637:27&gt;
+## ModelSettings.&lt;anonymous@618:27&gt;
 
-[features/model-settings/model-settings.tsx:637](<../../../../../../features/model-settings/model-settings.tsx#L637>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:618](<../../../../../../features/model-settings/model-settings.tsx#L618>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings](<model-settings.tsx.md#s-16039570502f8872>).
+Lexical owner: [ModelSettings](<model-settings.tsx.md#s-d1d62d1d281332bd>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1499,17 +1429,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-6db961f81cd3eb37"></a>
+<a id="s-1a96436e7500f157"></a>
 
-## ModelSettings.&lt;anonymous@637:27&gt;.&lt;anonymous@646:37&gt;
+## ModelSettings.&lt;anonymous@618:27&gt;.&lt;anonymous@627:37&gt;
 
-[features/model-settings/model-settings.tsx:646](<../../../../../../features/model-settings/model-settings.tsx#L646>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:627](<../../../../../../features/model-settings/model-settings.tsx#L627>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings.&lt;anonymous@637:27&gt;](<model-settings.tsx.md#s-3b0064059bceaf43>).
+Lexical owner: [ModelSettings.&lt;anonymous@618:27&gt;](<model-settings.tsx.md#s-752f883bea964a70>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1527,24 +1457,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- setDraft — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:647](<../../../../../../features/model-settings/model-settings.tsx#L647>)
-- Number — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:649](<../../../../../../features/model-settings/model-settings.tsx#L649>)
+- setDraft — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:628](<../../../../../../features/model-settings/model-settings.tsx#L628>)
+- Number — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:630](<../../../../../../features/model-settings/model-settings.tsx#L630>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-1f2bf3ff1b622204"></a>
+<a id="s-a982d099de6fa616"></a>
 
-## ModelSettings.&lt;anonymous@659:35&gt;
+## ModelSettings.&lt;anonymous@640:35&gt;
 
-[features/model-settings/model-settings.tsx:659](<../../../../../../features/model-settings/model-settings.tsx#L659>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:640](<../../../../../../features/model-settings/model-settings.tsx#L640>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings](<model-settings.tsx.md#s-16039570502f8872>).
+Lexical owner: [ModelSettings](<model-settings.tsx.md#s-d1d62d1d281332bd>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1562,23 +1492,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setDraft — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:660](<../../../../../../features/model-settings/model-settings.tsx#L660>)
+- setDraft — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:641](<../../../../../../features/model-settings/model-settings.tsx#L641>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-205c40c4fead7ea2"></a>
+<a id="s-bbe729cfbd78686b"></a>
 
-## ModelSettings.&lt;anonymous@689:39&gt;
+## ModelSettings.&lt;anonymous@670:39&gt;
 
-[features/model-settings/model-settings.tsx:689](<../../../../../../features/model-settings/model-settings.tsx#L689>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:670](<../../../../../../features/model-settings/model-settings.tsx#L670>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings](<model-settings.tsx.md#s-16039570502f8872>).
+Lexical owner: [ModelSettings](<model-settings.tsx.md#s-d1d62d1d281332bd>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1596,24 +1526,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- setDraft — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:690](<../../../../../../features/model-settings/model-settings.tsx#L690>)
-- Number — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:692](<../../../../../../features/model-settings/model-settings.tsx#L692>)
+- setDraft — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:671](<../../../../../../features/model-settings/model-settings.tsx#L671>)
+- Number — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:673](<../../../../../../features/model-settings/model-settings.tsx#L673>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-2fae15e7fbe3fad1"></a>
+<a id="s-26947b5e2c5c63b6"></a>
 
-## ModelSettings.&lt;anonymous@709:27&gt;
+## ModelSettings.&lt;anonymous@690:27&gt;
 
-[features/model-settings/model-settings.tsx:709](<../../../../../../features/model-settings/model-settings.tsx#L709>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:690](<../../../../../../features/model-settings/model-settings.tsx#L690>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings](<model-settings.tsx.md#s-16039570502f8872>).
+Lexical owner: [ModelSettings](<model-settings.tsx.md#s-d1d62d1d281332bd>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1636,17 +1566,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-88a89cb43ed5a7d8"></a>
+<a id="s-6bc415902dc8a632"></a>
 
-## ModelSettings.&lt;anonymous@713:30&gt;
+## ModelSettings.&lt;anonymous@694:30&gt;
 
-[features/model-settings/model-settings.tsx:713](<../../../../../../features/model-settings/model-settings.tsx#L713>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:694](<../../../../../../features/model-settings/model-settings.tsx#L694>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings](<model-settings.tsx.md#s-16039570502f8872>).
+Lexical owner: [ModelSettings](<model-settings.tsx.md#s-d1d62d1d281332bd>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1669,17 +1599,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-748e2f9e1db25f36"></a>
+<a id="s-4b9a308b27e35df6"></a>
 
-## ModelSettings.&lt;anonymous@713:30&gt;.&lt;anonymous@721:41&gt;
+## ModelSettings.&lt;anonymous@694:30&gt;.&lt;anonymous@702:41&gt;
 
-[features/model-settings/model-settings.tsx:721](<../../../../../../features/model-settings/model-settings.tsx#L721>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/model-settings.tsx:702](<../../../../../../features/model-settings/model-settings.tsx#L702>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ModelSettings.&lt;anonymous@713:30&gt;](<model-settings.tsx.md#s-88a89cb43ed5a7d8>).
+Lexical owner: [ModelSettings.&lt;anonymous@694:30&gt;](<model-settings.tsx.md#s-6bc415902dc8a632>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1697,8 +1627,8 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- setDraft — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:722](<../../../../../../features/model-settings/model-settings.tsx#L722>)
-- Number — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:724](<../../../../../../features/model-settings/model-settings.tsx#L724>)
+- setDraft — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:703](<../../../../../../features/model-settings/model-settings.tsx#L703>)
+- Number — external-or-dynamic-dispatch; [features/model-settings/model-settings.tsx:705](<../../../../../../features/model-settings/model-settings.tsx#L705>)
 
 **Related tests / acceptance harnesses:**
 

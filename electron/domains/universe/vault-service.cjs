@@ -22,34 +22,6 @@ const IGNORED_DIRECTORIES = new Set([
   ".engine",
   "node_modules",
 ]);
-async function isEngineBundle(directory) {
-  // Recognition only, never registration or execution. Avoid traversing an
-  // extracted Python distribution even when it is outside the reserved .engine.
-  try {
-    const file = path.join(directory, "package_manifest.json");
-    const stat = await fs.lstat(file);
-    if (!stat.isFile() || stat.isSymbolicLink() || stat.size > 8 * 1024 * 1024)
-      return false;
-    const manifest = JSON.parse(await fs.readFile(file, "utf8"));
-    if (
-      manifest.integration_version !== "1.0.0" ||
-      manifest.platform !== "Windows x64" ||
-      !Array.isArray(manifest.files)
-    )
-      return false;
-    for (const relative of [
-      "runtime/python.exe",
-      "src/chronoz/issue/trigger.py",
-      "chronoz-tool.json",
-    ]) {
-      const entry = await fs.lstat(path.join(directory, relative));
-      if (!entry.isFile() || entry.isSymbolicLink()) return false;
-    }
-    return true;
-  } catch {
-    return false;
-  }
-}
 const MAX_PDF_BYTES = 100 * 1024 * 1024;
 const PDFJS_DIRECTORY = path.dirname(
   require.resolve("pdfjs-dist/package.json"),
@@ -308,7 +280,7 @@ async function indexPdf(rootPath, absolutePath, relativePath, stats, issues) {
   }
 }
 
-/** Scans eligible Vault folders, collecting read/indexing issues and PDF paths. Native engine storage stays outside user content; source indexing retains existing behavior. */
+/** Scans eligible Vault folders, collecting read/indexing issues and PDF paths. Application metadata stays outside user content. */
 async function scanDirectory(
   rootPath,
   directoryPath,
@@ -340,40 +312,6 @@ async function scanDirectory(
       // Settings owns agent memory. Keep it on disk and directly readable by
       // settings, but never publish it as vault knowledge or search results.
       if (entry.name.toLowerCase() === "agentcontext.memory") continue;
-      if (
-        entry.name.toLowerCase() === ".engine" ||
-        (await isEngineBundle(absolutePath))
-      ) {
-        if (entry.name.toLowerCase() === ".engine") {
-          try {
-            const packages = await fs.readdir(absolutePath, {
-              withFileTypes: true,
-            });
-            // Classifies only a reserved folder. Its contents are never imported or indexed.
-            if (
-              packages.length > 0 &&
-              packages.every(
-                /** Recognizes only bundled native packages while all engine storage stays excluded. */ (
-                  entry,
-                ) =>
-                  ["tag-association", "image-parser"].includes(entry.name) &&
-                  entry.isDirectory() &&
-                  !entry.isSymbolicLink(),
-              )
-            )
-              continue;
-          } catch (error) {
-            issues.push(issue(childRelativePath, readableError(error)));
-          }
-        }
-        issues.push(
-          issue(
-            childRelativePath,
-            "External engine storage excluded from research indexing and WorldView. Register the bundle in Agent settings; copy a report PDF into a research folder to review it.",
-          ),
-        );
-        continue;
-      }
       if (IGNORED_DIRECTORIES.has(entry.name.toLowerCase())) continue;
       const children = await scanDirectory(
         rootPath,
@@ -824,8 +762,6 @@ async function statVaultSource(rootPath, relativePath = "") {
     const stats = await fs.lstat(current);
     if (stats.isSymbolicLink())
       throw new Error("Linked Universe sources are not supported.");
-    if (stats.isDirectory() && (await isEngineBundle(current)))
-      throw new Error("Engine bundles cannot be assigned as Universe sources.");
   }
   const actual = await fs.realpath(current);
   const within = path.relative(root, actual);
@@ -878,11 +814,6 @@ async function listVaultMetadata(rootPath, input = {}) {
         continue;
       const sourceRef = path.posix.join(relative, item.name);
       try {
-        if (
-          item.isDirectory() &&
-          (await isEngineBundle(path.join(absolutePath, item.name)))
-        )
-          continue;
         const source = await statVaultSource(rootPath, sourceRef);
         if (source.stats.isDirectory()) {
           if (query) await visit(sourceRef);

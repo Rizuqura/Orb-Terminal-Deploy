@@ -9,34 +9,29 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 - [scripts/acceptance/electron-backend-reset-smoke.cjs](<electron-backend-reset-smoke.cjs.md#s-f6cb1bee2013ed19>) (Module)
 - [main](<electron-backend-reset-smoke.cjs.md#s-648eff2573c5a425>) (FunctionDeclaration)
 - [main.getVault](<electron-backend-reset-smoke.cjs.md#s-ccffc6714ca28c5f>) (ArrowFunction)
-- [main.&lt;anonymous@117:26&gt;](<electron-backend-reset-smoke.cjs.md#s-b078e8520e4d227c>) (ArrowFunction)
-- [main.&lt;anonymous@118:24&gt;](<electron-backend-reset-smoke.cjs.md#s-62602463a47bb4d2>) (ArrowFunction)
-- [main.&lt;anonymous@118:24&gt;.&lt;anonymous@131:26&gt;](<electron-backend-reset-smoke.cjs.md#s-b8579d109b913cf3>) (ArrowFunction)
-- [main.&lt;anonymous@118:24&gt;.&lt;anonymous@132:29&gt;](<electron-backend-reset-smoke.cjs.md#s-24c8d8425a8b911d>) (ArrowFunction)
-- [main.&lt;anonymous@118:24&gt;.&lt;anonymous@133:23&gt;](<electron-backend-reset-smoke.cjs.md#s-3c4b67a496ba756b>) (ArrowFunction)
-- [main.&lt;anonymous@118:24&gt;.&lt;anonymous@135:25&gt;](<electron-backend-reset-smoke.cjs.md#s-e1464afcddec3b4d>) (ArrowFunction)
-- [main.&lt;anonymous@118:24&gt;.&lt;anonymous@143:23&gt;](<electron-backend-reset-smoke.cjs.md#s-af416a76f7dbb4dd>) (ArrowFunction)
-- [main.&lt;anonymous@118:24&gt;.&lt;anonymous@143:23&gt;.&lt;anonymous@149:30&gt;](<electron-backend-reset-smoke.cjs.md#s-7d43f792217c738d>) (ArrowFunction)
-- [main.&lt;anonymous@118:24&gt;.&lt;anonymous@143:23&gt;.&lt;anonymous@149:30&gt;.&lt;anonymous@153:15&gt;](<electron-backend-reset-smoke.cjs.md#s-90b7bbdaecdbb581>) (ArrowFunction)
-- [main.&lt;anonymous@118:24&gt;.&lt;anonymous@143:23&gt;.&lt;anonymous@167:11&gt;](<electron-backend-reset-smoke.cjs.md#s-62c2b999691bf94c>) (ArrowFunction)
-- [main.&lt;anonymous@174:41&gt;](<electron-backend-reset-smoke.cjs.md#s-21977a9349c90230>) (ArrowFunction)
-- [main.&lt;anonymous@181:7&gt;](<electron-backend-reset-smoke.cjs.md#s-4b09676b5b319035>) (ArrowFunction)
-- [main.&lt;anonymous@181:7&gt;.authorize](<electron-backend-reset-smoke.cjs.md#s-ea2c6ae76ee7f137>) (ArrowFunction)
-- [main.&lt;anonymous@216:27&gt;](<electron-backend-reset-smoke.cjs.md#s-6dd51e4369f9bee7>) (ArrowFunction)
-- [main.&lt;anonymous@346:24&gt;](<electron-backend-reset-smoke.cjs.md#s-68259f0fe6a177b0>) (ArrowFunction)
-- [main.&lt;anonymous@349:32&gt;](<electron-backend-reset-smoke.cjs.md#s-2ba3d930a0e91120>) (ArrowFunction)
-- [main.&lt;anonymous@354:24&gt;](<electron-backend-reset-smoke.cjs.md#s-ecdad69bf276db92>) (ArrowFunction)
-- [main.&lt;anonymous@370:40&gt;](<electron-backend-reset-smoke.cjs.md#s-9c83d24a42a72e2e>) (ArrowFunction)
-- [main.&lt;anonymous@370:40&gt;.&lt;anonymous@380:41&gt;](<electron-backend-reset-smoke.cjs.md#s-da292b839bad134c>) (ArrowFunction)
-- [main.&lt;anonymous@409:37&gt;](<electron-backend-reset-smoke.cjs.md#s-0e6ee8dbb3e13bcc>) (ArrowFunction)
-- [main.&lt;anonymous@418:24&gt;](<electron-backend-reset-smoke.cjs.md#s-8ff43b6746dcd49c>) (ArrowFunction)
-- [main.&lt;anonymous@418:24&gt;.&lt;anonymous@420:43&gt;](<electron-backend-reset-smoke.cjs.md#s-62515ad575e6bcd9>) (ArrowFunction)
-- [main.&lt;anonymous@426:7&gt;](<electron-backend-reset-smoke.cjs.md#s-f117dda7fe3cf2f0>) (ArrowFunction)
-- [main.&lt;anonymous@436:24&gt;](<electron-backend-reset-smoke.cjs.md#s-7c598c0cf2d1e65e>) (ArrowFunction)
-- [main.&lt;anonymous@439:9&gt;](<electron-backend-reset-smoke.cjs.md#s-6369218ebdc90808>) (ArrowFunction)
-- [main.&lt;anonymous@444:43&gt;](<electron-backend-reset-smoke.cjs.md#s-0fdb6fdffb147386>) (ArrowFunction)
-- [main.&lt;anonymous@447:37&gt;](<electron-backend-reset-smoke.cjs.md#s-2e7b7dafe5f76e5b>) (ArrowFunction)
-- [&lt;anonymous@483:14&gt;](<electron-backend-reset-smoke.cjs.md#s-7a92a52282b0a6a2>) (ArrowFunction)
+- [main.&lt;anonymous@87:26&gt;](<electron-backend-reset-smoke.cjs.md#s-9ed4370d211ddf59>) (ArrowFunction)
+- [main.&lt;anonymous@88:24&gt;](<electron-backend-reset-smoke.cjs.md#s-ec037adf59140b20>) (ArrowFunction)
+- [main.&lt;anonymous@88:24&gt;.&lt;anonymous@101:26&gt;](<electron-backend-reset-smoke.cjs.md#s-39bf4c0fe64dfed4>) (ArrowFunction)
+- [main.&lt;anonymous@88:24&gt;.&lt;anonymous@102:29&gt;](<electron-backend-reset-smoke.cjs.md#s-09baa1db99b7b953>) (ArrowFunction)
+- [main.&lt;anonymous@88:24&gt;.&lt;anonymous@103:23&gt;](<electron-backend-reset-smoke.cjs.md#s-d6bb594991dd397d>) (ArrowFunction)
+- [main.&lt;anonymous@88:24&gt;.&lt;anonymous@105:25&gt;](<electron-backend-reset-smoke.cjs.md#s-04cbded3b8559330>) (ArrowFunction)
+- [main.&lt;anonymous@88:24&gt;.&lt;anonymous@113:23&gt;](<electron-backend-reset-smoke.cjs.md#s-f23da41396dc7b29>) (ArrowFunction)
+- [main.&lt;anonymous@88:24&gt;.&lt;anonymous@113:23&gt;.&lt;anonymous@119:30&gt;](<electron-backend-reset-smoke.cjs.md#s-0bc9d025d982be70>) (ArrowFunction)
+- [main.&lt;anonymous@88:24&gt;.&lt;anonymous@113:23&gt;.&lt;anonymous@119:30&gt;.&lt;anonymous@123:15&gt;](<electron-backend-reset-smoke.cjs.md#s-3539166856c37b7c>) (ArrowFunction)
+- [main.&lt;anonymous@88:24&gt;.&lt;anonymous@113:23&gt;.&lt;anonymous@137:11&gt;](<electron-backend-reset-smoke.cjs.md#s-e11c45369b781282>) (ArrowFunction)
+- [main.&lt;anonymous@160:27&gt;](<electron-backend-reset-smoke.cjs.md#s-717de99eb9ddb227>) (ArrowFunction)
+- [main.&lt;anonymous@164:27&gt;](<electron-backend-reset-smoke.cjs.md#s-2e879a1eef1afa6c>) (ArrowFunction)
+- [main.&lt;anonymous@175:40&gt;](<electron-backend-reset-smoke.cjs.md#s-52744de0de69980d>) (ArrowFunction)
+- [main.&lt;anonymous@175:40&gt;.&lt;anonymous@185:41&gt;](<electron-backend-reset-smoke.cjs.md#s-2c1b343b31c6451f>) (ArrowFunction)
+- [main.&lt;anonymous@214:37&gt;](<electron-backend-reset-smoke.cjs.md#s-71c83d09a164460e>) (ArrowFunction)
+- [main.&lt;anonymous@223:24&gt;](<electron-backend-reset-smoke.cjs.md#s-220f644df6627de2>) (ArrowFunction)
+- [main.&lt;anonymous@223:24&gt;.&lt;anonymous@225:43&gt;](<electron-backend-reset-smoke.cjs.md#s-87e3bd0025db430d>) (ArrowFunction)
+- [main.&lt;anonymous@231:7&gt;](<electron-backend-reset-smoke.cjs.md#s-50a12246cf77111b>) (ArrowFunction)
+- [main.&lt;anonymous@241:24&gt;](<electron-backend-reset-smoke.cjs.md#s-f668331367bdbd79>) (ArrowFunction)
+- [main.&lt;anonymous@244:9&gt;](<electron-backend-reset-smoke.cjs.md#s-322e33ed5863ecc8>) (ArrowFunction)
+- [main.&lt;anonymous@249:43&gt;](<electron-backend-reset-smoke.cjs.md#s-61c614935db7888e>) (ArrowFunction)
+- [main.&lt;anonymous@252:37&gt;](<electron-backend-reset-smoke.cjs.md#s-588fa9b61836af6a>) (ArrowFunction)
+- [&lt;anonymous@287:14&gt;](<electron-backend-reset-smoke.cjs.md#s-de1b054127bee36a>) (ArrowFunction)
 
 <a id="s-f6cb1bee2013ed19"></a>
 
@@ -50,7 +45,7 @@ Purpose evidence: structural.
 
 **Calls (statically resolved):**
 
-- [main](<electron-backend-reset-smoke.cjs.md#s-648eff2573c5a425>) — [scripts/acceptance/electron-backend-reset-smoke.cjs:483](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L483>)
+- [main](<electron-backend-reset-smoke.cjs.md#s-648eff2573c5a425>) — [scripts/acceptance/electron-backend-reset-smoke.cjs:287](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L287>)
 
 **Called by (statically resolved):**
 
@@ -64,7 +59,7 @@ Unresolved / external call sites: 7.
 - require — module-loader; [scripts/acceptance/electron-backend-reset-smoke.cjs:4](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L4>)
 - require — module-loader; [scripts/acceptance/electron-backend-reset-smoke.cjs:5](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L5>)
 - require — module-loader; [scripts/acceptance/electron-backend-reset-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L6>)
-- main().catch — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:483](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L483>)
+- main().catch — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:287](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L287>)
 
 **Related tests / acceptance harnesses:**
 
@@ -93,25 +88,16 @@ Returns: any (compiler-inferred). Implementation present.
 - [AgentStore.constructor](<../../electron/ai/agents/agent-store.cjs.md#s-61feae93fee7ec73>) — [scripts/acceptance/electron-backend-reset-smoke.cjs:20](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L20>)
 - [AgentStore.create](<../../electron/ai/agents/agent-store.cjs.md#s-a855b2d37033dc99>) — [scripts/acceptance/electron-backend-reset-smoke.cjs:23](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L23>)
 - [AgentStore.saveConstruction](<../../electron/ai/agents/agent-store.cjs.md#s-79e9bb1291ef0de1>) — [scripts/acceptance/electron-backend-reset-smoke.cjs:27](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L27>)
-- [saveKnowledgeIndex](<../../electron/domains/knowledge/knowledge-store.cjs.md#s-23c92923d2d74292>) — [scripts/acceptance/electron-backend-reset-smoke.cjs:44](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L44>)
-- [EntityAgentService.constructor](<../../electron/ai/agents/entity-agents.cjs.md#s-5a0d96fd03e3907e>) — [scripts/acceptance/electron-backend-reset-smoke.cjs:52](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L52>)
-- [EntityAgentService.assign](<../../electron/ai/agents/entity-agents.cjs.md#s-d4c884ef911d9cec>) — [scripts/acceptance/electron-backend-reset-smoke.cjs:58](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L58>)
-- [initPackage](<../../electron/engines/registry/authoring.cjs.md#s-bbfb28bee2f9c0b0>) — [scripts/acceptance/electron-backend-reset-smoke.cjs:65](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L65>)
-- [createSigningKey](<../../electron/engines/registry/signing.cjs.md#s-dbf5e585ccf2aea6>) — [scripts/acceptance/electron-backend-reset-smoke.cjs:75](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L75>)
-- [signPackage](<../../electron/engines/registry/signing.cjs.md#s-9317466d274715e3>) — [scripts/acceptance/electron-backend-reset-smoke.cjs:76](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L76>)
-- [EnginePackageRegistry.constructor](<../../electron/engines/registry/registry.cjs.md#s-0e6ad7bd522e9fad>) — [scripts/acceptance/electron-backend-reset-smoke.cjs:78](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L78>)
-- [EnginePackageRegistry.install](<../../electron/engines/registry/registry.cjs.md#s-b97b1298e6d6e88c>) — [scripts/acceptance/electron-backend-reset-smoke.cjs:81](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L81>)
-- [EnginePackageRegistry.trust](<../../electron/engines/registry/registry.cjs.md#s-c4a76488a257429f>) — [scripts/acceptance/electron-backend-reset-smoke.cjs:82](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L82>)
-- [EnginePackageRegistry.link](<../../electron/engines/registry/registry.cjs.md#s-4a5a96d46040ffbd>) — [scripts/acceptance/electron-backend-reset-smoke.cjs:83](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L83>)
-- [initPackage](<../../electron/engines/registry/authoring.cjs.md#s-bbfb28bee2f9c0b0>) — [scripts/acceptance/electron-backend-reset-smoke.cjs:89](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L89>)
-- [EnginePackageRegistry.install](<../../electron/engines/registry/registry.cjs.md#s-b97b1298e6d6e88c>) — [scripts/acceptance/electron-backend-reset-smoke.cjs:93](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L93>)
-- [EntityAgentService.open](<../../electron/ai/agents/entity-agents.cjs.md#s-bfc1e695eb6cb3f7>) — [scripts/acceptance/electron-backend-reset-smoke.cjs:410](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L410>)
+- [saveKnowledgeIndex](<../../electron/domains/knowledge/knowledge-store.cjs.md#s-f5cf3fded367d084>) — [scripts/acceptance/electron-backend-reset-smoke.cjs:44](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L44>)
+- [EntityAgentService.constructor](<../../electron/ai/agents/entity-agents.cjs.md#s-dd8de82f9389f39f>) — [scripts/acceptance/electron-backend-reset-smoke.cjs:52](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L52>)
+- [EntityAgentService.assign](<../../electron/ai/agents/entity-agents.cjs.md#s-73bdd960fa718482>) — [scripts/acceptance/electron-backend-reset-smoke.cjs:58](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L58>)
+- [EntityAgentService.open](<../../electron/ai/agents/entity-agents.cjs.md#s-c46524c3693da57f>) — [scripts/acceptance/electron-backend-reset-smoke.cjs:215](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L215>)
 
 **Called by (statically resolved):**
 
-- [scripts/acceptance/electron-backend-reset-smoke.cjs](<electron-backend-reset-smoke.cjs.md#s-f6cb1bee2013ed19>) — [scripts/acceptance/electron-backend-reset-smoke.cjs:483](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L483>)
+- [scripts/acceptance/electron-backend-reset-smoke.cjs](<electron-backend-reset-smoke.cjs.md#s-f6cb1bee2013ed19>) — [scripts/acceptance/electron-backend-reset-smoke.cjs:287](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L287>)
 
-Unresolved / external call sites: 214.
+Unresolved / external call sites: 107.
 
 - fs.mkdtemp — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L10>)
 - path.join — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:11](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L11>)
@@ -121,11 +107,11 @@ Unresolved / external call sites: 214.
 - fs.mkdir — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:15](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L15>)
 - fs.mkdir — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:16](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L16>)
 - require — module-loader; [scripts/acceptance/electron-backend-reset-smoke.cjs:20](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L20>)
-- 206 additional sites in [symbol-index.json](<../../../symbol-index.json>).
+- 99 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
-- [scripts/acceptance/electron-backend-reset-smoke.cjs:483](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L483>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-backend-reset-smoke.cjs:287](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L287>) — static-call-site; coverage not established.
 
 <a id="s-ccffc6714ca28c5f"></a>
 
@@ -160,11 +146,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-b078e8520e4d227c"></a>
+<a id="s-9ed4370d211ddf59"></a>
 
-## main.&lt;anonymous@117:26&gt;
+## main.&lt;anonymous@87:26&gt;
 
-[scripts/acceptance/electron-backend-reset-smoke.cjs:117](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L117>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-reset-smoke.cjs:87](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L87>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -188,17 +174,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- errors.push — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:117](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L117>)
+- errors.push — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:87](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L87>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-62602463a47bb4d2"></a>
+<a id="s-ec037adf59140b20"></a>
 
-## main.&lt;anonymous@118:24&gt;
+## main.&lt;anonymous@88:24&gt;
 
-[scripts/acceptance/electron-backend-reset-smoke.cjs:118](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L118>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-reset-smoke.cjs:88](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L88>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -223,27 +209,27 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 5.
 
-- process .getBuiltinModule("node:module") .createRequire — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:119](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L119>)
-- process .getBuiltinModule — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:119](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L119>)
-- require — module-loader; [scripts/acceptance/electron-backend-reset-smoke.cjs:122](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L122>)
-- BrowserWindow.getAllWindows()&#91;0&#93;.setSize — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:170](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L170>)
-- BrowserWindow.getAllWindows — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:170](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L170>)
+- process .getBuiltinModule("node:module") .createRequire — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:89](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L89>)
+- process .getBuiltinModule — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:89](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L89>)
+- require — module-loader; [scripts/acceptance/electron-backend-reset-smoke.cjs:92](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L92>)
+- BrowserWindow.getAllWindows()&#91;0&#93;.setSize — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:140](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L140>)
+- BrowserWindow.getAllWindows — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:140](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L140>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-b8579d109b913cf3"></a>
+<a id="s-39bf4c0fe64dfed4"></a>
 
-## main.&lt;anonymous@118:24&gt;.&lt;anonymous@131:26&gt;
+## main.&lt;anonymous@88:24&gt;.&lt;anonymous@101:26&gt;
 
-[scripts/acceptance/electron-backend-reset-smoke.cjs:131](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L131>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-reset-smoke.cjs:101](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L101>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main.&lt;anonymous@118:24&gt;](<electron-backend-reset-smoke.cjs.md#s-62602463a47bb4d2>).
+Lexical owner: [main.&lt;anonymous@88:24&gt;](<electron-backend-reset-smoke.cjs.md#s-ec037adf59140b20>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -266,17 +252,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-24c8d8425a8b911d"></a>
+<a id="s-09baa1db99b7b953"></a>
 
-## main.&lt;anonymous@118:24&gt;.&lt;anonymous@132:29&gt;
+## main.&lt;anonymous@88:24&gt;.&lt;anonymous@102:29&gt;
 
-[scripts/acceptance/electron-backend-reset-smoke.cjs:132](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L132>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-reset-smoke.cjs:102](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L102>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main.&lt;anonymous@118:24&gt;](<electron-backend-reset-smoke.cjs.md#s-62602463a47bb4d2>).
+Lexical owner: [main.&lt;anonymous@88:24&gt;](<electron-backend-reset-smoke.cjs.md#s-ec037adf59140b20>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -299,17 +285,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-3c4b67a496ba756b"></a>
+<a id="s-d6bb594991dd397d"></a>
 
-## main.&lt;anonymous@118:24&gt;.&lt;anonymous@133:23&gt;
+## main.&lt;anonymous@88:24&gt;.&lt;anonymous@103:23&gt;
 
-[scripts/acceptance/electron-backend-reset-smoke.cjs:133](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L133>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-reset-smoke.cjs:103](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L103>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main.&lt;anonymous@118:24&gt;](<electron-backend-reset-smoke.cjs.md#s-62602463a47bb4d2>).
+Lexical owner: [main.&lt;anonymous@88:24&gt;](<electron-backend-reset-smoke.cjs.md#s-ec037adf59140b20>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -329,23 +315,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- signal?.throwIfAborted — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:134](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L134>)
+- signal?.throwIfAborted — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:104](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L104>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-e1464afcddec3b4d"></a>
+<a id="s-04cbded3b8559330"></a>
 
-## main.&lt;anonymous@118:24&gt;.&lt;anonymous@135:25&gt;
+## main.&lt;anonymous@88:24&gt;.&lt;anonymous@105:25&gt;
 
-[scripts/acceptance/electron-backend-reset-smoke.cjs:135](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L135>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-reset-smoke.cjs:105](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L105>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main.&lt;anonymous@118:24&gt;](<electron-backend-reset-smoke.cjs.md#s-62602463a47bb4d2>).
+Lexical owner: [main.&lt;anonymous@88:24&gt;](<electron-backend-reset-smoke.cjs.md#s-ec037adf59140b20>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -368,17 +354,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-af416a76f7dbb4dd"></a>
+<a id="s-f23da41396dc7b29"></a>
 
-## main.&lt;anonymous@118:24&gt;.&lt;anonymous@143:23&gt;
+## main.&lt;anonymous@88:24&gt;.&lt;anonymous@113:23&gt;
 
-[scripts/acceptance/electron-backend-reset-smoke.cjs:143](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L143>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-reset-smoke.cjs:113](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L113>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main.&lt;anonymous@118:24&gt;](<electron-backend-reset-smoke.cjs.md#s-62602463a47bb4d2>).
+Lexical owner: [main.&lt;anonymous@88:24&gt;](<electron-backend-reset-smoke.cjs.md#s-ec037adf59140b20>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -399,30 +385,30 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 8.
 
-- Error — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:145](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L145>)
-- globalThis.auditRequestStarted — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:148](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L148>)
-- Promise — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:149](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L149>)
-- JSON.stringify — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:158](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L158>)
-- JSON.stringify — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:162](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L162>)
-- JSON.stringify — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:162](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L162>)
-- consume — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:163](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L163>)
-- Response — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:164](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L164>)
+- Error — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:115](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L115>)
+- globalThis.auditRequestStarted — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:118](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L118>)
+- Promise — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:119](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L119>)
+- JSON.stringify — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:128](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L128>)
+- JSON.stringify — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:132](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L132>)
+- JSON.stringify — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:132](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L132>)
+- consume — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:133](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L133>)
+- Response — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:134](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L134>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-7d43f792217c738d"></a>
+<a id="s-0bc9d025d982be70"></a>
 
-## main.&lt;anonymous@118:24&gt;.&lt;anonymous@143:23&gt;.&lt;anonymous@149:30&gt;
+## main.&lt;anonymous@88:24&gt;.&lt;anonymous@113:23&gt;.&lt;anonymous@119:30&gt;
 
-[scripts/acceptance/electron-backend-reset-smoke.cjs:149](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L149>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-reset-smoke.cjs:119](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L119>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main.&lt;anonymous@118:24&gt;.&lt;anonymous@143:23&gt;](<electron-backend-reset-smoke.cjs.md#s-af416a76f7dbb4dd>).
+Lexical owner: [main.&lt;anonymous@88:24&gt;.&lt;anonymous@113:23&gt;](<electron-backend-reset-smoke.cjs.md#s-f23da41396dc7b29>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -441,24 +427,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- options.signal.throwIfAborted — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:150](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L150>)
-- options.signal.addEventListener — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:151](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L151>)
+- options.signal.throwIfAborted — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:120](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L120>)
+- options.signal.addEventListener — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:121](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L121>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-90b7bbdaecdbb581"></a>
+<a id="s-3539166856c37b7c"></a>
 
-## main.&lt;anonymous@118:24&gt;.&lt;anonymous@143:23&gt;.&lt;anonymous@149:30&gt;.&lt;anonymous@153:15&gt;
+## main.&lt;anonymous@88:24&gt;.&lt;anonymous@113:23&gt;.&lt;anonymous@119:30&gt;.&lt;anonymous@123:15&gt;
 
-[scripts/acceptance/electron-backend-reset-smoke.cjs:153](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L153>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-reset-smoke.cjs:123](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L123>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main.&lt;anonymous@118:24&gt;.&lt;anonymous@143:23&gt;.&lt;anonymous@149:30&gt;](<electron-backend-reset-smoke.cjs.md#s-7d43f792217c738d>).
+Lexical owner: [main.&lt;anonymous@88:24&gt;.&lt;anonymous@113:23&gt;.&lt;anonymous@119:30&gt;](<electron-backend-reset-smoke.cjs.md#s-0bc9d025d982be70>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -476,23 +462,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- reject — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:153](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L153>)
+- reject — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:123](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L123>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-62c2b999691bf94c"></a>
+<a id="s-e11c45369b781282"></a>
 
-## main.&lt;anonymous@118:24&gt;.&lt;anonymous@143:23&gt;.&lt;anonymous@167:11&gt;
+## main.&lt;anonymous@88:24&gt;.&lt;anonymous@113:23&gt;.&lt;anonymous@137:11&gt;
 
-[scripts/acceptance/electron-backend-reset-smoke.cjs:167](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L167>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-reset-smoke.cjs:137](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L137>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main.&lt;anonymous@118:24&gt;.&lt;anonymous@143:23&gt;](<electron-backend-reset-smoke.cjs.md#s-af416a76f7dbb4dd>).
+Lexical owner: [main.&lt;anonymous@88:24&gt;.&lt;anonymous@113:23&gt;](<electron-backend-reset-smoke.cjs.md#s-f23da41396dc7b29>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -515,11 +501,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-21977a9349c90230"></a>
+<a id="s-717de99eb9ddb227"></a>
 
-## main.&lt;anonymous@174:41&gt;
+## main.&lt;anonymous@160:27&gt;
 
-[scripts/acceptance/electron-backend-reset-smoke.cjs:174](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L174>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-reset-smoke.cjs:160](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L160>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -532,79 +518,6 @@ Lexical owner: [main](<electron-backend-reset-smoke.cjs.md#s-648eff2573c5a425>).
 | (none) | — | source syntax | — |
 
 Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 1.
-
-- window.orbistryDesktop.ai.enginePackageCatalog — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:175](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L175>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-4b09676b5b319035"></a>
-
-## main.&lt;anonymous@181:7&gt;
-
-[scripts/acceptance/electron-backend-reset-smoke.cjs:181](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L181>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [main](<electron-backend-reset-smoke.cjs.md#s-648eff2573c5a425>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| _electron | any | compiler-inferred | required |
-| { repository, vault, toolName } | { repository: any; vault: any; toolName: any; } | compiler-inferred | required |
-
-Returns: unknown (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 5.
-
-- process .getBuiltinModule("node:module") .createRequire — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:182](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L182>)
-- process .getBuiltinModule — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:182](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L182>)
-- (require( repository + "/electron/ai/engine-registry.cjs", ).EnginePackageRegistry) — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:185](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L185>)
-- require — module-loader; [scripts/acceptance/electron-backend-reset-smoke.cjs:185](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L185>)
-- registry.executeTool — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:190](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L190>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-ea2c6ae76ee7f137"></a>
-
-## main.&lt;anonymous@181:7&gt;.authorize
-
-[scripts/acceptance/electron-backend-reset-smoke.cjs:188](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L188>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [main.&lt;anonymous@181:7&gt;](<electron-backend-reset-smoke.cjs.md#s-4b09676b5b319035>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| { entityId } | { entityId: any; } | compiler-inferred | required |
-
-Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
@@ -621,11 +534,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-6dd51e4369f9bee7"></a>
+<a id="s-2e879a1eef1afa6c"></a>
 
-## main.&lt;anonymous@216:27&gt;
+## main.&lt;anonymous@164:27&gt;
 
-[scripts/acceptance/electron-backend-reset-smoke.cjs:216](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L216>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-reset-smoke.cjs:164](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L164>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -637,7 +550,7 @@ Lexical owner: [main](<electron-backend-reset-smoke.cjs.md#s-648eff2573c5a425>).
 | --- | --- | --- | --- |
 | (none) | — | source syntax | — |
 
-Returns: boolean (compiler-inferred). Implementation present.
+Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
@@ -654,115 +567,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-68259f0fe6a177b0"></a>
+<a id="s-52744de0de69980d"></a>
 
-## main.&lt;anonymous@346:24&gt;
+## main.&lt;anonymous@175:40&gt;
 
-[scripts/acceptance/electron-backend-reset-smoke.cjs:346](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L346>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [main](<electron-backend-reset-smoke.cjs.md#s-648eff2573c5a425>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| { BrowserWindow } | { BrowserWindow: any; } | compiler-inferred | required |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 2.
-
-- BrowserWindow.getAllWindows()&#91;0&#93;.setSize — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:347](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L347>)
-- BrowserWindow.getAllWindows — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:347](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L347>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-2ba3d930a0e91120"></a>
-
-## main.&lt;anonymous@349:32&gt;
-
-[scripts/acceptance/electron-backend-reset-smoke.cjs:349](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L349>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [main](<electron-backend-reset-smoke.cjs.md#s-648eff2573c5a425>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: boolean (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 1.
-
-- document.querySelector — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:350](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L350>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-ecdad69bf276db92"></a>
-
-## main.&lt;anonymous@354:24&gt;
-
-[scripts/acceptance/electron-backend-reset-smoke.cjs:354](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L354>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [main](<electron-backend-reset-smoke.cjs.md#s-648eff2573c5a425>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| { BrowserWindow } | { BrowserWindow: any; } | compiler-inferred | required |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 2.
-
-- BrowserWindow.getAllWindows()&#91;0&#93;.setSize — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:355](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L355>)
-- BrowserWindow.getAllWindows — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:355](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L355>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-9c83d24a42a72e2e"></a>
-
-## main.&lt;anonymous@370:40&gt;
-
-[scripts/acceptance/electron-backend-reset-smoke.cjs:370](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L370>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-reset-smoke.cjs:175](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L175>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -786,26 +595,26 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 4.
 
-- api.models — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:372](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L372>)
-- api.chat — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:375](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L375>)
-- models.providers.map — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:380](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L380>)
-- api.listConversations — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:382](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L382>)
+- api.models — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:177](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L177>)
+- api.chat — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:180](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L180>)
+- models.providers.map — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:185](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L185>)
+- api.listConversations — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:187](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L187>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-da292b839bad134c"></a>
+<a id="s-2c1b343b31c6451f"></a>
 
-## main.&lt;anonymous@370:40&gt;.&lt;anonymous@380:41&gt;
+## main.&lt;anonymous@175:40&gt;.&lt;anonymous@185:41&gt;
 
-[scripts/acceptance/electron-backend-reset-smoke.cjs:380](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L380>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-reset-smoke.cjs:185](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L185>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main.&lt;anonymous@370:40&gt;](<electron-backend-reset-smoke.cjs.md#s-9c83d24a42a72e2e>).
+Lexical owner: [main.&lt;anonymous@175:40&gt;](<electron-backend-reset-smoke.cjs.md#s-52744de0de69980d>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -828,11 +637,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-0e6ee8dbb3e13bcc"></a>
+<a id="s-71c83d09a164460e"></a>
 
-## main.&lt;anonymous@409:37&gt;
+## main.&lt;anonymous@214:37&gt;
 
-[scripts/acceptance/electron-backend-reset-smoke.cjs:409](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L409>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-reset-smoke.cjs:214](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L214>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -861,11 +670,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-8ff43b6746dcd49c"></a>
+<a id="s-220f644df6627de2"></a>
 
-## main.&lt;anonymous@418:24&gt;
+## main.&lt;anonymous@223:24&gt;
 
-[scripts/acceptance/electron-backend-reset-smoke.cjs:418](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L418>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-reset-smoke.cjs:223](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L223>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -889,23 +698,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- Promise — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:420](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L420>)
+- Promise — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:225](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L225>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-62515ad575e6bcd9"></a>
+<a id="s-87e3bd0025db430d"></a>
 
-## main.&lt;anonymous@418:24&gt;.&lt;anonymous@420:43&gt;
+## main.&lt;anonymous@223:24&gt;.&lt;anonymous@225:43&gt;
 
-[scripts/acceptance/electron-backend-reset-smoke.cjs:420](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L420>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-reset-smoke.cjs:225](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L225>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main.&lt;anonymous@418:24&gt;](<electron-backend-reset-smoke.cjs.md#s-8ff43b6746dcd49c>).
+Lexical owner: [main.&lt;anonymous@223:24&gt;](<electron-backend-reset-smoke.cjs.md#s-220f644df6627de2>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -928,11 +737,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-f117dda7fe3cf2f0"></a>
+<a id="s-50a12246cf77111b"></a>
 
-## main.&lt;anonymous@426:7&gt;
+## main.&lt;anonymous@231:7&gt;
 
-[scripts/acceptance/electron-backend-reset-smoke.cjs:426](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L426>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-reset-smoke.cjs:231](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L231>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -956,17 +765,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- window.orbistryDesktop.ai.sendEntityAgent — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:427](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L427>)
+- window.orbistryDesktop.ai.sendEntityAgent — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:232](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L232>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-7c598c0cf2d1e65e"></a>
+<a id="s-f668331367bdbd79"></a>
 
-## main.&lt;anonymous@436:24&gt;
+## main.&lt;anonymous@241:24&gt;
 
-[scripts/acceptance/electron-backend-reset-smoke.cjs:436](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L436>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-reset-smoke.cjs:241](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L241>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -995,11 +804,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-6369218ebdc90808"></a>
+<a id="s-322e33ed5863ecc8"></a>
 
-## main.&lt;anonymous@439:9&gt;
+## main.&lt;anonymous@244:9&gt;
 
-[scripts/acceptance/electron-backend-reset-smoke.cjs:439](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L439>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-reset-smoke.cjs:244](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L244>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1023,17 +832,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- window.orbistryDesktop.ai.cancel — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:439](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L439>)
+- window.orbistryDesktop.ai.cancel — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:244](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L244>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-0fdb6fdffb147386"></a>
+<a id="s-61c614935db7888e"></a>
 
-## main.&lt;anonymous@444:43&gt;
+## main.&lt;anonymous@249:43&gt;
 
-[scripts/acceptance/electron-backend-reset-smoke.cjs:444](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L444>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-reset-smoke.cjs:249](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L249>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1062,11 +871,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-2e7b7dafe5f76e5b"></a>
+<a id="s-588fa9b61836af6a"></a>
 
-## main.&lt;anonymous@447:37&gt;
+## main.&lt;anonymous@252:37&gt;
 
-[scripts/acceptance/electron-backend-reset-smoke.cjs:447](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L447>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-reset-smoke.cjs:252](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L252>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1095,11 +904,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-7a92a52282b0a6a2"></a>
+<a id="s-de1b054127bee36a"></a>
 
-## &lt;anonymous@483:14&gt;
+## &lt;anonymous@287:14&gt;
 
-[scripts/acceptance/electron-backend-reset-smoke.cjs:483](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L483>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-reset-smoke.cjs:287](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L287>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1123,7 +932,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- console.error — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:484](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L484>)
+- console.error — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-reset-smoke.cjs:288](<../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L288>)
 
 **Related tests / acceptance harnesses:**
 

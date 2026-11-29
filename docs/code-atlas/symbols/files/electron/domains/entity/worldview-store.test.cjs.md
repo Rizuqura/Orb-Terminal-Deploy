@@ -504,9 +504,9 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [listVaultMetadata](<../universe/vault-service.cjs.md#s-2d9f46608e712f74>) — [electron/domains/entity/worldview-store.test.cjs:166](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L166>)
-- [listVaultMetadata](<../universe/vault-service.cjs.md#s-2d9f46608e712f74>) — [electron/domains/entity/worldview-store.test.cjs:171](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L171>)
-- [listVaultMetadata](<../universe/vault-service.cjs.md#s-2d9f46608e712f74>) — [electron/domains/entity/worldview-store.test.cjs:175](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L175>)
+- [listVaultMetadata](<../universe/vault-service.cjs.md#s-a79190f93f10cebe>) — [electron/domains/entity/worldview-store.test.cjs:166](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L166>)
+- [listVaultMetadata](<../universe/vault-service.cjs.md#s-a79190f93f10cebe>) — [electron/domains/entity/worldview-store.test.cjs:171](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L171>)
+- [listVaultMetadata](<../universe/vault-service.cjs.md#s-a79190f93f10cebe>) — [electron/domains/entity/worldview-store.test.cjs:175](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L175>)
 - [chip](<worldview-store.test.cjs.md#s-8445c74bcdeb7ec5>) — [electron/domains/entity/worldview-store.test.cjs:177](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L177>)
 - [chip](<worldview-store.test.cjs.md#s-8445c74bcdeb7ec5>) — [electron/domains/entity/worldview-store.test.cjs:178](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L178>)
 
@@ -947,10 +947,10 @@ Returns: any (compiler-inferred). Implementation present.
 **Calls (statically resolved):**
 
 - [chip](<worldview-store.test.cjs.md#s-8445c74bcdeb7ec5>) — [electron/domains/entity/worldview-store.test.cjs:317](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L317>)
-- [statVaultSource](<../universe/vault-service.cjs.md#s-11f97228db17e5f8>) — [electron/domains/entity/worldview-store.test.cjs:325](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L325>)
+- [statVaultSource](<../universe/vault-service.cjs.md#s-714a6e51f635952a>) — [electron/domains/entity/worldview-store.test.cjs:325](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L325>)
 - [chip](<worldview-store.test.cjs.md#s-8445c74bcdeb7ec5>) — [electron/domains/entity/worldview-store.test.cjs:331](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L331>)
-- [statVaultSource](<../universe/vault-service.cjs.md#s-11f97228db17e5f8>) — [electron/domains/entity/worldview-store.test.cjs:348](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L348>)
-- [listVaultMetadata](<../universe/vault-service.cjs.md#s-2d9f46608e712f74>) — [electron/domains/entity/worldview-store.test.cjs:350](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L350>)
+- [statVaultSource](<../universe/vault-service.cjs.md#s-714a6e51f635952a>) — [electron/domains/entity/worldview-store.test.cjs:348](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L348>)
+- [listVaultMetadata](<../universe/vault-service.cjs.md#s-a79190f93f10cebe>) — [electron/domains/entity/worldview-store.test.cjs:350](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L350>)
 
 **Called by (statically resolved):**
 

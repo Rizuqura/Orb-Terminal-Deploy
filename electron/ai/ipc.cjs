@@ -30,7 +30,6 @@ function registerAiIpc({
   agents,
   chooseAvatar,
   chooseBackdrop,
-  engines,
   researchKnowledge,
   requestLoggerFactory = createRequestLogger,
 }) {
@@ -42,7 +41,7 @@ function registerAiIpc({
       getVault,
     });
   // Universe/experimental generation has been removed. EntityAgentService owns
-  // direct assigned chat and retains the existing construction/Engine boundaries.
+  // direct assigned chat and retains the existing construction boundaries.
   const frontOffice = null;
   const nvidiaOnly =
     registry?.providers?.entries?.().every(([id]) => id === "nvidia") === true;
@@ -78,7 +77,6 @@ function registerAiIpc({
           compatible.delete(event.sender.id);
           pulls.cancelOwner(event.sender.id);
           void service.cancel?.(event.sender.id);
-          engines?.cancel(event.sender.id);
         });
       }
     } else {
@@ -252,42 +250,6 @@ function registerAiIpc({
   handle("deleteAgent", (_, input) =>
     service.exclusive(() => agents.archive(input)),
   );
-  handle("engineDefinitions", () =>
-    require("./agents/entity-agents.cjs").engineDefinitions(),
-  );
-  // Discovery shares the existing version/frame gate; no package mutation or execution is exposed to the renderer.
-  handle("enginePackageCatalog", async (_, input) => {
-    const selection = parse(
-      z
-        .object({
-          entityId: z
-            .string()
-            .regex(/^[a-zA-Z0-9_-]{1,128}$/)
-            .optional(),
-          vaultPath: z.string().min(1).max(32768).optional(),
-        })
-        .strict(),
-      input ?? {},
-    );
-    const root = getVault();
-    if (
-      selection.vaultPath !== undefined &&
-      path.resolve(selection.vaultPath) !== path.resolve(root)
-    )
-      throw new ModelRuntimeError(
-        "MODEL_CONTEXT_INVALID",
-        "Universe changed. Refresh the Engine list.",
-      );
-    try {
-      return await new (require("./engine-registry.cjs").EnginePackageRegistry)(
-        root,
-      ).catalog(selection.entityId ?? null);
-    } catch (error) {
-      if (/^ENGINE_[A-Z_]+$/.test(error.code ?? ""))
-        throw new ModelRuntimeError(error.code, error.message);
-      throw error;
-    }
-  });
   handle("listEntityAgents", (_, input) => entityAgents.list(input));
   handle("assignEntityAgent", (_, input) =>
     service.exclusive(() => entityAgents.assign(input)),
@@ -307,30 +269,8 @@ function registerAiIpc({
       entityAgents.send(input, signal),
     ),
   );
-  handle("executeEntityAgent", (_, input) =>
-    service.exclusive(() => entityAgents.execute(input)),
-  );
-  handle("proposeEntityAgent", (_, input) =>
-    service.exclusive(() => entityAgents.propose(input)),
-  );
-  handle("decideEntityAgentRequest", (event, input) =>
-    service.runAssignedRequest(event.sender.id, input?.requestId, (signal) =>
-      entityAgents.decide(input, signal),
-    ),
-  );
   const inactive = () =>
     require("./agents/assigned-chat.cjs").inactiveIntegration();
-  if (engines) {
-    handle("engineState", () => engines.state());
-    handle("chooseEngineFolder", inactive);
-    handle("probeEngine", inactive);
-    handle("executeEngine", inactive);
-    handle("cancelEngine", (event) => {
-      engines.cancel(event.sender.id);
-      return true;
-    });
-    handle("openEngineReport", inactive);
-  }
   handle("listAgents", () => agents.list());
   handle("createAgent", (_, input) =>
     service.exclusive(() => agents.create(input)),

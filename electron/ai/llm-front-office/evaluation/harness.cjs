@@ -128,7 +128,7 @@ async function runEvaluation({
             prompt_id: fixture.id,
             task_type: fixture.task,
             context_position: fixture.position ?? "not-applicable",
-            transport: scenario === "B" ? "litellm" : "direct",
+            transport: "direct",
             turn_index: turnIndex + 1,
             repetition: repeat + 1,
             provider,

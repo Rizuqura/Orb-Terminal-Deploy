@@ -110,21 +110,7 @@ function buildAtlas(
   const { data, state } = analyze(root, files);
   appendPowerShell(root, files, data);
   data.ipc = discoverIpc(state);
-  data.jsonContracts = files
-    .filter(
-      (file) =>
-        /^docs\/engines\/.*schema\.json$/.test(file) ||
-        /^examples\/engines\/.*\/engine_manifest\.json$/.test(file),
-    )
-    .map((file) => ({
-      file,
-      kind: file.endsWith("schema.json")
-        ? "json-schema"
-        : "engine-manifest-example",
-      declaration: JSON.parse(
-        fs.readFileSync(path.join(root, file), "utf8").replace(/^\uFEFF/, ""),
-      ),
-    }));
+  data.jsonContracts = [];
   const packageInfo = JSON.parse(
     fs.readFileSync(path.join(root, "package.json"), "utf8"),
   );

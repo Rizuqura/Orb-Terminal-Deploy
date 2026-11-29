@@ -38,7 +38,7 @@ Unresolved / external call sites: 2.
 - [electron/ai/context-limits.test.cjs:10](<../../../../../../electron/ai/context-limits.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/ai/orchestrator.test.cjs:518](<../../../../../../electron/ai/orchestrator.test.cjs#L518>) — file-import-only; coverage not established.
 - [electron/ai/runtime-context.test.cjs:7](<../../../../../../electron/ai/runtime-context.test.cjs#L7>) — file-import-only; coverage not established.
-- [tests/integration/architecture-contract.test.cjs:232](<../../../../../../tests/integration/architecture-contract.test.cjs#L232>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:247](<../../../../../../tests/integration/architecture-contract.test.cjs#L247>) — file-import-only; coverage not established.
 
 <a id="s-0c3553c9658a4cf5"></a>
 
@@ -72,9 +72,9 @@ Returns: { history: any; diagnostics: { estimatedPromptTokens: any; droppedExcha
 **Called by (statically resolved):**
 
 - [runAssignedTurn](<agents/assigned-chat.cjs.md#s-d49a3f162aa849c6>) — [electron/ai/agents/assigned-chat.cjs:167](<../../../../../../electron/ai/agents/assigned-chat.cjs#L167>)
-- [runEntityProtocol](<agents/entity-agent-protocol.cjs.md#s-5093e0259461bc43>) — [electron/ai/agents/entity-agent-protocol.cjs:179](<../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L179>)
-- [runEntityProtocol](<agents/entity-agent-protocol.cjs.md#s-5093e0259461bc43>) — [electron/ai/agents/entity-agent-protocol.cjs:213](<../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L213>)
-- [runEntityProtocol](<agents/entity-agent-protocol.cjs.md#s-5093e0259461bc43>) — [electron/ai/agents/entity-agent-protocol.cjs:250](<../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L250>)
+- [runEntityProtocol](<agents/entity-agent-protocol.cjs.md#s-2571354a353c1651>) — [electron/ai/agents/entity-agent-protocol.cjs:154](<../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L154>)
+- [runEntityProtocol](<agents/entity-agent-protocol.cjs.md#s-2571354a353c1651>) — [electron/ai/agents/entity-agent-protocol.cjs:188](<../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L188>)
+- [runEntityProtocol](<agents/entity-agent-protocol.cjs.md#s-2571354a353c1651>) — [electron/ai/agents/entity-agent-protocol.cjs:211](<../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L211>)
 - [&lt;anonymous@52:87&gt;.&lt;anonymous@62:5&gt;](<context-limits.test.cjs.md#s-54a516958c26a518>) — [electron/ai/context-limits.test.cjs:62](<../../../../../../electron/ai/context-limits.test.cjs#L62>)
 - [&lt;anonymous@52:87&gt;](<context-limits.test.cjs.md#s-46c6b3c98ffc5f58>) — [electron/ai/context-limits.test.cjs:71](<../../../../../../electron/ai/context-limits.test.cjs#L71>)
 - [planDataset](<dataset-planner.cjs.md#s-9b1e48bfd220f829>) — [electron/ai/dataset-planner.cjs:214](<../../../../../../electron/ai/dataset-planner.cjs#L214>)
@@ -104,7 +104,7 @@ Unresolved / external call sites: 8.
 - [electron/ai/context-limits.test.cjs:10](<../../../../../../electron/ai/context-limits.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/ai/orchestrator.test.cjs:518](<../../../../../../electron/ai/orchestrator.test.cjs#L518>) — file-import-only; coverage not established.
 - [electron/ai/runtime-context.test.cjs:7](<../../../../../../electron/ai/runtime-context.test.cjs#L7>) — file-import-only; coverage not established.
-- [tests/integration/architecture-contract.test.cjs:232](<../../../../../../tests/integration/architecture-contract.test.cjs#L232>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:247](<../../../../../../tests/integration/architecture-contract.test.cjs#L247>) — file-import-only; coverage not established.
 
 <a id="s-77134f2c84cb3634"></a>
 
@@ -140,4 +140,4 @@ Unresolved / external call sites: 0.
 - [electron/ai/context-limits.test.cjs:10](<../../../../../../electron/ai/context-limits.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/ai/orchestrator.test.cjs:518](<../../../../../../electron/ai/orchestrator.test.cjs#L518>) — file-import-only; coverage not established.
 - [electron/ai/runtime-context.test.cjs:7](<../../../../../../electron/ai/runtime-context.test.cjs#L7>) — file-import-only; coverage not established.
-- [tests/integration/architecture-contract.test.cjs:232](<../../../../../../tests/integration/architecture-contract.test.cjs#L232>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:247](<../../../../../../tests/integration/architecture-contract.test.cjs#L247>) — file-import-only; coverage not established.

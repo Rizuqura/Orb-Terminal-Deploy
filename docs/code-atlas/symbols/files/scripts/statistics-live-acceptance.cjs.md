@@ -87,7 +87,7 @@ Returns: any (compiler-inferred). Implementation present.
 - [&lt;anonymous@14:2&gt;.run](<statistics-live-acceptance.cjs.md#s-d77a43881201c129>) — [scripts/statistics-live-acceptance.cjs:86](<../../../../../scripts/statistics-live-acceptance.cjs#L86>)
 - [addContext](<../electron/domains/universe/station-service.cjs.md#s-8078b0ccaa1169b3>) — [scripts/statistics-live-acceptance.cjs:105](<../../../../../scripts/statistics-live-acceptance.cjs#L105>)
 - [createBound](<statistics-live-acceptance.cjs.md#s-19ae5bdb7060c81b>) — [scripts/statistics-live-acceptance.cjs:106](<../../../../../scripts/statistics-live-acceptance.cjs#L106>)
-- [ChatService.run](<../electron/ai/chat/chat-service.cjs.md#s-bed13c7861a5021f>) — [scripts/statistics-live-acceptance.cjs:107](<../../../../../scripts/statistics-live-acceptance.cjs#L107>)
+- [ChatService.run](<../electron/ai/chat/chat-service.cjs.md#s-cd92f870d11b7a30>) — [scripts/statistics-live-acceptance.cjs:107](<../../../../../scripts/statistics-live-acceptance.cjs#L107>)
 
 **Called by (statically resolved):**
 
@@ -165,7 +165,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 **Calls (statically resolved):**
 
 - [createBound](<statistics-live-acceptance.cjs.md#s-19ae5bdb7060c81b>) — [scripts/statistics-live-acceptance.cjs:51](<../../../../../scripts/statistics-live-acceptance.cjs#L51>)
-- [ChatService.run](<../electron/ai/chat/chat-service.cjs.md#s-bed13c7861a5021f>) — [scripts/statistics-live-acceptance.cjs:52](<../../../../../scripts/statistics-live-acceptance.cjs#L52>)
+- [ChatService.run](<../electron/ai/chat/chat-service.cjs.md#s-cd92f870d11b7a30>) — [scripts/statistics-live-acceptance.cjs:52](<../../../../../scripts/statistics-live-acceptance.cjs#L52>)
 
 **Called by (statically resolved):**
 

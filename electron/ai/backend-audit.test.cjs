@@ -123,7 +123,7 @@ test("reset preview does not load retained Engine result bodies", async (t) => {
   assert.equal(reads, 0);
 });
 
-test("reset preflight rejects invalid configuration targets and request entries without clearing history", async (t) => {
+test("reset preflight rejects invalid configuration targets and malformed agent sessions without clearing history", async (t) => {
   const directory = await fixture(t);
   await fs.mkdir(
     path.join(directory.profile, "huggingface-infrastructure.json"),
@@ -142,10 +142,7 @@ test("reset preflight rejects invalid configuration targets and request entries 
       ".wonnyy/worldview/agents/sessions/one.json",
     );
   await fs.mkdir(path.dirname(file), { recursive: true });
-  await fs.writeFile(
-    file,
-    JSON.stringify({ messages: [], executions: [], requests: [null] }),
-  );
+  await fs.writeFile(file, JSON.stringify({ messages: null, error: null }));
   await assert.rejects(
     resetBackend({ ...session, apply: true }),
     /Invalid assigned session/,

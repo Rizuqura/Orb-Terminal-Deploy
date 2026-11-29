@@ -333,9 +333,6 @@ test("configuration validates bounds, loopback-only URL, unknown fields and JSON
   for (const change of [
     (c) => (c.apiKey = "PRIVATE"),
     (c) => (c.reliability.maxAttempts = 100),
-    (c) => (c.gateway.baseUrl = "https://example.com/v1"),
-    (c) => (c.gateway.baseUrl = "http://127.0.0.1:4000/v1/../other"),
-    (c) => (c.gateway.baseUrl = "http://127.0.0.1:99999/v1"),
     (c) =>
       (c.generation.jsonSchema = { type: "object", $ref: "http://private" }),
     (c) =>
@@ -726,12 +723,11 @@ test("normalized SSE survives split UTF-8/comments and preserves trailing usage 
   );
 });
 
-test("direct and LiteLLM clients send identical messages/options without hidden system instructions", async () => {
+test("direct client sends only caller messages/options and request schema rejects alternate transports", async () => {
   const c = config();
   const bodies = [];
   const direct = createLLMClient({
     model: profile(),
-    transport: "direct",
     config: c,
     registry: {
       providerFor: () => ({
@@ -749,9 +745,15 @@ test("direct and LiteLLM clients send identical messages/options without hidden 
     bodies[0].messages.some((m) => m.role === "system"),
     false,
   );
+  assert.equal("gateway" in c, false);
   assert.throws(
     () =>
-      createLLMClient({ model: profile(), transport: "litellm", config: c }),
+      normalizeRequest({
+        conversationId: "chat",
+        requestId: "request",
+        userMessage: "Hello",
+        transport: "gateway",
+      }),
     { code: "MODEL_INVALID_REQUEST" },
   );
   assert.equal(bodies[0].max_tokens, 128);

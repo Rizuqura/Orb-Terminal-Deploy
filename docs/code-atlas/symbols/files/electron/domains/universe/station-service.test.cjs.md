@@ -191,7 +191,7 @@ Returns: any (compiler-inferred). Implementation present.
 - [createStation](<station-service.cjs.md#s-18fcc5a11469c860>) — [electron/domains/universe/station-service.test.cjs:25](<../../../../../../../electron/domains/universe/station-service.test.cjs#L25>)
 - [setAssignments](<station-service.cjs.md#s-8566cde75c8e8816>) — [electron/domains/universe/station-service.test.cjs:34](<../../../../../../../electron/domains/universe/station-service.test.cjs#L34>)
 - [setAssignments](<station-service.cjs.md#s-8566cde75c8e8816>) — [electron/domains/universe/station-service.test.cjs:40](<../../../../../../../electron/domains/universe/station-service.test.cjs#L40>)
-- [scanVault](<vault-service.cjs.md#s-ad799bd82bfa8317>) — [electron/domains/universe/station-service.test.cjs:56](<../../../../../../../electron/domains/universe/station-service.test.cjs#L56>)
+- [scanVault](<vault-service.cjs.md#s-9cfd9918ff7b9ead>) — [electron/domains/universe/station-service.test.cjs:56](<../../../../../../../electron/domains/universe/station-service.test.cjs#L56>)
 
 **Called by (statically resolved):**
 

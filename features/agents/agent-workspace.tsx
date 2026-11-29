@@ -34,7 +34,6 @@ function Icon({ kind }: { kind: string }) {
     arrow: "M4 12h16m-7-7 7 7-7 7",
     chat: "M21 11a9 9 0 0 1-9 9H5l-3 2 1-6a9 9 0 1 1 18-5Z",
     context: "m3 8 9-5 9 5-9 5-9-5Zm0 5 9 5 9-5M3 18l9 5 9-5",
-    tools: "m12 2 9 5v10l-9 5-9-5V7l9-5Zm-9 5 9 5 9-5M12 12v10",
     agents: "M16 21v-3a4 4 0 0 0-8 0v3M12 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z",
     search: "M20 20l-5-5M10 3a7 7 0 1 0 0 14 7 7 0 0 0 0-14Z",
   };
@@ -180,10 +179,6 @@ export function AgentWorkspace(props: Props) {
     [advanced, setAdvanced] = useState(false),
     [adding, setAdding] = useState(false),
     [panel, setPanel] = useState<string | null>(null);
-  const [approvalResults, setApprovalResults] = useState<
-    Record<string, string>
-  >({});
-  useEffect(() => setApprovalResults({}), [vaultPath]);
   const lock = useRef(false),
     generation = useRef(0),
     attempt = useRef<{ message: string; id: string } | null>(null),
@@ -191,33 +186,21 @@ export function AgentWorkspace(props: Props) {
   const api =
     typeof window !== "undefined" ? window.orbistryDesktop?.ai : undefined;
   useEffect(() => {
-    let alive = true;
-    if (!agentQuery.trim() || !vaultPath) {
+    const normalized = agentQuery.trim().toLocaleLowerCase();
+    if (!normalized) {
       setRankedEntities(null);
       return;
     }
-    const timer = setTimeout(() => {
-      void requireWorldViewBridge()
-        .request<{ results: { entityId: string }[] }>("tag-search", {
-          vaultPath,
-          query: agentQuery,
-        })
-        .then((result) => {
-          if (alive)
-            setRankedEntities(result.results.map((item) => item.entityId));
-        })
-        .catch((reason: Error) => {
-          if (alive) {
-            setRankedEntities([]);
-            setError(reason.message);
-          }
-        });
-    }, 180);
-    return () => {
-      alive = false;
-      clearTimeout(timer);
-    };
-  }, [agentQuery, vaultPath]);
+    setRankedEntities(
+      (world?.chips ?? [])
+        .filter(
+          (chip) =>
+            chip.name.toLocaleLowerCase().includes(normalized) ||
+            chip.tags.some((tag) => tag.toLocaleLowerCase().includes(normalized)),
+        )
+        .map((chip) => chip.id),
+    );
+  }, [agentQuery, world]);
   useEffect(() => {
     let alive = true;
     generation.current++;
@@ -289,7 +272,7 @@ export function AgentWorkspace(props: Props) {
       busy ||
       chat.busy ||
       !(await confirm(
-        `Delete agent “${name}” from active use across your Universes? Saved chats, source files and execution records will be retained.`,
+        `Delete agent “${name}” from active use across your Universes? Saved chats and source files will be retained.`,
         "Delete agent",
       ))
     )
@@ -328,13 +311,13 @@ export function AgentWorkspace(props: Props) {
       if (owner === agentChat) setLegacyMode(false);
     });
   }
-  /** Clears only an inspected/selected transcript after explicit confirmation; engine receipts and the Gateway conversation remain available. */
+  /** Clears only an inspected or selected transcript after explicit confirmation. */
   async function deleteAssignedChat(target = selected) {
     if (!target || !api || !vaultPath || busy || chat.busy) return;
     const version = generation.current;
     if (
       !(await confirm(
-        `Delete this chat with ${target.context.entity.name}? Messages will be permanently removed. Engine execution records and source files will be retained.`,
+        `Delete this chat with ${target.context.entity.name}? Messages will be permanently removed. Source files will be retained.`,
         "Delete chat",
       ))
     )
@@ -357,31 +340,6 @@ export function AgentWorkspace(props: Props) {
       );
       setDraft("");
       attempt.current = null;
-    });
-  }
-  /** Applies a human decision to an exact existing proposal; it cannot accept model-supplied parameters or start independent worker inference. */
-  async function decideGatewayRequest(
-    request: { assignmentId: string; requestId: string },
-    approved: boolean,
-  ) {
-    if (!api || !vaultPath) return;
-    const version = generation.current;
-    await perform(async () => {
-      const state = await api.decideEntityAgentRequest({
-        vaultPath,
-        assignmentId: request.assignmentId,
-        requestId: request.requestId,
-        approved,
-        continueAgent: false,
-      });
-      if (version !== generation.current) return;
-      const result = state.session.requests.find(
-        (item) => item.id === request.requestId,
-      );
-      setApprovalResults((values) => ({
-        ...values,
-        [request.requestId]: `${result?.status ?? "unavailable"}${result?.executionId ? " / Execution " + result.executionId : ""}`,
-      }));
     });
   }
   /** Uses stable request tokens for assignment sends; ordinary chats retain their existing controller. */
@@ -459,18 +417,9 @@ export function AgentWorkspace(props: Props) {
     entityId?: string;
     agentId?: string;
     error?: string;
-    executionIds?: string[];
     consultationStatus?: string;
-    executionStatus?: string;
     fulfillmentStatus?: string;
     startedAt?: string;
-    operationType?: string;
-    pendingRequests?: {
-      assignmentId: string;
-      requestId: string;
-      engineId: string;
-      operation: string;
-    }[];
   }[];
   return (
     <section
@@ -914,67 +863,15 @@ export function AgentWorkspace(props: Props) {
                             Consultation: {task.consultationStatus}
                           </>
                         )}
-                        {task.executionStatus && (
-                          <>
-                            <br />
-                            Engine execution: {task.executionStatus}
-                          </>
-                        )}
                         {task.fulfillmentStatus && (
                           <>
                             <br />
                             Task fulfillment: {task.fulfillmentStatus}
                           </>
                         )}
-                        {!!task.executionIds?.length && (
-                          <>
-                            <br />
-                            Executions: {task.executionIds.join(", ")}
-                          </>
-                        )}
-                        {task.pendingRequests?.map((request) => (
-                          <span key={request.requestId}>
-                            <br />
-                            {request.engineId} / {request.operation} / Request{" "}
-                            {request.requestId}
-                            {approvalResults[request.requestId] ? (
-                              <span>
-                                {" "}
-                                / {approvalResults[request.requestId]}
-                              </span>
-                            ) : (
-                              <>
-                                <button
-                                  disabled={blocked}
-                                  onClick={() =>
-                                    void decideGatewayRequest(request, true)
-                                  }
-                                >
-                                  {task.operationType === "market_price"
-                                    ? "Approve price request"
-                                    : "Approve source refresh"}
-                                </button>
-                                <button
-                                  disabled={blocked}
-                                  onClick={() =>
-                                    void decideGatewayRequest(request, false)
-                                  }
-                                >
-                                  {task.operationType === "market_price"
-                                    ? "Reject price request"
-                                    : "Reject source refresh"}
-                                </button>
-                              </>
-                            )}
-                          </span>
-                        ))}
                       </small>
                     </p>
                   ))}
-                  <details>
-                    <summary>Execution metadata</summary>
-                    <pre>{JSON.stringify(activity, null, 2)}</pre>
-                  </details>
                 </details>
               )}
               {(error || selected?.session.error || chat.runtime.error) && (
@@ -982,36 +879,6 @@ export function AgentWorkspace(props: Props) {
                   {error || selected?.session.error || chat.runtime.error}
                 </p>
               )}
-              {selected?.session.requests
-                .filter((r) => r.status === "awaiting-approval")
-                .map((r) => (
-                  <div className="gateway-approval" key={r.id}>
-                    <span>
-                      {r.engineId} / {r.operation} · {r.symbol}
-                    </span>
-                    {[true, false].map((approved) => (
-                      <button
-                        key={String(approved)}
-                        disabled={blocked}
-                        onClick={() =>
-                          void perform(async () => {
-                            const version = generation.current;
-                            const state = await api!.decideEntityAgentRequest({
-                              vaultPath: vaultPath!,
-                              assignmentId: selected.assignment.id,
-                              requestId: r.id,
-                              approved,
-                            });
-                            if (version === generation.current)
-                              setSelected(state);
-                          })
-                        }
-                      >
-                        {approved ? "Approve request" : "Cancel request"}
-                      </button>
-                    ))}
-                  </div>
-                ))}
               {panel && (
                 <section
                   className="gateway-context"
@@ -1047,26 +914,6 @@ export function AgentWorkspace(props: Props) {
                       <button onClick={() => setAdding(true)}>
                         Create agent
                       </button>
-                    </>
-                  ) : panel === "tools" ? (
-                    <>
-                      <h2>Assigned tools</h2>
-                      {selected ? (
-                        selected.context.engines.map((e) => (
-                          <p key={e.nodeId}>
-                            <strong>
-                              {e.engineId} / {e.operation}
-                            </strong>
-                            <br />
-                            {e.reason}
-                          </p>
-                        ))
-                      ) : (
-                        <p>
-                          Select an assigned agent to inspect its connected
-                          engines.
-                        </p>
-                      )}
                     </>
                   ) : (
                     <>
@@ -1123,7 +970,7 @@ export function AgentWorkspace(props: Props) {
                   >
                     <Icon kind="plus" />
                   </button>
-                  {["context", "tools", "agents"].map((kind) => (
+                  {["context", "agents"].map((kind) => (
                     <button
                       type="button"
                       key={kind}
@@ -1246,12 +1093,6 @@ function AgentInspection({
         {state.context.entity.name} / Identity {state.context.identityStatus}
       </p>
       <p>{state.context.knowledge?.chunkCount ?? 0} indexed chunks</p>
-      {state.context.engines.map((engine) => (
-        <p key={engine.nodeId}>
-          {engine.engineId} / {engine.operation}
-          <small>{engine.reason}</small>
-        </p>
-      ))}
       <footer>
         <button onClick={onDirect}>Ask through Gateway</button>
         <button onClick={onClear}>Delete assigned chat</button>

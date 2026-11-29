@@ -159,7 +159,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [connectorMetadata](<../../../ai/agents/entity-jurisdiction.cjs.md#s-b6a80bf6793f82d4>) — [electron/ai/agents/entity-jurisdiction.cjs:106](<../../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L106>)
+- [connectorMetadata](<../../../ai/agents/entity-jurisdiction.cjs.md#s-fb7275c229a32a69>) — [electron/ai/agents/entity-jurisdiction.cjs:103](<../../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L103>)
 - [&lt;anonymous@15:94&gt;](<../../entity/connector-store.test.cjs.md#s-6dca86833f2a7aa5>) — [electron/domains/entity/connector-store.test.cjs:56](<../../../../../../../../electron/domains/entity/connector-store.test.cjs#L56>)
 - [&lt;anonymous@15:94&gt;](<../../entity/connector-store.test.cjs.md#s-6dca86833f2a7aa5>) — [electron/domains/entity/connector-store.test.cjs:98](<../../../../../../../../electron/domains/entity/connector-store.test.cjs#L98>)
 - [&lt;anonymous@15:94&gt;](<../../entity/connector-store.test.cjs.md#s-6dca86833f2a7aa5>) — [electron/domains/entity/connector-store.test.cjs:162](<../../../../../../../../electron/domains/entity/connector-store.test.cjs#L162>)
@@ -252,8 +252,8 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@84:124&gt;.&lt;anonymous@85:17&gt;](<../../../backend-identity.test.cjs.md#s-f8f1a3d6ac3824e8>) — [electron/backend-identity.test.cjs:108](<../../../../../../../../electron/backend-identity.test.cjs#L108>)
-- [&lt;anonymous@84:124&gt;.&lt;anonymous@85:17&gt;](<../../../backend-identity.test.cjs.md#s-f8f1a3d6ac3824e8>) — [electron/backend-identity.test.cjs:114](<../../../../../../../../electron/backend-identity.test.cjs#L114>)
+- [&lt;anonymous@83:124&gt;.&lt;anonymous@84:17&gt;](<../../../backend-identity.test.cjs.md#s-e87c0430d6469eb6>) — [electron/backend-identity.test.cjs:107](<../../../../../../../../electron/backend-identity.test.cjs#L107>)
+- [&lt;anonymous@83:124&gt;.&lt;anonymous@84:17&gt;](<../../../backend-identity.test.cjs.md#s-e87c0430d6469eb6>) — [electron/backend-identity.test.cjs:113](<../../../../../../../../electron/backend-identity.test.cjs#L113>)
 - [&lt;anonymous@15:94&gt;.&lt;anonymous@53:22&gt;](<../../entity/connector-store.test.cjs.md#s-fb700745bf6a76bb>) — [electron/domains/entity/connector-store.test.cjs:53](<../../../../../../../../electron/domains/entity/connector-store.test.cjs#L53>)
 - [&lt;anonymous@15:94&gt;](<../../entity/connector-store.test.cjs.md#s-6dca86833f2a7aa5>) — [electron/domains/entity/connector-store.test.cjs:61](<../../../../../../../../electron/domains/entity/connector-store.test.cjs#L61>)
 - [&lt;anonymous@15:94&gt;](<../../entity/connector-store.test.cjs.md#s-6dca86833f2a7aa5>) — [electron/domains/entity/connector-store.test.cjs:63](<../../../../../../../../electron/domains/entity/connector-store.test.cjs#L63>)
@@ -270,8 +270,8 @@ Unresolved / external call sites: 2.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/backend-identity.test.cjs:108](<../../../../../../../../electron/backend-identity.test.cjs#L108>) — static-call-site; coverage not established.
-- [electron/backend-identity.test.cjs:114](<../../../../../../../../electron/backend-identity.test.cjs#L114>) — static-call-site; coverage not established.
+- [electron/backend-identity.test.cjs:107](<../../../../../../../../electron/backend-identity.test.cjs#L107>) — static-call-site; coverage not established.
+- [electron/backend-identity.test.cjs:113](<../../../../../../../../electron/backend-identity.test.cjs#L113>) — static-call-site; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:53](<../../../../../../../../electron/domains/entity/connector-store.test.cjs#L53>) — static-call-site; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:61](<../../../../../../../../electron/domains/entity/connector-store.test.cjs#L61>) — static-call-site; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:63](<../../../../../../../../electron/domains/entity/connector-store.test.cjs#L63>) — static-call-site; coverage not established.
@@ -349,7 +349,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@84:124&gt;.&lt;anonymous@85:17&gt;](<../../../backend-identity.test.cjs.md#s-f8f1a3d6ac3824e8>) — [electron/backend-identity.test.cjs:137](<../../../../../../../../electron/backend-identity.test.cjs#L137>)
+- [&lt;anonymous@83:124&gt;.&lt;anonymous@84:17&gt;](<../../../backend-identity.test.cjs.md#s-e87c0430d6469eb6>) — [electron/backend-identity.test.cjs:136](<../../../../../../../../electron/backend-identity.test.cjs#L136>)
 - [&lt;anonymous@15:94&gt;](<../../entity/connector-store.test.cjs.md#s-6dca86833f2a7aa5>) — [electron/domains/entity/connector-store.test.cjs:112](<../../../../../../../../electron/domains/entity/connector-store.test.cjs#L112>)
 - [&lt;anonymous@15:94&gt;](<../../entity/connector-store.test.cjs.md#s-6dca86833f2a7aa5>) — [electron/domains/entity/connector-store.test.cjs:113](<../../../../../../../../electron/domains/entity/connector-store.test.cjs#L113>)
 - [&lt;anonymous@15:94&gt;](<../../entity/connector-store.test.cjs.md#s-6dca86833f2a7aa5>) — [electron/domains/entity/connector-store.test.cjs:115](<../../../../../../../../electron/domains/entity/connector-store.test.cjs#L115>)
@@ -369,7 +369,7 @@ Unresolved / external call sites: 4.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/backend-identity.test.cjs:137](<../../../../../../../../electron/backend-identity.test.cjs#L137>) — static-call-site; coverage not established.
+- [electron/backend-identity.test.cjs:136](<../../../../../../../../electron/backend-identity.test.cjs#L136>) — static-call-site; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:112](<../../../../../../../../electron/domains/entity/connector-store.test.cjs#L112>) — static-call-site; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:113](<../../../../../../../../electron/domains/entity/connector-store.test.cjs#L113>) — static-call-site; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:115](<../../../../../../../../electron/domains/entity/connector-store.test.cjs#L115>) — static-call-site; coverage not established.
@@ -449,7 +449,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@84:124&gt;.&lt;anonymous@85:17&gt;](<../../../backend-identity.test.cjs.md#s-f8f1a3d6ac3824e8>) — [electron/backend-identity.test.cjs:149](<../../../../../../../../electron/backend-identity.test.cjs#L149>)
+- [&lt;anonymous@83:124&gt;.&lt;anonymous@84:17&gt;](<../../../backend-identity.test.cjs.md#s-e87c0430d6469eb6>) — [electron/backend-identity.test.cjs:148](<../../../../../../../../electron/backend-identity.test.cjs#L148>)
 - [&lt;anonymous@15:94&gt;](<../../entity/connector-store.test.cjs.md#s-6dca86833f2a7aa5>) — [electron/domains/entity/connector-store.test.cjs:88](<../../../../../../../../electron/domains/entity/connector-store.test.cjs#L88>)
 - [&lt;anonymous@15:94&gt;](<../../entity/connector-store.test.cjs.md#s-6dca86833f2a7aa5>) — [electron/domains/entity/connector-store.test.cjs:180](<../../../../../../../../electron/domains/entity/connector-store.test.cjs#L180>)
 - [&lt;anonymous@15:94&gt;](<../../entity/connector-store.test.cjs.md#s-6dca86833f2a7aa5>) — [electron/domains/entity/connector-store.test.cjs:181](<../../../../../../../../electron/domains/entity/connector-store.test.cjs#L181>)
@@ -461,7 +461,7 @@ Unresolved / external call sites: 1.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/backend-identity.test.cjs:149](<../../../../../../../../electron/backend-identity.test.cjs#L149>) — static-call-site; coverage not established.
+- [electron/backend-identity.test.cjs:148](<../../../../../../../../electron/backend-identity.test.cjs#L148>) — static-call-site; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:88](<../../../../../../../../electron/domains/entity/connector-store.test.cjs#L88>) — static-call-site; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:180](<../../../../../../../../electron/domains/entity/connector-store.test.cjs#L180>) — static-call-site; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:181](<../../../../../../../../electron/domains/entity/connector-store.test.cjs#L181>) — static-call-site; coverage not established.

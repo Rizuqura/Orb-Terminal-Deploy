@@ -95,7 +95,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@157:79&gt;](<backend-reset.test.cjs.md#s-041bcaccc44bab10>) — [electron/ai/backend-reset.test.cjs:159](<../../../../../../electron/ai/backend-reset.test.cjs#L159>)
+- [&lt;anonymous@154:79&gt;](<backend-reset.test.cjs.md#s-40fe439fa2f64e39>) — [electron/ai/backend-reset.test.cjs:156](<../../../../../../electron/ai/backend-reset.test.cjs#L156>)
 - [&lt;anonymous@22:77&gt;](<context-limits.test.cjs.md#s-e7c5cbcc1791f23f>) — [electron/ai/context-limits.test.cjs:28](<../../../../../../electron/ai/context-limits.test.cjs#L28>)
 - [ModelRegistry.constructor](<model-registry.cjs.md#s-776a77db3083bdfd>) — [electron/ai/model-registry.cjs:37](<../../../../../../electron/ai/model-registry.cjs#L37>)
 - [&lt;anonymous@163:22&gt;](<../main.cjs.md#s-2232a6bfcb723f81>) — [electron/main.cjs:227](<../../../../../../electron/main.cjs#L227>)
@@ -108,7 +108,7 @@ Unresolved / external call sites: 2.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/backend-reset.test.cjs:159](<../../../../../../electron/ai/backend-reset.test.cjs#L159>) — static-call-site; coverage not established.
+- [electron/ai/backend-reset.test.cjs:156](<../../../../../../electron/ai/backend-reset.test.cjs#L156>) — static-call-site; coverage not established.
 - [electron/ai/context-limits.test.cjs:28](<../../../../../../electron/ai/context-limits.test.cjs#L28>) — static-call-site; coverage not established.
 - [scripts/chat-live-acceptance.cjs:59](<../../../../../../scripts/chat-live-acceptance.cjs#L59>) — static-call-site; coverage not established.
 - [electron/ai/backend-reset.test.cjs:9](<../../../../../../electron/ai/backend-reset.test.cjs#L9>) — file-import-only; coverage not established.

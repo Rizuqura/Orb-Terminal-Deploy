@@ -40,4 +40,4 @@ Unresolved / external call sites: 1.
 - [electron/ai/providers/nvidia-provider.test.cjs:5](<../../../../../../electron/ai/providers/nvidia-provider.test.cjs#L5>) — file-import-only; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:234](<../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L234>) — file-import-only; coverage not established.
 - [electron/ai/request-logger.test.cjs:9](<../../../../../../electron/ai/request-logger.test.cjs#L9>) — file-import-only; coverage not established.
-- [tests/integration/architecture-contract.test.cjs:216](<../../../../../../tests/integration/architecture-contract.test.cjs#L216>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:231](<../../../../../../tests/integration/architecture-contract.test.cjs#L231>) — file-import-only; coverage not established.

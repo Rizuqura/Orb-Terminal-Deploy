@@ -61,7 +61,7 @@ Literal runtime production-file imports only; lazy imports are included. Type, t
 
 Literal runtime production-file imports only; lazy imports are included. Type, test, tool and external dependencies remain available in the full index.
 
-- [Retained AI runtime](<ai-runtime.md>): 4 import sites; example [electron/ai/llm-front-office/provider-gateway.cjs:5](<../../../electron/ai/llm-front-office/provider-gateway.cjs#L5>).
+- [Retained AI runtime](<ai-runtime.md>): 3 import sites; example [electron/ai/model-access.cjs:4](<../../../electron/ai/model-access.cjs#L4>).
 - [Electron composition and IPC security](<desktop.md>): 1 import sites; example [electron/main.cjs:37](<../../../electron/main.cjs#L37>).
 
 ## Contracts

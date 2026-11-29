@@ -32,6 +32,6 @@ Unresolved / external call sites: 1.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/backend-identity.test.cjs:31](<../../../../../../../electron/backend-identity.test.cjs#L31>) — file-import-only; coverage not established.
+- [electron/backend-identity.test.cjs:30](<../../../../../../../electron/backend-identity.test.cjs#L30>) — file-import-only; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:12](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L12>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:13](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L13>) — file-import-only; coverage not established.

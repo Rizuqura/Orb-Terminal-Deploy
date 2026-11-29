@@ -8,7 +8,6 @@ import type {
   WorldViewSource,
 } from "../../types/worldview";
 import { requireWorldViewBridge } from "../worldview/chip-session";
-import { ExcelPreview } from "./excel-preview";
 import { IndexedDocument } from "./indexed-document-view";
 
 /** Resolves an applied source through the guarded preview API, rendering attributed document widgets and read-only original viewers. */
@@ -132,15 +131,6 @@ export function SourcePreview({
           <MarkdownContent content={file.content} />
         ))}
       {file?.kind === "pdf" && <PdfViewer file={file} />}
-      {file?.kind === "excel" && (
-        <ExcelPreview
-          key={file.sourceHash}
-          initial={file}
-          entityId={entityId}
-          vaultPath={vaultPath}
-          sourceId={sourceId}
-        />
-      )}
       {file?.kind === "image" && (
         <img
           className="knowledge-source-image"

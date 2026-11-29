@@ -27,5 +27,5 @@ Generated from AST declarations. Compiler-inferred contracts are approximate and
 - [features/worldview/coordinates.test.cjs](<files/features/worldview/coordinates.test.cjs.md#s-80005c25ad606fd8>) (test; 5 declarations)
 - [features/worldview/coordinates.ts](<files/features/worldview/coordinates.ts.md#s-5beba825baeedb68>) (production; 19 declarations)
 - [features/worldview/grid.ts](<files/features/worldview/grid.ts.md#s-28ff84084bac4869>) (production; 2 declarations)
-- [features/worldview/world-search.tsx](<files/features/worldview/world-search.tsx.md#s-0ec0d6115014346c>) (production; 23 declarations)
+- [features/worldview/world-search.tsx](<files/features/worldview/world-search.tsx.md#s-0ec0d6115014346c>) (production; 12 declarations)
 - [features/worldview/worldview.tsx](<files/features/worldview/worldview.tsx.md#s-a50d802a22b60b0f>) (production; 111 declarations)

@@ -38,14 +38,11 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 - [&lt;anonymous@163:22&gt;.&lt;anonymous@222:42&gt;](<main.cjs.md#s-0e21f02523d426af>) (ArrowFunction)
 - [&lt;anonymous@163:22&gt;.&lt;anonymous@229:58&gt;](<main.cjs.md#s-92db91525c89adc9>) (ArrowFunction)
 - [&lt;anonymous@163:22&gt;.chooseAgentPicture](<main.cjs.md#s-424cb22ada61b036>) (ArrowFunction)
-- [&lt;anonymous@163:22&gt;.chooseFolder](<main.cjs.md#s-b18cad9f34c6d6f2>) (ArrowFunction)
-- [&lt;anonymous@163:22&gt;.openPath](<main.cjs.md#s-e0e5b4ac751659f0>) (ArrowFunction)
-- [&lt;anonymous@163:22&gt;.&lt;anonymous@278:27&gt;](<main.cjs.md#s-c28fa4218a645f01>) (ArrowFunction)
-- [&lt;anonymous@163:22&gt;.chooseAvatar](<main.cjs.md#s-af05d691d2bf10a5>) (ArrowFunction)
-- [&lt;anonymous@163:22&gt;.chooseBackdrop](<main.cjs.md#s-9808fccae376792f>) (ArrowFunction)
-- [&lt;anonymous@163:22&gt;.getVault](<main.cjs.md#s-5cf720dfbb6f32c1>) (ArrowFunction)
-- [&lt;anonymous@163:22&gt;.&lt;anonymous@297:22&gt;](<main.cjs.md#s-d6e0954812855b8f>) (ArrowFunction)
-- [&lt;anonymous@302:29&gt;](<main.cjs.md#s-b4df8665660bf291>) (ArrowFunction)
+- [&lt;anonymous@163:22&gt;.chooseAvatar](<main.cjs.md#s-125960473db8fb3c>) (ArrowFunction)
+- [&lt;anonymous@163:22&gt;.chooseBackdrop](<main.cjs.md#s-63fe91e6dea4a839>) (ArrowFunction)
+- [&lt;anonymous@163:22&gt;.getVault](<main.cjs.md#s-f08927b9890c80d6>) (ArrowFunction)
+- [&lt;anonymous@163:22&gt;.&lt;anonymous@281:22&gt;](<main.cjs.md#s-926e537783e88ad6>) (ArrowFunction)
+- [&lt;anonymous@286:29&gt;](<main.cjs.md#s-9ada99a174aa886c>) (ArrowFunction)
 
 <a id="s-f5a36143526f73da"></a>
 
@@ -82,7 +79,7 @@ Unresolved / external call sites: 29.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
@@ -119,7 +116,7 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
@@ -144,7 +141,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [scanVault](<domains/universe/vault-service.cjs.md#s-ad799bd82bfa8317>) — [electron/main.cjs:51](<../../../../../electron/main.cjs#L51>)
+- [scanVault](<domains/universe/vault-service.cjs.md#s-9cfd9918ff7b9ead>) — [electron/main.cjs:51](<../../../../../electron/main.cjs#L51>)
 
 **Called by (statically resolved):**
 
@@ -156,7 +153,7 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
@@ -195,7 +192,7 @@ Unresolved / external call sites: 1.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
@@ -233,7 +230,7 @@ Unresolved / external call sites: 1.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
@@ -273,7 +270,7 @@ Unresolved / external call sites: 3.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
@@ -312,7 +309,7 @@ Unresolved / external call sites: 2.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
@@ -341,8 +338,8 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@163:22&gt;](<main.cjs.md#s-2232a6bfcb723f81>) — [electron/main.cjs:295](<../../../../../electron/main.cjs#L295>)
-- [&lt;anonymous@163:22&gt;.&lt;anonymous@297:22&gt;](<main.cjs.md#s-d6e0954812855b8f>) — [electron/main.cjs:298](<../../../../../electron/main.cjs#L298>)
+- [&lt;anonymous@163:22&gt;](<main.cjs.md#s-2232a6bfcb723f81>) — [electron/main.cjs:279](<../../../../../electron/main.cjs#L279>)
+- [&lt;anonymous@163:22&gt;.&lt;anonymous@281:22&gt;](<main.cjs.md#s-926e537783e88ad6>) — [electron/main.cjs:282](<../../../../../electron/main.cjs#L282>)
 
 Unresolved / external call sites: 16.
 
@@ -359,7 +356,7 @@ Unresolved / external call sites: 16.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
@@ -398,7 +395,7 @@ Unresolved / external call sites: 2.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
@@ -438,7 +435,7 @@ Unresolved / external call sites: 1.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
@@ -475,7 +472,7 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
@@ -514,7 +511,7 @@ Unresolved / external call sites: 1.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
@@ -552,7 +549,7 @@ Unresolved / external call sites: 1.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
@@ -590,7 +587,7 @@ Unresolved / external call sites: 1.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
@@ -628,7 +625,7 @@ Unresolved / external call sites: 1.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
@@ -654,7 +651,7 @@ Returns: any (compiler-inferred). Implementation present.
 **Calls (statically resolved):**
 
 - [initializeVault](<domains/universe/vault-settings.cjs.md#s-50d69121ed2233a7>) — [electron/main.cjs:164](<../../../../../electron/main.cjs#L164>)
-- [registerWorldViewIpc](<core/ipc/worldview-ipc.cjs.md#s-a743a4d867b92345>) — [electron/main.cjs:170](<../../../../../electron/main.cjs#L170>)
+- [registerWorldViewIpc](<core/ipc/worldview-ipc.cjs.md#s-820a552f500a2bc1>) — [electron/main.cjs:170](<../../../../../electron/main.cjs#L170>)
 - [guardedIpc.handle](<core/security/desktop-security.cjs.md#s-9b10b864799d9edb>) — [electron/main.cjs:178](<../../../../../electron/main.cjs#L178>)
 - [guardedIpc.handle](<core/security/desktop-security.cjs.md#s-9b10b864799d9edb>) — [electron/main.cjs:179](<../../../../../electron/main.cjs#L179>)
 - [guardedIpc.handle](<core/security/desktop-security.cjs.md#s-9b10b864799d9edb>) — [electron/main.cjs:180](<../../../../../electron/main.cjs#L180>)
@@ -669,22 +666,21 @@ Returns: any (compiler-inferred). Implementation present.
 - [guardedIpc.handle](<core/security/desktop-security.cjs.md#s-9b10b864799d9edb>) — [electron/main.cjs:214](<../../../../../electron/main.cjs#L214>)
 - [guardedIpc.handle](<core/security/desktop-security.cjs.md#s-9b10b864799d9edb>) — [electron/main.cjs:219](<../../../../../electron/main.cjs#L219>)
 - [guardedIpc.handle](<core/security/desktop-security.cjs.md#s-9b10b864799d9edb>) — [electron/main.cjs:222](<../../../../../electron/main.cjs#L222>)
-- [CredentialStore.constructor](<ai/credential-store.cjs.md#s-c8610b530f19a67b>) — [electron/main.cjs:225](<../../../../../electron/main.cjs#L225>)
+- [CredentialStore.constructor](<ai/credential-store.cjs.md#s-c3ec2387b1e982dc>) — [electron/main.cjs:225](<../../../../../electron/main.cjs#L225>)
 - [NvidiaProvider](<ai/providers/nvidia-provider.cjs.md#s-72fe974a679af8ae>) — [electron/main.cjs:226](<../../../../../electron/main.cjs#L226>)
 - [ProviderRegistry.constructor](<ai/provider-registry.cjs.md#s-0c6dac7385064eb5>) — [electron/main.cjs:227](<../../../../../electron/main.cjs#L227>)
 - [ModelRegistry.constructor](<ai/model-registry.cjs.md#s-776a77db3083bdfd>) — [electron/main.cjs:228](<../../../../../electron/main.cjs#L228>)
 - [AgentStore.constructor](<ai/agents/agent-store.cjs.md#s-61feae93fee7ec73>) — [electron/main.cjs:229](<../../../../../electron/main.cjs#L229>)
 - [ChatService.constructor](<ai/chat/chat-service.cjs.md#s-821f32a93ec900a8>) — [electron/main.cjs:232](<../../../../../electron/main.cjs#L232>)
-- [EngineRegistry.constructor](<ai/engine-registry.cjs.md#s-ce9e7ec9029897d3>) — [electron/main.cjs:264](<../../../../../electron/main.cjs#L264>)
-- [registerAiIpc](<ai/ipc.cjs.md#s-72b9bbec8be3a0eb>) — [electron/main.cjs:279](<../../../../../electron/main.cjs#L279>)
-- [ResearchKnowledge.constructor](<ai/research-knowledge.cjs.md#s-25bd65f0c502c6b4>) — [electron/main.cjs:282](<../../../../../electron/main.cjs#L282>)
-- [createWindow](<main.cjs.md#s-7b0ef49ba114957e>) — [electron/main.cjs:295](<../../../../../electron/main.cjs#L295>)
+- [registerAiIpc](<ai/ipc.cjs.md#s-72b9bbec8be3a0eb>) — [electron/main.cjs:264](<../../../../../electron/main.cjs#L264>)
+- [ResearchKnowledge.constructor](<ai/research-knowledge.cjs.md#s-25bd65f0c502c6b4>) — [electron/main.cjs:266](<../../../../../electron/main.cjs#L266>)
+- [createWindow](<main.cjs.md#s-7b0ef49ba114957e>) — [electron/main.cjs:279](<../../../../../electron/main.cjs#L279>)
 
 **Called by (statically resolved):**
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 12.
+Unresolved / external call sites: 9.
 
 - app.getPath — external-or-dynamic-dispatch; [electron/main.cjs:165](<../../../../../electron/main.cjs#L165>)
 - app.getPath — external-or-dynamic-dispatch; [electron/main.cjs:166](<../../../../../electron/main.cjs#L166>)
@@ -692,14 +688,14 @@ Unresolved / external call sites: 12.
 - app.getPath — external-or-dynamic-dispatch; [electron/main.cjs:225](<../../../../../electron/main.cjs#L225>)
 - app.getPath — external-or-dynamic-dispatch; [electron/main.cjs:228](<../../../../../electron/main.cjs#L228>)
 - app.getPath — external-or-dynamic-dispatch; [electron/main.cjs:229](<../../../../../electron/main.cjs#L229>)
-- require — module-loader; [electron/main.cjs:264](<../../../../../electron/main.cjs#L264>)
-- app.getPath — external-or-dynamic-dispatch; [electron/main.cjs:265](<../../../../../electron/main.cjs#L265>)
-- 4 additional sites in [symbol-index.json](<../../symbol-index.json>).
+- require — module-loader; [electron/main.cjs:266](<../../../../../electron/main.cjs#L266>)
+- app.getPath — external-or-dynamic-dispatch; [electron/main.cjs:267](<../../../../../electron/main.cjs#L267>)
+- 1 additional sites in [symbol-index.json](<../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
@@ -736,7 +732,7 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
@@ -773,7 +769,7 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
@@ -799,7 +795,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [readVaultFile](<domains/universe/vault-service.cjs.md#s-9d052ebb9a7eb12e>) — [electron/main.cjs:182](<../../../../../electron/main.cjs#L182>)
+- [readVaultFile](<domains/universe/vault-service.cjs.md#s-fa33d262474b556f>) — [electron/main.cjs:182](<../../../../../electron/main.cjs#L182>)
 
 **Called by (statically resolved):**
 
@@ -811,7 +807,7 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
@@ -849,7 +845,7 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
@@ -874,7 +870,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [saveMarkdownFile](<domains/universe/vault-service.cjs.md#s-cd52a2c411cf82b4>) — [electron/main.cjs:189](<../../../../../electron/main.cjs#L189>)
+- [saveMarkdownFile](<domains/universe/vault-service.cjs.md#s-12b5a0535601e3df>) — [electron/main.cjs:189](<../../../../../electron/main.cjs#L189>)
 
 **Called by (statically resolved):**
 
@@ -886,7 +882,7 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
@@ -912,7 +908,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [readPdfFile](<domains/universe/vault-service.cjs.md#s-c7c9c0d4ce6d660a>) — [electron/main.cjs:197](<../../../../../electron/main.cjs#L197>)
+- [readPdfFile](<domains/universe/vault-service.cjs.md#s-e39a9cf0a6b0260f>) — [electron/main.cjs:197](<../../../../../electron/main.cjs#L197>)
 
 **Called by (statically resolved):**
 
@@ -924,7 +920,7 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
@@ -950,7 +946,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [searchPdfText](<domains/universe/vault-service.cjs.md#s-07da9c56591cfd22>) — [electron/main.cjs:200](<../../../../../electron/main.cjs#L200>)
+- [searchPdfText](<domains/universe/vault-service.cjs.md#s-7a406254621878d1>) — [electron/main.cjs:200](<../../../../../electron/main.cjs#L200>)
 
 **Called by (statically resolved):**
 
@@ -962,7 +958,7 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
@@ -999,7 +995,7 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
@@ -1037,7 +1033,7 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
@@ -1076,7 +1072,7 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
@@ -1114,7 +1110,7 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
@@ -1154,7 +1150,7 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
@@ -1191,7 +1187,7 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
@@ -1230,7 +1226,7 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
@@ -1268,7 +1264,7 @@ Unresolved / external call sites: 1.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
@@ -1299,8 +1295,8 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@163:22&gt;.chooseAvatar](<main.cjs.md#s-af05d691d2bf10a5>) — [electron/main.cjs:286](<../../../../../electron/main.cjs#L286>)
-- [&lt;anonymous@163:22&gt;.chooseBackdrop](<main.cjs.md#s-9808fccae376792f>) — [electron/main.cjs:287](<../../../../../electron/main.cjs#L287>)
+- [&lt;anonymous@163:22&gt;.chooseAvatar](<main.cjs.md#s-125960473db8fb3c>) — [electron/main.cjs:270](<../../../../../electron/main.cjs#L270>)
+- [&lt;anonymous@163:22&gt;.chooseBackdrop](<main.cjs.md#s-63fe91e6dea4a839>) — [electron/main.cjs:271](<../../../../../electron/main.cjs#L271>)
 
 Unresolved / external call sites: 7.
 
@@ -1315,129 +1311,16 @@ Unresolved / external call sites: 7.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
 
-<a id="s-b18cad9f34c6d6f2"></a>
-
-## &lt;anonymous@163:22&gt;.chooseFolder
-
-[electron/main.cjs:268](<../../../../../electron/main.cjs#L268>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [&lt;anonymous@163:22&gt;](<main.cjs.md#s-2232a6bfcb723f81>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: unknown (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 1.
-
-- dialog.showOpenDialog — external-or-dynamic-dispatch; [electron/main.cjs:269](<../../../../../electron/main.cjs#L269>)
-
-**Related tests / acceptance harnesses:**
-
-- [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
-
-<a id="s-e0e5b4ac751659f0"></a>
-
-## &lt;anonymous@163:22&gt;.openPath
-
-[electron/main.cjs:275](<../../../../../electron/main.cjs#L275>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [&lt;anonymous@163:22&gt;](<main.cjs.md#s-2232a6bfcb723f81>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| file | any | compiler-inferred | required |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 1.
-
-- shell.openPath — external-or-dynamic-dispatch; [electron/main.cjs:275](<../../../../../electron/main.cjs#L275>)
-
-**Related tests / acceptance harnesses:**
-
-- [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
-
-<a id="s-c28fa4218a645f01"></a>
-
-## &lt;anonymous@163:22&gt;.&lt;anonymous@278:27&gt;
-
-[electron/main.cjs:278](<../../../../../electron/main.cjs#L278>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [&lt;anonymous@163:22&gt;](<main.cjs.md#s-2232a6bfcb723f81>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: void (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [EngineRegistry.shutdown](<ai/engine-registry.cjs.md#s-82da9094ec0d68df>) — [electron/main.cjs:278](<../../../../../electron/main.cjs#L278>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-- [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
-
-<a id="s-af05d691d2bf10a5"></a>
+<a id="s-125960473db8fb3c"></a>
 
 ## &lt;anonymous@163:22&gt;.chooseAvatar
 
-[electron/main.cjs:286](<../../../../../electron/main.cjs#L286>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+[electron/main.cjs:270](<../../../../../electron/main.cjs#L270>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1453,7 +1336,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [&lt;anonymous@163:22&gt;.chooseAgentPicture](<main.cjs.md#s-424cb22ada61b036>) — [electron/main.cjs:286](<../../../../../electron/main.cjs#L286>)
+- [&lt;anonymous@163:22&gt;.chooseAgentPicture](<main.cjs.md#s-424cb22ada61b036>) — [electron/main.cjs:270](<../../../../../electron/main.cjs#L270>)
 
 **Called by (statically resolved):**
 
@@ -1465,16 +1348,16 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
 
-<a id="s-9808fccae376792f"></a>
+<a id="s-63fe91e6dea4a839"></a>
 
 ## &lt;anonymous@163:22&gt;.chooseBackdrop
 
-[electron/main.cjs:287](<../../../../../electron/main.cjs#L287>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+[electron/main.cjs:271](<../../../../../electron/main.cjs#L271>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1490,7 +1373,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [&lt;anonymous@163:22&gt;.chooseAgentPicture](<main.cjs.md#s-424cb22ada61b036>) — [electron/main.cjs:287](<../../../../../electron/main.cjs#L287>)
+- [&lt;anonymous@163:22&gt;.chooseAgentPicture](<main.cjs.md#s-424cb22ada61b036>) — [electron/main.cjs:271](<../../../../../electron/main.cjs#L271>)
 
 **Called by (statically resolved):**
 
@@ -1502,16 +1385,16 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
 
-<a id="s-5cf720dfbb6f32c1"></a>
+<a id="s-f08927b9890c80d6"></a>
 
 ## &lt;anonymous@163:22&gt;.getVault
 
-[electron/main.cjs:290](<../../../../../electron/main.cjs#L290>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+[electron/main.cjs:274](<../../../../../electron/main.cjs#L274>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1539,16 +1422,16 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
 
-<a id="s-d6e0954812855b8f"></a>
+<a id="s-926e537783e88ad6"></a>
 
-## &lt;anonymous@163:22&gt;.&lt;anonymous@297:22&gt;
+## &lt;anonymous@163:22&gt;.&lt;anonymous@281:22&gt;
 
-[electron/main.cjs:297](<../../../../../electron/main.cjs#L297>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+[electron/main.cjs:281](<../../../../../electron/main.cjs#L281>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1564,7 +1447,7 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [createWindow](<main.cjs.md#s-7b0ef49ba114957e>) — [electron/main.cjs:298](<../../../../../electron/main.cjs#L298>)
+- [createWindow](<main.cjs.md#s-7b0ef49ba114957e>) — [electron/main.cjs:282](<../../../../../electron/main.cjs#L282>)
 
 **Called by (statically resolved):**
 
@@ -1572,21 +1455,21 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- BrowserWindow.getAllWindows — external-or-dynamic-dispatch; [electron/main.cjs:298](<../../../../../electron/main.cjs#L298>)
+- BrowserWindow.getAllWindows — external-or-dynamic-dispatch; [electron/main.cjs:282](<../../../../../electron/main.cjs#L282>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.
 
-<a id="s-b4df8665660bf291"></a>
+<a id="s-9ada99a174aa886c"></a>
 
-## &lt;anonymous@302:29&gt;
+## &lt;anonymous@286:29&gt;
 
-[electron/main.cjs:302](<../../../../../electron/main.cjs#L302>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+[electron/main.cjs:286](<../../../../../electron/main.cjs#L286>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1610,12 +1493,12 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- app.quit — external-or-dynamic-dispatch; [electron/main.cjs:303](<../../../../../electron/main.cjs#L303>)
+- app.quit — external-or-dynamic-dispatch; [electron/main.cjs:287](<../../../../../electron/main.cjs#L287>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:73](<../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L73>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke-main.cjs:171](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L171>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke-main.cjs:166](<../../../../../scripts/acceptance/electron-front-office-smoke-main.cjs#L166>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-online-smoke-main.cjs:25](<../../../../../scripts/acceptance/electron-online-smoke-main.cjs#L25>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-openrouter-live-main.cjs:26](<../../../../../scripts/acceptance/electron-openrouter-live-main.cjs#L26>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-smoke-main.cjs:16](<../../../../../scripts/acceptance/electron-smoke-main.cjs#L16>) — file-import-only; coverage not established.

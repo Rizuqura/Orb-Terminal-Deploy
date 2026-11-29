@@ -63,24 +63,6 @@ function validateContextIdentity(value) {
     );
   return expected;
 }
-// Explicitly isolated source-free identity; never accepted by research bindings.
-function engineIdentity(agentId) {
-  return {
-    id: createHash("sha256")
-      .update(JSON.stringify({ mode: "engine-only", agentId }))
-      .digest("hex"),
-    mode: "active-context",
-    sources: [],
-  };
-}
-function validateEngineIdentity(value, agentId) {
-  if (JSON.stringify(value) !== JSON.stringify(engineIdentity(agentId)))
-    throw new ModelRuntimeError(
-      "MODEL_STORAGE_INVALID",
-      "Invalid source-free Engine chat identity.",
-    );
-  return value;
-}
 function standaloneIdentity(agentId) {
   return {
     id: createHash("sha256")
@@ -103,6 +85,4 @@ module.exports = {
   validateStandaloneIdentity,
   contextIdentity,
   validateContextIdentity,
-  engineIdentity,
-  validateEngineIdentity,
 };

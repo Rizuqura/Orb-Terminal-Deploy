@@ -61,36 +61,6 @@ async function main() {
       agentId: agent.id,
     });
     const definitions = await fs.readFile(agents.file, "utf8");
-    const packageSource = path.join(root, "engine-source");
-    await require("../../electron/engines/registry/authoring.cjs").initPackage(
-      packageSource,
-      "desktop-math",
-    );
-    const {
-      createSigningKey,
-      signPackage,
-    } = require("../../electron/engines/registry/signing.cjs");
-    const privateFile = path.join(root, "publisher.engine-private.pem"),
-      publicFile = path.join(root, "publisher.public.pem");
-    const publisher = await createSigningKey(privateFile, publicFile);
-    await signPackage(packageSource, privateFile);
-    const packageRegistry =
-      new (require("../../electron/ai/engine-registry.cjs").EnginePackageRegistry)(
-        vault,
-      );
-    const installed = await packageRegistry.install(packageSource);
-    await packageRegistry.trust(installed.engineId, installed.digest);
-    await packageRegistry.link({
-      entityId: "tsmc",
-      engineId: installed.engineId,
-      operations: ["add"],
-    });
-    const unsignedSource = path.join(root, "unsigned-source");
-    await require("../../electron/engines/registry/authoring.cjs").initPackage(
-      unsignedSource,
-      "unsigned-math",
-    );
-    await packageRegistry.install(unsignedSource);
     await fs.writeFile(
       path.join(profile, "model-settings.json"),
       JSON.stringify({
@@ -171,36 +141,6 @@ async function main() {
     }, process.cwd());
     await page.reload();
     await page.locator(".startup-screen").waitFor({ state: "hidden" });
-    const catalog = await page.evaluate(() =>
-      window.orbistryDesktop.ai.enginePackageCatalog({ entityId: "tsmc" }),
-    );
-    assert.equal(catalog.tools.length, 1);
-    assert.equal(catalog.bindings[0].engineId, "desktop-math");
-    assert.equal(catalog.bindings[0].approvalRequired, true);
-    const packageResult = await app.evaluate(
-      async (_electron, { repository, vault, toolName }) => {
-        const require = process
-          .getBuiltinModule("node:module")
-          .createRequire(repository + "/package.json");
-        const registry = new (require(
-          repository + "/electron/ai/engine-registry.cjs",
-        ).EnginePackageRegistry)(vault, {
-          authorize: async ({ entityId }) => entityId === "tsmc",
-        });
-        return registry.executeTool(
-          "tsmc",
-          { name: toolName, arguments: '{"left":10,"right":7}' },
-          { approved: true },
-        );
-      },
-      {
-        repository: process.cwd(),
-        vault,
-        toolName: catalog.tools[0].function.name,
-      },
-    );
-    assert.deepEqual(packageResult.data, { sum: 17 });
-    assert.equal(packageResult.receipt.status, "succeeded");
     await page.getByRole("button", { name: "SETTINGS", exact: true }).click();
     await page
       .getByRole("heading", { name: "Settings", exact: true })
@@ -213,151 +153,16 @@ async function main() {
     );
     assert.equal(await page.locator(".infrastructure").count(), 0);
     assert.equal(
-      await page.evaluate(() => "infrastructure" in window.orbistryDesktop.ai),
-      false,
-    );
-    const registryFile = path.join(vault, ".engine/registry/registry.json");
-    const registryBefore = await fs.readFile(registryFile, "utf8");
-    const executionsBefore = await fs.readdir(
-      path.join(vault, ".engine/registry/executions"),
-    );
-    await page.getByRole("button", { name: "Engines", exact: true }).click();
-    const engineList = page.getByRole("region", {
-      name: "Engine list",
-      exact: true,
-    });
-    await engineList.locator('[data-engine-id="desktop-math"]').waitFor();
-    assert.equal(
-      await engineList.locator('[data-engine-id="daily-price"]').count(),
-      1,
-    );
-    await engineList.locator('[data-engine-id="desktop-math"]').click();
-    await engineList.locator(".engine-authoring-help > summary").click();
-    const guide = engineList.locator(".engine-authoring-help");
-    const commands = (await guide.locator("pre").allTextContents()).join("\n");
-    assert.equal(
-      await guide.locator(".engine-development-steps > li").count(),
-      5,
-    );
-    for (const command of [
-      "init",
-      "seal",
-      "check",
-      "keygen",
-      "sign",
-      "verify",
-      "install",
-      "trust",
-      "link",
-      "describe",
-      "run",
-      "result",
-      "pull",
-    ])
-      assert.ok(commands.includes(`npm.cmd run engine -- ${command} `));
-    assert.ok(commands.includes("module.exports = { execute }"));
-    assert.ok(commands.includes('"left":8,"right":13'));
-    assert.ok(
-      (await guide.innerText()).includes(
-        "not an operating-system security sandbox",
-      ),
-    );
-    assert.ok(commands.includes("C:\\EngineProjects\\my-engine"));
-    const engineDetails = page.getByRole("complementary", {
-      name: "Engine details",
-    });
-    assert.equal(
-      await engineDetails
-        .getByRole("heading", { name: "Inspect Contract", exact: true })
-        .count(),
-      1,
-    );
-    assert.equal(
-      await engineDetails.getByLabel("Package SHA-256").inputValue(),
-      installed.digest,
-    );
-    assert.equal(
-      await engineDetails.getByLabel("Publisher key fingerprint").inputValue(),
-      publisher.keyId,
-    );
-    assert.equal(
-      await engineDetails
-        .getByText("Valid Ed25519 signature", { exact: true })
-        .count(),
-      1,
-    );
-    assert.equal(
-      await engineDetails.getByText("tsmc", { exact: true }).count(),
-      1,
-    );
-    await engineList
-      .getByRole("searchbox", { name: "Search engines" })
-      .fill("unsigned");
-    assert.equal(
-      await engineList.locator('[data-engine-id="desktop-math"]').count(),
+      await page.getByRole("button", { name: "Engines", exact: true }).count(),
       0,
     );
-    await engineList.locator('[data-engine-id="unsigned-math"]').click();
     assert.equal(
-      await engineDetails
-        .getByText("Unsigned package", { exact: true })
-        .count(),
-      1,
+      await page.evaluate(() => window.orbistryDesktop.ai.enginePackageCatalog),
+      undefined,
     );
     assert.equal(
-      await engineDetails
-        .getByText("Review and trust required", { exact: true })
-        .count(),
-      1,
-    );
-    await engineList
-      .getByRole("searchbox", { name: "Search engines" })
-      .fill("");
-    const integrationRow = engineList
-      .locator(".engine-settings-list")
-      .first()
-      .getByRole("button")
-      .first();
-    const integrationName = await integrationRow.locator("strong").innerText();
-    await integrationRow.click();
-    assert.equal(
-      await engineDetails
-        .getByRole("heading", { name: integrationName, exact: true })
-        .count(),
-      1,
-    );
-    assert.ok(
-      (await engineDetails.innerText()).includes(
-        "not full per-operation schemas",
-      ),
-    );
-    await engineList.locator('[data-engine-id="desktop-math"]').click();
-    await engineDetails.locator("details > summary").first().click();
-    const contractText = await engineDetails.innerText();
-    for (const expected of [
-      "input_schema",
-      "output_schema",
-      "Access policy:",
-      "--operation add",
-      "engine_manifest.json",
-    ])
-      assert.ok(contractText.includes(expected));
-    await page.screenshot({ path: "test-results/engine-settings-desktop.png" });
-    await app.evaluate(({ BrowserWindow }) =>
-      BrowserWindow.getAllWindows()[0].setSize(760, 900),
-    );
-    await page.waitForFunction(() => {
-      const panel = document.querySelector(".model-settings");
-      return panel && panel.scrollWidth <= panel.clientWidth;
-    });
-    await page.screenshot({ path: "test-results/engine-settings-small.png" });
-    await app.evaluate(({ BrowserWindow }) =>
-      BrowserWindow.getAllWindows()[0].setSize(1440, 960),
-    );
-    assert.equal(await fs.readFile(registryFile, "utf8"), registryBefore);
-    assert.deepEqual(
-      await fs.readdir(path.join(vault, ".engine/registry/executions")),
-      executionsBefore,
+      await page.evaluate(() => window.orbistryDesktop.ai.executeEngine),
+      undefined,
     );
     await page.getByRole("button", { name: "General", exact: true }).click();
     await page.screenshot({
@@ -454,11 +259,10 @@ async function main() {
       infrastructureRemoved: true,
       assignedCancellationPassed: true,
       definitionsPreserved: true,
-      enginePackageCatalogPassed: true,
-      electronEngineWorkerPassed: true,
-      engineSettingsPassed: true,
-      signedEngineVerified: true,
-      engineSettingsReadOnly: true,
+      engineApisAbsent: true,
+
+      engineSettingsAbsent: true,
+
       pageErrors: errors.length,
     };
     await fs.writeFile(

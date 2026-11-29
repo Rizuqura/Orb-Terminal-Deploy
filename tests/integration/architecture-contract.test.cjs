@@ -87,21 +87,30 @@ test("ORB-ARCH-001 production sources preserve Portal and optional-AI boundaries
   assert.deepEqual(result.sharedUtilities, []);
 });
 
-test("native Engine public exports retain the existing allowlist without duplicating AI dispatch", async () => {
-  const native = require("../../electron/engines/native.cjs");
+test("Engine registry and operation APIs are removed while Backend Identity remains", async () => {
+  const fs = require("node:fs/promises");
+  const root = path.resolve(__dirname, "../..");
+  await assert.rejects(
+    fs.access(path.join(root, "electron/engines/native.cjs")),
+  );
+  await assert.rejects(fs.access(path.join(root, "electron/engines/registry")));
   assert.equal(
-    require("../../electron/ai/engine-registry.cjs").executeNativeEngine,
-    native.executeNativeEngine,
+    require("../../electron/engines/backend-identity/identity-runtime.cjs")
+      .createIdentityRuntime instanceof Function,
+    true,
   );
-  await assert.rejects(
-    native.executeNativeEngine("unknown", "execute", {}),
-    /Unsupported native Engine operation/,
-  );
-  await assert.rejects(
-    native.executeNativeEngine("yahoo-financials", "quote", {
-      operation: "quote",
-    }),
-    /separate Yahoo arguments/,
+  const protocol = require("../../electron/ai/agents/entity-agent-protocol.cjs");
+  assert.throws(
+    () =>
+      protocol.parseAction({
+        content: JSON.stringify({
+          action: "engine.request",
+          nodeId: "a",
+          capabilityId: "a".repeat(64),
+        }),
+        finishReason: "stop",
+      }),
+    { code: "MODEL_INVALID_RESPONSE" },
   );
 });
 
@@ -135,8 +144,6 @@ test("WorldView, sources, connectors and Identity compile with AI runtime import
         knowledge = require("./electron/domains/knowledge/knowledge-store.cjs"),
         connectors = require("./electron/domains/entity/connector-store.cjs");
       require("./electron/domains/universe/vault-settings.cjs");
-      // Loading the Excel service also must not bootstrap the AI registry.
-      require("./electron/excel-service.cjs");
       await world.saveWorldViewChip(root, {
         id: "company",
         name: "Company",
@@ -152,7 +159,7 @@ test("WorldView, sources, connectors and Identity compile with AI runtime import
       await knowledge.saveKnowledgeIndex(
         root,
         "company",
-        '# About\nsource: profile.md\n# Financials\nsource: yahooFinancials("TSM")',
+        "# About\nsource: profile.md",
         null,
         true,
       );
@@ -172,11 +179,19 @@ test("WorldView, sources, connectors and Identity compile with AI runtime import
       });
       const scope = { root, entityId: "company" };
       await runtime.generate(scope);
+      const {
+        parseKnowledgeIndex,
+      } = require("./electron/domains/indexing/knowledge-index.cjs");
+      assert.ok(
+        parseKnowledgeIndex(
+          '# Unsupported\nsource: unsupportedOperation("TSM")',
+        ).errors.length,
+      );
       assert.ok(
         (await runtime.searchChunks({ ...scope, query: "Literal" })).items
           .length,
       );
-      assert.ok((await runtime.listCapabilities(scope)).length);
+      assert.deepEqual(await runtime.listCapabilities(scope), []);
       assert.equal(
         await fs.readFile(path.join(root, "profile.md"), "utf8"),
         originalSource,

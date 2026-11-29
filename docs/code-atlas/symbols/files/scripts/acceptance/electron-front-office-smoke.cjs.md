@@ -22,28 +22,26 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 - [main.&lt;anonymous@172:27&gt;](<electron-front-office-smoke.cjs.md#s-f440544971c4a408>) (ArrowFunction)
 - [main.&lt;anonymous@176:7&gt;](<electron-front-office-smoke.cjs.md#s-48257d254c1430f5>) (ArrowFunction)
 - [main.&lt;anonymous@179:36&gt;](<electron-front-office-smoke.cjs.md#s-8572b198cab455a6>) (ArrowFunction)
-- [main.&lt;anonymous@190:25&gt;](<electron-front-office-smoke.cjs.md#s-cef840bb6b1d8773>) (ArrowFunction)
-- [main.&lt;anonymous@209:35&gt;](<electron-front-office-smoke.cjs.md#s-7c0b5c5ba0e8a0ca>) (ArrowFunction)
-- [main.&lt;anonymous@212:42&gt;](<electron-front-office-smoke.cjs.md#s-9064faacf5d5e0e8>) (ArrowFunction)
-- [main.&lt;anonymous@241:25&gt;](<electron-front-office-smoke.cjs.md#s-23a8297e2fa0bc46>) (ArrowFunction)
-- [main.&lt;anonymous@259:24&gt;](<electron-front-office-smoke.cjs.md#s-2fe06669bfec5eda>) (ArrowFunction)
-- [main.frontendObservation](<electron-front-office-smoke.cjs.md#s-405160f1bd2a0e10>) (ArrowFunction)
-- [main.applyConfig](<electron-front-office-smoke.cjs.md#s-a90c4b7c9e79b2ea>) (ArrowFunction)
-- [main.applyConfig.&lt;anonymous@301:9&gt;](<electron-front-office-smoke.cjs.md#s-f7243b6ea7fefe9b>) (ArrowFunction)
-- [main.applyConfig.&lt;anonymous@325:34&gt;](<electron-front-office-smoke.cjs.md#s-fe2cec8170d27892>) (ArrowFunction)
-- [main.terminal](<electron-front-office-smoke.cjs.md#s-ff5973cd9f7c9d4b>) (ArrowFunction)
-- [main.terminal.&lt;anonymous@333:27&gt;](<electron-front-office-smoke.cjs.md#s-7e04ff422bdd9646>) (ArrowFunction)
-- [main.terminal.&lt;anonymous@333:27&gt;.&lt;anonymous@337:56&gt;](<electron-front-office-smoke.cjs.md#s-2d4047c6227c77ee>) (ArrowFunction)
-- [main.terminal.&lt;anonymous@346:34&gt;](<electron-front-office-smoke.cjs.md#s-2a40d09f038dd295>) (ArrowFunction)
-- [main.terminal.&lt;anonymous@347:28&gt;](<electron-front-office-smoke.cjs.md#s-e2c2bdbe2047f7f0>) (ArrowFunction)
-- [main.base](<electron-front-office-smoke.cjs.md#s-32e45f800e88dafc>) (ArrowFunction)
-- [main.&lt;anonymous@370:26&gt;](<electron-front-office-smoke.cjs.md#s-f22dd681c4bdb333>) (ArrowFunction)
-- [main.&lt;anonymous@390:23&gt;](<electron-front-office-smoke.cjs.md#s-d569b9eca9124a2a>) (ArrowFunction)
-- [main.&lt;anonymous@395:7&gt;](<electron-front-office-smoke.cjs.md#s-79bcb4c55059da2b>) (ArrowFunction)
-- [main.&lt;anonymous@405:26&gt;](<electron-front-office-smoke.cjs.md#s-97aee22fb392fe85>) (ArrowFunction)
-- [main.&lt;anonymous@417:23&gt;](<electron-front-office-smoke.cjs.md#s-725326d387a68bd3>) (ArrowFunction)
-- [main.&lt;anonymous@426:24&gt;](<electron-front-office-smoke.cjs.md#s-ce0a23f7f94b7fdc>) (ArrowFunction)
-- [&lt;anonymous@464:14&gt;](<electron-front-office-smoke.cjs.md#s-3313bda0e5a1bff5>) (ArrowFunction)
+- [main.&lt;anonymous@188:42&gt;](<electron-front-office-smoke.cjs.md#s-9ac856123df4e130>) (ArrowFunction)
+- [main.&lt;anonymous@217:25&gt;](<electron-front-office-smoke.cjs.md#s-39861f984f6aa4bf>) (ArrowFunction)
+- [main.&lt;anonymous@235:24&gt;](<electron-front-office-smoke.cjs.md#s-d0825309e6d2ae70>) (ArrowFunction)
+- [main.frontendObservation](<electron-front-office-smoke.cjs.md#s-143492dc96b3ed01>) (ArrowFunction)
+- [main.applyConfig](<electron-front-office-smoke.cjs.md#s-fd8a400d0ab78cf9>) (ArrowFunction)
+- [main.applyConfig.&lt;anonymous@277:9&gt;](<electron-front-office-smoke.cjs.md#s-71e43a9e57ed777d>) (ArrowFunction)
+- [main.applyConfig.&lt;anonymous@301:34&gt;](<electron-front-office-smoke.cjs.md#s-4a34fc59da3b7448>) (ArrowFunction)
+- [main.terminal](<electron-front-office-smoke.cjs.md#s-7da50a504de9954a>) (ArrowFunction)
+- [main.terminal.&lt;anonymous@309:27&gt;](<electron-front-office-smoke.cjs.md#s-eb86d489485f0f4c>) (ArrowFunction)
+- [main.terminal.&lt;anonymous@309:27&gt;.&lt;anonymous@313:56&gt;](<electron-front-office-smoke.cjs.md#s-4f3391617e1cc75f>) (ArrowFunction)
+- [main.terminal.&lt;anonymous@322:34&gt;](<electron-front-office-smoke.cjs.md#s-2f4401fc5f7e5e0f>) (ArrowFunction)
+- [main.terminal.&lt;anonymous@323:28&gt;](<electron-front-office-smoke.cjs.md#s-8c50d68727d4905f>) (ArrowFunction)
+- [main.base](<electron-front-office-smoke.cjs.md#s-25b4ac39f02ee0d7>) (ArrowFunction)
+- [main.&lt;anonymous@346:26&gt;](<electron-front-office-smoke.cjs.md#s-927f277224490112>) (ArrowFunction)
+- [main.&lt;anonymous@366:23&gt;](<electron-front-office-smoke.cjs.md#s-c4b2b1402f2b6fe0>) (ArrowFunction)
+- [main.&lt;anonymous@371:7&gt;](<electron-front-office-smoke.cjs.md#s-1d5d760a096d9752>) (ArrowFunction)
+- [main.&lt;anonymous@381:26&gt;](<electron-front-office-smoke.cjs.md#s-68dfd6beb8f9cfb3>) (ArrowFunction)
+- [main.&lt;anonymous@393:23&gt;](<electron-front-office-smoke.cjs.md#s-1cbafc75c11357a3>) (ArrowFunction)
+- [main.&lt;anonymous@402:24&gt;](<electron-front-office-smoke.cjs.md#s-3c2f89c984612ab4>) (ArrowFunction)
+- [&lt;anonymous@440:14&gt;](<electron-front-office-smoke.cjs.md#s-ebe12c6cf21bd793>) (ArrowFunction)
 
 <a id="s-129f0301b8d692a8"></a>
 
@@ -57,7 +55,7 @@ Purpose evidence: structural.
 
 **Calls (statically resolved):**
 
-- [main](<electron-front-office-smoke.cjs.md#s-dfe885bd0a06a0bf>) — [scripts/acceptance/electron-front-office-smoke.cjs:464](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L464>)
+- [main](<electron-front-office-smoke.cjs.md#s-dfe885bd0a06a0bf>) — [scripts/acceptance/electron-front-office-smoke.cjs:440](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L440>)
 
 **Called by (statically resolved):**
 
@@ -70,7 +68,7 @@ Unresolved / external call sites: 6.
 - require — module-loader; [scripts/acceptance/electron-front-office-smoke.cjs:3](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L3>)
 - require — module-loader; [scripts/acceptance/electron-front-office-smoke.cjs:4](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L4>)
 - require — module-loader; [scripts/acceptance/electron-front-office-smoke.cjs:5](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L5>)
-- main().catch — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:464](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L464>)
+- main().catch — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:440](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L440>)
 
 **Related tests / acceptance harnesses:**
 
@@ -98,21 +96,21 @@ Returns: any (compiler-inferred). Implementation present.
 
 - [main.send](<electron-front-office-smoke.cjs.md#s-102ffdcc725ce637>) — [scripts/acceptance/electron-front-office-smoke.cjs:87](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L87>)
 - [main.send](<electron-front-office-smoke.cjs.md#s-102ffdcc725ce637>) — [scripts/acceptance/electron-front-office-smoke.cjs:99](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L99>)
-- [main.applyConfig](<electron-front-office-smoke.cjs.md#s-a90c4b7c9e79b2ea>) — [scripts/acceptance/electron-front-office-smoke.cjs:369](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L369>)
-- [main.terminal](<electron-front-office-smoke.cjs.md#s-ff5973cd9f7c9d4b>) — [scripts/acceptance/electron-front-office-smoke.cjs:374](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L374>)
-- [main.frontendObservation](<electron-front-office-smoke.cjs.md#s-405160f1bd2a0e10>) — [scripts/acceptance/electron-front-office-smoke.cjs:387](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L387>)
-- [main.applyConfig](<electron-front-office-smoke.cjs.md#s-a90c4b7c9e79b2ea>) — [scripts/acceptance/electron-front-office-smoke.cjs:390](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L390>)
-- [main.terminal](<electron-front-office-smoke.cjs.md#s-ff5973cd9f7c9d4b>) — [scripts/acceptance/electron-front-office-smoke.cjs:397](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L397>)
-- [main.frontendObservation](<electron-front-office-smoke.cjs.md#s-405160f1bd2a0e10>) — [scripts/acceptance/electron-front-office-smoke.cjs:415](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L415>)
-- [main.applyConfig](<electron-front-office-smoke.cjs.md#s-a90c4b7c9e79b2ea>) — [scripts/acceptance/electron-front-office-smoke.cjs:417](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L417>)
-- [main.terminal](<electron-front-office-smoke.cjs.md#s-ff5973cd9f7c9d4b>) — [scripts/acceptance/electron-front-office-smoke.cjs:429](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L429>)
-- [main.frontendObservation](<electron-front-office-smoke.cjs.md#s-405160f1bd2a0e10>) — [scripts/acceptance/electron-front-office-smoke.cjs:446](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L446>)
+- [main.applyConfig](<electron-front-office-smoke.cjs.md#s-fd8a400d0ab78cf9>) — [scripts/acceptance/electron-front-office-smoke.cjs:345](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L345>)
+- [main.terminal](<electron-front-office-smoke.cjs.md#s-7da50a504de9954a>) — [scripts/acceptance/electron-front-office-smoke.cjs:350](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L350>)
+- [main.frontendObservation](<electron-front-office-smoke.cjs.md#s-143492dc96b3ed01>) — [scripts/acceptance/electron-front-office-smoke.cjs:363](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L363>)
+- [main.applyConfig](<electron-front-office-smoke.cjs.md#s-fd8a400d0ab78cf9>) — [scripts/acceptance/electron-front-office-smoke.cjs:366](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L366>)
+- [main.terminal](<electron-front-office-smoke.cjs.md#s-7da50a504de9954a>) — [scripts/acceptance/electron-front-office-smoke.cjs:373](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L373>)
+- [main.frontendObservation](<electron-front-office-smoke.cjs.md#s-143492dc96b3ed01>) — [scripts/acceptance/electron-front-office-smoke.cjs:391](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L391>)
+- [main.applyConfig](<electron-front-office-smoke.cjs.md#s-fd8a400d0ab78cf9>) — [scripts/acceptance/electron-front-office-smoke.cjs:393](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L393>)
+- [main.terminal](<electron-front-office-smoke.cjs.md#s-7da50a504de9954a>) — [scripts/acceptance/electron-front-office-smoke.cjs:405](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L405>)
+- [main.frontendObservation](<electron-front-office-smoke.cjs.md#s-143492dc96b3ed01>) — [scripts/acceptance/electron-front-office-smoke.cjs:422](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L422>)
 
 **Called by (statically resolved):**
 
-- [scripts/acceptance/electron-front-office-smoke.cjs](<electron-front-office-smoke.cjs.md#s-129f0301b8d692a8>) — [scripts/acceptance/electron-front-office-smoke.cjs:464](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L464>)
+- [scripts/acceptance/electron-front-office-smoke.cjs](<electron-front-office-smoke.cjs.md#s-129f0301b8d692a8>) — [scripts/acceptance/electron-front-office-smoke.cjs:440](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L440>)
 
-Unresolved / external call sites: 178.
+Unresolved / external call sites: 172.
 
 - fs.mkdtemp — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:8](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L8>)
 - path.join — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:9](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L9>)
@@ -122,11 +120,11 @@ Unresolved / external call sites: 178.
 - path.join — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:19](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L19>)
 - electron.launch — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:23](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L23>)
 - path.resolve — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:25](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L25>)
-- 170 additional sites in [symbol-index.json](<../../../symbol-index.json>).
+- 164 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
-- [scripts/acceptance/electron-front-office-smoke.cjs:464](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L464>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke.cjs:440](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L440>) — static-call-site; coverage not established.
 
 <a id="s-52e0c5b6016bfdce"></a>
 
@@ -606,84 +604,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-cef840bb6b1d8773"></a>
+<a id="s-9ac856123df4e130"></a>
 
-## main.&lt;anonymous@190:25&gt;
+## main.&lt;anonymous@188:42&gt;
 
-[scripts/acceptance/electron-front-office-smoke.cjs:190](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L190>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [main](<electron-front-office-smoke.cjs.md#s-dfe885bd0a06a0bf>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 7.
-
-- ai.saveCredential — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:192](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L192>)
-- ai.frontOfficeState — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:196](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L196>)
-- ai.frontOfficeConfig — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:198](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L198>)
-- ai.frontOfficeCreate — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:199](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L199>)
-- ai.frontOfficeChat — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:200](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L200>)
-- crypto.randomUUID — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:202](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L202>)
-- Error — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:207](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L207>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-7c0b5c5ba0e8a0ca"></a>
-
-## main.&lt;anonymous@209:35&gt;
-
-[scripts/acceptance/electron-front-office-smoke.cjs:209](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L209>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [main](<electron-front-office-smoke.cjs.md#s-dfe885bd0a06a0bf>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: {} (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-9064faacf5d5e0e8"></a>
-
-## main.&lt;anonymous@212:42&gt;
-
-[scripts/acceptance/electron-front-office-smoke.cjs:212](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L212>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-front-office-smoke.cjs:188](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L188>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -707,17 +632,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- window.orbistryDesktop.ai.frontOfficeExport — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:213](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L213>)
+- window.orbistryDesktop.ai.frontOfficeExport — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:189](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L189>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-23a8297e2fa0bc46"></a>
+<a id="s-39861f984f6aa4bf"></a>
 
-## main.&lt;anonymous@241:25&gt;
+## main.&lt;anonymous@217:25&gt;
 
-[scripts/acceptance/electron-front-office-smoke.cjs:241](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L241>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-front-office-smoke.cjs:217](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L217>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -741,17 +666,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- window.orbistryDesktop.ai.saveCredential — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:242](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L242>)
+- window.orbistryDesktop.ai.saveCredential — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:218](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L218>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-2fe06669bfec5eda"></a>
+<a id="s-d0825309e6d2ae70"></a>
 
-## main.&lt;anonymous@259:24&gt;
+## main.&lt;anonymous@235:24&gt;
 
-[scripts/acceptance/electron-front-office-smoke.cjs:259](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L259>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-front-office-smoke.cjs:235](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L235>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -780,11 +705,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-405160f1bd2a0e10"></a>
+<a id="s-143492dc96b3ed01"></a>
 
 ## main.frontendObservation
 
-[scripts/acceptance/electron-front-office-smoke.cjs:292](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L292>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-front-office-smoke.cjs:268](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L268>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -804,28 +729,28 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [main](<electron-front-office-smoke.cjs.md#s-dfe885bd0a06a0bf>) — [scripts/acceptance/electron-front-office-smoke.cjs:387](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L387>)
-- [main](<electron-front-office-smoke.cjs.md#s-dfe885bd0a06a0bf>) — [scripts/acceptance/electron-front-office-smoke.cjs:415](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L415>)
-- [main](<electron-front-office-smoke.cjs.md#s-dfe885bd0a06a0bf>) — [scripts/acceptance/electron-front-office-smoke.cjs:446](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L446>)
+- [main](<electron-front-office-smoke.cjs.md#s-dfe885bd0a06a0bf>) — [scripts/acceptance/electron-front-office-smoke.cjs:363](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L363>)
+- [main](<electron-front-office-smoke.cjs.md#s-dfe885bd0a06a0bf>) — [scripts/acceptance/electron-front-office-smoke.cjs:391](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L391>)
+- [main](<electron-front-office-smoke.cjs.md#s-dfe885bd0a06a0bf>) — [scripts/acceptance/electron-front-office-smoke.cjs:422](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L422>)
 
 Unresolved / external call sites: 4.
 
-- new Date().toISOString — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:293](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L293>)
-- Date — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:293](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L293>)
-- Date.now — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:297](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L297>)
-- Date.parse — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:297](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L297>)
+- new Date().toISOString — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:269](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L269>)
+- Date — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:269](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L269>)
+- Date.now — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:273](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L273>)
+- Date.parse — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:273](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L273>)
 
 **Related tests / acceptance harnesses:**
 
-- [scripts/acceptance/electron-front-office-smoke.cjs:387](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L387>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke.cjs:415](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L415>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke.cjs:446](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L446>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke.cjs:363](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L363>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke.cjs:391](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L391>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke.cjs:422](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L422>) — static-call-site; coverage not established.
 
-<a id="s-a90c4b7c9e79b2ea"></a>
+<a id="s-fd8a400d0ab78cf9"></a>
 
 ## main.applyConfig
 
-[scripts/acceptance/electron-front-office-smoke.cjs:299](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L299>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-front-office-smoke.cjs:275](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L275>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -845,39 +770,39 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [main](<electron-front-office-smoke.cjs.md#s-dfe885bd0a06a0bf>) — [scripts/acceptance/electron-front-office-smoke.cjs:369](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L369>)
-- [main](<electron-front-office-smoke.cjs.md#s-dfe885bd0a06a0bf>) — [scripts/acceptance/electron-front-office-smoke.cjs:390](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L390>)
-- [main](<electron-front-office-smoke.cjs.md#s-dfe885bd0a06a0bf>) — [scripts/acceptance/electron-front-office-smoke.cjs:417](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L417>)
+- [main](<electron-front-office-smoke.cjs.md#s-dfe885bd0a06a0bf>) — [scripts/acceptance/electron-front-office-smoke.cjs:345](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L345>)
+- [main](<electron-front-office-smoke.cjs.md#s-dfe885bd0a06a0bf>) — [scripts/acceptance/electron-front-office-smoke.cjs:366](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L366>)
+- [main](<electron-front-office-smoke.cjs.md#s-dfe885bd0a06a0bf>) — [scripts/acceptance/electron-front-office-smoke.cjs:393](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L393>)
 
 Unresolved / external call sites: 14.
 
-- page.evaluate — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:300](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L300>)
-- edit — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:303](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L303>)
-- page .getByLabel("Advanced backend configuration", { exact: true }) .fill — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:304](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L304>)
-- page .getByLabel — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:304](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L304>)
-- JSON.stringify — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:306](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L306>)
-- page .getByRole("button", { name: "Apply advanced configuration", exact: true, }) .click — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:307](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L307>)
-- page .getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:307](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L307>)
-- page .getByText("Backend configuration saved.", { exact: true }) .waitFor — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:313](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L313>)
+- page.evaluate — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:276](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L276>)
+- edit — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:279](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L279>)
+- page .getByLabel("Advanced backend configuration", { exact: true }) .fill — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:280](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L280>)
+- page .getByLabel — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:280](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L280>)
+- JSON.stringify — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:282](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L282>)
+- page .getByRole("button", { name: "Apply advanced configuration", exact: true, }) .click — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:283](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L283>)
+- page .getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:283](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L283>)
+- page .getByText("Backend configuration saved.", { exact: true }) .waitFor — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:289](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L289>)
 - 6 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
-- [scripts/acceptance/electron-front-office-smoke.cjs:369](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L369>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke.cjs:390](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L390>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke.cjs:417](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L417>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke.cjs:345](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L345>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke.cjs:366](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L366>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke.cjs:393](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L393>) — static-call-site; coverage not established.
 
-<a id="s-f7243b6ea7fefe9b"></a>
+<a id="s-71e43a9e57ed777d"></a>
 
-## main.applyConfig.&lt;anonymous@301:9&gt;
+## main.applyConfig.&lt;anonymous@277:9&gt;
 
-[scripts/acceptance/electron-front-office-smoke.cjs:301](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L301>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-front-office-smoke.cjs:277](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L277>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main.applyConfig](<electron-front-office-smoke.cjs.md#s-a90c4b7c9e79b2ea>).
+Lexical owner: [main.applyConfig](<electron-front-office-smoke.cjs.md#s-fd8a400d0ab78cf9>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -895,23 +820,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- window.orbistryDesktop.ai.frontOfficeState — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:301](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L301>)
+- window.orbistryDesktop.ai.frontOfficeState — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:277](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L277>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-fe2cec8170d27892"></a>
+<a id="s-4a34fc59da3b7448"></a>
 
-## main.applyConfig.&lt;anonymous@325:34&gt;
+## main.applyConfig.&lt;anonymous@301:34&gt;
 
-[scripts/acceptance/electron-front-office-smoke.cjs:325](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L325>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-front-office-smoke.cjs:301](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L301>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main.applyConfig](<electron-front-office-smoke.cjs.md#s-a90c4b7c9e79b2ea>).
+Lexical owner: [main.applyConfig](<electron-front-office-smoke.cjs.md#s-fd8a400d0ab78cf9>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -929,17 +854,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- document.querySelector — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:326](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L326>)
+- document.querySelector — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:302](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L302>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-ff5973cd9f7c9d4b"></a>
+<a id="s-7da50a504de9954a"></a>
 
 ## main.terminal
 
-[scripts/acceptance/electron-front-office-smoke.cjs:332](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L332>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-front-office-smoke.cjs:308](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L308>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -959,37 +884,37 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [main](<electron-front-office-smoke.cjs.md#s-dfe885bd0a06a0bf>) — [scripts/acceptance/electron-front-office-smoke.cjs:374](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L374>)
-- [main](<electron-front-office-smoke.cjs.md#s-dfe885bd0a06a0bf>) — [scripts/acceptance/electron-front-office-smoke.cjs:397](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L397>)
-- [main](<electron-front-office-smoke.cjs.md#s-dfe885bd0a06a0bf>) — [scripts/acceptance/electron-front-office-smoke.cjs:429](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L429>)
+- [main](<electron-front-office-smoke.cjs.md#s-dfe885bd0a06a0bf>) — [scripts/acceptance/electron-front-office-smoke.cjs:350](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L350>)
+- [main](<electron-front-office-smoke.cjs.md#s-dfe885bd0a06a0bf>) — [scripts/acceptance/electron-front-office-smoke.cjs:373](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L373>)
+- [main](<electron-front-office-smoke.cjs.md#s-dfe885bd0a06a0bf>) — [scripts/acceptance/electron-front-office-smoke.cjs:405](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L405>)
 
 Unresolved / external call sites: 7.
 
-- page.evaluate — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:333](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L333>)
-- page.getByLabel("Experiment question", { exact: true }).fill — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:342](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L342>)
-- page.getByLabel — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:342](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L342>)
-- page .getByRole("button", { name: "Send experiment", exact: true }) .click — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:343](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L343>)
-- page .getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:343](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L343>)
-- page.waitForFunction — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:346](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L346>)
-- page.evaluate — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:347](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L347>)
+- page.evaluate — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:309](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L309>)
+- page.getByLabel("Experiment question", { exact: true }).fill — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:318](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L318>)
+- page.getByLabel — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:318](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L318>)
+- page .getByRole("button", { name: "Send experiment", exact: true }) .click — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:319](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L319>)
+- page .getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:319](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L319>)
+- page.waitForFunction — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:322](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L322>)
+- page.evaluate — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:323](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L323>)
 
 **Related tests / acceptance harnesses:**
 
-- [scripts/acceptance/electron-front-office-smoke.cjs:374](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L374>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke.cjs:397](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L397>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke.cjs:429](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L429>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke.cjs:350](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L350>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke.cjs:373](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L373>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke.cjs:405](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L405>) — static-call-site; coverage not established.
 
-<a id="s-7e04ff422bdd9646"></a>
+<a id="s-eb86d489485f0f4c"></a>
 
-## main.terminal.&lt;anonymous@333:27&gt;
+## main.terminal.&lt;anonymous@309:27&gt;
 
-[scripts/acceptance/electron-front-office-smoke.cjs:333](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L333>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-front-office-smoke.cjs:309](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L309>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main.terminal](<electron-front-office-smoke.cjs.md#s-ff5973cd9f7c9d4b>).
+Lexical owner: [main.terminal](<electron-front-office-smoke.cjs.md#s-7da50a504de9954a>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1007,24 +932,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- globalThis.fixtureUnsubscribe — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:335](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L335>)
-- window.orbistryDesktop.ai.onFrontOfficeEvent — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:337](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L337>)
+- globalThis.fixtureUnsubscribe — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:311](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L311>)
+- window.orbistryDesktop.ai.onFrontOfficeEvent — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:313](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L313>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-2d4047c6227c77ee"></a>
+<a id="s-4f3391617e1cc75f"></a>
 
-## main.terminal.&lt;anonymous@333:27&gt;.&lt;anonymous@337:56&gt;
+## main.terminal.&lt;anonymous@309:27&gt;.&lt;anonymous@313:56&gt;
 
-[scripts/acceptance/electron-front-office-smoke.cjs:337](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L337>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-front-office-smoke.cjs:313](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L313>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main.terminal.&lt;anonymous@333:27&gt;](<electron-front-office-smoke.cjs.md#s-7e04ff422bdd9646>).
+Lexical owner: [main.terminal.&lt;anonymous@309:27&gt;](<electron-front-office-smoke.cjs.md#s-eb86d489485f0f4c>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1042,23 +967,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- &#91;"finish", "error", "cancelled"&#93;.includes — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:338](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L338>)
+- &#91;"finish", "error", "cancelled"&#93;.includes — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:314](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L314>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-2a40d09f038dd295"></a>
+<a id="s-2f4401fc5f7e5e0f"></a>
 
-## main.terminal.&lt;anonymous@346:34&gt;
+## main.terminal.&lt;anonymous@322:34&gt;
 
-[scripts/acceptance/electron-front-office-smoke.cjs:346](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L346>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-front-office-smoke.cjs:322](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L322>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main.terminal](<electron-front-office-smoke.cjs.md#s-ff5973cd9f7c9d4b>).
+Lexical owner: [main.terminal](<electron-front-office-smoke.cjs.md#s-7da50a504de9954a>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1081,17 +1006,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-e2c2bdbe2047f7f0"></a>
+<a id="s-8c50d68727d4905f"></a>
 
-## main.terminal.&lt;anonymous@347:28&gt;
+## main.terminal.&lt;anonymous@323:28&gt;
 
-[scripts/acceptance/electron-front-office-smoke.cjs:347](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L347>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-front-office-smoke.cjs:323](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L323>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main.terminal](<electron-front-office-smoke.cjs.md#s-ff5973cd9f7c9d4b>).
+Lexical owner: [main.terminal](<electron-front-office-smoke.cjs.md#s-7da50a504de9954a>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1114,11 +1039,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-32e45f800e88dafc"></a>
+<a id="s-25b4ac39f02ee0d7"></a>
 
 ## main.base
 
-[scripts/acceptance/electron-front-office-smoke.cjs:349](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L349>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-front-office-smoke.cjs:325](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L325>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1138,22 +1063,22 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [main.&lt;anonymous@390:23&gt;](<electron-front-office-smoke.cjs.md#s-d569b9eca9124a2a>) — [scripts/acceptance/electron-front-office-smoke.cjs:391](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L391>)
-- [main.&lt;anonymous@417:23&gt;](<electron-front-office-smoke.cjs.md#s-725326d387a68bd3>) — [scripts/acceptance/electron-front-office-smoke.cjs:418](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L418>)
+- [main.&lt;anonymous@366:23&gt;](<electron-front-office-smoke.cjs.md#s-c4b2b1402f2b6fe0>) — [scripts/acceptance/electron-front-office-smoke.cjs:367](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L367>)
+- [main.&lt;anonymous@393:23&gt;](<electron-front-office-smoke.cjs.md#s-1cbafc75c11357a3>) — [scripts/acceptance/electron-front-office-smoke.cjs:394](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L394>)
 
 Unresolved / external call sites: 0.
 
 
 **Related tests / acceptance harnesses:**
 
-- [scripts/acceptance/electron-front-office-smoke.cjs:391](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L391>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-front-office-smoke.cjs:418](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L418>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke.cjs:367](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L367>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-front-office-smoke.cjs:394](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L394>) — static-call-site; coverage not established.
 
-<a id="s-f22dd681c4bdb333"></a>
+<a id="s-927f277224490112"></a>
 
-## main.&lt;anonymous@370:26&gt;
+## main.&lt;anonymous@346:26&gt;
 
-[scripts/acceptance/electron-front-office-smoke.cjs:370](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L370>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-front-office-smoke.cjs:346](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L346>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1183,11 +1108,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-d569b9eca9124a2a"></a>
+<a id="s-c4b2b1402f2b6fe0"></a>
 
-## main.&lt;anonymous@390:23&gt;
+## main.&lt;anonymous@366:23&gt;
 
-[scripts/acceptance/electron-front-office-smoke.cjs:390](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L390>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-front-office-smoke.cjs:366](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L366>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1203,7 +1128,7 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [main.base](<electron-front-office-smoke.cjs.md#s-32e45f800e88dafc>) — [scripts/acceptance/electron-front-office-smoke.cjs:391](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L391>)
+- [main.base](<electron-front-office-smoke.cjs.md#s-25b4ac39f02ee0d7>) — [scripts/acceptance/electron-front-office-smoke.cjs:367](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L367>)
 
 **Called by (statically resolved):**
 
@@ -1216,11 +1141,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-79bcb4c55059da2b"></a>
+<a id="s-1d5d760a096d9752"></a>
 
-## main.&lt;anonymous@395:7&gt;
+## main.&lt;anonymous@371:7&gt;
 
-[scripts/acceptance/electron-front-office-smoke.cjs:395](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L395>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-front-office-smoke.cjs:371](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L371>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1249,11 +1174,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-97aee22fb392fe85"></a>
+<a id="s-68dfd6beb8f9cfb3"></a>
 
-## main.&lt;anonymous@405:26&gt;
+## main.&lt;anonymous@381:26&gt;
 
-[scripts/acceptance/electron-front-office-smoke.cjs:405](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L405>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-front-office-smoke.cjs:381](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L381>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1282,11 +1207,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-725326d387a68bd3"></a>
+<a id="s-1cbafc75c11357a3"></a>
 
-## main.&lt;anonymous@417:23&gt;
+## main.&lt;anonymous@393:23&gt;
 
-[scripts/acceptance/electron-front-office-smoke.cjs:417](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L417>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-front-office-smoke.cjs:393](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L393>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1302,7 +1227,7 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [main.base](<electron-front-office-smoke.cjs.md#s-32e45f800e88dafc>) — [scripts/acceptance/electron-front-office-smoke.cjs:418](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L418>)
+- [main.base](<electron-front-office-smoke.cjs.md#s-25b4ac39f02ee0d7>) — [scripts/acceptance/electron-front-office-smoke.cjs:394](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L394>)
 
 **Called by (statically resolved):**
 
@@ -1315,11 +1240,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-ce0a23f7f94b7fdc"></a>
+<a id="s-3c2f89c984612ab4"></a>
 
-## main.&lt;anonymous@426:24&gt;
+## main.&lt;anonymous@402:24&gt;
 
-[scripts/acceptance/electron-front-office-smoke.cjs:426](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L426>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-front-office-smoke.cjs:402](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L402>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1348,11 +1273,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-3313bda0e5a1bff5"></a>
+<a id="s-ebe12c6cf21bd793"></a>
 
-## &lt;anonymous@464:14&gt;
+## &lt;anonymous@440:14&gt;
 
-[scripts/acceptance/electron-front-office-smoke.cjs:464](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L464>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-front-office-smoke.cjs:440](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L440>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1376,7 +1301,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- console.error — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:465](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L465>)
+- console.error — external-or-dynamic-dispatch; [scripts/acceptance/electron-front-office-smoke.cjs:441](<../../../../../../scripts/acceptance/electron-front-office-smoke.cjs#L441>)
 
 **Related tests / acceptance harnesses:**
 

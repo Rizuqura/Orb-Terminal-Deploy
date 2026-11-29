@@ -9,14 +9,14 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 - [electron/ai/agents/entity-jurisdiction.cjs](<entity-jurisdiction.cjs.md#s-eea2b471c02fe3d5>) (Module)
 - [denied](<entity-jurisdiction.cjs.md#s-ec75dbd8b94ac8b1>) (FunctionDeclaration)
 - [jurisdiction](<entity-jurisdiction.cjs.md#s-55f9b7e048d43ef2>) (FunctionDeclaration)
-- [issueDispatch](<entity-jurisdiction.cjs.md#s-23dd0ba5b5db37d6>) (FunctionDeclaration)
-- [issueDispatch.&lt;anonymous@45:19&gt;](<entity-jurisdiction.cjs.md#s-79522a323d612aed>) (ArrowFunction)
-- [issueDispatch.assert](<entity-jurisdiction.cjs.md#s-51a33d4ddd65f6d5>) (ArrowFunction)
-- [assertDispatch](<entity-jurisdiction.cjs.md#s-2e353900b6f33ac0>) (FunctionDeclaration)
-- [revokeDispatch](<entity-jurisdiction.cjs.md#s-46292bfdb321b407>) (FunctionDeclaration)
-- [connectorMetadata](<entity-jurisdiction.cjs.md#s-b6a80bf6793f82d4>) (FunctionDeclaration)
-- [connectorMetadata.&lt;anonymous@114:7&gt;](<entity-jurisdiction.cjs.md#s-eb5d856dd2963948>) (ArrowFunction)
-- [connectorMetadata.&lt;anonymous@117:10&gt;](<entity-jurisdiction.cjs.md#s-bb30d3eb3d652ef7>) (ArrowFunction)
+- [issueDispatch](<entity-jurisdiction.cjs.md#s-67744a7d7606db18>) (FunctionDeclaration)
+- [issueDispatch.&lt;anonymous@42:19&gt;](<entity-jurisdiction.cjs.md#s-09be6f7ca2638319>) (ArrowFunction)
+- [issueDispatch.assert](<entity-jurisdiction.cjs.md#s-97267b976520f023>) (ArrowFunction)
+- [assertDispatch](<entity-jurisdiction.cjs.md#s-72cd2ae223f6b752>) (FunctionDeclaration)
+- [revokeDispatch](<entity-jurisdiction.cjs.md#s-2b9cc71d24144fdc>) (FunctionDeclaration)
+- [connectorMetadata](<entity-jurisdiction.cjs.md#s-fb7275c229a32a69>) (FunctionDeclaration)
+- [connectorMetadata.&lt;anonymous@111:7&gt;](<entity-jurisdiction.cjs.md#s-3a365cea8d80cdb4>) (ArrowFunction)
+- [connectorMetadata.&lt;anonymous@114:10&gt;](<entity-jurisdiction.cjs.md#s-1d95686647283744>) (ArrowFunction)
 
 <a id="s-eea2b471c02fe3d5"></a>
 
@@ -74,12 +74,12 @@ Returns: ModelRuntimeError (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [issueDispatch](<entity-jurisdiction.cjs.md#s-23dd0ba5b5db37d6>) — [electron/ai/agents/entity-jurisdiction.cjs:52](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L52>)
-- [issueDispatch.assert](<entity-jurisdiction.cjs.md#s-51a33d4ddd65f6d5>) — [electron/ai/agents/entity-jurisdiction.cjs:66](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L66>)
-- [issueDispatch.assert](<entity-jurisdiction.cjs.md#s-51a33d4ddd65f6d5>) — [electron/ai/agents/entity-jurisdiction.cjs:73](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L73>)
-- [issueDispatch.assert](<entity-jurisdiction.cjs.md#s-51a33d4ddd65f6d5>) — [electron/ai/agents/entity-jurisdiction.cjs:78](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L78>)
-- [issueDispatch.assert](<entity-jurisdiction.cjs.md#s-51a33d4ddd65f6d5>) — [electron/ai/agents/entity-jurisdiction.cjs:84](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L84>)
-- [assertDispatch](<entity-jurisdiction.cjs.md#s-2e353900b6f33ac0>) — [electron/ai/agents/entity-jurisdiction.cjs:95](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L95>)
+- [issueDispatch](<entity-jurisdiction.cjs.md#s-67744a7d7606db18>) — [electron/ai/agents/entity-jurisdiction.cjs:49](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L49>)
+- [issueDispatch.assert](<entity-jurisdiction.cjs.md#s-97267b976520f023>) — [electron/ai/agents/entity-jurisdiction.cjs:63](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L63>)
+- [issueDispatch.assert](<entity-jurisdiction.cjs.md#s-97267b976520f023>) — [electron/ai/agents/entity-jurisdiction.cjs:70](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L70>)
+- [issueDispatch.assert](<entity-jurisdiction.cjs.md#s-97267b976520f023>) — [electron/ai/agents/entity-jurisdiction.cjs:75](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L75>)
+- [issueDispatch.assert](<entity-jurisdiction.cjs.md#s-97267b976520f023>) — [electron/ai/agents/entity-jurisdiction.cjs:81](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L81>)
+- [assertDispatch](<entity-jurisdiction.cjs.md#s-72cd2ae223f6b752>) — [electron/ai/agents/entity-jurisdiction.cjs:92](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L92>)
 
 Unresolved / external call sites: 0.
 
@@ -115,8 +115,8 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [EntityAgentService.context](<entity-agents.cjs.md#s-af667f98349ddd78>) — [electron/ai/agents/entity-agents.cjs:718](<../../../../../../../electron/ai/agents/entity-agents.cjs#L718>)
-- [issueDispatch](<entity-jurisdiction.cjs.md#s-23dd0ba5b5db37d6>) — [electron/ai/agents/entity-jurisdiction.cjs:56](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L56>)
+- [EntityAgentService.context](<entity-agents.cjs.md#s-75e530c33cfe5d57>) — [electron/ai/agents/entity-agents.cjs:419](<../../../../../../../electron/ai/agents/entity-agents.cjs#L419>)
+- [issueDispatch](<entity-jurisdiction.cjs.md#s-67744a7d7606db18>) — [electron/ai/agents/entity-jurisdiction.cjs:53](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L53>)
 
 Unresolved / external call sites: 6.
 
@@ -131,11 +131,11 @@ Unresolved / external call sites: 6.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-23dd0ba5b5db37d6"></a>
+<a id="s-67744a7d7606db18"></a>
 
 ## issueDispatch
 
-[electron/ai/agents/entity-jurisdiction.cjs:37](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L37>) · FunctionDeclaration · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
+[electron/ai/agents/entity-jurisdiction.cjs:34](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L34>) · FunctionDeclaration · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
 
 Issues an in-process assignment grant, bound to the live Entity and applied graph. Neither renderer JSON nor model booleans can mint one.
 
@@ -153,41 +153,40 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [denied](<entity-jurisdiction.cjs.md#s-ec75dbd8b94ac8b1>) — [electron/ai/agents/entity-jurisdiction.cjs:52](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L52>)
-- [jurisdiction](<entity-jurisdiction.cjs.md#s-55f9b7e048d43ef2>) — [electron/ai/agents/entity-jurisdiction.cjs:56](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L56>)
+- [denied](<entity-jurisdiction.cjs.md#s-ec75dbd8b94ac8b1>) — [electron/ai/agents/entity-jurisdiction.cjs:49](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L49>)
+- [jurisdiction](<entity-jurisdiction.cjs.md#s-55f9b7e048d43ef2>) — [electron/ai/agents/entity-jurisdiction.cjs:53](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L53>)
 
 **Called by (statically resolved):**
 
-- [EntityAgentService.decide.&lt;anonymous@1239:27&gt;](<entity-agents.cjs.md#s-b34d125c0675ddf4>) — [electron/ai/agents/entity-agents.cjs:1261](<../../../../../../../electron/ai/agents/entity-agents.cjs#L1261>)
-- [EntityAgentService.send](<entity-agents.cjs.md#s-606ff3968c11b3f5>) — [electron/ai/agents/entity-agents.cjs:1511](<../../../../../../../electron/ai/agents/entity-agents.cjs#L1511>)
+- [EntityAgentService.send](<entity-agents.cjs.md#s-0fdbcffdd7f01488>) — [electron/ai/agents/entity-agents.cjs:570](<../../../../../../../electron/ai/agents/entity-agents.cjs#L570>)
 
 Unresolved / external call sites: 9.
 
-- randomUUID — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:42](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L42>)
-- service.binding — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:47](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L47>)
+- randomUUID — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:39](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L39>)
+- service.binding — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:44](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L44>)
+- JSON.stringify — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:47](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L47>)
+- JSON.stringify — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:47](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L47>)
 - JSON.stringify — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:50](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L50>)
-- JSON.stringify — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:50](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L50>)
-- JSON.stringify — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:53](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L53>)
-- fs.realpath — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:55](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L55>)
-- Object.freeze — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:57](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L57>)
-- grants.add — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:88](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L88>)
+- fs.realpath — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:52](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L52>)
+- Object.freeze — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:54](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L54>)
+- grants.add — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:85](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L85>)
 - 1 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-79522a323d612aed"></a>
+<a id="s-09be6f7ca2638319"></a>
 
-## issueDispatch.&lt;anonymous@45:19&gt;
+## issueDispatch.&lt;anonymous@42:19&gt;
 
-[electron/ai/agents/entity-jurisdiction.cjs:45](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L45>) · ArrowFunction · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
+[electron/ai/agents/entity-jurisdiction.cjs:42](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L42>) · ArrowFunction · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [issueDispatch](<entity-jurisdiction.cjs.md#s-23dd0ba5b5db37d6>).
+Lexical owner: [issueDispatch](<entity-jurisdiction.cjs.md#s-67744a7d7606db18>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -211,17 +210,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-51a33d4ddd65f6d5"></a>
+<a id="s-97267b976520f023"></a>
 
 ## issueDispatch.assert
 
-[electron/ai/agents/entity-jurisdiction.cjs:65](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L65>) · ArrowFunction · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
+[electron/ai/agents/entity-jurisdiction.cjs:62](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L62>) · ArrowFunction · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
 
 Revalidates membership, navigation and graph at every privileged boundary, including after asynchronous provider work.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [issueDispatch](<entity-jurisdiction.cjs.md#s-23dd0ba5b5db37d6>).
+Lexical owner: [issueDispatch](<entity-jurisdiction.cjs.md#s-67744a7d7606db18>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -231,11 +230,11 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [denied](<entity-jurisdiction.cjs.md#s-ec75dbd8b94ac8b1>) — [electron/ai/agents/entity-jurisdiction.cjs:66](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L66>)
-- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/agents/entity-jurisdiction.cjs:68](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L68>)
-- [denied](<entity-jurisdiction.cjs.md#s-ec75dbd8b94ac8b1>) — [electron/ai/agents/entity-jurisdiction.cjs:73](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L73>)
-- [denied](<entity-jurisdiction.cjs.md#s-ec75dbd8b94ac8b1>) — [electron/ai/agents/entity-jurisdiction.cjs:78](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L78>)
-- [denied](<entity-jurisdiction.cjs.md#s-ec75dbd8b94ac8b1>) — [electron/ai/agents/entity-jurisdiction.cjs:84](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L84>)
+- [denied](<entity-jurisdiction.cjs.md#s-ec75dbd8b94ac8b1>) — [electron/ai/agents/entity-jurisdiction.cjs:63](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L63>)
+- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/agents/entity-jurisdiction.cjs:65](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L65>)
+- [denied](<entity-jurisdiction.cjs.md#s-ec75dbd8b94ac8b1>) — [electron/ai/agents/entity-jurisdiction.cjs:70](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L70>)
+- [denied](<entity-jurisdiction.cjs.md#s-ec75dbd8b94ac8b1>) — [electron/ai/agents/entity-jurisdiction.cjs:75](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L75>)
+- [denied](<entity-jurisdiction.cjs.md#s-ec75dbd8b94ac8b1>) — [electron/ai/agents/entity-jurisdiction.cjs:81](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L81>)
 
 **Called by (statically resolved):**
 
@@ -243,22 +242,22 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 6.
 
-- grants.has — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:66](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L66>)
-- service.root — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:72](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L72>)
-- fs.realpath — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:73](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L73>)
-- service.binding — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:76](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L76>)
-- JSON.stringify — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:81](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L81>)
-- scope.assert — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:85](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L85>)
+- grants.has — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:63](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L63>)
+- service.root — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:69](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L69>)
+- fs.realpath — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:70](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L70>)
+- service.binding — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:73](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L73>)
+- JSON.stringify — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:78](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L78>)
+- scope.assert — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:82](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L82>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-2e353900b6f33ac0"></a>
+<a id="s-72cd2ae223f6b752"></a>
 
 ## assertDispatch
 
-[electron/ai/agents/entity-jurisdiction.cjs:94](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L94>) · FunctionDeclaration · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
+[electron/ai/agents/entity-jurisdiction.cjs:91](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L91>) · FunctionDeclaration · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
 
 Rejects fabricated/revoked dispatch objects before starting any worker LLM task.
 
@@ -277,26 +276,26 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [denied](<entity-jurisdiction.cjs.md#s-ec75dbd8b94ac8b1>) — [electron/ai/agents/entity-jurisdiction.cjs:95](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L95>)
+- [denied](<entity-jurisdiction.cjs.md#s-ec75dbd8b94ac8b1>) — [electron/ai/agents/entity-jurisdiction.cjs:92](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L92>)
 
 **Called by (statically resolved):**
 
-- [EntityAgentService.sendTurn](<entity-agents.cjs.md#s-680c60784ebeb982>) — [electron/ai/agents/entity-agents.cjs:1573](<../../../../../../../electron/ai/agents/entity-agents.cjs#L1573>)
+- [EntityAgentService.sendTurn](<entity-agents.cjs.md#s-c68b9bb18b5ff4bf>) — [electron/ai/agents/entity-agents.cjs:625](<../../../../../../../electron/ai/agents/entity-agents.cjs#L625>)
 
 Unresolved / external call sites: 2.
 
-- grants.has — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:95](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L95>)
-- grant.assert — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:96](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L96>)
+- grants.has — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:92](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L92>)
+- grant.assert — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:93](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L93>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-46292bfdb321b407"></a>
+<a id="s-2b9cc71d24144fdc"></a>
 
 ## revokeDispatch
 
-[electron/ai/agents/entity-jurisdiction.cjs:100](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L100>) · FunctionDeclaration · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
+[electron/ai/agents/entity-jurisdiction.cjs:97](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L97>) · FunctionDeclaration · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
 
 Ends one dispatch lifecycle; retained callbacks cannot initiate autonomous follow-up work.
 
@@ -318,22 +317,21 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [EntityAgentService.decide.&lt;anonymous@1239:27&gt;](<entity-agents.cjs.md#s-b34d125c0675ddf4>) — [electron/ai/agents/entity-agents.cjs:1279](<../../../../../../../electron/ai/agents/entity-agents.cjs#L1279>)
-- [EntityAgentService.send](<entity-agents.cjs.md#s-606ff3968c11b3f5>) — [electron/ai/agents/entity-agents.cjs:1560](<../../../../../../../electron/ai/agents/entity-agents.cjs#L1560>)
+- [EntityAgentService.send](<entity-agents.cjs.md#s-0fdbcffdd7f01488>) — [electron/ai/agents/entity-agents.cjs:612](<../../../../../../../electron/ai/agents/entity-agents.cjs#L612>)
 
 Unresolved / external call sites: 1.
 
-- grants.delete — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:101](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L101>)
+- grants.delete — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:98](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L98>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-b6a80bf6793f82d4"></a>
+<a id="s-fb7275c229a32a69"></a>
 
 ## connectorMetadata
 
-[electron/ai/agents/entity-jurisdiction.cjs:105](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L105>) · FunctionDeclaration · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
+[electron/ai/agents/entity-jurisdiction.cjs:102](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L102>) · FunctionDeclaration · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
 
 Exposes only relationship endpoints and labels already visible in WorldView. Free-form definitions/private neighbor state never cross this boundary.
 
@@ -352,33 +350,33 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [loadConnectors](<../../domains/worldview/repositories/legacy-connection-store.cjs.md#s-2937b562dd1ce8b4>) — [electron/ai/agents/entity-jurisdiction.cjs:106](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L106>)
-- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/agents/entity-jurisdiction.cjs:108](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L108>)
+- [loadConnectors](<../../domains/worldview/repositories/legacy-connection-store.cjs.md#s-2937b562dd1ce8b4>) — [electron/ai/agents/entity-jurisdiction.cjs:103](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L103>)
+- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/agents/entity-jurisdiction.cjs:105](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L105>)
 
 **Called by (statically resolved):**
 
-- [EntityAgentService.toolRuntime.dispatch](<entity-agents.cjs.md#s-c10c2134a7cd7043>) — [electron/ai/agents/entity-agents.cjs:1322](<../../../../../../../electron/ai/agents/entity-agents.cjs#L1322>)
+- [EntityAgentService.toolRuntime.dispatch](<entity-agents.cjs.md#s-fb660109bbaaa6dd>) — [electron/ai/agents/entity-agents.cjs:511](<../../../../../../../electron/ai/agents/entity-agents.cjs#L511>)
 
 Unresolved / external call sites: 2.
 
-- connectors .filter( (link) =&gt; link.sourceEntityId === entityId &#124;&#124; link.targetEntityId === entityId, ) .map — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:112](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L112>)
-- connectors .filter — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:112](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L112>)
+- connectors .filter( (link) =&gt; link.sourceEntityId === entityId &#124;&#124; link.targetEntityId === entityId, ) .map — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:109](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L109>)
+- connectors .filter — external-or-dynamic-dispatch; [electron/ai/agents/entity-jurisdiction.cjs:109](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L109>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-eb5d856dd2963948"></a>
+<a id="s-3a365cea8d80cdb4"></a>
 
-## connectorMetadata.&lt;anonymous@114:7&gt;
+## connectorMetadata.&lt;anonymous@111:7&gt;
 
-[electron/ai/agents/entity-jurisdiction.cjs:114](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L114>) · ArrowFunction · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
+[electron/ai/agents/entity-jurisdiction.cjs:111](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L111>) · ArrowFunction · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [connectorMetadata](<entity-jurisdiction.cjs.md#s-b6a80bf6793f82d4>).
+Lexical owner: [connectorMetadata](<entity-jurisdiction.cjs.md#s-fb7275c229a32a69>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -401,17 +399,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-bb30d3eb3d652ef7"></a>
+<a id="s-1d95686647283744"></a>
 
-## connectorMetadata.&lt;anonymous@117:10&gt;
+## connectorMetadata.&lt;anonymous@114:10&gt;
 
-[electron/ai/agents/entity-jurisdiction.cjs:117](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L117>) · ArrowFunction · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
+[electron/ai/agents/entity-jurisdiction.cjs:114](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L114>) · ArrowFunction · production · [Assigned Agents and jurisdiction](<../../../../../modules/agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [connectorMetadata](<entity-jurisdiction.cjs.md#s-b6a80bf6793f82d4>).
+Lexical owner: [connectorMetadata](<entity-jurisdiction.cjs.md#s-fb7275c229a32a69>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |

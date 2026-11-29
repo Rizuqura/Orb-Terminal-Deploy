@@ -56,26 +56,26 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 - [ChatService.checkConversation](<chat-service.cjs.md#s-b2ee26ffc31d1af4>) (MethodDeclaration)
 - [ChatService.create](<chat-service.cjs.md#s-a451abff9275ccde>) (MethodDeclaration)
 - [ChatService.create.&lt;anonymous@296:27&gt;](<chat-service.cjs.md#s-f9fdaa7c9353ecf7>) (ArrowFunction)
-- [ChatService.create.&lt;anonymous@296:27&gt;.&lt;anonymous@318:9&gt;](<chat-service.cjs.md#s-84e449afbb83a4a8>) (ArrowFunction)
-- [ChatService.rename](<chat-service.cjs.md#s-64f964f454b33271>) (MethodDeclaration)
-- [ChatService.rename.&lt;anonymous@352:27&gt;](<chat-service.cjs.md#s-1cf220da1ee19b9a>) (ArrowFunction)
-- [ChatService.rename.&lt;anonymous@352:27&gt;.&lt;anonymous@353:68&gt;](<chat-service.cjs.md#s-f2758383fd037338>) (ArrowFunction)
-- [ChatService.remove](<chat-service.cjs.md#s-3e85605d9a2ef2e9>) (MethodDeclaration)
-- [ChatService.remove.&lt;anonymous@359:27&gt;](<chat-service.cjs.md#s-78a1fba9f2e2627b>) (ArrowFunction)
-- [ChatService.deleteMessage](<chat-service.cjs.md#s-ac35e7f3c462643d>) (MethodDeclaration)
-- [ChatService.deleteMessage.&lt;anonymous@367:27&gt;](<chat-service.cjs.md#s-71a294f12d3b8325>) (ArrowFunction)
-- [ChatService.deleteMessage.&lt;anonymous@367:27&gt;.&lt;anonymous@368:68&gt;](<chat-service.cjs.md#s-b5475361083fc40b>) (ArrowFunction)
-- [ChatService.deleteMessage.&lt;anonymous@367:27&gt;.&lt;anonymous@368:68&gt;.&lt;anonymous@370:11&gt;](<chat-service.cjs.md#s-e4eafc05fa96dccc>) (ArrowFunction)
-- [ChatService.deleteMessage.&lt;anonymous@367:27&gt;.&lt;anonymous@368:68&gt;.&lt;anonymous@375:13&gt;](<chat-service.cjs.md#s-101741486f80cf3e>) (ArrowFunction)
-- [ChatService.deleteMessage.&lt;anonymous@367:27&gt;.&lt;anonymous@368:68&gt;.&lt;anonymous@379:13&gt;](<chat-service.cjs.md#s-3e561592bddc6d3d>) (ArrowFunction)
-- [ChatService.deleteMessage.&lt;anonymous@367:27&gt;.&lt;anonymous@368:68&gt;.&lt;anonymous@383:13&gt;](<chat-service.cjs.md#s-d2035a21ec2bc9bb>) (ArrowFunction)
-- [ChatService.clear](<chat-service.cjs.md#s-629518d62dc91eac>) (MethodDeclaration)
-- [ChatService.clear.&lt;anonymous@391:27&gt;](<chat-service.cjs.md#s-95770014299dcbc6>) (ArrowFunction)
-- [ChatService.resume](<chat-service.cjs.md#s-6b62ce1e48251c45>) (MethodDeclaration)
-- [ChatService.resume.&lt;anonymous@399:27&gt;](<chat-service.cjs.md#s-d2cab72c903b9bd6>) (ArrowFunction)
-- [ChatService.gatewayActivity](<chat-service.cjs.md#s-497183a55598aa18>) (MethodDeclaration)
-- [ChatService.refreshSource](<chat-service.cjs.md#s-524d1b1ff329ef56>) (MethodDeclaration)
-- [ChatService.run](<chat-service.cjs.md#s-bed13c7861a5021f>) (MethodDeclaration)
+- [ChatService.create.&lt;anonymous@296:27&gt;.&lt;anonymous@317:9&gt;](<chat-service.cjs.md#s-735b941ffef92106>) (ArrowFunction)
+- [ChatService.rename](<chat-service.cjs.md#s-553d1e560401301b>) (MethodDeclaration)
+- [ChatService.rename.&lt;anonymous@350:27&gt;](<chat-service.cjs.md#s-185923b09b117fb6>) (ArrowFunction)
+- [ChatService.rename.&lt;anonymous@350:27&gt;.&lt;anonymous@351:68&gt;](<chat-service.cjs.md#s-343b82b60a705f3a>) (ArrowFunction)
+- [ChatService.remove](<chat-service.cjs.md#s-07c23281c215b0cc>) (MethodDeclaration)
+- [ChatService.remove.&lt;anonymous@357:27&gt;](<chat-service.cjs.md#s-8fe482d62d8f8c2f>) (ArrowFunction)
+- [ChatService.deleteMessage](<chat-service.cjs.md#s-4e4f483cbacdd677>) (MethodDeclaration)
+- [ChatService.deleteMessage.&lt;anonymous@365:27&gt;](<chat-service.cjs.md#s-d0cc14850496e9b3>) (ArrowFunction)
+- [ChatService.deleteMessage.&lt;anonymous@365:27&gt;.&lt;anonymous@366:68&gt;](<chat-service.cjs.md#s-84024e1288a82233>) (ArrowFunction)
+- [ChatService.deleteMessage.&lt;anonymous@365:27&gt;.&lt;anonymous@366:68&gt;.&lt;anonymous@368:11&gt;](<chat-service.cjs.md#s-5eff90541544bcb3>) (ArrowFunction)
+- [ChatService.deleteMessage.&lt;anonymous@365:27&gt;.&lt;anonymous@366:68&gt;.&lt;anonymous@373:13&gt;](<chat-service.cjs.md#s-d91c11665070d11a>) (ArrowFunction)
+- [ChatService.deleteMessage.&lt;anonymous@365:27&gt;.&lt;anonymous@366:68&gt;.&lt;anonymous@377:13&gt;](<chat-service.cjs.md#s-ae30e6f4b1e32ffb>) (ArrowFunction)
+- [ChatService.deleteMessage.&lt;anonymous@365:27&gt;.&lt;anonymous@366:68&gt;.&lt;anonymous@381:13&gt;](<chat-service.cjs.md#s-17854497b5ab357a>) (ArrowFunction)
+- [ChatService.clear](<chat-service.cjs.md#s-961d17c3cdb6fcad>) (MethodDeclaration)
+- [ChatService.clear.&lt;anonymous@389:27&gt;](<chat-service.cjs.md#s-59a8eac79beaa251>) (ArrowFunction)
+- [ChatService.resume](<chat-service.cjs.md#s-481d4316b2efb5af>) (MethodDeclaration)
+- [ChatService.resume.&lt;anonymous@397:27&gt;](<chat-service.cjs.md#s-4dfc87f5e1222462>) (ArrowFunction)
+- [ChatService.gatewayActivity](<chat-service.cjs.md#s-4a967af8236bf775>) (MethodDeclaration)
+- [ChatService.refreshSource](<chat-service.cjs.md#s-2b7b863226cb563c>) (MethodDeclaration)
+- [ChatService.run](<chat-service.cjs.md#s-cd92f870d11b7a30>) (MethodDeclaration)
 
 <a id="s-329f94f0802644aa"></a>
 
@@ -150,8 +150,8 @@ Returns: void (compiler-inferred). Implementation present.
 - [ChatService.renameBox](<chat-service.cjs.md#s-a90485bdc3d618df>) — [electron/ai/chat/chat-service.cjs:166](<../../../../../../../electron/ai/chat/chat-service.cjs#L166>)
 - [ChatService.editBox](<chat-service.cjs.md#s-70c1e46e565501d1>) — [electron/ai/chat/chat-service.cjs:186](<../../../../../../../electron/ai/chat/chat-service.cjs#L186>)
 - [ChatService.create.&lt;anonymous@296:27&gt;](<chat-service.cjs.md#s-f9fdaa7c9353ecf7>) — [electron/ai/chat/chat-service.cjs:297](<../../../../../../../electron/ai/chat/chat-service.cjs#L297>)
-- [ChatService.rename](<chat-service.cjs.md#s-64f964f454b33271>) — [electron/ai/chat/chat-service.cjs:342](<../../../../../../../electron/ai/chat/chat-service.cjs#L342>)
-- [ChatService.deleteMessage](<chat-service.cjs.md#s-ac35e7f3c462643d>) — [electron/ai/chat/chat-service.cjs:364](<../../../../../../../electron/ai/chat/chat-service.cjs#L364>)
+- [ChatService.rename](<chat-service.cjs.md#s-553d1e560401301b>) — [electron/ai/chat/chat-service.cjs:340](<../../../../../../../electron/ai/chat/chat-service.cjs#L340>)
+- [ChatService.deleteMessage](<chat-service.cjs.md#s-4e4f483cbacdd677>) — [electron/ai/chat/chat-service.cjs:362](<../../../../../../../electron/ai/chat/chat-service.cjs#L362>)
 
 Unresolved / external call sites: 3.
 
@@ -273,20 +273,19 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 - [&lt;anonymous@47:73&gt;](<../../agent-memory-binding.test.cjs.md#s-61ae54a0c87dddd3>) — [electron/agent-memory-binding.test.cjs:49](<../../../../../../../electron/agent-memory-binding.test.cjs#L49>)
 - [&lt;anonymous@29:92&gt;](<../backend-audit.test.cjs.md#s-87b902a6081586c7>) — [electron/ai/backend-audit.test.cjs:30](<../../../../../../../electron/ai/backend-audit.test.cjs#L30>)
-- [&lt;anonymous@159:87&gt;](<../backend-audit.test.cjs.md#s-b10635eafc1a383a>) — [electron/ai/backend-audit.test.cjs:160](<../../../../../../../electron/ai/backend-audit.test.cjs#L160>)
-- [&lt;anonymous@198:69&gt;](<../backend-audit.test.cjs.md#s-32ef6162255076f5>) — [electron/ai/backend-audit.test.cjs:199](<../../../../../../../electron/ai/backend-audit.test.cjs#L199>)
-- [&lt;anonymous@82:96&gt;](<../backend-reset.test.cjs.md#s-f038b3029e6ca643>) — [electron/ai/backend-reset.test.cjs:84](<../../../../../../../electron/ai/backend-reset.test.cjs#L84>)
+- [&lt;anonymous@156:87&gt;](<../backend-audit.test.cjs.md#s-8e1d7c01b8e3472a>) — [electron/ai/backend-audit.test.cjs:157](<../../../../../../../electron/ai/backend-audit.test.cjs#L157>)
+- [&lt;anonymous@195:69&gt;](<../backend-audit.test.cjs.md#s-fe91d295ce90e600>) — [electron/ai/backend-audit.test.cjs:196](<../../../../../../../electron/ai/backend-audit.test.cjs#L196>)
+- [&lt;anonymous@80:96&gt;](<../backend-reset.test.cjs.md#s-2df08fac5f389749>) — [electron/ai/backend-reset.test.cjs:82](<../../../../../../../electron/ai/backend-reset.test.cjs#L82>)
 - [fixture](<../context-box-store.test.cjs.md#s-25f4e50a6db2a692>) — [electron/ai/context-box-store.test.cjs:17](<../../../../../../../electron/ai/context-box-store.test.cjs#L17>)
 - [&lt;anonymous@38:90&gt;](<../context-box-store.test.cjs.md#s-659c3f9847e7bbef>) — [electron/ai/context-box-store.test.cjs:58](<../../../../../../../electron/ai/context-box-store.test.cjs#L58>)
 - [&lt;anonymous@80:97&gt;](<../context-box-store.test.cjs.md#s-f04950e00fe9ddb0>) — [electron/ai/context-box-store.test.cjs:95](<../../../../../../../electron/ai/context-box-store.test.cjs#L95>)
 - [&lt;anonymous@163:116&gt;](<../context-box-store.test.cjs.md#s-c92dbcdb339d4693>) — [electron/ai/context-box-store.test.cjs:207](<../../../../../../../electron/ai/context-box-store.test.cjs#L207>)
 - [fixture](<../front-office-engine.test.cjs.md#s-0e4dc7d14af42df8>) — [electron/ai/front-office-engine.test.cjs:270](<../../../../../../../electron/ai/front-office-engine.test.cjs#L270>)
-- [&lt;anonymous@908:86&gt;](<../front-office-engine.test.cjs.md#s-b39422ca35f5da3d>) — [electron/ai/front-office-engine.test.cjs:922](<../../../../../../../electron/ai/front-office-engine.test.cjs#L922>)
+- [&lt;anonymous@910:86&gt;](<../front-office-engine.test.cjs.md#s-8546f81e67bf39c0>) — [electron/ai/front-office-engine.test.cjs:924](<../../../../../../../electron/ai/front-office-engine.test.cjs#L924>)
 - [&lt;anonymous@163:22&gt;](<../../main.cjs.md#s-2232a6bfcb723f81>) — [electron/main.cjs:232](<../../../../../../../electron/main.cjs#L232>)
 - [main](<../../../scripts/chat-live-acceptance.cjs.md#s-37e0176fb42530c3>) — [scripts/chat-live-acceptance.cjs:65](<../../../../../../../scripts/chat-live-acceptance.cjs#L65>)
 - [main](<../../../scripts/chat-live-acceptance.cjs.md#s-37e0176fb42530c3>) — [scripts/chat-live-acceptance.cjs:244](<../../../../../../../scripts/chat-live-acceptance.cjs#L244>)
 - [main](<../../../scripts/dataset-live-acceptance.cjs.md#s-926d3fce0595b737>) — [scripts/dataset-live-acceptance.cjs:21](<../../../../../../../scripts/dataset-live-acceptance.cjs#L21>)
-- [main](<../../../scripts/engine-chat-live.cjs.md#s-d9d25d752f6311a1>) — [scripts/engine-chat-live.cjs:99](<../../../../../../../scripts/engine-chat-live.cjs#L99>)
 - [&lt;anonymous@14:2&gt;](<../../../scripts/statistics-live-acceptance.cjs.md#s-771764a0f9e6c967>) — [scripts/statistics-live-acceptance.cjs:31](<../../../../../../../scripts/statistics-live-acceptance.cjs#L31>)
 
 Unresolved / external call sites: 2.
@@ -298,15 +297,15 @@ Unresolved / external call sites: 2.
 
 - [electron/agent-memory-binding.test.cjs:49](<../../../../../../../electron/agent-memory-binding.test.cjs#L49>) — static-call-site; coverage not established.
 - [electron/ai/backend-audit.test.cjs:30](<../../../../../../../electron/ai/backend-audit.test.cjs#L30>) — static-call-site; coverage not established.
-- [electron/ai/backend-audit.test.cjs:160](<../../../../../../../electron/ai/backend-audit.test.cjs#L160>) — static-call-site; coverage not established.
-- [electron/ai/backend-audit.test.cjs:199](<../../../../../../../electron/ai/backend-audit.test.cjs#L199>) — static-call-site; coverage not established.
-- [electron/ai/backend-reset.test.cjs:84](<../../../../../../../electron/ai/backend-reset.test.cjs#L84>) — static-call-site; coverage not established.
+- [electron/ai/backend-audit.test.cjs:157](<../../../../../../../electron/ai/backend-audit.test.cjs#L157>) — static-call-site; coverage not established.
+- [electron/ai/backend-audit.test.cjs:196](<../../../../../../../electron/ai/backend-audit.test.cjs#L196>) — static-call-site; coverage not established.
+- [electron/ai/backend-reset.test.cjs:82](<../../../../../../../electron/ai/backend-reset.test.cjs#L82>) — static-call-site; coverage not established.
 - [electron/ai/context-box-store.test.cjs:17](<../../../../../../../electron/ai/context-box-store.test.cjs#L17>) — static-call-site; coverage not established.
 - [electron/ai/context-box-store.test.cjs:58](<../../../../../../../electron/ai/context-box-store.test.cjs#L58>) — static-call-site; coverage not established.
 - [electron/ai/context-box-store.test.cjs:95](<../../../../../../../electron/ai/context-box-store.test.cjs#L95>) — static-call-site; coverage not established.
 - [electron/ai/context-box-store.test.cjs:207](<../../../../../../../electron/ai/context-box-store.test.cjs#L207>) — static-call-site; coverage not established.
 - [electron/ai/front-office-engine.test.cjs:270](<../../../../../../../electron/ai/front-office-engine.test.cjs#L270>) — static-call-site; coverage not established.
-- [electron/ai/front-office-engine.test.cjs:922](<../../../../../../../electron/ai/front-office-engine.test.cjs#L922>) — static-call-site; coverage not established.
+- [electron/ai/front-office-engine.test.cjs:924](<../../../../../../../electron/ai/front-office-engine.test.cjs#L924>) — static-call-site; coverage not established.
 - [scripts/chat-live-acceptance.cjs:65](<../../../../../../../scripts/chat-live-acceptance.cjs#L65>) — static-call-site; coverage not established.
 - [scripts/chat-live-acceptance.cjs:244](<../../../../../../../scripts/chat-live-acceptance.cjs#L244>) — static-call-site; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:21](<../../../../../../../scripts/dataset-live-acceptance.cjs#L21>) — static-call-site; coverage not established.
@@ -353,13 +352,13 @@ Returns: unknown (compiler-inferred). Implementation present.
 - [ChatService.editBox.&lt;anonymous@194:27&gt;](<chat-service.cjs.md#s-d5c6f778580052fa>) — [electron/ai/chat/chat-service.cjs:195](<../../../../../../../electron/ai/chat/chat-service.cjs#L195>)
 - [ChatService.boundScope](<chat-service.cjs.md#s-8597f875e9166aee>) — [electron/ai/chat/chat-service.cjs:243](<../../../../../../../electron/ai/chat/chat-service.cjs#L243>)
 - [ChatService.checkConversation](<chat-service.cjs.md#s-b2ee26ffc31d1af4>) — [electron/ai/chat/chat-service.cjs:293](<../../../../../../../electron/ai/chat/chat-service.cjs#L293>)
-- [ChatService.create.&lt;anonymous@296:27&gt;](<chat-service.cjs.md#s-f9fdaa7c9353ecf7>) — [electron/ai/chat/chat-service.cjs:316](<../../../../../../../electron/ai/chat/chat-service.cjs#L316>)
-- [ChatService.rename.&lt;anonymous@352:27&gt;](<chat-service.cjs.md#s-1cf220da1ee19b9a>) — [electron/ai/chat/chat-service.cjs:353](<../../../../../../../electron/ai/chat/chat-service.cjs#L353>)
-- [ChatService.remove.&lt;anonymous@359:27&gt;](<chat-service.cjs.md#s-78a1fba9f2e2627b>) — [electron/ai/chat/chat-service.cjs:360](<../../../../../../../electron/ai/chat/chat-service.cjs#L360>)
-- [ChatService.deleteMessage.&lt;anonymous@367:27&gt;](<chat-service.cjs.md#s-71a294f12d3b8325>) — [electron/ai/chat/chat-service.cjs:368](<../../../../../../../electron/ai/chat/chat-service.cjs#L368>)
-- [ChatService.clear.&lt;anonymous@391:27&gt;](<chat-service.cjs.md#s-95770014299dcbc6>) — [electron/ai/chat/chat-service.cjs:392](<../../../../../../../electron/ai/chat/chat-service.cjs#L392>)
-- [ChatService.resume.&lt;anonymous@399:27&gt;](<chat-service.cjs.md#s-d2cab72c903b9bd6>) — [electron/ai/chat/chat-service.cjs:400](<../../../../../../../electron/ai/chat/chat-service.cjs#L400>)
-- [&lt;anonymous@908:86&gt;](<../front-office-engine.test.cjs.md#s-b39422ca35f5da3d>) — [electron/ai/front-office-engine.test.cjs:923](<../../../../../../../electron/ai/front-office-engine.test.cjs#L923>)
+- [ChatService.create.&lt;anonymous@296:27&gt;](<chat-service.cjs.md#s-f9fdaa7c9353ecf7>) — [electron/ai/chat/chat-service.cjs:315](<../../../../../../../electron/ai/chat/chat-service.cjs#L315>)
+- [ChatService.rename.&lt;anonymous@350:27&gt;](<chat-service.cjs.md#s-185923b09b117fb6>) — [electron/ai/chat/chat-service.cjs:351](<../../../../../../../electron/ai/chat/chat-service.cjs#L351>)
+- [ChatService.remove.&lt;anonymous@357:27&gt;](<chat-service.cjs.md#s-8fe482d62d8f8c2f>) — [electron/ai/chat/chat-service.cjs:358](<../../../../../../../electron/ai/chat/chat-service.cjs#L358>)
+- [ChatService.deleteMessage.&lt;anonymous@365:27&gt;](<chat-service.cjs.md#s-d0cc14850496e9b3>) — [electron/ai/chat/chat-service.cjs:366](<../../../../../../../electron/ai/chat/chat-service.cjs#L366>)
+- [ChatService.clear.&lt;anonymous@389:27&gt;](<chat-service.cjs.md#s-59a8eac79beaa251>) — [electron/ai/chat/chat-service.cjs:390](<../../../../../../../electron/ai/chat/chat-service.cjs#L390>)
+- [ChatService.resume.&lt;anonymous@397:27&gt;](<chat-service.cjs.md#s-4dfc87f5e1222462>) — [electron/ai/chat/chat-service.cjs:398](<../../../../../../../electron/ai/chat/chat-service.cjs#L398>)
+- [&lt;anonymous@910:86&gt;](<../front-office-engine.test.cjs.md#s-8546f81e67bf39c0>) — [electron/ai/front-office-engine.test.cjs:925](<../../../../../../../electron/ai/front-office-engine.test.cjs#L925>)
 
 Unresolved / external call sites: 5.
 
@@ -371,7 +370,7 @@ Unresolved / external call sites: 5.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/front-office-engine.test.cjs:923](<../../../../../../../electron/ai/front-office-engine.test.cjs#L923>) — static-call-site; coverage not established.
+- [electron/ai/front-office-engine.test.cjs:925](<../../../../../../../electron/ai/front-office-engine.test.cjs#L925>) — static-call-site; coverage not established.
 - [electron/agent-memory-binding.test.cjs:11](<../../../../../../../electron/agent-memory-binding.test.cjs#L11>) — file-import-only; coverage not established.
 - [electron/ai/backend-audit.test.cjs:7](<../../../../../../../electron/ai/backend-audit.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:7](<../../../../../../../electron/ai/backend-reset.test.cjs#L7>) — file-import-only; coverage not established.
@@ -401,8 +400,8 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [ConversationStore.constructor](<conversation-store.cjs.md#s-631f8ddda278645a>) — [electron/ai/chat/chat-service.cjs:39](<../../../../../../../electron/ai/chat/chat-service.cjs#L39>)
-- [ConversationStore.recover](<conversation-store.cjs.md#s-227f9d841d011418>) — [electron/ai/chat/chat-service.cjs:42](<../../../../../../../electron/ai/chat/chat-service.cjs#L42>)
+- [ConversationStore.constructor](<conversation-store.cjs.md#s-c6a46041c80b8bba>) — [electron/ai/chat/chat-service.cjs:39](<../../../../../../../electron/ai/chat/chat-service.cjs#L39>)
+- [ConversationStore.recover](<conversation-store.cjs.md#s-5ef447f99092448c>) — [electron/ai/chat/chat-service.cjs:42](<../../../../../../../electron/ai/chat/chat-service.cjs#L42>)
 - [ContextBoxStore.constructor](<../context-box-store.cjs.md#s-1bf51cf1ae5b9ae0>) — [electron/ai/chat/chat-service.cjs:43](<../../../../../../../electron/ai/chat/chat-service.cjs#L43>)
 
 **Called by (statically resolved):**
@@ -443,7 +442,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [readModelRun](<../run-store.cjs.md#s-260afe334a71b9ae>) — [electron/ai/chat/chat-service.cjs:40](<../../../../../../../electron/ai/chat/chat-service.cjs#L40>)
+- [readModelRun](<../run-store.cjs.md#s-75a890877dc85513>) — [electron/ai/chat/chat-service.cjs:40](<../../../../../../../electron/ai/chat/chat-service.cjs#L40>)
 
 **Called by (statically resolved):**
 
@@ -575,11 +574,11 @@ Returns: unknown (compiler-inferred). Implementation present.
 - [ChatService.renameBox](<chat-service.cjs.md#s-a90485bdc3d618df>) — [electron/ai/chat/chat-service.cjs:167](<../../../../../../../electron/ai/chat/chat-service.cjs#L167>)
 - [ChatService.editBox](<chat-service.cjs.md#s-70c1e46e565501d1>) — [electron/ai/chat/chat-service.cjs:194](<../../../../../../../electron/ai/chat/chat-service.cjs#L194>)
 - [ChatService.create](<chat-service.cjs.md#s-a451abff9275ccde>) — [electron/ai/chat/chat-service.cjs:296](<../../../../../../../electron/ai/chat/chat-service.cjs#L296>)
-- [ChatService.rename](<chat-service.cjs.md#s-64f964f454b33271>) — [electron/ai/chat/chat-service.cjs:352](<../../../../../../../electron/ai/chat/chat-service.cjs#L352>)
-- [ChatService.remove](<chat-service.cjs.md#s-3e85605d9a2ef2e9>) — [electron/ai/chat/chat-service.cjs:359](<../../../../../../../electron/ai/chat/chat-service.cjs#L359>)
-- [ChatService.deleteMessage](<chat-service.cjs.md#s-ac35e7f3c462643d>) — [electron/ai/chat/chat-service.cjs:367](<../../../../../../../electron/ai/chat/chat-service.cjs#L367>)
-- [ChatService.clear](<chat-service.cjs.md#s-629518d62dc91eac>) — [electron/ai/chat/chat-service.cjs:391](<../../../../../../../electron/ai/chat/chat-service.cjs#L391>)
-- [ChatService.resume](<chat-service.cjs.md#s-6b62ce1e48251c45>) — [electron/ai/chat/chat-service.cjs:399](<../../../../../../../electron/ai/chat/chat-service.cjs#L399>)
+- [ChatService.rename](<chat-service.cjs.md#s-553d1e560401301b>) — [electron/ai/chat/chat-service.cjs:350](<../../../../../../../electron/ai/chat/chat-service.cjs#L350>)
+- [ChatService.remove](<chat-service.cjs.md#s-07c23281c215b0cc>) — [electron/ai/chat/chat-service.cjs:357](<../../../../../../../electron/ai/chat/chat-service.cjs#L357>)
+- [ChatService.deleteMessage](<chat-service.cjs.md#s-4e4f483cbacdd677>) — [electron/ai/chat/chat-service.cjs:365](<../../../../../../../electron/ai/chat/chat-service.cjs#L365>)
+- [ChatService.clear](<chat-service.cjs.md#s-961d17c3cdb6fcad>) — [electron/ai/chat/chat-service.cjs:389](<../../../../../../../electron/ai/chat/chat-service.cjs#L389>)
+- [ChatService.resume](<chat-service.cjs.md#s-481d4316b2efb5af>) — [electron/ai/chat/chat-service.cjs:397](<../../../../../../../electron/ai/chat/chat-service.cjs#L397>)
 
 Unresolved / external call sites: 0.
 
@@ -623,8 +622,8 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@159:87&gt;](<../backend-audit.test.cjs.md#s-b10635eafc1a383a>) — [electron/ai/backend-audit.test.cjs:165](<../../../../../../../electron/ai/backend-audit.test.cjs#L165>)
-- [&lt;anonymous@198:69&gt;](<../backend-audit.test.cjs.md#s-32ef6162255076f5>) — [electron/ai/backend-audit.test.cjs:202](<../../../../../../../electron/ai/backend-audit.test.cjs#L202>)
+- [&lt;anonymous@156:87&gt;](<../backend-audit.test.cjs.md#s-8e1d7c01b8e3472a>) — [electron/ai/backend-audit.test.cjs:162](<../../../../../../../electron/ai/backend-audit.test.cjs#L162>)
+- [&lt;anonymous@195:69&gt;](<../backend-audit.test.cjs.md#s-fe91d295ce90e600>) — [electron/ai/backend-audit.test.cjs:199](<../../../../../../../electron/ai/backend-audit.test.cjs#L199>)
 
 Unresolved / external call sites: 2.
 
@@ -633,8 +632,8 @@ Unresolved / external call sites: 2.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/backend-audit.test.cjs:165](<../../../../../../../electron/ai/backend-audit.test.cjs#L165>) — static-call-site; coverage not established.
-- [electron/ai/backend-audit.test.cjs:202](<../../../../../../../electron/ai/backend-audit.test.cjs#L202>) — static-call-site; coverage not established.
+- [electron/ai/backend-audit.test.cjs:162](<../../../../../../../electron/ai/backend-audit.test.cjs#L162>) — static-call-site; coverage not established.
+- [electron/ai/backend-audit.test.cjs:199](<../../../../../../../electron/ai/backend-audit.test.cjs#L199>) — static-call-site; coverage not established.
 - [electron/agent-memory-binding.test.cjs:11](<../../../../../../../electron/agent-memory-binding.test.cjs#L11>) — file-import-only; coverage not established.
 - [electron/ai/backend-audit.test.cjs:7](<../../../../../../../electron/ai/backend-audit.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:7](<../../../../../../../electron/ai/backend-reset.test.cjs#L7>) — file-import-only; coverage not established.
@@ -877,14 +876,14 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@159:87&gt;](<../backend-audit.test.cjs.md#s-b10635eafc1a383a>) — [electron/ai/backend-audit.test.cjs:177](<../../../../../../../electron/ai/backend-audit.test.cjs#L177>)
+- [&lt;anonymous@156:87&gt;](<../backend-audit.test.cjs.md#s-8e1d7c01b8e3472a>) — [electron/ai/backend-audit.test.cjs:174](<../../../../../../../electron/ai/backend-audit.test.cjs#L174>)
 
 Unresolved / external call sites: 0.
 
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/backend-audit.test.cjs:177](<../../../../../../../electron/ai/backend-audit.test.cjs#L177>) — static-call-site; coverage not established.
+- [electron/ai/backend-audit.test.cjs:174](<../../../../../../../electron/ai/backend-audit.test.cjs#L174>) — static-call-site; coverage not established.
 - [electron/agent-memory-binding.test.cjs:11](<../../../../../../../electron/agent-memory-binding.test.cjs#L11>) — file-import-only; coverage not established.
 - [electron/ai/backend-audit.test.cjs:7](<../../../../../../../electron/ai/backend-audit.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:7](<../../../../../../../electron/ai/backend-reset.test.cjs#L7>) — file-import-only; coverage not established.
@@ -960,7 +959,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@198:69&gt;](<../backend-audit.test.cjs.md#s-32ef6162255076f5>) — [electron/ai/backend-audit.test.cjs:204](<../../../../../../../electron/ai/backend-audit.test.cjs#L204>)
+- [&lt;anonymous@195:69&gt;](<../backend-audit.test.cjs.md#s-fe91d295ce90e600>) — [electron/ai/backend-audit.test.cjs:201](<../../../../../../../electron/ai/backend-audit.test.cjs#L201>)
 - [ChatService.cancelAll](<chat-service.cjs.md#s-a13b96186264285e>) — [electron/ai/chat/chat-service.cjs:125](<../../../../../../../electron/ai/chat/chat-service.cjs#L125>)
 - [main.&lt;anonymous@266:7&gt;](<../../../scripts/chat-live-acceptance.cjs.md#s-ce937e581f65dc5a>) — [scripts/chat-live-acceptance.cjs:268](<../../../../../../../scripts/chat-live-acceptance.cjs#L268>)
 
@@ -970,7 +969,7 @@ Unresolved / external call sites: 1.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/backend-audit.test.cjs:204](<../../../../../../../electron/ai/backend-audit.test.cjs#L204>) — static-call-site; coverage not established.
+- [electron/ai/backend-audit.test.cjs:201](<../../../../../../../electron/ai/backend-audit.test.cjs#L201>) — static-call-site; coverage not established.
 - [scripts/chat-live-acceptance.cjs:268](<../../../../../../../scripts/chat-live-acceptance.cjs#L268>) — static-call-site; coverage not established.
 - [electron/agent-memory-binding.test.cjs:11](<../../../../../../../electron/agent-memory-binding.test.cjs#L11>) — file-import-only; coverage not established.
 - [electron/ai/backend-audit.test.cjs:7](<../../../../../../../electron/ai/backend-audit.test.cjs#L7>) — file-import-only; coverage not established.
@@ -1005,18 +1004,17 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@159:87&gt;](<../backend-audit.test.cjs.md#s-b10635eafc1a383a>) — [electron/ai/backend-audit.test.cjs:192](<../../../../../../../electron/ai/backend-audit.test.cjs#L192>)
+- [&lt;anonymous@156:87&gt;](<../backend-audit.test.cjs.md#s-8e1d7c01b8e3472a>) — [electron/ai/backend-audit.test.cjs:189](<../../../../../../../electron/ai/backend-audit.test.cjs#L189>)
 - [ChatService.changeKnowledge](<chat-service.cjs.md#s-450f845b83e99c37>) — [electron/ai/chat/chat-service.cjs:103](<../../../../../../../electron/ai/chat/chat-service.cjs#L103>)
 - [main](<../../../scripts/chat-live-acceptance.cjs.md#s-37e0176fb42530c3>) — [scripts/chat-live-acceptance.cjs:281](<../../../../../../../scripts/chat-live-acceptance.cjs#L281>)
 - [main](<../../../scripts/dataset-live-acceptance.cjs.md#s-926d3fce0595b737>) — [scripts/dataset-live-acceptance.cjs:125](<../../../../../../../scripts/dataset-live-acceptance.cjs#L125>)
-- [main](<../../../scripts/engine-chat-live.cjs.md#s-d9d25d752f6311a1>) — [scripts/engine-chat-live.cjs:164](<../../../../../../../scripts/engine-chat-live.cjs#L164>)
 
 Unresolved / external call sites: 0.
 
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/backend-audit.test.cjs:192](<../../../../../../../electron/ai/backend-audit.test.cjs#L192>) — static-call-site; coverage not established.
+- [electron/ai/backend-audit.test.cjs:189](<../../../../../../../electron/ai/backend-audit.test.cjs#L189>) — static-call-site; coverage not established.
 - [scripts/chat-live-acceptance.cjs:281](<../../../../../../../scripts/chat-live-acceptance.cjs#L281>) — static-call-site; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:125](<../../../../../../../scripts/dataset-live-acceptance.cjs#L125>) — static-call-site; coverage not established.
 - [electron/agent-memory-binding.test.cjs:11](<../../../../../../../electron/agent-memory-binding.test.cjs#L11>) — file-import-only; coverage not established.
@@ -2160,7 +2158,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [ChatService.resume.&lt;anonymous@399:27&gt;](<chat-service.cjs.md#s-d2cab72c903b9bd6>) — [electron/ai/chat/chat-service.cjs:402](<../../../../../../../electron/ai/chat/chat-service.cjs#L402>)
+- [ChatService.resume.&lt;anonymous@397:27&gt;](<chat-service.cjs.md#s-4dfc87f5e1222462>) — [electron/ai/chat/chat-service.cjs:400](<../../../../../../../electron/ai/chat/chat-service.cjs#L400>)
 - [&lt;anonymous@38:90&gt;](<../context-box-store.test.cjs.md#s-659c3f9847e7bbef>) — [electron/ai/context-box-store.test.cjs:61](<../../../../../../../electron/ai/context-box-store.test.cjs#L61>)
 - [&lt;anonymous@38:90&gt;](<../context-box-store.test.cjs.md#s-659c3f9847e7bbef>) — [electron/ai/context-box-store.test.cjs:72](<../../../../../../../electron/ai/context-box-store.test.cjs#L72>)
 
@@ -2206,7 +2204,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [main](<../../../scripts/engine-chat-live.cjs.md#s-d9d25d752f6311a1>) — [scripts/engine-chat-live.cjs:101](<../../../../../../../scripts/engine-chat-live.cjs#L101>)
+No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 0.
 
@@ -2243,12 +2241,12 @@ Returns: unknown (compiler-inferred). Implementation present.
 **Calls (statically resolved):**
 
 - [assertFields](<chat-service.cjs.md#s-b1dfcc9ab99869fc>) — [electron/ai/chat/chat-service.cjs:297](<../../../../../../../electron/ai/chat/chat-service.cjs#L297>)
-- [validId](<conversation-store.cjs.md#s-24af4829fceb24b2>) — [electron/ai/chat/chat-service.cjs:305](<../../../../../../../electron/ai/chat/chat-service.cjs#L305>)
-- [validId](<conversation-store.cjs.md#s-24af4829fceb24b2>) — [electron/ai/chat/chat-service.cjs:307](<../../../../../../../electron/ai/chat/chat-service.cjs#L307>)
-- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/chat/chat-service.cjs:315](<../../../../../../../electron/ai/chat/chat-service.cjs#L315>)
-- [ChatService.store](<chat-service.cjs.md#s-b0afd34da6a6971a>) — [electron/ai/chat/chat-service.cjs:316](<../../../../../../../electron/ai/chat/chat-service.cjs#L316>)
-- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/chat/chat-service.cjs:322](<../../../../../../../electron/ai/chat/chat-service.cjs#L322>)
-- [standaloneIdentity](<../context-identity.cjs.md#s-7720b034271dec17>) — [electron/ai/chat/chat-service.cjs:330](<../../../../../../../electron/ai/chat/chat-service.cjs#L330>)
+- [validId](<conversation-store.cjs.md#s-24af4829fceb24b2>) — [electron/ai/chat/chat-service.cjs:304](<../../../../../../../electron/ai/chat/chat-service.cjs#L304>)
+- [validId](<conversation-store.cjs.md#s-24af4829fceb24b2>) — [electron/ai/chat/chat-service.cjs:306](<../../../../../../../electron/ai/chat/chat-service.cjs#L306>)
+- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/chat/chat-service.cjs:314](<../../../../../../../electron/ai/chat/chat-service.cjs#L314>)
+- [ChatService.store](<chat-service.cjs.md#s-b0afd34da6a6971a>) — [electron/ai/chat/chat-service.cjs:315](<../../../../../../../electron/ai/chat/chat-service.cjs#L315>)
+- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/chat/chat-service.cjs:321](<../../../../../../../electron/ai/chat/chat-service.cjs#L321>)
+- [standaloneIdentity](<../context-identity.cjs.md#s-d2582c2a265917a0>) — [electron/ai/chat/chat-service.cjs:329](<../../../../../../../electron/ai/chat/chat-service.cjs#L329>)
 
 **Called by (statically resolved):**
 
@@ -2256,13 +2254,13 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 7.
 
-- this.agents.get — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:308](<../../../../../../../electron/ai/chat/chat-service.cjs#L308>)
-- Object.hasOwn — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:310](<../../../../../../../electron/ai/chat/chat-service.cjs#L310>)
-- require — module-loader; [electron/ai/chat/chat-service.cjs:311](<../../../../../../../electron/ai/chat/chat-service.cjs#L311>)
-- (await store.list()).find — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:317](<../../../../../../../electron/ai/chat/chat-service.cjs#L317>)
-- store.list — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:317](<../../../../../../../electron/ai/chat/chat-service.cjs#L317>)
-- store.create — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:329](<../../../../../../../electron/ai/chat/chat-service.cjs#L329>)
-- require — module-loader; [electron/ai/chat/chat-service.cjs:330](<../../../../../../../electron/ai/chat/chat-service.cjs#L330>)
+- this.agents.get — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:307](<../../../../../../../electron/ai/chat/chat-service.cjs#L307>)
+- Object.hasOwn — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:309](<../../../../../../../electron/ai/chat/chat-service.cjs#L309>)
+- require — module-loader; [electron/ai/chat/chat-service.cjs:310](<../../../../../../../electron/ai/chat/chat-service.cjs#L310>)
+- (await store.list()).find — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:316](<../../../../../../../electron/ai/chat/chat-service.cjs#L316>)
+- store.list — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:316](<../../../../../../../electron/ai/chat/chat-service.cjs#L316>)
+- store.create — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:328](<../../../../../../../electron/ai/chat/chat-service.cjs#L328>)
+- require — module-loader; [electron/ai/chat/chat-service.cjs:329](<../../../../../../../electron/ai/chat/chat-service.cjs#L329>)
 
 **Related tests / acceptance harnesses:**
 
@@ -2275,11 +2273,11 @@ Unresolved / external call sites: 7.
 - [scripts/dataset-live-acceptance.cjs:7](<../../../../../../../scripts/dataset-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:12](<../../../../../../../scripts/statistics-live-acceptance.cjs#L12>) — file-import-only; coverage not established.
 
-<a id="s-84e449afbb83a4a8"></a>
+<a id="s-735b941ffef92106"></a>
 
-## ChatService.create.&lt;anonymous@296:27&gt;.&lt;anonymous@318:9&gt;
+## ChatService.create.&lt;anonymous@296:27&gt;.&lt;anonymous@317:9&gt;
 
-[electron/ai/chat/chat-service.cjs:318](<../../../../../../../electron/ai/chat/chat-service.cjs#L318>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/chat/chat-service.cjs:317](<../../../../../../../electron/ai/chat/chat-service.cjs#L317>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -2315,11 +2313,11 @@ Unresolved / external call sites: 0.
 - [scripts/dataset-live-acceptance.cjs:7](<../../../../../../../scripts/dataset-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:12](<../../../../../../../scripts/statistics-live-acceptance.cjs#L12>) — file-import-only; coverage not established.
 
-<a id="s-64f964f454b33271"></a>
+<a id="s-553d1e560401301b"></a>
 
 ## ChatService.rename
 
-[electron/ai/chat/chat-service.cjs:341](<../../../../../../../electron/ai/chat/chat-service.cjs#L341>) · MethodDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/chat/chat-service.cjs:339](<../../../../../../../electron/ai/chat/chat-service.cjs#L339>) · MethodDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -2336,9 +2334,9 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [assertFields](<chat-service.cjs.md#s-b1dfcc9ab99869fc>) — [electron/ai/chat/chat-service.cjs:342](<../../../../../../../electron/ai/chat/chat-service.cjs#L342>)
-- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/chat/chat-service.cjs:348](<../../../../../../../electron/ai/chat/chat-service.cjs#L348>)
-- [ChatService.exclusive](<chat-service.cjs.md#s-5ffb4137d154f639>) — [electron/ai/chat/chat-service.cjs:352](<../../../../../../../electron/ai/chat/chat-service.cjs#L352>)
+- [assertFields](<chat-service.cjs.md#s-b1dfcc9ab99869fc>) — [electron/ai/chat/chat-service.cjs:340](<../../../../../../../electron/ai/chat/chat-service.cjs#L340>)
+- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/chat/chat-service.cjs:346](<../../../../../../../electron/ai/chat/chat-service.cjs#L346>)
+- [ChatService.exclusive](<chat-service.cjs.md#s-5ffb4137d154f639>) — [electron/ai/chat/chat-service.cjs:350](<../../../../../../../electron/ai/chat/chat-service.cjs#L350>)
 
 **Called by (statically resolved):**
 
@@ -2346,7 +2344,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- input.title.trim — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:345](<../../../../../../../electron/ai/chat/chat-service.cjs#L345>)
+- input.title.trim — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:343](<../../../../../../../electron/ai/chat/chat-service.cjs#L343>)
 
 **Related tests / acceptance harnesses:**
 
@@ -2359,17 +2357,17 @@ Unresolved / external call sites: 1.
 - [scripts/dataset-live-acceptance.cjs:7](<../../../../../../../scripts/dataset-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:12](<../../../../../../../scripts/statistics-live-acceptance.cjs#L12>) — file-import-only; coverage not established.
 
-<a id="s-1cf220da1ee19b9a"></a>
+<a id="s-185923b09b117fb6"></a>
 
-## ChatService.rename.&lt;anonymous@352:27&gt;
+## ChatService.rename.&lt;anonymous@350:27&gt;
 
-[electron/ai/chat/chat-service.cjs:352](<../../../../../../../electron/ai/chat/chat-service.cjs#L352>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/chat/chat-service.cjs:350](<../../../../../../../electron/ai/chat/chat-service.cjs#L350>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ChatService.rename](<chat-service.cjs.md#s-64f964f454b33271>).
+Lexical owner: [ChatService.rename](<chat-service.cjs.md#s-553d1e560401301b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2379,7 +2377,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [ChatService.store](<chat-service.cjs.md#s-b0afd34da6a6971a>) — [electron/ai/chat/chat-service.cjs:353](<../../../../../../../electron/ai/chat/chat-service.cjs#L353>)
+- [ChatService.store](<chat-service.cjs.md#s-b0afd34da6a6971a>) — [electron/ai/chat/chat-service.cjs:351](<../../../../../../../electron/ai/chat/chat-service.cjs#L351>)
 
 **Called by (statically resolved):**
 
@@ -2387,7 +2385,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- (await this.store(vault)).store.update — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:353](<../../../../../../../electron/ai/chat/chat-service.cjs#L353>)
+- (await this.store(vault)).store.update — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:351](<../../../../../../../electron/ai/chat/chat-service.cjs#L351>)
 
 **Related tests / acceptance harnesses:**
 
@@ -2400,17 +2398,17 @@ Unresolved / external call sites: 1.
 - [scripts/dataset-live-acceptance.cjs:7](<../../../../../../../scripts/dataset-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:12](<../../../../../../../scripts/statistics-live-acceptance.cjs#L12>) — file-import-only; coverage not established.
 
-<a id="s-f2758383fd037338"></a>
+<a id="s-343b82b60a705f3a"></a>
 
-## ChatService.rename.&lt;anonymous@352:27&gt;.&lt;anonymous@353:68&gt;
+## ChatService.rename.&lt;anonymous@350:27&gt;.&lt;anonymous@351:68&gt;
 
-[electron/ai/chat/chat-service.cjs:353](<../../../../../../../electron/ai/chat/chat-service.cjs#L353>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/chat/chat-service.cjs:351](<../../../../../../../electron/ai/chat/chat-service.cjs#L351>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ChatService.rename.&lt;anonymous@352:27&gt;](<chat-service.cjs.md#s-1cf220da1ee19b9a>).
+Lexical owner: [ChatService.rename.&lt;anonymous@350:27&gt;](<chat-service.cjs.md#s-185923b09b117fb6>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2428,7 +2426,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- input.title.trim — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:354](<../../../../../../../electron/ai/chat/chat-service.cjs#L354>)
+- input.title.trim — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:352](<../../../../../../../electron/ai/chat/chat-service.cjs#L352>)
 
 **Related tests / acceptance harnesses:**
 
@@ -2441,11 +2439,11 @@ Unresolved / external call sites: 1.
 - [scripts/dataset-live-acceptance.cjs:7](<../../../../../../../scripts/dataset-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:12](<../../../../../../../scripts/statistics-live-acceptance.cjs#L12>) — file-import-only; coverage not established.
 
-<a id="s-3e85605d9a2ef2e9"></a>
+<a id="s-07c23281c215b0cc"></a>
 
 ## ChatService.remove
 
-[electron/ai/chat/chat-service.cjs:358](<../../../../../../../electron/ai/chat/chat-service.cjs#L358>) · MethodDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/chat/chat-service.cjs:356](<../../../../../../../electron/ai/chat/chat-service.cjs#L356>) · MethodDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -2462,7 +2460,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [ChatService.exclusive](<chat-service.cjs.md#s-5ffb4137d154f639>) — [electron/ai/chat/chat-service.cjs:359](<../../../../../../../electron/ai/chat/chat-service.cjs#L359>)
+- [ChatService.exclusive](<chat-service.cjs.md#s-5ffb4137d154f639>) — [electron/ai/chat/chat-service.cjs:357](<../../../../../../../electron/ai/chat/chat-service.cjs#L357>)
 
 **Called by (statically resolved):**
 
@@ -2482,17 +2480,17 @@ Unresolved / external call sites: 0.
 - [scripts/dataset-live-acceptance.cjs:7](<../../../../../../../scripts/dataset-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:12](<../../../../../../../scripts/statistics-live-acceptance.cjs#L12>) — file-import-only; coverage not established.
 
-<a id="s-78a1fba9f2e2627b"></a>
+<a id="s-8fe482d62d8f8c2f"></a>
 
-## ChatService.remove.&lt;anonymous@359:27&gt;
+## ChatService.remove.&lt;anonymous@357:27&gt;
 
-[electron/ai/chat/chat-service.cjs:359](<../../../../../../../electron/ai/chat/chat-service.cjs#L359>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/chat/chat-service.cjs:357](<../../../../../../../electron/ai/chat/chat-service.cjs#L357>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ChatService.remove](<chat-service.cjs.md#s-3e85605d9a2ef2e9>).
+Lexical owner: [ChatService.remove](<chat-service.cjs.md#s-07c23281c215b0cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2502,7 +2500,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [ChatService.store](<chat-service.cjs.md#s-b0afd34da6a6971a>) — [electron/ai/chat/chat-service.cjs:360](<../../../../../../../electron/ai/chat/chat-service.cjs#L360>)
+- [ChatService.store](<chat-service.cjs.md#s-b0afd34da6a6971a>) — [electron/ai/chat/chat-service.cjs:358](<../../../../../../../electron/ai/chat/chat-service.cjs#L358>)
 
 **Called by (statically resolved):**
 
@@ -2510,7 +2508,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- (await this.store(vault)).store.remove — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:360](<../../../../../../../electron/ai/chat/chat-service.cjs#L360>)
+- (await this.store(vault)).store.remove — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:358](<../../../../../../../electron/ai/chat/chat-service.cjs#L358>)
 
 **Related tests / acceptance harnesses:**
 
@@ -2523,11 +2521,11 @@ Unresolved / external call sites: 1.
 - [scripts/dataset-live-acceptance.cjs:7](<../../../../../../../scripts/dataset-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:12](<../../../../../../../scripts/statistics-live-acceptance.cjs#L12>) — file-import-only; coverage not established.
 
-<a id="s-ac35e7f3c462643d"></a>
+<a id="s-4e4f483cbacdd677"></a>
 
 ## ChatService.deleteMessage
 
-[electron/ai/chat/chat-service.cjs:363](<../../../../../../../electron/ai/chat/chat-service.cjs#L363>) · MethodDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/chat/chat-service.cjs:361](<../../../../../../../electron/ai/chat/chat-service.cjs#L361>) · MethodDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -2544,10 +2542,10 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [assertFields](<chat-service.cjs.md#s-b1dfcc9ab99869fc>) — [electron/ai/chat/chat-service.cjs:364](<../../../../../../../electron/ai/chat/chat-service.cjs#L364>)
-- [validId](<conversation-store.cjs.md#s-24af4829fceb24b2>) — [electron/ai/chat/chat-service.cjs:365](<../../../../../../../electron/ai/chat/chat-service.cjs#L365>)
-- [validId](<conversation-store.cjs.md#s-24af4829fceb24b2>) — [electron/ai/chat/chat-service.cjs:366](<../../../../../../../electron/ai/chat/chat-service.cjs#L366>)
-- [ChatService.exclusive](<chat-service.cjs.md#s-5ffb4137d154f639>) — [electron/ai/chat/chat-service.cjs:367](<../../../../../../../electron/ai/chat/chat-service.cjs#L367>)
+- [assertFields](<chat-service.cjs.md#s-b1dfcc9ab99869fc>) — [electron/ai/chat/chat-service.cjs:362](<../../../../../../../electron/ai/chat/chat-service.cjs#L362>)
+- [validId](<conversation-store.cjs.md#s-24af4829fceb24b2>) — [electron/ai/chat/chat-service.cjs:363](<../../../../../../../electron/ai/chat/chat-service.cjs#L363>)
+- [validId](<conversation-store.cjs.md#s-24af4829fceb24b2>) — [electron/ai/chat/chat-service.cjs:364](<../../../../../../../electron/ai/chat/chat-service.cjs#L364>)
+- [ChatService.exclusive](<chat-service.cjs.md#s-5ffb4137d154f639>) — [electron/ai/chat/chat-service.cjs:365](<../../../../../../../electron/ai/chat/chat-service.cjs#L365>)
 
 **Called by (statically resolved):**
 
@@ -2567,17 +2565,17 @@ Unresolved / external call sites: 0.
 - [scripts/dataset-live-acceptance.cjs:7](<../../../../../../../scripts/dataset-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:12](<../../../../../../../scripts/statistics-live-acceptance.cjs#L12>) — file-import-only; coverage not established.
 
-<a id="s-71a294f12d3b8325"></a>
+<a id="s-d0cc14850496e9b3"></a>
 
-## ChatService.deleteMessage.&lt;anonymous@367:27&gt;
+## ChatService.deleteMessage.&lt;anonymous@365:27&gt;
 
-[electron/ai/chat/chat-service.cjs:367](<../../../../../../../electron/ai/chat/chat-service.cjs#L367>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/chat/chat-service.cjs:365](<../../../../../../../electron/ai/chat/chat-service.cjs#L365>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ChatService.deleteMessage](<chat-service.cjs.md#s-ac35e7f3c462643d>).
+Lexical owner: [ChatService.deleteMessage](<chat-service.cjs.md#s-4e4f483cbacdd677>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2587,7 +2585,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [ChatService.store](<chat-service.cjs.md#s-b0afd34da6a6971a>) — [electron/ai/chat/chat-service.cjs:368](<../../../../../../../electron/ai/chat/chat-service.cjs#L368>)
+- [ChatService.store](<chat-service.cjs.md#s-b0afd34da6a6971a>) — [electron/ai/chat/chat-service.cjs:366](<../../../../../../../electron/ai/chat/chat-service.cjs#L366>)
 
 **Called by (statically resolved):**
 
@@ -2595,7 +2593,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- (await this.store(vault)).store.update — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:368](<../../../../../../../electron/ai/chat/chat-service.cjs#L368>)
+- (await this.store(vault)).store.update — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:366](<../../../../../../../electron/ai/chat/chat-service.cjs#L366>)
 
 **Related tests / acceptance harnesses:**
 
@@ -2608,17 +2606,17 @@ Unresolved / external call sites: 1.
 - [scripts/dataset-live-acceptance.cjs:7](<../../../../../../../scripts/dataset-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:12](<../../../../../../../scripts/statistics-live-acceptance.cjs#L12>) — file-import-only; coverage not established.
 
-<a id="s-b5475361083fc40b"></a>
+<a id="s-84024e1288a82233"></a>
 
-## ChatService.deleteMessage.&lt;anonymous@367:27&gt;.&lt;anonymous@368:68&gt;
+## ChatService.deleteMessage.&lt;anonymous@365:27&gt;.&lt;anonymous@366:68&gt;
 
-[electron/ai/chat/chat-service.cjs:368](<../../../../../../../electron/ai/chat/chat-service.cjs#L368>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/chat/chat-service.cjs:366](<../../../../../../../electron/ai/chat/chat-service.cjs#L366>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ChatService.deleteMessage.&lt;anonymous@367:27&gt;](<chat-service.cjs.md#s-71a294f12d3b8325>).
+Lexical owner: [ChatService.deleteMessage.&lt;anonymous@365:27&gt;](<chat-service.cjs.md#s-d0cc14850496e9b3>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2636,10 +2634,10 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 4.
 
-- value.messages.find — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:369](<../../../../../../../electron/ai/chat/chat-service.cjs#L369>)
-- value.messages.filter — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:374](<../../../../../../../electron/ai/chat/chat-service.cjs#L374>)
-- value.attempts.filter — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:378](<../../../../../../../electron/ai/chat/chat-service.cjs#L378>)
-- value.messages.filter — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:382](<../../../../../../../electron/ai/chat/chat-service.cjs#L382>)
+- value.messages.find — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:367](<../../../../../../../electron/ai/chat/chat-service.cjs#L367>)
+- value.messages.filter — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:372](<../../../../../../../electron/ai/chat/chat-service.cjs#L372>)
+- value.attempts.filter — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:376](<../../../../../../../electron/ai/chat/chat-service.cjs#L376>)
+- value.messages.filter — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:380](<../../../../../../../electron/ai/chat/chat-service.cjs#L380>)
 
 **Related tests / acceptance harnesses:**
 
@@ -2652,17 +2650,17 @@ Unresolved / external call sites: 4.
 - [scripts/dataset-live-acceptance.cjs:7](<../../../../../../../scripts/dataset-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:12](<../../../../../../../scripts/statistics-live-acceptance.cjs#L12>) — file-import-only; coverage not established.
 
-<a id="s-e4eafc05fa96dccc"></a>
+<a id="s-5eff90541544bcb3"></a>
 
-## ChatService.deleteMessage.&lt;anonymous@367:27&gt;.&lt;anonymous@368:68&gt;.&lt;anonymous@370:11&gt;
+## ChatService.deleteMessage.&lt;anonymous@365:27&gt;.&lt;anonymous@366:68&gt;.&lt;anonymous@368:11&gt;
 
-[electron/ai/chat/chat-service.cjs:370](<../../../../../../../electron/ai/chat/chat-service.cjs#L370>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/chat/chat-service.cjs:368](<../../../../../../../electron/ai/chat/chat-service.cjs#L368>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ChatService.deleteMessage.&lt;anonymous@367:27&gt;.&lt;anonymous@368:68&gt;](<chat-service.cjs.md#s-b5475361083fc40b>).
+Lexical owner: [ChatService.deleteMessage.&lt;anonymous@365:27&gt;.&lt;anonymous@366:68&gt;](<chat-service.cjs.md#s-84024e1288a82233>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2692,17 +2690,17 @@ Unresolved / external call sites: 0.
 - [scripts/dataset-live-acceptance.cjs:7](<../../../../../../../scripts/dataset-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:12](<../../../../../../../scripts/statistics-live-acceptance.cjs#L12>) — file-import-only; coverage not established.
 
-<a id="s-101741486f80cf3e"></a>
+<a id="s-d91c11665070d11a"></a>
 
-## ChatService.deleteMessage.&lt;anonymous@367:27&gt;.&lt;anonymous@368:68&gt;.&lt;anonymous@375:13&gt;
+## ChatService.deleteMessage.&lt;anonymous@365:27&gt;.&lt;anonymous@366:68&gt;.&lt;anonymous@373:13&gt;
 
-[electron/ai/chat/chat-service.cjs:375](<../../../../../../../electron/ai/chat/chat-service.cjs#L375>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/chat/chat-service.cjs:373](<../../../../../../../electron/ai/chat/chat-service.cjs#L373>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ChatService.deleteMessage.&lt;anonymous@367:27&gt;.&lt;anonymous@368:68&gt;](<chat-service.cjs.md#s-b5475361083fc40b>).
+Lexical owner: [ChatService.deleteMessage.&lt;anonymous@365:27&gt;.&lt;anonymous@366:68&gt;](<chat-service.cjs.md#s-84024e1288a82233>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2732,17 +2730,17 @@ Unresolved / external call sites: 0.
 - [scripts/dataset-live-acceptance.cjs:7](<../../../../../../../scripts/dataset-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:12](<../../../../../../../scripts/statistics-live-acceptance.cjs#L12>) — file-import-only; coverage not established.
 
-<a id="s-3e561592bddc6d3d"></a>
+<a id="s-ae30e6f4b1e32ffb"></a>
 
-## ChatService.deleteMessage.&lt;anonymous@367:27&gt;.&lt;anonymous@368:68&gt;.&lt;anonymous@379:13&gt;
+## ChatService.deleteMessage.&lt;anonymous@365:27&gt;.&lt;anonymous@366:68&gt;.&lt;anonymous@377:13&gt;
 
-[electron/ai/chat/chat-service.cjs:379](<../../../../../../../electron/ai/chat/chat-service.cjs#L379>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/chat/chat-service.cjs:377](<../../../../../../../electron/ai/chat/chat-service.cjs#L377>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ChatService.deleteMessage.&lt;anonymous@367:27&gt;.&lt;anonymous@368:68&gt;](<chat-service.cjs.md#s-b5475361083fc40b>).
+Lexical owner: [ChatService.deleteMessage.&lt;anonymous@365:27&gt;.&lt;anonymous@366:68&gt;](<chat-service.cjs.md#s-84024e1288a82233>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2772,17 +2770,17 @@ Unresolved / external call sites: 0.
 - [scripts/dataset-live-acceptance.cjs:7](<../../../../../../../scripts/dataset-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:12](<../../../../../../../scripts/statistics-live-acceptance.cjs#L12>) — file-import-only; coverage not established.
 
-<a id="s-d2035a21ec2bc9bb"></a>
+<a id="s-17854497b5ab357a"></a>
 
-## ChatService.deleteMessage.&lt;anonymous@367:27&gt;.&lt;anonymous@368:68&gt;.&lt;anonymous@383:13&gt;
+## ChatService.deleteMessage.&lt;anonymous@365:27&gt;.&lt;anonymous@366:68&gt;.&lt;anonymous@381:13&gt;
 
-[electron/ai/chat/chat-service.cjs:383](<../../../../../../../electron/ai/chat/chat-service.cjs#L383>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/chat/chat-service.cjs:381](<../../../../../../../electron/ai/chat/chat-service.cjs#L381>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ChatService.deleteMessage.&lt;anonymous@367:27&gt;.&lt;anonymous@368:68&gt;](<chat-service.cjs.md#s-b5475361083fc40b>).
+Lexical owner: [ChatService.deleteMessage.&lt;anonymous@365:27&gt;.&lt;anonymous@366:68&gt;](<chat-service.cjs.md#s-84024e1288a82233>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2812,11 +2810,11 @@ Unresolved / external call sites: 0.
 - [scripts/dataset-live-acceptance.cjs:7](<../../../../../../../scripts/dataset-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:12](<../../../../../../../scripts/statistics-live-acceptance.cjs#L12>) — file-import-only; coverage not established.
 
-<a id="s-629518d62dc91eac"></a>
+<a id="s-961d17c3cdb6fcad"></a>
 
 ## ChatService.clear
 
-[electron/ai/chat/chat-service.cjs:390](<../../../../../../../electron/ai/chat/chat-service.cjs#L390>) · MethodDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/chat/chat-service.cjs:388](<../../../../../../../electron/ai/chat/chat-service.cjs#L388>) · MethodDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -2832,7 +2830,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [ChatService.exclusive](<chat-service.cjs.md#s-5ffb4137d154f639>) — [electron/ai/chat/chat-service.cjs:391](<../../../../../../../electron/ai/chat/chat-service.cjs#L391>)
+- [ChatService.exclusive](<chat-service.cjs.md#s-5ffb4137d154f639>) — [electron/ai/chat/chat-service.cjs:389](<../../../../../../../electron/ai/chat/chat-service.cjs#L389>)
 
 **Called by (statically resolved):**
 
@@ -2852,17 +2850,17 @@ Unresolved / external call sites: 0.
 - [scripts/dataset-live-acceptance.cjs:7](<../../../../../../../scripts/dataset-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:12](<../../../../../../../scripts/statistics-live-acceptance.cjs#L12>) — file-import-only; coverage not established.
 
-<a id="s-95770014299dcbc6"></a>
+<a id="s-59a8eac79beaa251"></a>
 
-## ChatService.clear.&lt;anonymous@391:27&gt;
+## ChatService.clear.&lt;anonymous@389:27&gt;
 
-[electron/ai/chat/chat-service.cjs:391](<../../../../../../../electron/ai/chat/chat-service.cjs#L391>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/chat/chat-service.cjs:389](<../../../../../../../electron/ai/chat/chat-service.cjs#L389>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ChatService.clear](<chat-service.cjs.md#s-629518d62dc91eac>).
+Lexical owner: [ChatService.clear](<chat-service.cjs.md#s-961d17c3cdb6fcad>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2872,7 +2870,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [ChatService.store](<chat-service.cjs.md#s-b0afd34da6a6971a>) — [electron/ai/chat/chat-service.cjs:392](<../../../../../../../electron/ai/chat/chat-service.cjs#L392>)
+- [ChatService.store](<chat-service.cjs.md#s-b0afd34da6a6971a>) — [electron/ai/chat/chat-service.cjs:390](<../../../../../../../electron/ai/chat/chat-service.cjs#L390>)
 
 **Called by (statically resolved):**
 
@@ -2880,8 +2878,8 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- store.list — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:393](<../../../../../../../electron/ai/chat/chat-service.cjs#L393>)
-- store.remove — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:395](<../../../../../../../electron/ai/chat/chat-service.cjs#L395>)
+- store.list — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:391](<../../../../../../../electron/ai/chat/chat-service.cjs#L391>)
+- store.remove — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:393](<../../../../../../../electron/ai/chat/chat-service.cjs#L393>)
 
 **Related tests / acceptance harnesses:**
 
@@ -2894,11 +2892,11 @@ Unresolved / external call sites: 2.
 - [scripts/dataset-live-acceptance.cjs:7](<../../../../../../../scripts/dataset-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:12](<../../../../../../../scripts/statistics-live-acceptance.cjs#L12>) — file-import-only; coverage not established.
 
-<a id="s-6b62ce1e48251c45"></a>
+<a id="s-481d4316b2efb5af"></a>
 
 ## ChatService.resume
 
-[electron/ai/chat/chat-service.cjs:398](<../../../../../../../electron/ai/chat/chat-service.cjs#L398>) · MethodDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/chat/chat-service.cjs:396](<../../../../../../../electron/ai/chat/chat-service.cjs#L396>) · MethodDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -2915,12 +2913,11 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [ChatService.exclusive](<chat-service.cjs.md#s-5ffb4137d154f639>) — [electron/ai/chat/chat-service.cjs:399](<../../../../../../../electron/ai/chat/chat-service.cjs#L399>)
+- [ChatService.exclusive](<chat-service.cjs.md#s-5ffb4137d154f639>) — [electron/ai/chat/chat-service.cjs:397](<../../../../../../../electron/ai/chat/chat-service.cjs#L397>)
 
 **Called by (statically resolved):**
 
 - [main](<../../../scripts/chat-live-acceptance.cjs.md#s-37e0176fb42530c3>) — [scripts/chat-live-acceptance.cjs:246](<../../../../../../../scripts/chat-live-acceptance.cjs#L246>)
-- [main](<../../../scripts/engine-chat-live.cjs.md#s-d9d25d752f6311a1>) — [scripts/engine-chat-live.cjs:153](<../../../../../../../scripts/engine-chat-live.cjs#L153>)
 
 Unresolved / external call sites: 0.
 
@@ -2937,17 +2934,17 @@ Unresolved / external call sites: 0.
 - [scripts/dataset-live-acceptance.cjs:7](<../../../../../../../scripts/dataset-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:12](<../../../../../../../scripts/statistics-live-acceptance.cjs#L12>) — file-import-only; coverage not established.
 
-<a id="s-d2cab72c903b9bd6"></a>
+<a id="s-4dfc87f5e1222462"></a>
 
-## ChatService.resume.&lt;anonymous@399:27&gt;
+## ChatService.resume.&lt;anonymous@397:27&gt;
 
-[electron/ai/chat/chat-service.cjs:399](<../../../../../../../electron/ai/chat/chat-service.cjs#L399>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/chat/chat-service.cjs:397](<../../../../../../../electron/ai/chat/chat-service.cjs#L397>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ChatService.resume](<chat-service.cjs.md#s-6b62ce1e48251c45>).
+Lexical owner: [ChatService.resume](<chat-service.cjs.md#s-481d4316b2efb5af>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2957,8 +2954,8 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [ChatService.store](<chat-service.cjs.md#s-b0afd34da6a6971a>) — [electron/ai/chat/chat-service.cjs:400](<../../../../../../../electron/ai/chat/chat-service.cjs#L400>)
-- [ChatService.checkConversation](<chat-service.cjs.md#s-b2ee26ffc31d1af4>) — [electron/ai/chat/chat-service.cjs:402](<../../../../../../../electron/ai/chat/chat-service.cjs#L402>)
+- [ChatService.store](<chat-service.cjs.md#s-b0afd34da6a6971a>) — [electron/ai/chat/chat-service.cjs:398](<../../../../../../../electron/ai/chat/chat-service.cjs#L398>)
+- [ChatService.checkConversation](<chat-service.cjs.md#s-b2ee26ffc31d1af4>) — [electron/ai/chat/chat-service.cjs:400](<../../../../../../../electron/ai/chat/chat-service.cjs#L400>)
 
 **Called by (statically resolved):**
 
@@ -2966,7 +2963,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- store.read — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:401](<../../../../../../../electron/ai/chat/chat-service.cjs#L401>)
+- store.read — external-or-dynamic-dispatch; [electron/ai/chat/chat-service.cjs:399](<../../../../../../../electron/ai/chat/chat-service.cjs#L399>)
 
 **Related tests / acceptance harnesses:**
 
@@ -2979,11 +2976,11 @@ Unresolved / external call sites: 1.
 - [scripts/dataset-live-acceptance.cjs:7](<../../../../../../../scripts/dataset-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:12](<../../../../../../../scripts/statistics-live-acceptance.cjs#L12>) — file-import-only; coverage not established.
 
-<a id="s-497183a55598aa18"></a>
+<a id="s-4a967af8236bf775"></a>
 
 ## ChatService.gatewayActivity
 
-[electron/ai/chat/chat-service.cjs:407](<../../../../../../../electron/ai/chat/chat-service.cjs#L407>) · MethodDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/chat/chat-service.cjs:405](<../../../../../../../electron/ai/chat/chat-service.cjs#L405>) · MethodDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 Retains the renderer contract after removal of Universe orchestration; no historical task data is loaded.
 
@@ -3003,14 +3000,14 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@82:96&gt;](<../backend-reset.test.cjs.md#s-f038b3029e6ca643>) — [electron/ai/backend-reset.test.cjs:96](<../../../../../../../electron/ai/backend-reset.test.cjs#L96>)
+- [&lt;anonymous@80:96&gt;](<../backend-reset.test.cjs.md#s-2df08fac5f389749>) — [electron/ai/backend-reset.test.cjs:94](<../../../../../../../electron/ai/backend-reset.test.cjs#L94>)
 
 Unresolved / external call sites: 0.
 
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/backend-reset.test.cjs:96](<../../../../../../../electron/ai/backend-reset.test.cjs#L96>) — static-call-site; coverage not established.
+- [electron/ai/backend-reset.test.cjs:94](<../../../../../../../electron/ai/backend-reset.test.cjs#L94>) — static-call-site; coverage not established.
 - [electron/agent-memory-binding.test.cjs:11](<../../../../../../../electron/agent-memory-binding.test.cjs#L11>) — file-import-only; coverage not established.
 - [electron/ai/backend-audit.test.cjs:7](<../../../../../../../electron/ai/backend-audit.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:7](<../../../../../../../electron/ai/backend-reset.test.cjs#L7>) — file-import-only; coverage not established.
@@ -3020,11 +3017,11 @@ Unresolved / external call sites: 0.
 - [scripts/dataset-live-acceptance.cjs:7](<../../../../../../../scripts/dataset-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:12](<../../../../../../../scripts/statistics-live-acceptance.cjs#L12>) — file-import-only; coverage not established.
 
-<a id="s-524d1b1ff329ef56"></a>
+<a id="s-2b7b863226cb563c"></a>
 
 ## ChatService.refreshSource
 
-[electron/ai/chat/chat-service.cjs:410](<../../../../../../../electron/ai/chat/chat-service.cjs#L410>) · MethodDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/chat/chat-service.cjs:408](<../../../../../../../electron/ai/chat/chat-service.cjs#L408>) · MethodDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -3040,7 +3037,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [inactiveIntegration](<../agents/assigned-chat.cjs.md#s-b33402ed08f2094c>) — [electron/ai/chat/chat-service.cjs:411](<../../../../../../../electron/ai/chat/chat-service.cjs#L411>)
+- [inactiveIntegration](<../agents/assigned-chat.cjs.md#s-b33402ed08f2094c>) — [electron/ai/chat/chat-service.cjs:409](<../../../../../../../electron/ai/chat/chat-service.cjs#L409>)
 
 **Called by (statically resolved):**
 
@@ -3060,11 +3057,11 @@ Unresolved / external call sites: 0.
 - [scripts/dataset-live-acceptance.cjs:7](<../../../../../../../scripts/dataset-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:12](<../../../../../../../scripts/statistics-live-acceptance.cjs#L12>) — file-import-only; coverage not established.
 
-<a id="s-bed13c7861a5021f"></a>
+<a id="s-cd92f870d11b7a30"></a>
 
 ## ChatService.run
 
-[electron/ai/chat/chat-service.cjs:414](<../../../../../../../electron/ai/chat/chat-service.cjs#L414>) · MethodDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/chat/chat-service.cjs:412](<../../../../../../../electron/ai/chat/chat-service.cjs#L412>) · MethodDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 Universe generation was removed by the reset. Preserve IPC/UI compatibility without executing a model, tool or writing a chat attempt.
 
@@ -3080,15 +3077,14 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/chat/chat-service.cjs:415](<../../../../../../../electron/ai/chat/chat-service.cjs#L415>)
+- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/chat/chat-service.cjs:413](<../../../../../../../electron/ai/chat/chat-service.cjs#L413>)
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@82:96&gt;](<../backend-reset.test.cjs.md#s-f038b3029e6ca643>) — [electron/ai/backend-reset.test.cjs:89](<../../../../../../../electron/ai/backend-reset.test.cjs#L89>)
+- [&lt;anonymous@80:96&gt;](<../backend-reset.test.cjs.md#s-2df08fac5f389749>) — [electron/ai/backend-reset.test.cjs:87](<../../../../../../../electron/ai/backend-reset.test.cjs#L87>)
 - [main.turn](<../../../scripts/chat-live-acceptance.cjs.md#s-5c02108372dfce52>) — [scripts/chat-live-acceptance.cjs:70](<../../../../../../../scripts/chat-live-acceptance.cjs#L70>)
 - [main](<../../../scripts/chat-live-acceptance.cjs.md#s-37e0176fb42530c3>) — [scripts/chat-live-acceptance.cjs:255](<../../../../../../../scripts/chat-live-acceptance.cjs#L255>)
 - [main](<../../../scripts/dataset-live-acceptance.cjs.md#s-926d3fce0595b737>) — [scripts/dataset-live-acceptance.cjs:78](<../../../../../../../scripts/dataset-live-acceptance.cjs#L78>)
-- [main](<../../../scripts/engine-chat-live.cjs.md#s-d9d25d752f6311a1>) — [scripts/engine-chat-live.cjs:106](<../../../../../../../scripts/engine-chat-live.cjs#L106>)
 - [&lt;anonymous@14:2&gt;.run](<../../../scripts/statistics-live-acceptance.cjs.md#s-d77a43881201c129>) — [scripts/statistics-live-acceptance.cjs:52](<../../../../../../../scripts/statistics-live-acceptance.cjs#L52>)
 - [&lt;anonymous@14:2&gt;](<../../../scripts/statistics-live-acceptance.cjs.md#s-771764a0f9e6c967>) — [scripts/statistics-live-acceptance.cjs:107](<../../../../../../../scripts/statistics-live-acceptance.cjs#L107>)
 
@@ -3097,7 +3093,7 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/backend-reset.test.cjs:89](<../../../../../../../electron/ai/backend-reset.test.cjs#L89>) — static-call-site; coverage not established.
+- [electron/ai/backend-reset.test.cjs:87](<../../../../../../../electron/ai/backend-reset.test.cjs#L87>) — static-call-site; coverage not established.
 - [scripts/chat-live-acceptance.cjs:70](<../../../../../../../scripts/chat-live-acceptance.cjs#L70>) — static-call-site; coverage not established.
 - [scripts/chat-live-acceptance.cjs:255](<../../../../../../../scripts/chat-live-acceptance.cjs#L255>) — static-call-site; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:78](<../../../../../../../scripts/dataset-live-acceptance.cjs#L78>) — static-call-site; coverage not established.

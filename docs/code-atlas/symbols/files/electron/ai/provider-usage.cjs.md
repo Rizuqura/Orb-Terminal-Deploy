@@ -140,7 +140,7 @@ Returns: ProviderUsageService (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [registerAiIpc](<ipc.cjs.md#s-72b9bbec8be3a0eb>) — [electron/ai/ipc.cjs:51](<../../../../../../electron/ai/ipc.cjs#L51>)
+- [registerAiIpc](<ipc.cjs.md#s-72b9bbec8be3a0eb>) — [electron/ai/ipc.cjs:50](<../../../../../../electron/ai/ipc.cjs#L50>)
 - [fixture](<provider-usage.test.cjs.md#s-d1caf35eb1244f73>) — [electron/ai/provider-usage.test.cjs:23](<../../../../../../electron/ai/provider-usage.test.cjs#L23>)
 
 Unresolved / external call sites: 3.
@@ -254,9 +254,9 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [registerAiIpc.&lt;anonymous@172:31&gt;.&lt;anonymous@173:23&gt;](<ipc.cjs.md#s-adddf3bc0e1bf9e0>) — [electron/ai/ipc.cjs:176](<../../../../../../electron/ai/ipc.cjs#L176>)
-- [registerAiIpc.&lt;anonymous@405:28&gt;.&lt;anonymous@406:23&gt;](<ipc.cjs.md#s-89a4e9ad1144b298>) — [electron/ai/ipc.cjs:410](<../../../../../../electron/ai/ipc.cjs#L410>)
-- [registerAiIpc.&lt;anonymous@415:30&gt;.&lt;anonymous@416:23&gt;](<ipc.cjs.md#s-d4e3b18ed9532963>) — [electron/ai/ipc.cjs:420](<../../../../../../electron/ai/ipc.cjs#L420>)
+- [registerAiIpc.&lt;anonymous@170:31&gt;.&lt;anonymous@171:23&gt;](<ipc.cjs.md#s-51dc729fb92166d1>) — [electron/ai/ipc.cjs:174](<../../../../../../electron/ai/ipc.cjs#L174>)
+- [registerAiIpc.&lt;anonymous@345:28&gt;.&lt;anonymous@346:23&gt;](<ipc.cjs.md#s-305593efe09adb87>) — [electron/ai/ipc.cjs:350](<../../../../../../electron/ai/ipc.cjs#L350>)
+- [registerAiIpc.&lt;anonymous@355:30&gt;.&lt;anonymous@356:23&gt;](<ipc.cjs.md#s-e22b8cb514ffe8cd>) — [electron/ai/ipc.cjs:360](<../../../../../../electron/ai/ipc.cjs#L360>)
 - [ProviderUsageService.invalidate](<provider-usage.cjs.md#s-d7a8cc5e2bed3076>) — [electron/ai/provider-usage.cjs:42](<../../../../../../electron/ai/provider-usage.cjs#L42>)
 - [&lt;anonymous@90:107&gt;](<provider-usage.test.cjs.md#s-2a0be109b1566d5b>) — [electron/ai/provider-usage.test.cjs:111](<../../../../../../electron/ai/provider-usage.test.cjs#L111>)
 - [&lt;anonymous@143:115&gt;](<provider-usage.test.cjs.md#s-8adc6e35b9ff326c>) — [electron/ai/provider-usage.test.cjs:155](<../../../../../../electron/ai/provider-usage.test.cjs#L155>)
@@ -298,7 +298,7 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [registerAiIpc.&lt;anonymous@425:22&gt;.&lt;anonymous@426:23&gt;](<ipc.cjs.md#s-f3538216dd24ea59>) — [electron/ai/ipc.cjs:428](<../../../../../../electron/ai/ipc.cjs#L428>)
+- [registerAiIpc.&lt;anonymous@365:22&gt;.&lt;anonymous@366:23&gt;](<ipc.cjs.md#s-b8ef88daf637b501>) — [electron/ai/ipc.cjs:368](<../../../../../../electron/ai/ipc.cjs#L368>)
 - [&lt;anonymous@90:107&gt;](<provider-usage.test.cjs.md#s-2a0be109b1566d5b>) — [electron/ai/provider-usage.test.cjs:105](<../../../../../../electron/ai/provider-usage.test.cjs#L105>)
 
 Unresolved / external call sites: 0.
@@ -480,7 +480,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [registerAiIpc.&lt;anonymous@234:27&gt;](<ipc.cjs.md#s-59695f8ef1241f96>) — [electron/ai/ipc.cjs:244](<../../../../../../electron/ai/ipc.cjs#L244>)
+- [registerAiIpc.&lt;anonymous@232:27&gt;](<ipc.cjs.md#s-e2c264c667332f32>) — [electron/ai/ipc.cjs:242](<../../../../../../electron/ai/ipc.cjs#L242>)
 - [ProviderUsageService.get](<provider-usage.cjs.md#s-b3bdf66ecb1c6a64>) — [electron/ai/provider-usage.cjs:137](<../../../../../../electron/ai/provider-usage.cjs#L137>)
 - [ProviderUsageService.legacyGet](<provider-usage.cjs.md#s-906aad26021a121e>) — [electron/ai/provider-usage.cjs:162](<../../../../../../electron/ai/provider-usage.cjs#L162>)
 - [&lt;anonymous@52:93&gt;](<provider-usage.test.cjs.md#s-cccff9735f013a34>) — [electron/ai/provider-usage.test.cjs:61](<../../../../../../electron/ai/provider-usage.test.cjs#L61>)
@@ -560,7 +560,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [registerAiIpc.&lt;anonymous@227:29&gt;](<ipc.cjs.md#s-9a5b5d7115ce321f>) — [electron/ai/ipc.cjs:232](<../../../../../../electron/ai/ipc.cjs#L232>)
+- [registerAiIpc.&lt;anonymous@225:29&gt;](<ipc.cjs.md#s-0b09594339a1b15f>) — [electron/ai/ipc.cjs:230](<../../../../../../electron/ai/ipc.cjs#L230>)
 
 Unresolved / external call sites: 1.
 
@@ -600,7 +600,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [registerAiIpc](<ipc.cjs.md#s-72b9bbec8be3a0eb>) — [electron/ai/ipc.cjs:65](<../../../../../../electron/ai/ipc.cjs#L65>)
+- [registerAiIpc](<ipc.cjs.md#s-72b9bbec8be3a0eb>) — [electron/ai/ipc.cjs:64](<../../../../../../electron/ai/ipc.cjs#L64>)
 - [&lt;anonymous@170:106&gt;](<provider-usage.test.cjs.md#s-63d23bf405555fc5>) — [electron/ai/provider-usage.test.cjs:179](<../../../../../../electron/ai/provider-usage.test.cjs#L179>)
 - [&lt;anonymous@170:106&gt;](<provider-usage.test.cjs.md#s-63d23bf405555fc5>) — [electron/ai/provider-usage.test.cjs:195](<../../../../../../electron/ai/provider-usage.test.cjs#L195>)
 - [&lt;anonymous@170:106&gt;](<provider-usage.test.cjs.md#s-63d23bf405555fc5>) — [electron/ai/provider-usage.test.cjs:205](<../../../../../../electron/ai/provider-usage.test.cjs#L205>)

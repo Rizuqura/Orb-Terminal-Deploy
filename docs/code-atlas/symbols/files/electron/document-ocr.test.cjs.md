@@ -68,9 +68,9 @@ Returns: any (compiler-inferred). Implementation present.
 **Calls (statically resolved):**
 
 - [imagePdf](<../scripts/fixtures/image-pdf.cjs.md#s-1b7b36e15c54a255>) — [electron/document-ocr.test.cjs:24](<../../../../../electron/document-ocr.test.cjs#L24>)
-- [scanVault](<domains/universe/vault-service.cjs.md#s-ad799bd82bfa8317>) — [electron/document-ocr.test.cjs:25](<../../../../../electron/document-ocr.test.cjs#L25>)
-- [readVaultFile](<domains/universe/vault-service.cjs.md#s-9d052ebb9a7eb12e>) — [electron/document-ocr.test.cjs:28](<../../../../../electron/document-ocr.test.cjs#L28>)
-- [readIndexedPdfText](<domains/universe/vault-service.cjs.md#s-af94c3891425ab49>) — [electron/document-ocr.test.cjs:33](<../../../../../electron/document-ocr.test.cjs#L33>)
+- [scanVault](<domains/universe/vault-service.cjs.md#s-9cfd9918ff7b9ead>) — [electron/document-ocr.test.cjs:25](<../../../../../electron/document-ocr.test.cjs#L25>)
+- [readVaultFile](<domains/universe/vault-service.cjs.md#s-fa33d262474b556f>) — [electron/document-ocr.test.cjs:28](<../../../../../electron/document-ocr.test.cjs#L28>)
+- [readIndexedPdfText](<domains/universe/vault-service.cjs.md#s-b57d369d8538573b>) — [electron/document-ocr.test.cjs:33](<../../../../../electron/document-ocr.test.cjs#L33>)
 - [previewContext](<domains/universe/station-service.cjs.md#s-d12d2c8276f5d665>) — [electron/document-ocr.test.cjs:37](<../../../../../electron/document-ocr.test.cjs#L37>)
 - [inspectBoxSources](<domains/universe/station-service.cjs.md#s-c14efa654fb7576e>) — [electron/document-ocr.test.cjs:44](<../../../../../electron/document-ocr.test.cjs#L44>)
 - [prepareBrainScope](<domains/universe/station-service.cjs.md#s-e4cff95cf847ee92>) — [electron/document-ocr.test.cjs:53](<../../../../../electron/document-ocr.test.cjs#L53>)

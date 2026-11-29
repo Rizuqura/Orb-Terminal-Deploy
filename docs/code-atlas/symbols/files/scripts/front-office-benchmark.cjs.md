@@ -7,16 +7,16 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 ## Declarations
 
 - [scripts/front-office-benchmark.cjs](<front-office-benchmark.cjs.md#s-cb7d0e408f922ddd>) (Module)
-- [main](<front-office-benchmark.cjs.md#s-8f8223991922089c>) (FunctionDeclaration)
-- [main.&lt;anonymous@86:29&gt;](<front-office-benchmark.cjs.md#s-195ccc8fe4b3533a>) (ArrowFunction)
-- [main.get](<front-office-benchmark.cjs.md#s-2c5d3187223505a9>) (ArrowFunction)
-- [main.status](<front-office-benchmark.cjs.md#s-0dbf4fb920909852>) (ArrowFunction)
-- [main.providerFor](<front-office-benchmark.cjs.md#s-6a25044bb810b0f5>) (ArrowFunction)
-- [main.&lt;anonymous@150:48&gt;](<front-office-benchmark.cjs.md#s-66cc92cebefde054>) (ArrowFunction)
-- [main.&lt;anonymous@156:50&gt;](<front-office-benchmark.cjs.md#s-f440feb8a797b02b>) (ArrowFunction)
-- [main.runClient](<front-office-benchmark.cjs.md#s-bff565cbd25e6bb7>) (ArrowFunction)
-- [main.runClient.&lt;anonymous@189:9&gt;](<front-office-benchmark.cjs.md#s-f33b1bcd6cf84c2a>) (ArrowFunction)
-- [&lt;anonymous@291:14&gt;](<front-office-benchmark.cjs.md#s-d83f565883266575>) (ArrowFunction)
+- [main](<front-office-benchmark.cjs.md#s-d442b73ca4bde2b7>) (FunctionDeclaration)
+- [main.&lt;anonymous@83:29&gt;](<front-office-benchmark.cjs.md#s-8d68de013b26fb4b>) (ArrowFunction)
+- [main.get](<front-office-benchmark.cjs.md#s-4e0d9fea5a32f5b6>) (ArrowFunction)
+- [main.status](<front-office-benchmark.cjs.md#s-46ba6c8b55a107e2>) (ArrowFunction)
+- [main.providerFor](<front-office-benchmark.cjs.md#s-75e18a57e2e58217>) (ArrowFunction)
+- [main.&lt;anonymous@146:48&gt;](<front-office-benchmark.cjs.md#s-09708e749c714888>) (ArrowFunction)
+- [main.&lt;anonymous@152:50&gt;](<front-office-benchmark.cjs.md#s-d5c8421b786eb588>) (ArrowFunction)
+- [main.runClient](<front-office-benchmark.cjs.md#s-a5c12ff21e5791d6>) (ArrowFunction)
+- [main.runClient.&lt;anonymous@185:9&gt;](<front-office-benchmark.cjs.md#s-bdd595f3f7cf407c>) (ArrowFunction)
+- [&lt;anonymous@273:14&gt;](<front-office-benchmark.cjs.md#s-61e1985a5a69374f>) (ArrowFunction)
 
 <a id="s-cb7d0e408f922ddd"></a>
 
@@ -30,7 +30,7 @@ Purpose evidence: structural.
 
 **Calls (statically resolved):**
 
-- [main](<front-office-benchmark.cjs.md#s-8f8223991922089c>) — [scripts/front-office-benchmark.cjs:291](<../../../../../scripts/front-office-benchmark.cjs#L291>)
+- [main](<front-office-benchmark.cjs.md#s-d442b73ca4bde2b7>) — [scripts/front-office-benchmark.cjs:273](<../../../../../scripts/front-office-benchmark.cjs#L273>)
 
 **Called by (statically resolved):**
 
@@ -44,19 +44,19 @@ Unresolved / external call sites: 15.
 - require — module-loader; [scripts/front-office-benchmark.cjs:8](<../../../../../scripts/front-office-benchmark.cjs#L8>)
 - require — module-loader; [scripts/front-office-benchmark.cjs:14](<../../../../../scripts/front-office-benchmark.cjs#L14>)
 - require — module-loader; [scripts/front-office-benchmark.cjs:17](<../../../../../scripts/front-office-benchmark.cjs#L17>)
+- require — module-loader; [scripts/front-office-benchmark.cjs:18](<../../../../../scripts/front-office-benchmark.cjs#L18>)
 - require — module-loader; [scripts/front-office-benchmark.cjs:21](<../../../../../scripts/front-office-benchmark.cjs#L21>)
-- require — module-loader; [scripts/front-office-benchmark.cjs:24](<../../../../../scripts/front-office-benchmark.cjs#L24>)
 - 7 additional sites in [symbol-index.json](<../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-8f8223991922089c"></a>
+<a id="s-d442b73ca4bde2b7"></a>
 
 ## main
 
-[scripts/front-office-benchmark.cjs:41](<../../../../../scripts/front-office-benchmark.cjs#L41>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
+[scripts/front-office-benchmark.cjs:38](<../../../../../scripts/front-office-benchmark.cjs#L38>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -72,55 +72,53 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [fixtures](<../electron/ai/llm-front-office/evaluation/fixtures.cjs.md#s-1b8d1b2eca1f494c>) — [scripts/front-office-benchmark.cjs:67](<../../../../../scripts/front-office-benchmark.cjs#L67>)
-- [defaultConfig](<../electron/ai/llm-front-office/experiment-contracts.cjs.md#s-fc7106338dbce48b>) — [scripts/front-office-benchmark.cjs:72](<../../../../../scripts/front-office-benchmark.cjs#L72>)
-- [OpenRouterProvider.constructor](<../electron/ai/providers/openrouter-provider.cjs.md#s-e3644ae28bea5ca5>) — [scripts/front-office-benchmark.cjs:141](<../../../../../scripts/front-office-benchmark.cjs#L141>)
-- [NvidiaProvider](<../electron/ai/providers/nvidia-provider.cjs.md#s-72fe974a679af8ae>) — [scripts/front-office-benchmark.cjs:142](<../../../../../scripts/front-office-benchmark.cjs#L142>)
-- [CapabilityRegistry.constructor](<../electron/ai/llm-front-office/model-registry.cjs.md#s-05871f7acb9f7959>) — [scripts/front-office-benchmark.cjs:147](<../../../../../scripts/front-office-benchmark.cjs#L147>)
-- [CapabilityRegistry.refresh](<../electron/ai/llm-front-office/model-registry.cjs.md#s-b5ae09b9bc2eb626>) — [scripts/front-office-benchmark.cjs:148](<../../../../../scripts/front-office-benchmark.cjs#L148>)
-- [CapabilityRegistry.state](<../electron/ai/llm-front-office/model-registry.cjs.md#s-d044d93a77290e89>) — [scripts/front-office-benchmark.cjs:149](<../../../../../scripts/front-office-benchmark.cjs#L149>)
-- [buildRequirements](<../electron/ai/llm-front-office/request-intake.cjs.md#s-f61e93055c3b336b>) — [scripts/front-office-benchmark.cjs:168](<../../../../../scripts/front-office-benchmark.cjs#L168>)
-- [checkBudget](<../electron/ai/llm-front-office/token-budget.cjs.md#s-552498140f3343ca>) — [scripts/front-office-benchmark.cjs:174](<../../../../../scripts/front-office-benchmark.cjs#L174>)
-- [main.runClient](<front-office-benchmark.cjs.md#s-bff565cbd25e6bb7>) — [scripts/front-office-benchmark.cjs:224](<../../../../../scripts/front-office-benchmark.cjs#L224>)
-- [main.runClient](<front-office-benchmark.cjs.md#s-bff565cbd25e6bb7>) — [scripts/front-office-benchmark.cjs:225](<../../../../../scripts/front-office-benchmark.cjs#L225>)
-- [gatewayHealth](<../electron/ai/llm-front-office/provider-gateway.cjs.md#s-9b77cb86cb8f8044>) — [scripts/front-office-benchmark.cjs:229](<../../../../../scripts/front-office-benchmark.cjs#L229>)
-- [main.runClient](<front-office-benchmark.cjs.md#s-bff565cbd25e6bb7>) — [scripts/front-office-benchmark.cjs:230](<../../../../../scripts/front-office-benchmark.cjs#L230>)
-- [runEvaluation](<../electron/ai/llm-front-office/evaluation/harness.cjs.md#s-271b18962c102baf>) — [scripts/front-office-benchmark.cjs:250](<../../../../../scripts/front-office-benchmark.cjs#L250>)
-- [reportCsv](<../electron/ai/llm-front-office/evaluation/harness.cjs.md#s-4a743233e7dd1253>) — [scripts/front-office-benchmark.cjs:264](<../../../../../scripts/front-office-benchmark.cjs#L264>)
-- [evidenceRecords](<../electron/ai/llm-front-office/evaluation/harness.cjs.md#s-9a6d0ca40646da2e>) — [scripts/front-office-benchmark.cjs:267](<../../../../../scripts/front-office-benchmark.cjs#L267>)
-- [reportMarkdown](<../electron/ai/llm-front-office/evaluation/harness.cjs.md#s-51ad21cd7957a35d>) — [scripts/front-office-benchmark.cjs:269](<../../../../../scripts/front-office-benchmark.cjs#L269>)
+- [fixtures](<../electron/ai/llm-front-office/evaluation/fixtures.cjs.md#s-1b8d1b2eca1f494c>) — [scripts/front-office-benchmark.cjs:64](<../../../../../scripts/front-office-benchmark.cjs#L64>)
+- [defaultConfig](<../electron/ai/llm-front-office/experiment-contracts.cjs.md#s-34da979e2a21b4c8>) — [scripts/front-office-benchmark.cjs:69](<../../../../../scripts/front-office-benchmark.cjs#L69>)
+- [OpenRouterProvider.constructor](<../electron/ai/providers/openrouter-provider.cjs.md#s-e3644ae28bea5ca5>) — [scripts/front-office-benchmark.cjs:137](<../../../../../scripts/front-office-benchmark.cjs#L137>)
+- [NvidiaProvider](<../electron/ai/providers/nvidia-provider.cjs.md#s-72fe974a679af8ae>) — [scripts/front-office-benchmark.cjs:138](<../../../../../scripts/front-office-benchmark.cjs#L138>)
+- [CapabilityRegistry.constructor](<../electron/ai/llm-front-office/model-registry.cjs.md#s-05871f7acb9f7959>) — [scripts/front-office-benchmark.cjs:143](<../../../../../scripts/front-office-benchmark.cjs#L143>)
+- [CapabilityRegistry.refresh](<../electron/ai/llm-front-office/model-registry.cjs.md#s-b5ae09b9bc2eb626>) — [scripts/front-office-benchmark.cjs:144](<../../../../../scripts/front-office-benchmark.cjs#L144>)
+- [CapabilityRegistry.state](<../electron/ai/llm-front-office/model-registry.cjs.md#s-d044d93a77290e89>) — [scripts/front-office-benchmark.cjs:145](<../../../../../scripts/front-office-benchmark.cjs#L145>)
+- [buildRequirements](<../electron/ai/llm-front-office/request-intake.cjs.md#s-f61e93055c3b336b>) — [scripts/front-office-benchmark.cjs:164](<../../../../../scripts/front-office-benchmark.cjs#L164>)
+- [checkBudget](<../electron/ai/llm-front-office/token-budget.cjs.md#s-552498140f3343ca>) — [scripts/front-office-benchmark.cjs:170](<../../../../../scripts/front-office-benchmark.cjs#L170>)
+- [main.runClient](<front-office-benchmark.cjs.md#s-a5c12ff21e5791d6>) — [scripts/front-office-benchmark.cjs:220](<../../../../../scripts/front-office-benchmark.cjs#L220>)
+- [main.runClient](<front-office-benchmark.cjs.md#s-a5c12ff21e5791d6>) — [scripts/front-office-benchmark.cjs:221](<../../../../../scripts/front-office-benchmark.cjs#L221>)
+- [runEvaluation](<../electron/ai/llm-front-office/evaluation/harness.cjs.md#s-271b18962c102baf>) — [scripts/front-office-benchmark.cjs:232](<../../../../../scripts/front-office-benchmark.cjs#L232>)
+- [reportCsv](<../electron/ai/llm-front-office/evaluation/harness.cjs.md#s-4a743233e7dd1253>) — [scripts/front-office-benchmark.cjs:246](<../../../../../scripts/front-office-benchmark.cjs#L246>)
+- [evidenceRecords](<../electron/ai/llm-front-office/evaluation/harness.cjs.md#s-9a6d0ca40646da2e>) — [scripts/front-office-benchmark.cjs:249](<../../../../../scripts/front-office-benchmark.cjs#L249>)
+- [reportMarkdown](<../electron/ai/llm-front-office/evaluation/harness.cjs.md#s-51ad21cd7957a35d>) — [scripts/front-office-benchmark.cjs:251](<../../../../../scripts/front-office-benchmark.cjs#L251>)
 
 **Called by (statically resolved):**
 
-- [scripts/front-office-benchmark.cjs](<front-office-benchmark.cjs.md#s-cb7d0e408f922ddd>) — [scripts/front-office-benchmark.cjs:291](<../../../../../scripts/front-office-benchmark.cjs#L291>)
+- [scripts/front-office-benchmark.cjs](<front-office-benchmark.cjs.md#s-cb7d0e408f922ddd>) — [scripts/front-office-benchmark.cjs:273](<../../../../../scripts/front-office-benchmark.cjs#L273>)
 
-Unresolved / external call sites: 42.
+Unresolved / external call sites: 40.
 
-- process.argv.slice — external-or-dynamic-dispatch; [scripts/front-office-benchmark.cjs:42](<../../../../../scripts/front-office-benchmark.cjs#L42>)
-- args.includes — external-or-dynamic-dispatch; [scripts/front-office-benchmark.cjs:43](<../../../../../scripts/front-office-benchmark.cjs#L43>)
-- args.includes — external-or-dynamic-dispatch; [scripts/front-office-benchmark.cjs:44](<../../../../../scripts/front-office-benchmark.cjs#L44>)
-- Error — external-or-dynamic-dispatch; [scripts/front-office-benchmark.cjs:45](<../../../../../scripts/front-office-benchmark.cjs#L45>)
-- &#91;"--live", "--mock"&#93;.includes — external-or-dynamic-dispatch; [scripts/front-office-benchmark.cjs:48](<../../../../../scripts/front-office-benchmark.cjs#L48>)
-- &#91; "--output", "--provider", "--model", "--models", "--repetitions", "--max-calls", "--max-output", "--context", "--max-usd", &#93;.includes — external-or-dynamic-dispatch; [scripts/front-office-benchmark.cjs:50](<../../../../../scripts/front-office-benchmark.cjs#L50>)
-- Error — external-or-dynamic-dispatch; [scripts/front-office-benchmark.cjs:64](<../../../../../scripts/front-office-benchmark.cjs#L64>)
-- Number — external-or-dynamic-dispatch; [scripts/front-office-benchmark.cjs:68](<../../../../../scripts/front-office-benchmark.cjs#L68>)
-- 34 additional sites in [symbol-index.json](<../../symbol-index.json>).
+- process.argv.slice — external-or-dynamic-dispatch; [scripts/front-office-benchmark.cjs:39](<../../../../../scripts/front-office-benchmark.cjs#L39>)
+- args.includes — external-or-dynamic-dispatch; [scripts/front-office-benchmark.cjs:40](<../../../../../scripts/front-office-benchmark.cjs#L40>)
+- args.includes — external-or-dynamic-dispatch; [scripts/front-office-benchmark.cjs:41](<../../../../../scripts/front-office-benchmark.cjs#L41>)
+- Error — external-or-dynamic-dispatch; [scripts/front-office-benchmark.cjs:42](<../../../../../scripts/front-office-benchmark.cjs#L42>)
+- &#91;"--live", "--mock"&#93;.includes — external-or-dynamic-dispatch; [scripts/front-office-benchmark.cjs:45](<../../../../../scripts/front-office-benchmark.cjs#L45>)
+- &#91; "--output", "--provider", "--model", "--models", "--repetitions", "--max-calls", "--max-output", "--context", "--max-usd", &#93;.includes — external-or-dynamic-dispatch; [scripts/front-office-benchmark.cjs:47](<../../../../../scripts/front-office-benchmark.cjs#L47>)
+- Error — external-or-dynamic-dispatch; [scripts/front-office-benchmark.cjs:61](<../../../../../scripts/front-office-benchmark.cjs#L61>)
+- Number — external-or-dynamic-dispatch; [scripts/front-office-benchmark.cjs:65](<../../../../../scripts/front-office-benchmark.cjs#L65>)
+- 32 additional sites in [symbol-index.json](<../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-195ccc8fe4b3533a"></a>
+<a id="s-8d68de013b26fb4b"></a>
 
-## main.&lt;anonymous@86:29&gt;
+## main.&lt;anonymous@83:29&gt;
 
-[scripts/front-office-benchmark.cjs:86](<../../../../../scripts/front-office-benchmark.cjs#L86>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
+[scripts/front-office-benchmark.cjs:83](<../../../../../scripts/front-office-benchmark.cjs#L83>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main](<front-office-benchmark.cjs.md#s-8f8223991922089c>).
+Lexical owner: [main](<front-office-benchmark.cjs.md#s-d442b73ca4bde2b7>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -138,23 +136,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- onContent — external-or-dynamic-dispatch; [scripts/front-office-benchmark.cjs:88](<../../../../../scripts/front-office-benchmark.cjs#L88>)
+- onContent — external-or-dynamic-dispatch; [scripts/front-office-benchmark.cjs:85](<../../../../../scripts/front-office-benchmark.cjs#L85>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-2c5d3187223505a9"></a>
+<a id="s-4e0d9fea5a32f5b6"></a>
 
 ## main.get
 
-[scripts/front-office-benchmark.cjs:123](<../../../../../scripts/front-office-benchmark.cjs#L123>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
+[scripts/front-office-benchmark.cjs:120](<../../../../../scripts/front-office-benchmark.cjs#L120>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main](<front-office-benchmark.cjs.md#s-8f8223991922089c>).
+Lexical owner: [main](<front-office-benchmark.cjs.md#s-d442b73ca4bde2b7>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -164,7 +162,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [ModelRuntimeError.constructor](<../electron/shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [scripts/front-office-benchmark.cjs:127](<../../../../../scripts/front-office-benchmark.cjs#L127>)
+- [ModelRuntimeError.constructor](<../electron/shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [scripts/front-office-benchmark.cjs:123](<../../../../../scripts/front-office-benchmark.cjs#L123>)
 
 **Called by (statically resolved):**
 
@@ -177,17 +175,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-0dbf4fb920909852"></a>
+<a id="s-46ba6c8b55a107e2"></a>
 
 ## main.status
 
-[scripts/front-office-benchmark.cjs:133](<../../../../../scripts/front-office-benchmark.cjs#L133>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
+[scripts/front-office-benchmark.cjs:129](<../../../../../scripts/front-office-benchmark.cjs#L129>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main](<front-office-benchmark.cjs.md#s-8f8223991922089c>).
+Lexical owner: [main](<front-office-benchmark.cjs.md#s-d442b73ca4bde2b7>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -205,23 +203,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- Boolean — external-or-dynamic-dispatch; [scripts/front-office-benchmark.cjs:134](<../../../../../scripts/front-office-benchmark.cjs#L134>)
+- Boolean — external-or-dynamic-dispatch; [scripts/front-office-benchmark.cjs:130](<../../../../../scripts/front-office-benchmark.cjs#L130>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-6a25044bb810b0f5"></a>
+<a id="s-75e18a57e2e58217"></a>
 
 ## main.providerFor
 
-[scripts/front-office-benchmark.cjs:143](<../../../../../scripts/front-office-benchmark.cjs#L143>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
+[scripts/front-office-benchmark.cjs:139](<../../../../../scripts/front-office-benchmark.cjs#L139>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main](<front-office-benchmark.cjs.md#s-8f8223991922089c>).
+Lexical owner: [main](<front-office-benchmark.cjs.md#s-d442b73ca4bde2b7>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -244,17 +242,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-66cc92cebefde054"></a>
+<a id="s-09708e749c714888"></a>
 
-## main.&lt;anonymous@150:48&gt;
+## main.&lt;anonymous@146:48&gt;
 
-[scripts/front-office-benchmark.cjs:150](<../../../../../scripts/front-office-benchmark.cjs#L150>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
+[scripts/front-office-benchmark.cjs:146](<../../../../../scripts/front-office-benchmark.cjs#L146>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main](<front-office-benchmark.cjs.md#s-8f8223991922089c>).
+Lexical owner: [main](<front-office-benchmark.cjs.md#s-d442b73ca4bde2b7>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -277,17 +275,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-f440feb8a797b02b"></a>
+<a id="s-d5c8421b786eb588"></a>
 
-## main.&lt;anonymous@156:50&gt;
+## main.&lt;anonymous@152:50&gt;
 
-[scripts/front-office-benchmark.cjs:156](<../../../../../scripts/front-office-benchmark.cjs#L156>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
+[scripts/front-office-benchmark.cjs:152](<../../../../../scripts/front-office-benchmark.cjs#L152>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main](<front-office-benchmark.cjs.md#s-8f8223991922089c>).
+Lexical owner: [main](<front-office-benchmark.cjs.md#s-d442b73ca4bde2b7>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -305,23 +303,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- allowed.includes — external-or-dynamic-dispatch; [scripts/front-office-benchmark.cjs:157](<../../../../../scripts/front-office-benchmark.cjs#L157>)
+- allowed.includes — external-or-dynamic-dispatch; [scripts/front-office-benchmark.cjs:153](<../../../../../scripts/front-office-benchmark.cjs#L153>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-bff565cbd25e6bb7"></a>
+<a id="s-a5c12ff21e5791d6"></a>
 
 ## main.runClient
 
-[scripts/front-office-benchmark.cjs:188](<../../../../../scripts/front-office-benchmark.cjs#L188>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
+[scripts/front-office-benchmark.cjs:184](<../../../../../scripts/front-office-benchmark.cjs#L184>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main](<front-office-benchmark.cjs.md#s-8f8223991922089c>).
+Lexical owner: [main](<front-office-benchmark.cjs.md#s-d442b73ca4bde2b7>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -336,9 +334,8 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [main](<front-office-benchmark.cjs.md#s-8f8223991922089c>) — [scripts/front-office-benchmark.cjs:224](<../../../../../scripts/front-office-benchmark.cjs#L224>)
-- [main](<front-office-benchmark.cjs.md#s-8f8223991922089c>) — [scripts/front-office-benchmark.cjs:225](<../../../../../scripts/front-office-benchmark.cjs#L225>)
-- [main](<front-office-benchmark.cjs.md#s-8f8223991922089c>) — [scripts/front-office-benchmark.cjs:230](<../../../../../scripts/front-office-benchmark.cjs#L230>)
+- [main](<front-office-benchmark.cjs.md#s-d442b73ca4bde2b7>) — [scripts/front-office-benchmark.cjs:220](<../../../../../scripts/front-office-benchmark.cjs#L220>)
+- [main](<front-office-benchmark.cjs.md#s-d442b73ca4bde2b7>) — [scripts/front-office-benchmark.cjs:221](<../../../../../scripts/front-office-benchmark.cjs#L221>)
 
 Unresolved / external call sites: 0.
 
@@ -347,17 +344,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-f33b1bcd6cf84c2a"></a>
+<a id="s-bdd595f3f7cf407c"></a>
 
-## main.runClient.&lt;anonymous@189:9&gt;
+## main.runClient.&lt;anonymous@185:9&gt;
 
-[scripts/front-office-benchmark.cjs:189](<../../../../../scripts/front-office-benchmark.cjs#L189>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
+[scripts/front-office-benchmark.cjs:185](<../../../../../scripts/front-office-benchmark.cjs#L185>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main.runClient](<front-office-benchmark.cjs.md#s-bff565cbd25e6bb7>).
+Lexical owner: [main.runClient](<front-office-benchmark.cjs.md#s-a5c12ff21e5791d6>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -367,10 +364,10 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [buildRequirements](<../electron/ai/llm-front-office/request-intake.cjs.md#s-f61e93055c3b336b>) — [scripts/front-office-benchmark.cjs:193](<../../../../../scripts/front-office-benchmark.cjs#L193>)
-- [routeModels](<../electron/ai/llm-front-office/model-router.cjs.md#s-221cf971a662b0c2>) — [scripts/front-office-benchmark.cjs:200](<../../../../../scripts/front-office-benchmark.cjs#L200>)
-- [createLLMClient.complete](<../electron/ai/llm-front-office/provider-gateway.cjs.md#s-52f9a78e18c7a535>) — [scripts/front-office-benchmark.cjs:202](<../../../../../scripts/front-office-benchmark.cjs#L202>)
-- [createLLMClient](<../electron/ai/llm-front-office/provider-gateway.cjs.md#s-865c43e6ea2bf755>) — [scripts/front-office-benchmark.cjs:202](<../../../../../scripts/front-office-benchmark.cjs#L202>)
+- [buildRequirements](<../electron/ai/llm-front-office/request-intake.cjs.md#s-f61e93055c3b336b>) — [scripts/front-office-benchmark.cjs:189](<../../../../../scripts/front-office-benchmark.cjs#L189>)
+- [routeModels](<../electron/ai/llm-front-office/model-router.cjs.md#s-221cf971a662b0c2>) — [scripts/front-office-benchmark.cjs:196](<../../../../../scripts/front-office-benchmark.cjs#L196>)
+- [createLLMClient.complete](<../electron/ai/llm-front-office/provider-gateway.cjs.md#s-4c649650046f0f34>) — [scripts/front-office-benchmark.cjs:198](<../../../../../scripts/front-office-benchmark.cjs#L198>)
+- [createLLMClient](<../electron/ai/llm-front-office/provider-gateway.cjs.md#s-64c8ca8e957a8acc>) — [scripts/front-office-benchmark.cjs:198](<../../../../../scripts/front-office-benchmark.cjs#L198>)
 
 **Called by (statically resolved):**
 
@@ -378,17 +375,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- structuredClone — external-or-dynamic-dispatch; [scripts/front-office-benchmark.cjs:190](<../../../../../scripts/front-office-benchmark.cjs#L190>)
+- structuredClone — external-or-dynamic-dispatch; [scripts/front-office-benchmark.cjs:186](<../../../../../scripts/front-office-benchmark.cjs#L186>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-d83f565883266575"></a>
+<a id="s-61e1985a5a69374f"></a>
 
-## &lt;anonymous@291:14&gt;
+## &lt;anonymous@273:14&gt;
 
-[scripts/front-office-benchmark.cjs:291](<../../../../../scripts/front-office-benchmark.cjs#L291>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
+[scripts/front-office-benchmark.cjs:273](<../../../../../scripts/front-office-benchmark.cjs#L273>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -412,8 +409,8 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- console.error — external-or-dynamic-dispatch; [scripts/front-office-benchmark.cjs:292](<../../../../../scripts/front-office-benchmark.cjs#L292>)
-- &#91; "Choose exactly --mock or --live.", "Invalid benchmark options.", "Live mode requires --provider openrouter&#124;nvidia, --model and --max-calls.", &#93;.includes — external-or-dynamic-dispatch; [scripts/front-office-benchmark.cjs:294](<../../../../../scripts/front-office-benchmark.cjs#L294>)
+- console.error — external-or-dynamic-dispatch; [scripts/front-office-benchmark.cjs:274](<../../../../../scripts/front-office-benchmark.cjs#L274>)
+- &#91; "Choose exactly --mock or --live.", "Invalid benchmark options.", "Live mode requires --provider openrouter&#124;nvidia, --model and --max-calls.", &#93;.includes — external-or-dynamic-dispatch; [scripts/front-office-benchmark.cjs:276](<../../../../../scripts/front-office-benchmark.cjs#L276>)
 
 **Related tests / acceptance harnesses:**
 

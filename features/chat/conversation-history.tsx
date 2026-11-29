@@ -32,7 +32,6 @@ export function ConversationHistory({
   const availableFile =
     chat.researchDefaults.contextFile ?? chat.conversation?.contextFile;
   const [includeKnowledge, setIncludeKnowledge] = useState(false);
-  const [engineOnly, setEngineOnly] = useState(false);
   const [name, setName] = useState("");
   const [edit, setEdit] = useState<"chat" | "box" | "save" | null>(null);
   const [editId, setEditId] = useState("");
@@ -49,7 +48,6 @@ export function ConversationHistory({
           chat.conversation?.contextBoxId) ||
         "";
       setIncludeKnowledge(Boolean(chat.researchDefaults.knowledge));
-      setEngineOnly(false);
       setBoxId(preferred);
       setSelectedFile(preferred ? null : (availableFile ?? null));
       setBoxQuery("");

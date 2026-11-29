@@ -1087,13 +1087,13 @@ Returns: void (compiler-inferred). Implementation present.
 - [fixture](<atlas.test.cjs.md#s-c75fc144a2d2bd18>) — [scripts/code-atlas/atlas.test.cjs:232](<../../../../../../scripts/code-atlas/atlas.test.cjs#L232>)
 - [buildAtlas](<generate.cjs.md#s-5686d6c95fadcfb1>) — [scripts/code-atlas/atlas.test.cjs:233](<../../../../../../scripts/code-atlas/atlas.test.cjs#L233>)
 - [buildAtlas](<generate.cjs.md#s-5686d6c95fadcfb1>) — [scripts/code-atlas/atlas.test.cjs:234](<../../../../../../scripts/code-atlas/atlas.test.cjs#L234>)
-- [validateLinks](<generate.cjs.md#s-fe660342bc01da7c>) — [scripts/code-atlas/atlas.test.cjs:236](<../../../../../../scripts/code-atlas/atlas.test.cjs#L236>)
-- [writeAtlas](<generate.cjs.md#s-b25f0ed450603f96>) — [scripts/code-atlas/atlas.test.cjs:237](<../../../../../../scripts/code-atlas/atlas.test.cjs#L237>)
-- [checkAtlas](<generate.cjs.md#s-c248b316de4d682d>) — [scripts/code-atlas/atlas.test.cjs:238](<../../../../../../scripts/code-atlas/atlas.test.cjs#L238>)
-- [checkAtlas](<generate.cjs.md#s-c248b316de4d682d>) — [scripts/code-atlas/atlas.test.cjs:242](<../../../../../../scripts/code-atlas/atlas.test.cjs#L242>)
-- [checkAtlas](<generate.cjs.md#s-c248b316de4d682d>) — [scripts/code-atlas/atlas.test.cjs:252](<../../../../../../scripts/code-atlas/atlas.test.cjs#L252>)
-- [validateLinks](<generate.cjs.md#s-fe660342bc01da7c>) — [scripts/code-atlas/atlas.test.cjs:270](<../../../../../../scripts/code-atlas/atlas.test.cjs#L270>)
-- [validateLinks](<generate.cjs.md#s-fe660342bc01da7c>) — [scripts/code-atlas/atlas.test.cjs:275](<../../../../../../scripts/code-atlas/atlas.test.cjs#L275>)
+- [validateLinks](<generate.cjs.md#s-c4520120bef6439c>) — [scripts/code-atlas/atlas.test.cjs:236](<../../../../../../scripts/code-atlas/atlas.test.cjs#L236>)
+- [writeAtlas](<generate.cjs.md#s-c248b316de4d682d>) — [scripts/code-atlas/atlas.test.cjs:237](<../../../../../../scripts/code-atlas/atlas.test.cjs#L237>)
+- [checkAtlas](<generate.cjs.md#s-a5c4f7067cb92d0b>) — [scripts/code-atlas/atlas.test.cjs:238](<../../../../../../scripts/code-atlas/atlas.test.cjs#L238>)
+- [checkAtlas](<generate.cjs.md#s-a5c4f7067cb92d0b>) — [scripts/code-atlas/atlas.test.cjs:242](<../../../../../../scripts/code-atlas/atlas.test.cjs#L242>)
+- [checkAtlas](<generate.cjs.md#s-a5c4f7067cb92d0b>) — [scripts/code-atlas/atlas.test.cjs:252](<../../../../../../scripts/code-atlas/atlas.test.cjs#L252>)
+- [validateLinks](<generate.cjs.md#s-c4520120bef6439c>) — [scripts/code-atlas/atlas.test.cjs:270](<../../../../../../scripts/code-atlas/atlas.test.cjs#L270>)
+- [validateLinks](<generate.cjs.md#s-c4520120bef6439c>) — [scripts/code-atlas/atlas.test.cjs:275](<../../../../../../scripts/code-atlas/atlas.test.cjs#L275>)
 - [buildAtlas](<generate.cjs.md#s-5686d6c95fadcfb1>) — [scripts/code-atlas/atlas.test.cjs:283](<../../../../../../scripts/code-atlas/atlas.test.cjs#L283>)
 
 **Called by (statically resolved):**
@@ -1237,7 +1237,7 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [writeAtlas](<generate.cjs.md#s-b25f0ed450603f96>) — [scripts/code-atlas/atlas.test.cjs:257](<../../../../../../scripts/code-atlas/atlas.test.cjs#L257>)
+- [writeAtlas](<generate.cjs.md#s-c248b316de4d682d>) — [scripts/code-atlas/atlas.test.cjs:257](<../../../../../../scripts/code-atlas/atlas.test.cjs#L257>)
 
 **Called by (statically resolved):**
 

@@ -261,23 +261,7 @@ app.whenReady().then(async () => {
       ? agents.prepareAvatar(bytes, extension)
       : agents.prepareBackdrop(bytes, extension, kind);
   };
-  const engines = new (require("./ai/engine-registry.cjs").EngineRegistry)(
-    app.getPath("userData"),
-    {
-      agents,
-      chooseFolder: async () => {
-        const selected = await dialog.showOpenDialog({
-          title: "Choose CHronoZ Online portable bundle",
-          properties: ["openDirectory"],
-        });
-        return selected.canceled ? null : (selected.filePaths[0] ?? null);
-      },
-      openPath: (file) => shell.openPath(file),
-    },
-  );
-  app.once("before-quit", () => engines.shutdown());
   registerAiIpc({
-    engines,
     researchKnowledge:
       new (require("./ai/research-knowledge.cjs").ResearchKnowledge)(
         app.getPath("userData"),

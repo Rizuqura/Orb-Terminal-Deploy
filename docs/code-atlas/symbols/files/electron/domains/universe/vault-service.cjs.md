@@ -7,61 +7,59 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 ## Declarations
 
 - [electron/domains/universe/vault-service.cjs](<vault-service.cjs.md#s-1b32b227ebeb9dbd>) (Module)
-- [isEngineBundle](<vault-service.cjs.md#s-6e47ad18abd23012>) (FunctionDeclaration)
-- [MAX_PDF_BYTES](<vault-service.cjs.md#s-bcb62e57f8ddadc3>) (VariableDeclaration)
-- [getVaultSnapshot](<vault-service.cjs.md#s-60cd18784dff7ee6>) (FunctionDeclaration)
-- [getVaultSnapshot.&lt;anonymous@63:49&gt;](<vault-service.cjs.md#s-0f9f10a6d53c3939>) (ArrowFunction)
-- [readIndexedPdfText](<vault-service.cjs.md#s-af94c3891425ab49>) (FunctionDeclaration)
-- [readIndexedPdfText.&lt;anonymous@85:45&gt;](<vault-service.cjs.md#s-1d45dccf1ffd1925>) (ArrowFunction)
-- [readIndexedPdfText.&lt;anonymous@89:34&gt;](<vault-service.cjs.md#s-1914f563b4f1392d>) (ArrowFunction)
-- [readIndexedPdfText.&lt;anonymous@97:60&gt;](<vault-service.cjs.md#s-0f65c117a99f13c3>) (ArrowFunction)
-- [readIndexedPdfText.&lt;anonymous@104:57&gt;](<vault-service.cjs.md#s-2b48408f2f6012a8>) (ArrowFunction)
-- [formatPdfPages](<vault-service.cjs.md#s-370d5fa82094fba1>) (FunctionDeclaration)
-- [formatPdfPages.&lt;anonymous@125:21&gt;](<vault-service.cjs.md#s-b622a53f5ed0e8ae>) (ArrowFunction)
-- [formatPdfPages.&lt;anonymous@128:11&gt;](<vault-service.cjs.md#s-416a76e26923edde>) (ArrowFunction)
-- [recognizePdfPages](<vault-service.cjs.md#s-b56a1bb119665f19>) (FunctionDeclaration)
-- [recognizePdfPages.&lt;anonymous@150:51&gt;](<vault-service.cjs.md#s-221da52eb60e5aff>) (ArrowFunction)
-- [issue](<vault-service.cjs.md#s-c07f6ca372941df2>) (FunctionDeclaration)
-- [readableError](<vault-service.cjs.md#s-50024fae9ff2f43e>) (FunctionDeclaration)
-- [pdfIndexForRoot](<vault-service.cjs.md#s-0422f2df8593db65>) (FunctionDeclaration)
-- [loadPdfJs](<vault-service.cjs.md#s-0f8b81dfb05e97b2>) (FunctionDeclaration)
-- [extractPdfText](<vault-service.cjs.md#s-5dba6ac29a6101d3>) (FunctionDeclaration)
-- [extractPdfText.&lt;anonymous@243:19&gt;](<vault-service.cjs.md#s-6c9e69c1a3697ece>) (ArrowFunction)
-- [extractPdfText.&lt;anonymous@244:16&gt;](<vault-service.cjs.md#s-639fa8ceaf8c2c37>) (ArrowFunction)
-- [indexPdf](<vault-service.cjs.md#s-dbad3d787aeabe3d>) (FunctionDeclaration)
-- [scanDirectory](<vault-service.cjs.md#s-7953ef0629098611>) (FunctionDeclaration)
-- [scanDirectory.&lt;anonymous@328:45&gt;](<vault-service.cjs.md#s-450696a236a8834c>) (ArrowFunction)
-- [scanDirectory.&lt;anonymous@356:105&gt;](<vault-service.cjs.md#s-15b5ba116e11fc6e>) (ArrowFunction)
-- [scanDirectory.&lt;anonymous@396:57&gt;](<vault-service.cjs.md#s-af247059fa06bbf6>) (ArrowFunction)
-- [countEntries](<vault-service.cjs.md#s-5acc734ca69da993>) (FunctionDeclaration)
-- [countEntries.&lt;anonymous@457:5&gt;](<vault-service.cjs.md#s-3769e08efa60c9ce>) (ArrowFunction)
-- [scanVault](<vault-service.cjs.md#s-ad799bd82bfa8317>) (FunctionDeclaration)
-- [scanVault.&lt;anonymous@477:11&gt;](<vault-service.cjs.md#s-ce294dcc510f8c98>) (ArrowFunction)
-- [scanVault.&lt;anonymous@477:11&gt;.&lt;anonymous@478:50&gt;](<vault-service.cjs.md#s-4cf4ae4e733bcb05>) (ArrowFunction)
-- [scanVault.&lt;anonymous@481:14&gt;](<vault-service.cjs.md#s-4734ffed249050c5>) (ArrowFunction)
-- [scanVaultContents](<vault-service.cjs.md#s-f725bab70e13541c>) (FunctionDeclaration)
-- [scanVaultContents.&lt;anonymous@525:19&gt;](<vault-service.cjs.md#s-b8653b88f3e38147>) (ArrowFunction)
-- [resolveVaultFile](<vault-service.cjs.md#s-33166077e274dba1>) (FunctionDeclaration)
-- [statVaultFile](<vault-service.cjs.md#s-93683eb2f309b50f>) (FunctionDeclaration)
-- [statVaultFile.&lt;anonymous@575:51&gt;](<vault-service.cjs.md#s-637db3ca2051082b>) (ArrowFunction)
-- [readVaultFile](<vault-service.cjs.md#s-9d052ebb9a7eb12e>) (FunctionDeclaration)
-- [readVaultFile.&lt;anonymous@635:60&gt;](<vault-service.cjs.md#s-9dc1663e28f6055a>) (ArrowFunction)
-- [saveMarkdownFile](<vault-service.cjs.md#s-cd52a2c411cf82b4>) (FunctionDeclaration)
-- [saveMarkdownFile.&lt;anonymous@648:7&gt;](<vault-service.cjs.md#s-7bd7eda322d695a9>) (ArrowFunction)
-- [saveMarkdownFile.assertTarget](<vault-service.cjs.md#s-4d20dbb1a7098be3>) (ArrowFunction)
-- [saveMarkdownFile.&lt;anonymous@704:38&gt;](<vault-service.cjs.md#s-b6195502c44488b5>) (ArrowFunction)
-- [readPdfFile](<vault-service.cjs.md#s-c7c9c0d4ce6d660a>) (FunctionDeclaration)
-- [readPdfFile.&lt;anonymous@741:45&gt;](<vault-service.cjs.md#s-e5305413d06cd8d0>) (ArrowFunction)
-- [countMatches](<vault-service.cjs.md#s-6f7a8193acf8bef1>) (FunctionDeclaration)
-- [searchPdfText](<vault-service.cjs.md#s-07da9c56591cfd22>) (FunctionDeclaration)
-- [searchPdfText.&lt;anonymous@766:46&gt;](<vault-service.cjs.md#s-17c647c2ef9d6ba2>) (ArrowFunction)
-- [getIndexedPdfText](<vault-service.cjs.md#s-c4600a9a0b9e04ff>) (FunctionDeclaration)
-- [statVaultSource](<vault-service.cjs.md#s-11f97228db17e5f8>) (FunctionDeclaration)
-- [statVaultSource.invalidPart](<vault-service.cjs.md#s-5ab0d26a9450dcaa>) (FunctionExpression)
-- [listVaultMetadata](<vault-service.cjs.md#s-2d9f46608e712f74>) (FunctionDeclaration)
-- [listVaultMetadata.visit](<vault-service.cjs.md#s-604816a14bfe3464>) (FunctionDeclaration)
-- [listVaultMetadata.compareEntries](<vault-service.cjs.md#s-7b4d0544b63a8a57>) (FunctionExpression)
-- [readVaultPreview](<vault-service.cjs.md#s-729160f41f814b5f>) (FunctionDeclaration)
+- [MAX_PDF_BYTES](<vault-service.cjs.md#s-6d1a26ebd5c43ddd>) (VariableDeclaration)
+- [getVaultSnapshot](<vault-service.cjs.md#s-aaea29821852f806>) (FunctionDeclaration)
+- [getVaultSnapshot.&lt;anonymous@35:49&gt;](<vault-service.cjs.md#s-339694b7f349a9b5>) (ArrowFunction)
+- [readIndexedPdfText](<vault-service.cjs.md#s-b57d369d8538573b>) (FunctionDeclaration)
+- [readIndexedPdfText.&lt;anonymous@57:45&gt;](<vault-service.cjs.md#s-a989b615f552bcc5>) (ArrowFunction)
+- [readIndexedPdfText.&lt;anonymous@61:34&gt;](<vault-service.cjs.md#s-1fcecd7f0749413e>) (ArrowFunction)
+- [readIndexedPdfText.&lt;anonymous@69:60&gt;](<vault-service.cjs.md#s-5fcd07dae0a37a73>) (ArrowFunction)
+- [readIndexedPdfText.&lt;anonymous@76:57&gt;](<vault-service.cjs.md#s-423c87138cb15def>) (ArrowFunction)
+- [formatPdfPages](<vault-service.cjs.md#s-5405b7b714378124>) (FunctionDeclaration)
+- [formatPdfPages.&lt;anonymous@97:21&gt;](<vault-service.cjs.md#s-18b3ebe4cf5c7826>) (ArrowFunction)
+- [formatPdfPages.&lt;anonymous@100:11&gt;](<vault-service.cjs.md#s-3c04bf2b40fd27a3>) (ArrowFunction)
+- [recognizePdfPages](<vault-service.cjs.md#s-f42a748356d70554>) (FunctionDeclaration)
+- [recognizePdfPages.&lt;anonymous@122:51&gt;](<vault-service.cjs.md#s-79a91118f915e945>) (ArrowFunction)
+- [issue](<vault-service.cjs.md#s-2bf7f830864ad3fb>) (FunctionDeclaration)
+- [readableError](<vault-service.cjs.md#s-e2bff65fd7ac46e4>) (FunctionDeclaration)
+- [pdfIndexForRoot](<vault-service.cjs.md#s-77e272393c373325>) (FunctionDeclaration)
+- [loadPdfJs](<vault-service.cjs.md#s-5aa4e76c0665814c>) (FunctionDeclaration)
+- [extractPdfText](<vault-service.cjs.md#s-367f0f22671d2cb9>) (FunctionDeclaration)
+- [extractPdfText.&lt;anonymous@215:19&gt;](<vault-service.cjs.md#s-2c11b01613040ba7>) (ArrowFunction)
+- [extractPdfText.&lt;anonymous@216:16&gt;](<vault-service.cjs.md#s-336799e782220029>) (ArrowFunction)
+- [indexPdf](<vault-service.cjs.md#s-e97e26e5e986e47b>) (FunctionDeclaration)
+- [scanDirectory](<vault-service.cjs.md#s-e576d025247dd92a>) (FunctionDeclaration)
+- [scanDirectory.&lt;anonymous@300:45&gt;](<vault-service.cjs.md#s-ef73a8bd938933a7>) (ArrowFunction)
+- [scanDirectory.&lt;anonymous@334:57&gt;](<vault-service.cjs.md#s-7ce2d40e8b117534>) (ArrowFunction)
+- [countEntries](<vault-service.cjs.md#s-63c9bbd041aa6569>) (FunctionDeclaration)
+- [countEntries.&lt;anonymous@395:5&gt;](<vault-service.cjs.md#s-0bc2cbd75c90642e>) (ArrowFunction)
+- [scanVault](<vault-service.cjs.md#s-9cfd9918ff7b9ead>) (FunctionDeclaration)
+- [scanVault.&lt;anonymous@415:11&gt;](<vault-service.cjs.md#s-fd6f7bb973e68971>) (ArrowFunction)
+- [scanVault.&lt;anonymous@415:11&gt;.&lt;anonymous@416:50&gt;](<vault-service.cjs.md#s-8d02e555ca4fd545>) (ArrowFunction)
+- [scanVault.&lt;anonymous@419:14&gt;](<vault-service.cjs.md#s-2b7a63c4a213b86e>) (ArrowFunction)
+- [scanVaultContents](<vault-service.cjs.md#s-aae328998e10eb9a>) (FunctionDeclaration)
+- [scanVaultContents.&lt;anonymous@463:19&gt;](<vault-service.cjs.md#s-1045b4f8f97156d6>) (ArrowFunction)
+- [resolveVaultFile](<vault-service.cjs.md#s-cdd196de791f0b78>) (FunctionDeclaration)
+- [statVaultFile](<vault-service.cjs.md#s-bff3beca8eb9bcaa>) (FunctionDeclaration)
+- [statVaultFile.&lt;anonymous@513:51&gt;](<vault-service.cjs.md#s-fcff207aa62f9353>) (ArrowFunction)
+- [readVaultFile](<vault-service.cjs.md#s-fa33d262474b556f>) (FunctionDeclaration)
+- [readVaultFile.&lt;anonymous@573:60&gt;](<vault-service.cjs.md#s-45713aca86d27751>) (ArrowFunction)
+- [saveMarkdownFile](<vault-service.cjs.md#s-12b5a0535601e3df>) (FunctionDeclaration)
+- [saveMarkdownFile.&lt;anonymous@586:7&gt;](<vault-service.cjs.md#s-8215274ff77591a0>) (ArrowFunction)
+- [saveMarkdownFile.assertTarget](<vault-service.cjs.md#s-76c142b5560a922d>) (ArrowFunction)
+- [saveMarkdownFile.&lt;anonymous@642:38&gt;](<vault-service.cjs.md#s-4d15fa29bbffee07>) (ArrowFunction)
+- [readPdfFile](<vault-service.cjs.md#s-e39a9cf0a6b0260f>) (FunctionDeclaration)
+- [readPdfFile.&lt;anonymous@679:45&gt;](<vault-service.cjs.md#s-f7f2aa78f2199676>) (ArrowFunction)
+- [countMatches](<vault-service.cjs.md#s-3bd24490f02c4b73>) (FunctionDeclaration)
+- [searchPdfText](<vault-service.cjs.md#s-7a406254621878d1>) (FunctionDeclaration)
+- [searchPdfText.&lt;anonymous@704:46&gt;](<vault-service.cjs.md#s-47adf4371f540067>) (ArrowFunction)
+- [getIndexedPdfText](<vault-service.cjs.md#s-b792cf71dc9aa0f4>) (FunctionDeclaration)
+- [statVaultSource](<vault-service.cjs.md#s-714a6e51f635952a>) (FunctionDeclaration)
+- [statVaultSource.invalidPart](<vault-service.cjs.md#s-7be651413a48c566>) (FunctionExpression)
+- [listVaultMetadata](<vault-service.cjs.md#s-a79190f93f10cebe>) (FunctionDeclaration)
+- [listVaultMetadata.visit](<vault-service.cjs.md#s-af9710c88d89ba48>) (FunctionDeclaration)
+- [listVaultMetadata.compareEntries](<vault-service.cjs.md#s-da4252c235ecc832>) (FunctionExpression)
+- [readVaultPreview](<vault-service.cjs.md#s-99bf52d0ee2a836e>) (FunctionDeclaration)
 
 <a id="s-1b32b227ebeb9dbd"></a>
 
@@ -101,69 +99,15 @@ Unresolved / external call sites: 14.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-6e47ad18abd23012"></a>
-
-## isEngineBundle
-
-[electron/domains/universe/vault-service.cjs:25](<../../../../../../../electron/domains/universe/vault-service.cjs#L25>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/domains/universe/vault-service.cjs](<vault-service.cjs.md#s-1b32b227ebeb9dbd>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| directory | any | compiler-inferred | required |
-
-Returns: unknown (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-- [scanDirectory](<vault-service.cjs.md#s-7953ef0629098611>) — [electron/domains/universe/vault-service.cjs:345](<../../../../../../../electron/domains/universe/vault-service.cjs#L345>)
-- [statVaultSource](<vault-service.cjs.md#s-11f97228db17e5f8>) — [electron/domains/universe/vault-service.cjs:827](<../../../../../../../electron/domains/universe/vault-service.cjs#L827>)
-- [listVaultMetadata.visit](<vault-service.cjs.md#s-604816a14bfe3464>) — [electron/domains/universe/vault-service.cjs:883](<../../../../../../../electron/domains/universe/vault-service.cjs#L883>)
-
-Unresolved / external call sites: 11.
-
-- path.join — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:29](<../../../../../../../electron/domains/universe/vault-service.cjs#L29>)
-- fs.lstat — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:30](<../../../../../../../electron/domains/universe/vault-service.cjs#L30>)
-- stat.isFile — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:31](<../../../../../../../electron/domains/universe/vault-service.cjs#L31>)
-- stat.isSymbolicLink — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:31](<../../../../../../../electron/domains/universe/vault-service.cjs#L31>)
-- JSON.parse — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:33](<../../../../../../../electron/domains/universe/vault-service.cjs#L33>)
-- fs.readFile — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:33](<../../../../../../../electron/domains/universe/vault-service.cjs#L33>)
-- Array.isArray — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:37](<../../../../../../../electron/domains/universe/vault-service.cjs#L37>)
-- fs.lstat — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:45](<../../../../../../../electron/domains/universe/vault-service.cjs#L45>)
-- 3 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
-
-**Related tests / acceptance harnesses:**
-
-- [electron/agent-memory-binding.test.cjs:13](<../../../../../../../electron/agent-memory-binding.test.cjs#L13>) — file-import-only; coverage not established.
-- [electron/ai/run-store.test.cjs:6](<../../../../../../../electron/ai/run-store.test.cjs#L6>) — file-import-only; coverage not established.
-- [electron/document-ocr.test.cjs:6](<../../../../../../../electron/document-ocr.test.cjs#L6>) — file-import-only; coverage not established.
-- [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
-- [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
-
-<a id="s-bcb62e57f8ddadc3"></a>
+<a id="s-6d1a26ebd5c43ddd"></a>
 
 ## MAX_PDF_BYTES
 
-[electron/domains/universe/vault-service.cjs:53](<../../../../../../../electron/domains/universe/vault-service.cjs#L53>) · VariableDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:25](<../../../../../../../electron/domains/universe/vault-service.cjs#L25>) · VariableDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -192,16 +136,15 @@ Unresolved / external call sites: 0.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-60cd18784dff7ee6"></a>
+<a id="s-aaea29821852f806"></a>
 
 ## getVaultSnapshot
 
-[electron/domains/universe/vault-service.cjs:62](<../../../../../../../electron/domains/universe/vault-service.cjs#L62>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:34](<../../../../../../../electron/domains/universe/vault-service.cjs#L34>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -219,53 +162,52 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [scanVault](<vault-service.cjs.md#s-ad799bd82bfa8317>) — [electron/domains/universe/vault-service.cjs:64](<../../../../../../../electron/domains/universe/vault-service.cjs#L64>)
-- [scanVault](<vault-service.cjs.md#s-ad799bd82bfa8317>) — [electron/domains/universe/vault-service.cjs:69](<../../../../../../../electron/domains/universe/vault-service.cjs#L69>)
+- [scanVault](<vault-service.cjs.md#s-9cfd9918ff7b9ead>) — [electron/domains/universe/vault-service.cjs:36](<../../../../../../../electron/domains/universe/vault-service.cjs#L36>)
+- [scanVault](<vault-service.cjs.md#s-9cfd9918ff7b9ead>) — [electron/domains/universe/vault-service.cjs:41](<../../../../../../../electron/domains/universe/vault-service.cjs#L41>)
 
 **Called by (statically resolved):**
 
 - [prepareBrainScope](<station-service.cjs.md#s-e4cff95cf847ee92>) — [electron/domains/universe/station-service.cjs:723](<../../../../../../../electron/domains/universe/station-service.cjs#L723>)
 - [readBrainSource](<station-service.cjs.md#s-b62c400d5ba597c7>) — [electron/domains/universe/station-service.cjs:939](<../../../../../../../electron/domains/universe/station-service.cjs#L939>)
-- [&lt;anonymous@368:99&gt;.&lt;anonymous@370:19&gt;](<vault-service.test.cjs.md#s-b738de7ea298c853>) — [electron/domains/universe/vault-service.test.cjs:374](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L374>)
-- [&lt;anonymous@368:99&gt;.&lt;anonymous@370:19&gt;](<vault-service.test.cjs.md#s-b738de7ea298c853>) — [electron/domains/universe/vault-service.test.cjs:376](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L376>)
-- [&lt;anonymous@368:99&gt;.&lt;anonymous@370:19&gt;](<vault-service.test.cjs.md#s-b738de7ea298c853>) — [electron/domains/universe/vault-service.test.cjs:377](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L377>)
+- [&lt;anonymous@371:99&gt;.&lt;anonymous@373:19&gt;](<vault-service.test.cjs.md#s-eadc9f1cbad493cc>) — [electron/domains/universe/vault-service.test.cjs:377](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L377>)
+- [&lt;anonymous@371:99&gt;.&lt;anonymous@373:19&gt;](<vault-service.test.cjs.md#s-eadc9f1cbad493cc>) — [electron/domains/universe/vault-service.test.cjs:379](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L379>)
+- [&lt;anonymous@371:99&gt;.&lt;anonymous@373:19&gt;](<vault-service.test.cjs.md#s-eadc9f1cbad493cc>) — [electron/domains/universe/vault-service.test.cjs:380](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L380>)
 
 Unresolved / external call sites: 6.
 
-- fs.realpath(rootPath).catch — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:63](<../../../../../../../electron/domains/universe/vault-service.cjs#L63>)
-- fs.realpath — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:63](<../../../../../../../electron/domains/universe/vault-service.cjs#L63>)
-- activeScans.get — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:66](<../../../../../../../electron/domains/universe/vault-service.cjs#L66>)
-- path.resolve — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:66](<../../../../../../../electron/domains/universe/vault-service.cjs#L66>)
-- activeScans.get — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:67](<../../../../../../../electron/domains/universe/vault-service.cjs#L67>)
-- snapshots.get — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:68](<../../../../../../../electron/domains/universe/vault-service.cjs#L68>)
+- fs.realpath(rootPath).catch — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:35](<../../../../../../../electron/domains/universe/vault-service.cjs#L35>)
+- fs.realpath — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:35](<../../../../../../../electron/domains/universe/vault-service.cjs#L35>)
+- activeScans.get — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:38](<../../../../../../../electron/domains/universe/vault-service.cjs#L38>)
+- path.resolve — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:38](<../../../../../../../electron/domains/universe/vault-service.cjs#L38>)
+- activeScans.get — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:39](<../../../../../../../electron/domains/universe/vault-service.cjs#L39>)
+- snapshots.get — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:40](<../../../../../../../electron/domains/universe/vault-service.cjs#L40>)
 
 **Related tests / acceptance harnesses:**
 
-- [electron/domains/universe/vault-service.test.cjs:374](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L374>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:376](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L376>) — static-call-site; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:377](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L377>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:379](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L379>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:380](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L380>) — static-call-site; coverage not established.
 - [electron/agent-memory-binding.test.cjs:13](<../../../../../../../electron/agent-memory-binding.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/ai/run-store.test.cjs:6](<../../../../../../../electron/ai/run-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:6](<../../../../../../../electron/document-ocr.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-0f9f10a6d53c3939"></a>
+<a id="s-339694b7f349a9b5"></a>
 
-## getVaultSnapshot.&lt;anonymous@63:49&gt;
+## getVaultSnapshot.&lt;anonymous@35:49&gt;
 
-[electron/domains/universe/vault-service.cjs:63](<../../../../../../../electron/domains/universe/vault-service.cjs#L63>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:35](<../../../../../../../electron/domains/universe/vault-service.cjs#L35>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [getVaultSnapshot](<vault-service.cjs.md#s-60cd18784dff7ee6>).
+Lexical owner: [getVaultSnapshot](<vault-service.cjs.md#s-aaea29821852f806>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -292,16 +234,15 @@ Unresolved / external call sites: 0.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-af94c3891425ab49"></a>
+<a id="s-b57d369d8538573b"></a>
 
 ## readIndexedPdfText
 
-[electron/domains/universe/vault-service.cjs:72](<../../../../../../../electron/domains/universe/vault-service.cjs#L72>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:44](<../../../../../../../electron/domains/universe/vault-service.cjs#L44>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -320,63 +261,62 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [statVaultFile](<vault-service.cjs.md#s-93683eb2f309b50f>) — [electron/domains/universe/vault-service.cjs:73](<../../../../../../../electron/domains/universe/vault-service.cjs#L73>)
-- [indexPdf](<vault-service.cjs.md#s-dbad3d787aeabe3d>) — [electron/domains/universe/vault-service.cjs:79](<../../../../../../../electron/domains/universe/vault-service.cjs#L79>)
-- [pdfIndexForRoot](<vault-service.cjs.md#s-0422f2df8593db65>) — [electron/domains/universe/vault-service.cjs:80](<../../../../../../../electron/domains/universe/vault-service.cjs#L80>)
-- [recognizePdfPages](<vault-service.cjs.md#s-b56a1bb119665f19>) — [electron/domains/universe/vault-service.cjs:97](<../../../../../../../electron/domains/universe/vault-service.cjs#L97>)
-- [formatPdfPages](<vault-service.cjs.md#s-370d5fa82094fba1>) — [electron/domains/universe/vault-service.cjs:111](<../../../../../../../electron/domains/universe/vault-service.cjs#L111>)
-- [getIndexedPdfText](<vault-service.cjs.md#s-c4600a9a0b9e04ff>) — [electron/domains/universe/vault-service.cjs:122](<../../../../../../../electron/domains/universe/vault-service.cjs#L122>)
+- [statVaultFile](<vault-service.cjs.md#s-bff3beca8eb9bcaa>) — [electron/domains/universe/vault-service.cjs:45](<../../../../../../../electron/domains/universe/vault-service.cjs#L45>)
+- [indexPdf](<vault-service.cjs.md#s-e97e26e5e986e47b>) — [electron/domains/universe/vault-service.cjs:51](<../../../../../../../electron/domains/universe/vault-service.cjs#L51>)
+- [pdfIndexForRoot](<vault-service.cjs.md#s-77e272393c373325>) — [electron/domains/universe/vault-service.cjs:52](<../../../../../../../electron/domains/universe/vault-service.cjs#L52>)
+- [recognizePdfPages](<vault-service.cjs.md#s-f42a748356d70554>) — [electron/domains/universe/vault-service.cjs:69](<../../../../../../../electron/domains/universe/vault-service.cjs#L69>)
+- [formatPdfPages](<vault-service.cjs.md#s-5405b7b714378124>) — [electron/domains/universe/vault-service.cjs:83](<../../../../../../../electron/domains/universe/vault-service.cjs#L83>)
+- [getIndexedPdfText](<vault-service.cjs.md#s-b792cf71dc9aa0f4>) — [electron/domains/universe/vault-service.cjs:94](<../../../../../../../electron/domains/universe/vault-service.cjs#L94>)
 
 **Called by (statically resolved):**
 
 - [readResearchSource](<../../ai/research-knowledge.cjs.md#s-b8998956bc9beef7>) — [electron/ai/research-knowledge.cjs:38](<../../../../../../../electron/ai/research-knowledge.cjs#L38>)
 - [&lt;anonymous@12:3&gt;](<../../document-ocr.test.cjs.md#s-f5ecd73b921128cc>) — [electron/document-ocr.test.cjs:33](<../../../../../../../electron/document-ocr.test.cjs#L33>)
 - [readSourceText](<station-service.cjs.md#s-b15f015203af0811>) — [electron/domains/universe/station-service.cjs:29](<../../../../../../../electron/domains/universe/station-service.cjs#L29>)
-- [readPdfFile](<vault-service.cjs.md#s-c7c9c0d4ce6d660a>) — [electron/domains/universe/vault-service.cjs:726](<../../../../../../../electron/domains/universe/vault-service.cjs#L726>)
-- [&lt;anonymous@267:88&gt;.&lt;anonymous@268:19&gt;](<vault-service.test.cjs.md#s-f350c2188867b79d>) — [electron/domains/universe/vault-service.test.cjs:287](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L287>)
-- [&lt;anonymous@420:101&gt;.&lt;anonymous@423:19&gt;](<vault-service.test.cjs.md#s-42d090a3d8a42efb>) — [electron/domains/universe/vault-service.test.cjs:432](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L432>)
-- [&lt;anonymous@420:101&gt;.&lt;anonymous@423:19&gt;](<vault-service.test.cjs.md#s-42d090a3d8a42efb>) — [electron/domains/universe/vault-service.test.cjs:441](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L441>)
+- [readPdfFile](<vault-service.cjs.md#s-e39a9cf0a6b0260f>) — [electron/domains/universe/vault-service.cjs:664](<../../../../../../../electron/domains/universe/vault-service.cjs#L664>)
+- [&lt;anonymous@270:88&gt;.&lt;anonymous@271:19&gt;](<vault-service.test.cjs.md#s-1590f86bb6cb5553>) — [electron/domains/universe/vault-service.test.cjs:290](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L290>)
+- [&lt;anonymous@423:101&gt;.&lt;anonymous@426:19&gt;](<vault-service.test.cjs.md#s-c556725fab4a6a91>) — [electron/domains/universe/vault-service.test.cjs:435](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L435>)
+- [&lt;anonymous@423:101&gt;.&lt;anonymous@426:19&gt;](<vault-service.test.cjs.md#s-c556725fab4a6a91>) — [electron/domains/universe/vault-service.test.cjs:444](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L444>)
 
 Unresolved / external call sites: 12.
 
-- pdfIndexForRoot(rootPath).get — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:80](<../../../../../../../electron/domains/universe/vault-service.cjs#L80>)
-- Date.now — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:84](<../../../../../../../electron/domains/universe/vault-service.cjs#L84>)
-- record.pageTexts?.some — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:85](<../../../../../../../electron/domains/universe/vault-service.cjs#L85>)
-- record.pageTexts.flatMap — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:89](<../../../../../../../electron/domains/universe/vault-service.cjs#L89>)
-- pdfOcrJobs.has — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:94](<../../../../../../../electron/domains/universe/vault-service.cjs#L94>)
-- pdfOcrJobs.set — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:95](<../../../../../../../electron/domains/universe/vault-service.cjs#L95>)
-- recognizePdfPages(absolutePath, missing).finally — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:97](<../../../../../../../electron/domains/universe/vault-service.cjs#L97>)
-- pdfOcrJobs.get — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:101](<../../../../../../../electron/domains/universe/vault-service.cjs#L101>)
+- pdfIndexForRoot(rootPath).get — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:52](<../../../../../../../electron/domains/universe/vault-service.cjs#L52>)
+- Date.now — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:56](<../../../../../../../electron/domains/universe/vault-service.cjs#L56>)
+- record.pageTexts?.some — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:57](<../../../../../../../electron/domains/universe/vault-service.cjs#L57>)
+- record.pageTexts.flatMap — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:61](<../../../../../../../electron/domains/universe/vault-service.cjs#L61>)
+- pdfOcrJobs.has — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:66](<../../../../../../../electron/domains/universe/vault-service.cjs#L66>)
+- pdfOcrJobs.set — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:67](<../../../../../../../electron/domains/universe/vault-service.cjs#L67>)
+- recognizePdfPages(absolutePath, missing).finally — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:69](<../../../../../../../electron/domains/universe/vault-service.cjs#L69>)
+- pdfOcrJobs.get — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:73](<../../../../../../../electron/domains/universe/vault-service.cjs#L73>)
 - 4 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 - [electron/document-ocr.test.cjs:33](<../../../../../../../electron/document-ocr.test.cjs#L33>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:287](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L287>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:432](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L432>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:441](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L441>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:290](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L290>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:435](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L435>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:444](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L444>) — static-call-site; coverage not established.
 - [electron/agent-memory-binding.test.cjs:13](<../../../../../../../electron/agent-memory-binding.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/ai/run-store.test.cjs:6](<../../../../../../../electron/ai/run-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:6](<../../../../../../../electron/document-ocr.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-1d45dccf1ffd1925"></a>
+<a id="s-a989b615f552bcc5"></a>
 
-## readIndexedPdfText.&lt;anonymous@85:45&gt;
+## readIndexedPdfText.&lt;anonymous@57:45&gt;
 
-[electron/domains/universe/vault-service.cjs:85](<../../../../../../../electron/domains/universe/vault-service.cjs#L85>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:57](<../../../../../../../electron/domains/universe/vault-service.cjs#L57>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [readIndexedPdfText](<vault-service.cjs.md#s-af94c3891425ab49>).
+Lexical owner: [readIndexedPdfText](<vault-service.cjs.md#s-b57d369d8538573b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -394,7 +334,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- text.trim — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:85](<../../../../../../../electron/domains/universe/vault-service.cjs#L85>)
+- text.trim — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:57](<../../../../../../../electron/domains/universe/vault-service.cjs#L57>)
 
 **Related tests / acceptance harnesses:**
 
@@ -404,22 +344,21 @@ Unresolved / external call sites: 1.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-1914f563b4f1392d"></a>
+<a id="s-1fcecd7f0749413e"></a>
 
-## readIndexedPdfText.&lt;anonymous@89:34&gt;
+## readIndexedPdfText.&lt;anonymous@61:34&gt;
 
-[electron/domains/universe/vault-service.cjs:89](<../../../../../../../electron/domains/universe/vault-service.cjs#L89>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:61](<../../../../../../../electron/domains/universe/vault-service.cjs#L61>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [readIndexedPdfText](<vault-service.cjs.md#s-af94c3891425ab49>).
+Lexical owner: [readIndexedPdfText](<vault-service.cjs.md#s-b57d369d8538573b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -438,7 +377,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- text.trim — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:90](<../../../../../../../electron/domains/universe/vault-service.cjs#L90>)
+- text.trim — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:62](<../../../../../../../electron/domains/universe/vault-service.cjs#L62>)
 
 **Related tests / acceptance harnesses:**
 
@@ -448,22 +387,21 @@ Unresolved / external call sites: 1.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-0f65c117a99f13c3"></a>
+<a id="s-5fcd07dae0a37a73"></a>
 
-## readIndexedPdfText.&lt;anonymous@97:60&gt;
+## readIndexedPdfText.&lt;anonymous@69:60&gt;
 
-[electron/domains/universe/vault-service.cjs:97](<../../../../../../../electron/domains/universe/vault-service.cjs#L97>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:69](<../../../../../../../electron/domains/universe/vault-service.cjs#L69>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [readIndexedPdfText](<vault-service.cjs.md#s-af94c3891425ab49>).
+Lexical owner: [readIndexedPdfText](<vault-service.cjs.md#s-b57d369d8538573b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -481,7 +419,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- pdfOcrJobs.delete — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:98](<../../../../../../../electron/domains/universe/vault-service.cjs#L98>)
+- pdfOcrJobs.delete — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:70](<../../../../../../../electron/domains/universe/vault-service.cjs#L70>)
 
 **Related tests / acceptance harnesses:**
 
@@ -491,22 +429,21 @@ Unresolved / external call sites: 1.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-2b48408f2f6012a8"></a>
+<a id="s-423c87138cb15def"></a>
 
-## readIndexedPdfText.&lt;anonymous@104:57&gt;
+## readIndexedPdfText.&lt;anonymous@76:57&gt;
 
-[electron/domains/universe/vault-service.cjs:104](<../../../../../../../electron/domains/universe/vault-service.cjs#L104>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:76](<../../../../../../../electron/domains/universe/vault-service.cjs#L76>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [readIndexedPdfText](<vault-service.cjs.md#s-af94c3891425ab49>).
+Lexical owner: [readIndexedPdfText](<vault-service.cjs.md#s-b57d369d8538573b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -533,16 +470,15 @@ Unresolved / external call sites: 0.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-370d5fa82094fba1"></a>
+<a id="s-5405b7b714378124"></a>
 
 ## formatPdfPages
 
-[electron/domains/universe/vault-service.cjs:124](<../../../../../../../electron/domains/universe/vault-service.cjs#L124>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:96](<../../../../../../../electron/domains/universe/vault-service.cjs#L96>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -562,14 +498,14 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [readIndexedPdfText](<vault-service.cjs.md#s-af94c3891425ab49>) — [electron/domains/universe/vault-service.cjs:111](<../../../../../../../electron/domains/universe/vault-service.cjs#L111>)
-- [extractPdfText](<vault-service.cjs.md#s-5dba6ac29a6101d3>) — [electron/domains/universe/vault-service.cjs:253](<../../../../../../../electron/domains/universe/vault-service.cjs#L253>)
+- [readIndexedPdfText](<vault-service.cjs.md#s-b57d369d8538573b>) — [electron/domains/universe/vault-service.cjs:83](<../../../../../../../electron/domains/universe/vault-service.cjs#L83>)
+- [extractPdfText](<vault-service.cjs.md#s-367f0f22671d2cb9>) — [electron/domains/universe/vault-service.cjs:225](<../../../../../../../electron/domains/universe/vault-service.cjs#L225>)
 
 Unresolved / external call sites: 3.
 
-- pages.some — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:125](<../../../../../../../electron/domains/universe/vault-service.cjs#L125>)
-- pages .map( (text, index) =&gt; &#96;&#91;PDF page ${index + 1}&#93;\\n${text &#124;&#124; "&#91;No extractable text on this page. Page images were not supplied.&#93;"}&#96;, ) .join — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:126](<../../../../../../../electron/domains/universe/vault-service.cjs#L126>)
-- pages .map — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:126](<../../../../../../../electron/domains/universe/vault-service.cjs#L126>)
+- pages.some — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:97](<../../../../../../../electron/domains/universe/vault-service.cjs#L97>)
+- pages .map( (text, index) =&gt; &#96;&#91;PDF page ${index + 1}&#93;\\n${text &#124;&#124; "&#91;No extractable text on this page. Page images were not supplied.&#93;"}&#96;, ) .join — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:98](<../../../../../../../electron/domains/universe/vault-service.cjs#L98>)
+- pages .map — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:98](<../../../../../../../electron/domains/universe/vault-service.cjs#L98>)
 
 **Related tests / acceptance harnesses:**
 
@@ -579,22 +515,21 @@ Unresolved / external call sites: 3.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-b622a53f5ed0e8ae"></a>
+<a id="s-18b3ebe4cf5c7826"></a>
 
-## formatPdfPages.&lt;anonymous@125:21&gt;
+## formatPdfPages.&lt;anonymous@97:21&gt;
 
-[electron/domains/universe/vault-service.cjs:125](<../../../../../../../electron/domains/universe/vault-service.cjs#L125>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:97](<../../../../../../../electron/domains/universe/vault-service.cjs#L97>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [formatPdfPages](<vault-service.cjs.md#s-370d5fa82094fba1>).
+Lexical owner: [formatPdfPages](<vault-service.cjs.md#s-5405b7b714378124>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -612,7 +547,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- text.trim — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:125](<../../../../../../../electron/domains/universe/vault-service.cjs#L125>)
+- text.trim — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:97](<../../../../../../../electron/domains/universe/vault-service.cjs#L97>)
 
 **Related tests / acceptance harnesses:**
 
@@ -622,22 +557,21 @@ Unresolved / external call sites: 1.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-416a76e26923edde"></a>
+<a id="s-3c04bf2b40fd27a3"></a>
 
-## formatPdfPages.&lt;anonymous@128:11&gt;
+## formatPdfPages.&lt;anonymous@100:11&gt;
 
-[electron/domains/universe/vault-service.cjs:128](<../../../../../../../electron/domains/universe/vault-service.cjs#L128>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:100](<../../../../../../../electron/domains/universe/vault-service.cjs#L100>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [formatPdfPages](<vault-service.cjs.md#s-370d5fa82094fba1>).
+Lexical owner: [formatPdfPages](<vault-service.cjs.md#s-5405b7b714378124>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -665,16 +599,15 @@ Unresolved / external call sites: 0.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-b56a1bb119665f19"></a>
+<a id="s-f42a748356d70554"></a>
 
 ## recognizePdfPages
 
-[electron/domains/universe/vault-service.cjs:134](<../../../../../../../electron/domains/universe/vault-service.cjs#L134>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:106](<../../../../../../../electron/domains/universe/vault-service.cjs#L106>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -691,23 +624,23 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [loadPdfJs](<vault-service.cjs.md#s-0f8b81dfb05e97b2>) — [electron/domains/universe/vault-service.cjs:135](<../../../../../../../electron/domains/universe/vault-service.cjs#L135>)
-- [recognizeFile](<../../local-ocr.cjs.md#s-be136e28f61960a0>) — [electron/domains/universe/vault-service.cjs:180](<../../../../../../../electron/domains/universe/vault-service.cjs#L180>)
+- [loadPdfJs](<vault-service.cjs.md#s-5aa4e76c0665814c>) — [electron/domains/universe/vault-service.cjs:107](<../../../../../../../electron/domains/universe/vault-service.cjs#L107>)
+- [recognizeFile](<../../local-ocr.cjs.md#s-be136e28f61960a0>) — [electron/domains/universe/vault-service.cjs:152](<../../../../../../../electron/domains/universe/vault-service.cjs#L152>)
 
 **Called by (statically resolved):**
 
-- [readIndexedPdfText](<vault-service.cjs.md#s-af94c3891425ab49>) — [electron/domains/universe/vault-service.cjs:97](<../../../../../../../electron/domains/universe/vault-service.cjs#L97>)
+- [readIndexedPdfText](<vault-service.cjs.md#s-b57d369d8538573b>) — [electron/domains/universe/vault-service.cjs:69](<../../../../../../../electron/domains/universe/vault-service.cjs#L69>)
 
 Unresolved / external call sites: 36.
 
-- pdfjs.getDocument — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:136](<../../../../../../../electron/domains/universe/vault-service.cjs#L136>)
-- Uint8Array — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:137](<../../../../../../../electron/domains/universe/vault-service.cjs#L137>)
-- fs.readFile — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:137](<../../../../../../../electron/domains/universe/vault-service.cjs#L137>)
-- path.join — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:139](<../../../../../../../electron/domains/universe/vault-service.cjs#L139>)
-- path.join — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:141](<../../../../../../../electron/domains/universe/vault-service.cjs#L141>)
-- path.join — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:142](<../../../../../../../electron/domains/universe/vault-service.cjs#L142>)
-- Array.from — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:150](<../../../../../../../electron/domains/universe/vault-service.cjs#L150>)
-- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:152](<../../../../../../../electron/domains/universe/vault-service.cjs#L152>)
+- pdfjs.getDocument — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:108](<../../../../../../../electron/domains/universe/vault-service.cjs#L108>)
+- Uint8Array — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:109](<../../../../../../../electron/domains/universe/vault-service.cjs#L109>)
+- fs.readFile — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:109](<../../../../../../../electron/domains/universe/vault-service.cjs#L109>)
+- path.join — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:111](<../../../../../../../electron/domains/universe/vault-service.cjs#L111>)
+- path.join — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:113](<../../../../../../../electron/domains/universe/vault-service.cjs#L113>)
+- path.join — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:114](<../../../../../../../electron/domains/universe/vault-service.cjs#L114>)
+- Array.from — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:122](<../../../../../../../electron/domains/universe/vault-service.cjs#L122>)
+- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:124](<../../../../../../../electron/domains/universe/vault-service.cjs#L124>)
 - 28 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
@@ -718,22 +651,21 @@ Unresolved / external call sites: 36.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-221da52eb60e5aff"></a>
+<a id="s-79a91118f915e945"></a>
 
-## recognizePdfPages.&lt;anonymous@150:51&gt;
+## recognizePdfPages.&lt;anonymous@122:51&gt;
 
-[electron/domains/universe/vault-service.cjs:150](<../../../../../../../electron/domains/universe/vault-service.cjs#L150>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:122](<../../../../../../../electron/domains/universe/vault-service.cjs#L122>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [recognizePdfPages](<vault-service.cjs.md#s-b56a1bb119665f19>).
+Lexical owner: [recognizePdfPages](<vault-service.cjs.md#s-f42a748356d70554>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -761,16 +693,15 @@ Unresolved / external call sites: 0.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-c07f6ca372941df2"></a>
+<a id="s-2bf7f830864ad3fb"></a>
 
 ## issue
 
-[electron/domains/universe/vault-service.cjs:196](<../../../../../../../electron/domains/universe/vault-service.cjs#L196>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:168](<../../../../../../../electron/domains/universe/vault-service.cjs#L168>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -791,12 +722,10 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [indexPdf](<vault-service.cjs.md#s-dbad3d787aeabe3d>) — [electron/domains/universe/vault-service.cjs:271](<../../../../../../../electron/domains/universe/vault-service.cjs#L271>)
-- [indexPdf](<vault-service.cjs.md#s-dbad3d787aeabe3d>) — [electron/domains/universe/vault-service.cjs:306](<../../../../../../../electron/domains/universe/vault-service.cjs#L306>)
-- [scanDirectory](<vault-service.cjs.md#s-7953ef0629098611>) — [electron/domains/universe/vault-service.cjs:323](<../../../../../../../electron/domains/universe/vault-service.cjs#L323>)
-- [scanDirectory](<vault-service.cjs.md#s-7953ef0629098611>) — [electron/domains/universe/vault-service.cjs:366](<../../../../../../../electron/domains/universe/vault-service.cjs#L366>)
-- [scanDirectory](<vault-service.cjs.md#s-7953ef0629098611>) — [electron/domains/universe/vault-service.cjs:370](<../../../../../../../electron/domains/universe/vault-service.cjs#L370>)
-- [scanDirectory](<vault-service.cjs.md#s-7953ef0629098611>) — [electron/domains/universe/vault-service.cjs:413](<../../../../../../../electron/domains/universe/vault-service.cjs#L413>)
+- [indexPdf](<vault-service.cjs.md#s-e97e26e5e986e47b>) — [electron/domains/universe/vault-service.cjs:243](<../../../../../../../electron/domains/universe/vault-service.cjs#L243>)
+- [indexPdf](<vault-service.cjs.md#s-e97e26e5e986e47b>) — [electron/domains/universe/vault-service.cjs:278](<../../../../../../../electron/domains/universe/vault-service.cjs#L278>)
+- [scanDirectory](<vault-service.cjs.md#s-e576d025247dd92a>) — [electron/domains/universe/vault-service.cjs:295](<../../../../../../../electron/domains/universe/vault-service.cjs#L295>)
+- [scanDirectory](<vault-service.cjs.md#s-e576d025247dd92a>) — [electron/domains/universe/vault-service.cjs:351](<../../../../../../../electron/domains/universe/vault-service.cjs#L351>)
 
 Unresolved / external call sites: 0.
 
@@ -809,16 +738,15 @@ Unresolved / external call sites: 0.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-50024fae9ff2f43e"></a>
+<a id="s-e2bff65fd7ac46e4"></a>
 
 ## readableError
 
-[electron/domains/universe/vault-service.cjs:200](<../../../../../../../electron/domains/universe/vault-service.cjs#L200>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:172](<../../../../../../../electron/domains/universe/vault-service.cjs#L172>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -838,12 +766,11 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [scanDirectory](<vault-service.cjs.md#s-7953ef0629098611>) — [electron/domains/universe/vault-service.cjs:323](<../../../../../../../electron/domains/universe/vault-service.cjs#L323>)
-- [scanDirectory](<vault-service.cjs.md#s-7953ef0629098611>) — [electron/domains/universe/vault-service.cjs:366](<../../../../../../../electron/domains/universe/vault-service.cjs#L366>)
-- [scanVaultContents](<vault-service.cjs.md#s-f725bab70e13541c>) — [electron/domains/universe/vault-service.cjs:511](<../../../../../../../electron/domains/universe/vault-service.cjs#L511>)
-- [statVaultFile.&lt;anonymous@575:51&gt;](<vault-service.cjs.md#s-637db3ca2051082b>) — [electron/domains/universe/vault-service.cjs:576](<../../../../../../../electron/domains/universe/vault-service.cjs#L576>)
-- [readVaultFile.&lt;anonymous@635:60&gt;](<vault-service.cjs.md#s-9dc1663e28f6055a>) — [electron/domains/universe/vault-service.cjs:636](<../../../../../../../electron/domains/universe/vault-service.cjs#L636>)
-- [readPdfFile.&lt;anonymous@741:45&gt;](<vault-service.cjs.md#s-e5305413d06cd8d0>) — [electron/domains/universe/vault-service.cjs:742](<../../../../../../../electron/domains/universe/vault-service.cjs#L742>)
+- [scanDirectory](<vault-service.cjs.md#s-e576d025247dd92a>) — [electron/domains/universe/vault-service.cjs:295](<../../../../../../../electron/domains/universe/vault-service.cjs#L295>)
+- [scanVaultContents](<vault-service.cjs.md#s-aae328998e10eb9a>) — [electron/domains/universe/vault-service.cjs:449](<../../../../../../../electron/domains/universe/vault-service.cjs#L449>)
+- [statVaultFile.&lt;anonymous@513:51&gt;](<vault-service.cjs.md#s-fcff207aa62f9353>) — [electron/domains/universe/vault-service.cjs:514](<../../../../../../../electron/domains/universe/vault-service.cjs#L514>)
+- [readVaultFile.&lt;anonymous@573:60&gt;](<vault-service.cjs.md#s-45713aca86d27751>) — [electron/domains/universe/vault-service.cjs:574](<../../../../../../../electron/domains/universe/vault-service.cjs#L574>)
+- [readPdfFile.&lt;anonymous@679:45&gt;](<vault-service.cjs.md#s-f7f2aa78f2199676>) — [electron/domains/universe/vault-service.cjs:680](<../../../../../../../electron/domains/universe/vault-service.cjs#L680>)
 
 Unresolved / external call sites: 0.
 
@@ -856,16 +783,15 @@ Unresolved / external call sites: 0.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-0422f2df8593db65"></a>
+<a id="s-77e272393c373325"></a>
 
 ## pdfIndexForRoot
 
-[electron/domains/universe/vault-service.cjs:207](<../../../../../../../electron/domains/universe/vault-service.cjs#L207>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:179](<../../../../../../../electron/domains/universe/vault-service.cjs#L179>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -885,18 +811,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [readIndexedPdfText](<vault-service.cjs.md#s-af94c3891425ab49>) — [electron/domains/universe/vault-service.cjs:80](<../../../../../../../electron/domains/universe/vault-service.cjs#L80>)
-- [indexPdf](<vault-service.cjs.md#s-dbad3d787aeabe3d>) — [electron/domains/universe/vault-service.cjs:266](<../../../../../../../electron/domains/universe/vault-service.cjs#L266>)
-- [scanVaultContents](<vault-service.cjs.md#s-f725bab70e13541c>) — [electron/domains/universe/vault-service.cjs:515](<../../../../../../../electron/domains/universe/vault-service.cjs#L515>)
-- [readPdfFile](<vault-service.cjs.md#s-c7c9c0d4ce6d660a>) — [electron/domains/universe/vault-service.cjs:730](<../../../../../../../electron/domains/universe/vault-service.cjs#L730>)
+- [readIndexedPdfText](<vault-service.cjs.md#s-b57d369d8538573b>) — [electron/domains/universe/vault-service.cjs:52](<../../../../../../../electron/domains/universe/vault-service.cjs#L52>)
+- [indexPdf](<vault-service.cjs.md#s-e97e26e5e986e47b>) — [electron/domains/universe/vault-service.cjs:238](<../../../../../../../electron/domains/universe/vault-service.cjs#L238>)
+- [scanVaultContents](<vault-service.cjs.md#s-aae328998e10eb9a>) — [electron/domains/universe/vault-service.cjs:453](<../../../../../../../electron/domains/universe/vault-service.cjs#L453>)
+- [readPdfFile](<vault-service.cjs.md#s-e39a9cf0a6b0260f>) — [electron/domains/universe/vault-service.cjs:668](<../../../../../../../electron/domains/universe/vault-service.cjs#L668>)
 
 Unresolved / external call sites: 5.
 
-- path.resolve — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:208](<../../../../../../../electron/domains/universe/vault-service.cjs#L208>)
-- pdfIndexes.has — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:209](<../../../../../../../electron/domains/universe/vault-service.cjs#L209>)
-- pdfIndexes.set — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:209](<../../../../../../../electron/domains/universe/vault-service.cjs#L209>)
-- Map — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:209](<../../../../../../../electron/domains/universe/vault-service.cjs#L209>)
-- pdfIndexes.get — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:210](<../../../../../../../electron/domains/universe/vault-service.cjs#L210>)
+- path.resolve — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:180](<../../../../../../../electron/domains/universe/vault-service.cjs#L180>)
+- pdfIndexes.has — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:181](<../../../../../../../electron/domains/universe/vault-service.cjs#L181>)
+- pdfIndexes.set — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:181](<../../../../../../../electron/domains/universe/vault-service.cjs#L181>)
+- Map — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:181](<../../../../../../../electron/domains/universe/vault-service.cjs#L181>)
+- pdfIndexes.get — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:182](<../../../../../../../electron/domains/universe/vault-service.cjs#L182>)
 
 **Related tests / acceptance harnesses:**
 
@@ -906,16 +832,15 @@ Unresolved / external call sites: 5.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-0f8b81dfb05e97b2"></a>
+<a id="s-5aa4e76c0665814c"></a>
 
 ## loadPdfJs
 
-[electron/domains/universe/vault-service.cjs:213](<../../../../../../../electron/domains/universe/vault-service.cjs#L213>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:185](<../../../../../../../electron/domains/universe/vault-service.cjs#L185>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -935,12 +860,12 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [recognizePdfPages](<vault-service.cjs.md#s-b56a1bb119665f19>) — [electron/domains/universe/vault-service.cjs:135](<../../../../../../../electron/domains/universe/vault-service.cjs#L135>)
-- [extractPdfText](<vault-service.cjs.md#s-5dba6ac29a6101d3>) — [electron/domains/universe/vault-service.cjs:219](<../../../../../../../electron/domains/universe/vault-service.cjs#L219>)
+- [recognizePdfPages](<vault-service.cjs.md#s-f42a748356d70554>) — [electron/domains/universe/vault-service.cjs:107](<../../../../../../../electron/domains/universe/vault-service.cjs#L107>)
+- [extractPdfText](<vault-service.cjs.md#s-367f0f22671d2cb9>) — [electron/domains/universe/vault-service.cjs:191](<../../../../../../../electron/domains/universe/vault-service.cjs#L191>)
 
 Unresolved / external call sites: 1.
 
-- import — module-loader; [electron/domains/universe/vault-service.cjs:214](<../../../../../../../electron/domains/universe/vault-service.cjs#L214>)
+- import — module-loader; [electron/domains/universe/vault-service.cjs:186](<../../../../../../../electron/domains/universe/vault-service.cjs#L186>)
 
 **Related tests / acceptance harnesses:**
 
@@ -950,16 +875,15 @@ Unresolved / external call sites: 1.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-5dba6ac29a6101d3"></a>
+<a id="s-367f0f22671d2cb9"></a>
 
 ## extractPdfText
 
-[electron/domains/universe/vault-service.cjs:218](<../../../../../../../electron/domains/universe/vault-service.cjs#L218>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:190](<../../../../../../../electron/domains/universe/vault-service.cjs#L190>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -975,23 +899,23 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [loadPdfJs](<vault-service.cjs.md#s-0f8b81dfb05e97b2>) — [electron/domains/universe/vault-service.cjs:219](<../../../../../../../electron/domains/universe/vault-service.cjs#L219>)
-- [formatPdfPages](<vault-service.cjs.md#s-370d5fa82094fba1>) — [electron/domains/universe/vault-service.cjs:253](<../../../../../../../electron/domains/universe/vault-service.cjs#L253>)
+- [loadPdfJs](<vault-service.cjs.md#s-5aa4e76c0665814c>) — [electron/domains/universe/vault-service.cjs:191](<../../../../../../../electron/domains/universe/vault-service.cjs#L191>)
+- [formatPdfPages](<vault-service.cjs.md#s-5405b7b714378124>) — [electron/domains/universe/vault-service.cjs:225](<../../../../../../../electron/domains/universe/vault-service.cjs#L225>)
 
 **Called by (statically resolved):**
 
-- [indexPdf](<vault-service.cjs.md#s-dbad3d787aeabe3d>) — [electron/domains/universe/vault-service.cjs:287](<../../../../../../../electron/domains/universe/vault-service.cjs#L287>)
+- [indexPdf](<vault-service.cjs.md#s-e97e26e5e986e47b>) — [electron/domains/universe/vault-service.cjs:259](<../../../../../../../electron/domains/universe/vault-service.cjs#L259>)
 
 Unresolved / external call sites: 18.
 
-- Uint8Array — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:220](<../../../../../../../electron/domains/universe/vault-service.cjs#L220>)
-- fs.readFile — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:220](<../../../../../../../electron/domains/universe/vault-service.cjs#L220>)
-- pdfjs.getDocument — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:222](<../../../../../../../electron/domains/universe/vault-service.cjs#L222>)
-- path.join — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:225](<../../../../../../../electron/domains/universe/vault-service.cjs#L225>)
-- path.join — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:227](<../../../../../../../electron/domains/universe/vault-service.cjs#L227>)
-- path.join — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:228](<../../../../../../../electron/domains/universe/vault-service.cjs#L228>)
-- document.getPage — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:240](<../../../../../../../electron/domains/universe/vault-service.cjs#L240>)
-- page.getTextContent — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:241](<../../../../../../../electron/domains/universe/vault-service.cjs#L241>)
+- Uint8Array — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:192](<../../../../../../../electron/domains/universe/vault-service.cjs#L192>)
+- fs.readFile — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:192](<../../../../../../../electron/domains/universe/vault-service.cjs#L192>)
+- pdfjs.getDocument — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:194](<../../../../../../../electron/domains/universe/vault-service.cjs#L194>)
+- path.join — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:197](<../../../../../../../electron/domains/universe/vault-service.cjs#L197>)
+- path.join — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:199](<../../../../../../../electron/domains/universe/vault-service.cjs#L199>)
+- path.join — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:200](<../../../../../../../electron/domains/universe/vault-service.cjs#L200>)
+- document.getPage — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:212](<../../../../../../../electron/domains/universe/vault-service.cjs#L212>)
+- page.getTextContent — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:213](<../../../../../../../electron/domains/universe/vault-service.cjs#L213>)
 - 10 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
@@ -1002,22 +926,21 @@ Unresolved / external call sites: 18.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-6c9e69c1a3697ece"></a>
+<a id="s-2c11b01613040ba7"></a>
 
-## extractPdfText.&lt;anonymous@243:19&gt;
+## extractPdfText.&lt;anonymous@215:19&gt;
 
-[electron/domains/universe/vault-service.cjs:243](<../../../../../../../electron/domains/universe/vault-service.cjs#L243>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:215](<../../../../../../../electron/domains/universe/vault-service.cjs#L215>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [extractPdfText](<vault-service.cjs.md#s-5dba6ac29a6101d3>).
+Lexical owner: [extractPdfText](<vault-service.cjs.md#s-367f0f22671d2cb9>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1044,22 +967,21 @@ Unresolved / external call sites: 0.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-639fa8ceaf8c2c37"></a>
+<a id="s-336799e782220029"></a>
 
-## extractPdfText.&lt;anonymous@244:16&gt;
+## extractPdfText.&lt;anonymous@216:16&gt;
 
-[electron/domains/universe/vault-service.cjs:244](<../../../../../../../electron/domains/universe/vault-service.cjs#L244>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:216](<../../../../../../../electron/domains/universe/vault-service.cjs#L216>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [extractPdfText](<vault-service.cjs.md#s-5dba6ac29a6101d3>).
+Lexical owner: [extractPdfText](<vault-service.cjs.md#s-367f0f22671d2cb9>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1086,16 +1008,15 @@ Unresolved / external call sites: 0.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-dbad3d787aeabe3d"></a>
+<a id="s-e97e26e5e986e47b"></a>
 
 ## indexPdf
 
-[electron/domains/universe/vault-service.cjs:265](<../../../../../../../electron/domains/universe/vault-service.cjs#L265>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:237](<../../../../../../../electron/domains/universe/vault-service.cjs#L237>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1115,25 +1036,25 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [pdfIndexForRoot](<vault-service.cjs.md#s-0422f2df8593db65>) — [electron/domains/universe/vault-service.cjs:266](<../../../../../../../electron/domains/universe/vault-service.cjs#L266>)
-- [issue](<vault-service.cjs.md#s-c07f6ca372941df2>) — [electron/domains/universe/vault-service.cjs:271](<../../../../../../../electron/domains/universe/vault-service.cjs#L271>)
-- [extractPdfText](<vault-service.cjs.md#s-5dba6ac29a6101d3>) — [electron/domains/universe/vault-service.cjs:287](<../../../../../../../electron/domains/universe/vault-service.cjs#L287>)
-- [issue](<vault-service.cjs.md#s-c07f6ca372941df2>) — [electron/domains/universe/vault-service.cjs:306](<../../../../../../../electron/domains/universe/vault-service.cjs#L306>)
+- [pdfIndexForRoot](<vault-service.cjs.md#s-77e272393c373325>) — [electron/domains/universe/vault-service.cjs:238](<../../../../../../../electron/domains/universe/vault-service.cjs#L238>)
+- [issue](<vault-service.cjs.md#s-2bf7f830864ad3fb>) — [electron/domains/universe/vault-service.cjs:243](<../../../../../../../electron/domains/universe/vault-service.cjs#L243>)
+- [extractPdfText](<vault-service.cjs.md#s-367f0f22671d2cb9>) — [electron/domains/universe/vault-service.cjs:259](<../../../../../../../electron/domains/universe/vault-service.cjs#L259>)
+- [issue](<vault-service.cjs.md#s-2bf7f830864ad3fb>) — [electron/domains/universe/vault-service.cjs:278](<../../../../../../../electron/domains/universe/vault-service.cjs#L278>)
 
 **Called by (statically resolved):**
 
-- [readIndexedPdfText](<vault-service.cjs.md#s-af94c3891425ab49>) — [electron/domains/universe/vault-service.cjs:79](<../../../../../../../electron/domains/universe/vault-service.cjs#L79>)
-- [scanDirectory](<vault-service.cjs.md#s-7953ef0629098611>) — [electron/domains/universe/vault-service.cjs:425](<../../../../../../../electron/domains/universe/vault-service.cjs#L425>)
-- [readPdfFile](<vault-service.cjs.md#s-c7c9c0d4ce6d660a>) — [electron/domains/universe/vault-service.cjs:724](<../../../../../../../electron/domains/universe/vault-service.cjs#L724>)
+- [readIndexedPdfText](<vault-service.cjs.md#s-b57d369d8538573b>) — [electron/domains/universe/vault-service.cjs:51](<../../../../../../../electron/domains/universe/vault-service.cjs#L51>)
+- [scanDirectory](<vault-service.cjs.md#s-e576d025247dd92a>) — [electron/domains/universe/vault-service.cjs:363](<../../../../../../../electron/domains/universe/vault-service.cjs#L363>)
+- [readPdfFile](<vault-service.cjs.md#s-e39a9cf0a6b0260f>) — [electron/domains/universe/vault-service.cjs:662](<../../../../../../../electron/domains/universe/vault-service.cjs#L662>)
 
 Unresolved / external call sites: 6.
 
-- pdfTextIndex.get — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:267](<../../../../../../../electron/domains/universe/vault-service.cjs#L267>)
-- pdfTextIndex.delete — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:269](<../../../../../../../electron/domains/universe/vault-service.cjs#L269>)
-- issues.push — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:270](<../../../../../../../electron/domains/universe/vault-service.cjs#L270>)
-- pdfTextIndex.set — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:288](<../../../../../../../electron/domains/universe/vault-service.cjs#L288>)
-- pdfTextIndex.set — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:299](<../../../../../../../electron/domains/universe/vault-service.cjs#L299>)
-- issues.push — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:306](<../../../../../../../electron/domains/universe/vault-service.cjs#L306>)
+- pdfTextIndex.get — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:239](<../../../../../../../electron/domains/universe/vault-service.cjs#L239>)
+- pdfTextIndex.delete — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:241](<../../../../../../../electron/domains/universe/vault-service.cjs#L241>)
+- issues.push — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:242](<../../../../../../../electron/domains/universe/vault-service.cjs#L242>)
+- pdfTextIndex.set — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:260](<../../../../../../../electron/domains/universe/vault-service.cjs#L260>)
+- pdfTextIndex.set — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:271](<../../../../../../../electron/domains/universe/vault-service.cjs#L271>)
+- issues.push — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:278](<../../../../../../../electron/domains/universe/vault-service.cjs#L278>)
 
 **Related tests / acceptance harnesses:**
 
@@ -1143,18 +1064,17 @@ Unresolved / external call sites: 6.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-7953ef0629098611"></a>
+<a id="s-e576d025247dd92a"></a>
 
 ## scanDirectory
 
-[electron/domains/universe/vault-service.cjs:312](<../../../../../../../electron/domains/universe/vault-service.cjs#L312>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:284](<../../../../../../../electron/domains/universe/vault-service.cjs#L284>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
 
-Scans eligible Vault folders, collecting read/indexing issues and PDF paths. Native engine storage stays outside user content; source indexing retains existing behavior.
+Scans eligible Vault folders, collecting read/indexing issues and PDF paths. Application metadata stays outside user content.
 
 Purpose evidence: jsdoc.
 
@@ -1172,32 +1092,28 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [issue](<vault-service.cjs.md#s-c07f6ca372941df2>) — [electron/domains/universe/vault-service.cjs:323](<../../../../../../../electron/domains/universe/vault-service.cjs#L323>)
-- [readableError](<vault-service.cjs.md#s-50024fae9ff2f43e>) — [electron/domains/universe/vault-service.cjs:323](<../../../../../../../electron/domains/universe/vault-service.cjs#L323>)
-- [isEngineBundle](<vault-service.cjs.md#s-6e47ad18abd23012>) — [electron/domains/universe/vault-service.cjs:345](<../../../../../../../electron/domains/universe/vault-service.cjs#L345>)
-- [issue](<vault-service.cjs.md#s-c07f6ca372941df2>) — [electron/domains/universe/vault-service.cjs:366](<../../../../../../../electron/domains/universe/vault-service.cjs#L366>)
-- [readableError](<vault-service.cjs.md#s-50024fae9ff2f43e>) — [electron/domains/universe/vault-service.cjs:366](<../../../../../../../electron/domains/universe/vault-service.cjs#L366>)
-- [issue](<vault-service.cjs.md#s-c07f6ca372941df2>) — [electron/domains/universe/vault-service.cjs:370](<../../../../../../../electron/domains/universe/vault-service.cjs#L370>)
-- [scanDirectory](<vault-service.cjs.md#s-7953ef0629098611>) — [electron/domains/universe/vault-service.cjs:378](<../../../../../../../electron/domains/universe/vault-service.cjs#L378>)
-- [issue](<vault-service.cjs.md#s-c07f6ca372941df2>) — [electron/domains/universe/vault-service.cjs:413](<../../../../../../../electron/domains/universe/vault-service.cjs#L413>)
-- [indexPdf](<vault-service.cjs.md#s-dbad3d787aeabe3d>) — [electron/domains/universe/vault-service.cjs:425](<../../../../../../../electron/domains/universe/vault-service.cjs#L425>)
+- [issue](<vault-service.cjs.md#s-2bf7f830864ad3fb>) — [electron/domains/universe/vault-service.cjs:295](<../../../../../../../electron/domains/universe/vault-service.cjs#L295>)
+- [readableError](<vault-service.cjs.md#s-e2bff65fd7ac46e4>) — [electron/domains/universe/vault-service.cjs:295](<../../../../../../../electron/domains/universe/vault-service.cjs#L295>)
+- [scanDirectory](<vault-service.cjs.md#s-e576d025247dd92a>) — [electron/domains/universe/vault-service.cjs:316](<../../../../../../../electron/domains/universe/vault-service.cjs#L316>)
+- [issue](<vault-service.cjs.md#s-2bf7f830864ad3fb>) — [electron/domains/universe/vault-service.cjs:351](<../../../../../../../electron/domains/universe/vault-service.cjs#L351>)
+- [indexPdf](<vault-service.cjs.md#s-e97e26e5e986e47b>) — [electron/domains/universe/vault-service.cjs:363](<../../../../../../../electron/domains/universe/vault-service.cjs#L363>)
 
 **Called by (statically resolved):**
 
-- [scanDirectory](<vault-service.cjs.md#s-7953ef0629098611>) — [electron/domains/universe/vault-service.cjs:378](<../../../../../../../electron/domains/universe/vault-service.cjs#L378>)
-- [scanVaultContents](<vault-service.cjs.md#s-f725bab70e13541c>) — [electron/domains/universe/vault-service.cjs:518](<../../../../../../../electron/domains/universe/vault-service.cjs#L518>)
+- [scanDirectory](<vault-service.cjs.md#s-e576d025247dd92a>) — [electron/domains/universe/vault-service.cjs:316](<../../../../../../../electron/domains/universe/vault-service.cjs#L316>)
+- [scanVaultContents](<vault-service.cjs.md#s-aae328998e10eb9a>) — [electron/domains/universe/vault-service.cjs:456](<../../../../../../../electron/domains/universe/vault-service.cjs#L456>)
 
-Unresolved / external call sites: 31.
+Unresolved / external call sites: 25.
 
-- fs.readdir — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:321](<../../../../../../../electron/domains/universe/vault-service.cjs#L321>)
-- issues.push — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:323](<../../../../../../../electron/domains/universe/vault-service.cjs#L323>)
-- directoryEntries.sort — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:328](<../../../../../../../electron/domains/universe/vault-service.cjs#L328>)
-- entry.isSymbolicLink — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:331](<../../../../../../../electron/domains/universe/vault-service.cjs#L331>)
-- path.join — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:333](<../../../../../../../electron/domains/universe/vault-service.cjs#L333>)
-- path.posix.join — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:335](<../../../../../../../electron/domains/universe/vault-service.cjs#L335>)
-- relativePath.replaceAll — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:336](<../../../../../../../electron/domains/universe/vault-service.cjs#L336>)
-- entry.isDirectory — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:339](<../../../../../../../electron/domains/universe/vault-service.cjs#L339>)
-- 23 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
+- fs.readdir — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:293](<../../../../../../../electron/domains/universe/vault-service.cjs#L293>)
+- issues.push — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:295](<../../../../../../../electron/domains/universe/vault-service.cjs#L295>)
+- directoryEntries.sort — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:300](<../../../../../../../electron/domains/universe/vault-service.cjs#L300>)
+- entry.isSymbolicLink — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:303](<../../../../../../../electron/domains/universe/vault-service.cjs#L303>)
+- path.join — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:305](<../../../../../../../electron/domains/universe/vault-service.cjs#L305>)
+- path.posix.join — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:307](<../../../../../../../electron/domains/universe/vault-service.cjs#L307>)
+- relativePath.replaceAll — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:308](<../../../../../../../electron/domains/universe/vault-service.cjs#L308>)
+- entry.isDirectory — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:311](<../../../../../../../electron/domains/universe/vault-service.cjs#L311>)
+- 17 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
@@ -1207,22 +1123,21 @@ Unresolved / external call sites: 31.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-450696a236a8834c"></a>
+<a id="s-ef73a8bd938933a7"></a>
 
-## scanDirectory.&lt;anonymous@328:45&gt;
+## scanDirectory.&lt;anonymous@300:45&gt;
 
-[electron/domains/universe/vault-service.cjs:328](<../../../../../../../electron/domains/universe/vault-service.cjs#L328>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:300](<../../../../../../../electron/domains/universe/vault-service.cjs#L300>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [scanDirectory](<vault-service.cjs.md#s-7953ef0629098611>).
+Lexical owner: [scanDirectory](<vault-service.cjs.md#s-e576d025247dd92a>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1241,7 +1156,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- a.name.localeCompare — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:329](<../../../../../../../electron/domains/universe/vault-service.cjs#L329>)
+- a.name.localeCompare — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:301](<../../../../../../../electron/domains/universe/vault-service.cjs#L301>)
 
 **Related tests / acceptance harnesses:**
 
@@ -1251,67 +1166,21 @@ Unresolved / external call sites: 1.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-15b5ba116e11fc6e"></a>
+<a id="s-7ce2d40e8b117534"></a>
 
-## scanDirectory.&lt;anonymous@356:105&gt;
+## scanDirectory.&lt;anonymous@334:57&gt;
 
-[electron/domains/universe/vault-service.cjs:356](<../../../../../../../electron/domains/universe/vault-service.cjs#L356>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
-
-Recognizes only bundled native packages while all engine storage stays excluded.
-
-Purpose evidence: jsdoc.
-
-Lexical owner: [scanDirectory](<vault-service.cjs.md#s-7953ef0629098611>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| entry | any | compiler-inferred | required |
-
-Returns: boolean (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 3.
-
-- &#91;"tag-association", "image-parser"&#93;.includes — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:359](<../../../../../../../electron/domains/universe/vault-service.cjs#L359>)
-- entry.isDirectory — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:360](<../../../../../../../electron/domains/universe/vault-service.cjs#L360>)
-- entry.isSymbolicLink — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:361](<../../../../../../../electron/domains/universe/vault-service.cjs#L361>)
-
-**Related tests / acceptance harnesses:**
-
-- [electron/agent-memory-binding.test.cjs:13](<../../../../../../../electron/agent-memory-binding.test.cjs#L13>) — file-import-only; coverage not established.
-- [electron/ai/run-store.test.cjs:6](<../../../../../../../electron/ai/run-store.test.cjs#L6>) — file-import-only; coverage not established.
-- [electron/document-ocr.test.cjs:6](<../../../../../../../electron/document-ocr.test.cjs#L6>) — file-import-only; coverage not established.
-- [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
-- [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
-
-<a id="s-af247059fa06bbf6"></a>
-
-## scanDirectory.&lt;anonymous@396:57&gt;
-
-[electron/domains/universe/vault-service.cjs:396](<../../../../../../../electron/domains/universe/vault-service.cjs#L396>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:334](<../../../../../../../electron/domains/universe/vault-service.cjs#L334>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [scanDirectory](<vault-service.cjs.md#s-7953ef0629098611>).
+Lexical owner: [scanDirectory](<vault-service.cjs.md#s-e576d025247dd92a>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1338,16 +1207,15 @@ Unresolved / external call sites: 0.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-5acc734ca69da993"></a>
+<a id="s-63c9bbd041aa6569"></a>
 
 ## countEntries
 
-[electron/domains/universe/vault-service.cjs:455](<../../../../../../../electron/domains/universe/vault-service.cjs#L455>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:393](<../../../../../../../electron/domains/universe/vault-service.cjs#L393>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1367,12 +1235,12 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [countEntries.&lt;anonymous@457:5&gt;](<vault-service.cjs.md#s-3769e08efa60c9ce>) — [electron/domains/universe/vault-service.cjs:463](<../../../../../../../electron/domains/universe/vault-service.cjs#L463>)
-- [scanVaultContents](<vault-service.cjs.md#s-f725bab70e13541c>) — [electron/domains/universe/vault-service.cjs:541](<../../../../../../../electron/domains/universe/vault-service.cjs#L541>)
+- [countEntries.&lt;anonymous@395:5&gt;](<vault-service.cjs.md#s-0bc2cbd75c90642e>) — [electron/domains/universe/vault-service.cjs:401](<../../../../../../../electron/domains/universe/vault-service.cjs#L401>)
+- [scanVaultContents](<vault-service.cjs.md#s-aae328998e10eb9a>) — [electron/domains/universe/vault-service.cjs:479](<../../../../../../../electron/domains/universe/vault-service.cjs#L479>)
 
 Unresolved / external call sites: 1.
 
-- entries.reduce — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:456](<../../../../../../../electron/domains/universe/vault-service.cjs#L456>)
+- entries.reduce — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:394](<../../../../../../../electron/domains/universe/vault-service.cjs#L394>)
 
 **Related tests / acceptance harnesses:**
 
@@ -1382,22 +1250,21 @@ Unresolved / external call sites: 1.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-3769e08efa60c9ce"></a>
+<a id="s-0bc2cbd75c90642e"></a>
 
-## countEntries.&lt;anonymous@457:5&gt;
+## countEntries.&lt;anonymous@395:5&gt;
 
-[electron/domains/universe/vault-service.cjs:457](<../../../../../../../electron/domains/universe/vault-service.cjs#L457>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:395](<../../../../../../../electron/domains/universe/vault-service.cjs#L395>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [countEntries](<vault-service.cjs.md#s-5acc734ca69da993>).
+Lexical owner: [countEntries](<vault-service.cjs.md#s-63c9bbd041aa6569>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1408,7 +1275,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [countEntries](<vault-service.cjs.md#s-5acc734ca69da993>) — [electron/domains/universe/vault-service.cjs:463](<../../../../../../../electron/domains/universe/vault-service.cjs#L463>)
+- [countEntries](<vault-service.cjs.md#s-63c9bbd041aa6569>) — [electron/domains/universe/vault-service.cjs:401](<../../../../../../../electron/domains/universe/vault-service.cjs#L401>)
 
 **Called by (statically resolved):**
 
@@ -1425,16 +1292,15 @@ Unresolved / external call sites: 0.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-ad799bd82bfa8317"></a>
+<a id="s-9cfd9918ff7b9ead"></a>
 
 ## scanVault
 
-[electron/domains/universe/vault-service.cjs:473](<../../../../../../../electron/domains/universe/vault-service.cjs#L473>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:411](<../../../../../../../electron/domains/universe/vault-service.cjs#L411>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1452,7 +1318,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [scanVaultContents](<vault-service.cjs.md#s-f725bab70e13541c>) — [electron/domains/universe/vault-service.cjs:476](<../../../../../../../electron/domains/universe/vault-service.cjs#L476>)
+- [scanVaultContents](<vault-service.cjs.md#s-aae328998e10eb9a>) — [electron/domains/universe/vault-service.cjs:414](<../../../../../../../electron/domains/universe/vault-service.cjs#L414>)
 
 **Called by (statically resolved):**
 
@@ -1469,34 +1335,33 @@ Returns: any (compiler-inferred). Implementation present.
 - [prepareBrainScope](<station-service.cjs.md#s-e4cff95cf847ee92>) — [electron/domains/universe/station-service.cjs:712](<../../../../../../../electron/domains/universe/station-service.cjs#L712>)
 - [suggestReattachments](<station-service.cjs.md#s-1a29d8ab058ae410>) — [electron/domains/universe/station-service.cjs:985](<../../../../../../../electron/domains/universe/station-service.cjs#L985>)
 - [&lt;anonymous@20:100&gt;.&lt;anonymous@21:19&gt;](<station-service.test.cjs.md#s-a2a25337e069a3c5>) — [electron/domains/universe/station-service.test.cjs:56](<../../../../../../../electron/domains/universe/station-service.test.cjs#L56>)
-- [getVaultSnapshot](<vault-service.cjs.md#s-60cd18784dff7ee6>) — [electron/domains/universe/vault-service.cjs:64](<../../../../../../../electron/domains/universe/vault-service.cjs#L64>)
-- [getVaultSnapshot](<vault-service.cjs.md#s-60cd18784dff7ee6>) — [electron/domains/universe/vault-service.cjs:69](<../../../../../../../electron/domains/universe/vault-service.cjs#L69>)
-- [&lt;anonymous@25:109&gt;.&lt;anonymous@26:19&gt;](<vault-service.test.cjs.md#s-f25bd5873cc3d0fb>) — [electron/domains/universe/vault-service.test.cjs:61](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L61>)
-- [&lt;anonymous@88:102&gt;.&lt;anonymous@89:19&gt;](<vault-service.test.cjs.md#s-9657d5747d8b6a7a>) — [electron/domains/universe/vault-service.test.cjs:94](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L94>)
-- [&lt;anonymous@233:67&gt;.&lt;anonymous@234:19&gt;](<vault-service.test.cjs.md#s-20761303381ca479>) — [electron/domains/universe/vault-service.test.cjs:243](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L243>)
-- [&lt;anonymous@233:67&gt;.&lt;anonymous@234:19&gt;](<vault-service.test.cjs.md#s-20761303381ca479>) — [electron/domains/universe/vault-service.test.cjs:258](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L258>)
-- [&lt;anonymous@233:67&gt;.&lt;anonymous@234:19&gt;](<vault-service.test.cjs.md#s-20761303381ca479>) — [electron/domains/universe/vault-service.test.cjs:262](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L262>)
-- [&lt;anonymous@267:88&gt;.&lt;anonymous@268:19&gt;](<vault-service.test.cjs.md#s-f350c2188867b79d>) — [electron/domains/universe/vault-service.test.cjs:281](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L281>)
-- [&lt;anonymous@267:88&gt;.&lt;anonymous@268:19&gt;](<vault-service.test.cjs.md#s-f350c2188867b79d>) — [electron/domains/universe/vault-service.test.cjs:290](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L290>)
-- [&lt;anonymous@312:83&gt;.&lt;anonymous@313:19&gt;](<vault-service.test.cjs.md#s-0216177fc32b1062>) — [electron/domains/universe/vault-service.test.cjs:318](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L318>)
-- [&lt;anonymous@324:81&gt;.&lt;anonymous@325:19&gt;.&lt;anonymous@326:15&gt;](<vault-service.test.cjs.md#s-3bdd108fff03ced1>) — [electron/domains/universe/vault-service.test.cjs:335](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L335>)
-- [&lt;anonymous@324:81&gt;.&lt;anonymous@325:19&gt;.&lt;anonymous@326:15&gt;](<vault-service.test.cjs.md#s-3bdd108fff03ced1>) — [electron/domains/universe/vault-service.test.cjs:337](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L337>)
-- [&lt;anonymous@324:81&gt;.&lt;anonymous@325:19&gt;.&lt;anonymous@326:15&gt;](<vault-service.test.cjs.md#s-3bdd108fff03ced1>) — [electron/domains/universe/vault-service.test.cjs:341](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L341>)
-- [&lt;anonymous@324:81&gt;.&lt;anonymous@325:19&gt;.&lt;anonymous@326:15&gt;](<vault-service.test.cjs.md#s-3bdd108fff03ced1>) — [electron/domains/universe/vault-service.test.cjs:350](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L350>)
-- [&lt;anonymous@358:82&gt;.&lt;anonymous@359:19&gt;](<vault-service.test.cjs.md#s-590b12cd4f528cc1>) — [electron/domains/universe/vault-service.test.cjs:361](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L361>)
-- [&lt;anonymous@368:99&gt;.&lt;anonymous@370:19&gt;](<vault-service.test.cjs.md#s-b738de7ea298c853>) — [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>)
-- [&lt;anonymous@368:99&gt;.&lt;anonymous@370:19&gt;](<vault-service.test.cjs.md#s-b738de7ea298c853>) — [electron/domains/universe/vault-service.test.cjs:375](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L375>)
+- [getVaultSnapshot](<vault-service.cjs.md#s-aaea29821852f806>) — [electron/domains/universe/vault-service.cjs:36](<../../../../../../../electron/domains/universe/vault-service.cjs#L36>)
+- [getVaultSnapshot](<vault-service.cjs.md#s-aaea29821852f806>) — [electron/domains/universe/vault-service.cjs:41](<../../../../../../../electron/domains/universe/vault-service.cjs#L41>)
+- [&lt;anonymous@25:105&gt;.&lt;anonymous@26:19&gt;](<vault-service.test.cjs.md#s-f25bd5873cc3d0fb>) — [electron/domains/universe/vault-service.test.cjs:61](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L61>)
+- [&lt;anonymous@91:102&gt;.&lt;anonymous@92:19&gt;](<vault-service.test.cjs.md#s-bffe3a3661387df8>) — [electron/domains/universe/vault-service.test.cjs:97](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L97>)
+- [&lt;anonymous@236:67&gt;.&lt;anonymous@237:19&gt;](<vault-service.test.cjs.md#s-a41e2a9478bfe70e>) — [electron/domains/universe/vault-service.test.cjs:246](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L246>)
+- [&lt;anonymous@236:67&gt;.&lt;anonymous@237:19&gt;](<vault-service.test.cjs.md#s-a41e2a9478bfe70e>) — [electron/domains/universe/vault-service.test.cjs:261](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L261>)
+- [&lt;anonymous@236:67&gt;.&lt;anonymous@237:19&gt;](<vault-service.test.cjs.md#s-a41e2a9478bfe70e>) — [electron/domains/universe/vault-service.test.cjs:265](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L265>)
+- [&lt;anonymous@270:88&gt;.&lt;anonymous@271:19&gt;](<vault-service.test.cjs.md#s-1590f86bb6cb5553>) — [electron/domains/universe/vault-service.test.cjs:284](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L284>)
+- [&lt;anonymous@270:88&gt;.&lt;anonymous@271:19&gt;](<vault-service.test.cjs.md#s-1590f86bb6cb5553>) — [electron/domains/universe/vault-service.test.cjs:293](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L293>)
+- [&lt;anonymous@315:83&gt;.&lt;anonymous@316:19&gt;](<vault-service.test.cjs.md#s-c15ab6bb0f5e7d57>) — [electron/domains/universe/vault-service.test.cjs:321](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L321>)
+- [&lt;anonymous@327:81&gt;.&lt;anonymous@328:19&gt;.&lt;anonymous@329:15&gt;](<vault-service.test.cjs.md#s-617dcae3adc21d04>) — [electron/domains/universe/vault-service.test.cjs:338](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L338>)
+- [&lt;anonymous@327:81&gt;.&lt;anonymous@328:19&gt;.&lt;anonymous@329:15&gt;](<vault-service.test.cjs.md#s-617dcae3adc21d04>) — [electron/domains/universe/vault-service.test.cjs:340](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L340>)
+- [&lt;anonymous@327:81&gt;.&lt;anonymous@328:19&gt;.&lt;anonymous@329:15&gt;](<vault-service.test.cjs.md#s-617dcae3adc21d04>) — [electron/domains/universe/vault-service.test.cjs:344](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L344>)
+- [&lt;anonymous@327:81&gt;.&lt;anonymous@328:19&gt;.&lt;anonymous@329:15&gt;](<vault-service.test.cjs.md#s-617dcae3adc21d04>) — [electron/domains/universe/vault-service.test.cjs:353](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L353>)
+- [&lt;anonymous@361:82&gt;.&lt;anonymous@362:19&gt;](<vault-service.test.cjs.md#s-8bbe468323fa22ca>) — [electron/domains/universe/vault-service.test.cjs:364](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L364>)
+- [&lt;anonymous@371:99&gt;.&lt;anonymous@373:19&gt;](<vault-service.test.cjs.md#s-eadc9f1cbad493cc>) — [electron/domains/universe/vault-service.test.cjs:375](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L375>)
+- [&lt;anonymous@371:99&gt;.&lt;anonymous@373:19&gt;](<vault-service.test.cjs.md#s-eadc9f1cbad493cc>) — [electron/domains/universe/vault-service.test.cjs:378](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L378>)
 - [getVaultSnapshot](<../../main.cjs.md#s-580ca9052f70cef5>) — [electron/main.cjs:51](<../../../../../../../electron/main.cjs#L51>)
-- [&lt;anonymous@188:85&gt;.&lt;anonymous@189:23&gt;](<../../tag-association.test.cjs.md#s-859129d99165c8ec>) — [electron/tag-association.test.cjs:227](<../../../../../../../electron/tag-association.test.cjs#L227>)
 
 Unresolved / external call sites: 6.
 
-- path.resolve — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:474](<../../../../../../../electron/domains/universe/vault-service.cjs#L474>)
-- activeScans.has — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:475](<../../../../../../../electron/domains/universe/vault-service.cjs#L475>)
-- activeScans.get — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:475](<../../../../../../../electron/domains/universe/vault-service.cjs#L475>)
-- scanVaultContents(key) .then(async (snapshot) =&gt; { snapshots.set(await fs.realpath(key).catch(() =&gt; key), snapshot); return snapshot; }) .finally — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:476](<../../../../../../../electron/domains/universe/vault-service.cjs#L476>)
-- scanVaultContents(key) .then — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:476](<../../../../../../../electron/domains/universe/vault-service.cjs#L476>)
-- activeScans.set — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:482](<../../../../../../../electron/domains/universe/vault-service.cjs#L482>)
+- path.resolve — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:412](<../../../../../../../electron/domains/universe/vault-service.cjs#L412>)
+- activeScans.has — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:413](<../../../../../../../electron/domains/universe/vault-service.cjs#L413>)
+- activeScans.get — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:413](<../../../../../../../electron/domains/universe/vault-service.cjs#L413>)
+- scanVaultContents(key) .then(async (snapshot) =&gt; { snapshots.set(await fs.realpath(key).catch(() =&gt; key), snapshot); return snapshot; }) .finally — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:414](<../../../../../../../electron/domains/universe/vault-service.cjs#L414>)
+- scanVaultContents(key) .then — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:414](<../../../../../../../electron/domains/universe/vault-service.cjs#L414>)
+- activeScans.set — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:420](<../../../../../../../electron/domains/universe/vault-service.cjs#L420>)
 
 **Related tests / acceptance harnesses:**
 
@@ -1505,43 +1370,41 @@ Unresolved / external call sites: 6.
 - [electron/document-ocr.test.cjs:25](<../../../../../../../electron/document-ocr.test.cjs#L25>) — static-call-site; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:56](<../../../../../../../electron/domains/universe/station-service.test.cjs#L56>) — static-call-site; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:61](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L61>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:94](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L94>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:243](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L243>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:258](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L258>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:262](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L262>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:281](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L281>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:290](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L290>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:318](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L318>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:335](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L335>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:337](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L337>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:341](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L341>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:350](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L350>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:361](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L361>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:97](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L97>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:246](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L246>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:261](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L261>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:265](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L265>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:284](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L284>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:293](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L293>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:321](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L321>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:338](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L338>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:340](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L340>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:344](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L344>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:353](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L353>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:364](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L364>) — static-call-site; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:375](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L375>) — static-call-site; coverage not established.
-- [electron/tag-association.test.cjs:227](<../../../../../../../electron/tag-association.test.cjs#L227>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:378](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L378>) — static-call-site; coverage not established.
 - [electron/agent-memory-binding.test.cjs:13](<../../../../../../../electron/agent-memory-binding.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/ai/run-store.test.cjs:6](<../../../../../../../electron/ai/run-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:6](<../../../../../../../electron/document-ocr.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-ce294dcc510f8c98"></a>
+<a id="s-fd6f7bb973e68971"></a>
 
-## scanVault.&lt;anonymous@477:11&gt;
+## scanVault.&lt;anonymous@415:11&gt;
 
-[electron/domains/universe/vault-service.cjs:477](<../../../../../../../electron/domains/universe/vault-service.cjs#L477>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:415](<../../../../../../../electron/domains/universe/vault-service.cjs#L415>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [scanVault](<vault-service.cjs.md#s-ad799bd82bfa8317>).
+Lexical owner: [scanVault](<vault-service.cjs.md#s-9cfd9918ff7b9ead>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1559,9 +1422,9 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 3.
 
-- snapshots.set — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:478](<../../../../../../../electron/domains/universe/vault-service.cjs#L478>)
-- fs.realpath(key).catch — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:478](<../../../../../../../electron/domains/universe/vault-service.cjs#L478>)
-- fs.realpath — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:478](<../../../../../../../electron/domains/universe/vault-service.cjs#L478>)
+- snapshots.set — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:416](<../../../../../../../electron/domains/universe/vault-service.cjs#L416>)
+- fs.realpath(key).catch — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:416](<../../../../../../../electron/domains/universe/vault-service.cjs#L416>)
+- fs.realpath — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:416](<../../../../../../../electron/domains/universe/vault-service.cjs#L416>)
 
 **Related tests / acceptance harnesses:**
 
@@ -1571,22 +1434,21 @@ Unresolved / external call sites: 3.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-4cf4ae4e733bcb05"></a>
+<a id="s-8d02e555ca4fd545"></a>
 
-## scanVault.&lt;anonymous@477:11&gt;.&lt;anonymous@478:50&gt;
+## scanVault.&lt;anonymous@415:11&gt;.&lt;anonymous@416:50&gt;
 
-[electron/domains/universe/vault-service.cjs:478](<../../../../../../../electron/domains/universe/vault-service.cjs#L478>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:416](<../../../../../../../electron/domains/universe/vault-service.cjs#L416>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [scanVault.&lt;anonymous@477:11&gt;](<vault-service.cjs.md#s-ce294dcc510f8c98>).
+Lexical owner: [scanVault.&lt;anonymous@415:11&gt;](<vault-service.cjs.md#s-fd6f7bb973e68971>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1613,22 +1475,21 @@ Unresolved / external call sites: 0.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-4734ffed249050c5"></a>
+<a id="s-2b7a63c4a213b86e"></a>
 
-## scanVault.&lt;anonymous@481:14&gt;
+## scanVault.&lt;anonymous@419:14&gt;
 
-[electron/domains/universe/vault-service.cjs:481](<../../../../../../../electron/domains/universe/vault-service.cjs#L481>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:419](<../../../../../../../electron/domains/universe/vault-service.cjs#L419>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [scanVault](<vault-service.cjs.md#s-ad799bd82bfa8317>).
+Lexical owner: [scanVault](<vault-service.cjs.md#s-9cfd9918ff7b9ead>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1646,7 +1507,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- activeScans.delete — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:481](<../../../../../../../electron/domains/universe/vault-service.cjs#L481>)
+- activeScans.delete — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:419](<../../../../../../../electron/domains/universe/vault-service.cjs#L419>)
 
 **Related tests / acceptance harnesses:**
 
@@ -1656,16 +1517,15 @@ Unresolved / external call sites: 1.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-f725bab70e13541c"></a>
+<a id="s-aae328998e10eb9a"></a>
 
 ## scanVaultContents
 
-[electron/domains/universe/vault-service.cjs:486](<../../../../../../../electron/domains/universe/vault-service.cjs#L486>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:424](<../../../../../../../electron/domains/universe/vault-service.cjs#L424>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1681,25 +1541,25 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [readableError](<vault-service.cjs.md#s-50024fae9ff2f43e>) — [electron/domains/universe/vault-service.cjs:511](<../../../../../../../electron/domains/universe/vault-service.cjs#L511>)
-- [pdfIndexForRoot](<vault-service.cjs.md#s-0422f2df8593db65>) — [electron/domains/universe/vault-service.cjs:515](<../../../../../../../electron/domains/universe/vault-service.cjs#L515>)
-- [scanDirectory](<vault-service.cjs.md#s-7953ef0629098611>) — [electron/domains/universe/vault-service.cjs:518](<../../../../../../../electron/domains/universe/vault-service.cjs#L518>)
-- [countEntries](<vault-service.cjs.md#s-5acc734ca69da993>) — [electron/domains/universe/vault-service.cjs:541](<../../../../../../../electron/domains/universe/vault-service.cjs#L541>)
+- [readableError](<vault-service.cjs.md#s-e2bff65fd7ac46e4>) — [electron/domains/universe/vault-service.cjs:449](<../../../../../../../electron/domains/universe/vault-service.cjs#L449>)
+- [pdfIndexForRoot](<vault-service.cjs.md#s-77e272393c373325>) — [electron/domains/universe/vault-service.cjs:453](<../../../../../../../electron/domains/universe/vault-service.cjs#L453>)
+- [scanDirectory](<vault-service.cjs.md#s-e576d025247dd92a>) — [electron/domains/universe/vault-service.cjs:456](<../../../../../../../electron/domains/universe/vault-service.cjs#L456>)
+- [countEntries](<vault-service.cjs.md#s-63c9bbd041aa6569>) — [electron/domains/universe/vault-service.cjs:479](<../../../../../../../electron/domains/universe/vault-service.cjs#L479>)
 
 **Called by (statically resolved):**
 
-- [scanVault](<vault-service.cjs.md#s-ad799bd82bfa8317>) — [electron/domains/universe/vault-service.cjs:476](<../../../../../../../electron/domains/universe/vault-service.cjs#L476>)
+- [scanVault](<vault-service.cjs.md#s-9cfd9918ff7b9ead>) — [electron/domains/universe/vault-service.cjs:414](<../../../../../../../electron/domains/universe/vault-service.cjs#L414>)
 
 Unresolved / external call sites: 9.
 
-- fs.stat — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:488](<../../../../../../../electron/domains/universe/vault-service.cjs#L488>)
-- stats.isDirectory — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:489](<../../../../../../../electron/domains/universe/vault-service.cjs#L489>)
-- Set — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:517](<../../../../../../../electron/domains/universe/vault-service.cjs#L517>)
-- issues.some — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:525](<../../../../../../../electron/domains/universe/vault-service.cjs#L525>)
-- pdfTextIndex.keys — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:538](<../../../../../../../electron/domains/universe/vault-service.cjs#L538>)
-- seenPdfPaths.has — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:539](<../../../../../../../electron/domains/universe/vault-service.cjs#L539>)
-- pdfTextIndex.delete — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:539](<../../../../../../../electron/domains/universe/vault-service.cjs#L539>)
-- new Date().toISOString — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:548](<../../../../../../../electron/domains/universe/vault-service.cjs#L548>)
+- fs.stat — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:426](<../../../../../../../electron/domains/universe/vault-service.cjs#L426>)
+- stats.isDirectory — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:427](<../../../../../../../electron/domains/universe/vault-service.cjs#L427>)
+- Set — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:455](<../../../../../../../electron/domains/universe/vault-service.cjs#L455>)
+- issues.some — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:463](<../../../../../../../electron/domains/universe/vault-service.cjs#L463>)
+- pdfTextIndex.keys — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:476](<../../../../../../../electron/domains/universe/vault-service.cjs#L476>)
+- seenPdfPaths.has — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:477](<../../../../../../../electron/domains/universe/vault-service.cjs#L477>)
+- pdfTextIndex.delete — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:477](<../../../../../../../electron/domains/universe/vault-service.cjs#L477>)
+- new Date().toISOString — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:486](<../../../../../../../electron/domains/universe/vault-service.cjs#L486>)
 - 1 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
@@ -1710,22 +1570,21 @@ Unresolved / external call sites: 9.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-b8653b88f3e38147"></a>
+<a id="s-1045b4f8f97156d6"></a>
 
-## scanVaultContents.&lt;anonymous@525:19&gt;
+## scanVaultContents.&lt;anonymous@463:19&gt;
 
-[electron/domains/universe/vault-service.cjs:525](<../../../../../../../electron/domains/universe/vault-service.cjs#L525>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:463](<../../../../../../../electron/domains/universe/vault-service.cjs#L463>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [scanVaultContents](<vault-service.cjs.md#s-f725bab70e13541c>).
+Lexical owner: [scanVaultContents](<vault-service.cjs.md#s-aae328998e10eb9a>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1752,16 +1611,15 @@ Unresolved / external call sites: 0.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-33166077e274dba1"></a>
+<a id="s-cdd196de791f0b78"></a>
 
 ## resolveVaultFile
 
-[electron/domains/universe/vault-service.cjs:553](<../../../../../../../electron/domains/universe/vault-service.cjs#L553>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:491](<../../../../../../../electron/domains/universe/vault-service.cjs#L491>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1784,41 +1642,40 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [statVaultFile](<vault-service.cjs.md#s-93683eb2f309b50f>) — [electron/domains/universe/vault-service.cjs:566](<../../../../../../../electron/domains/universe/vault-service.cjs#L566>)
-- [saveMarkdownFile](<vault-service.cjs.md#s-cd52a2c411cf82b4>) — [electron/domains/universe/vault-service.cjs:663](<../../../../../../../electron/domains/universe/vault-service.cjs#L663>)
-- [&lt;anonymous@294:71&gt;.&lt;anonymous@295:19&gt;.&lt;anonymous@306:7&gt;](<vault-service.test.cjs.md#s-756dc3d463c973e4>) — [electron/domains/universe/vault-service.test.cjs:306](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L306>)
+- [statVaultFile](<vault-service.cjs.md#s-bff3beca8eb9bcaa>) — [electron/domains/universe/vault-service.cjs:504](<../../../../../../../electron/domains/universe/vault-service.cjs#L504>)
+- [saveMarkdownFile](<vault-service.cjs.md#s-12b5a0535601e3df>) — [electron/domains/universe/vault-service.cjs:601](<../../../../../../../electron/domains/universe/vault-service.cjs#L601>)
+- [&lt;anonymous@297:71&gt;.&lt;anonymous@298:19&gt;.&lt;anonymous@309:7&gt;](<vault-service.test.cjs.md#s-315c86a5d28a3a0a>) — [electron/domains/universe/vault-service.test.cjs:309](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L309>)
 
 Unresolved / external call sites: 11.
 
-- path.isAbsolute — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:554](<../../../../../../../electron/domains/universe/vault-service.cjs#L554>)
-- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:555](<../../../../../../../electron/domains/universe/vault-service.cjs#L555>)
-- path.resolve — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:556](<../../../../../../../electron/domains/universe/vault-service.cjs#L556>)
-- path.relative — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:557](<../../../../../../../electron/domains/universe/vault-service.cjs#L557>)
-- pathWithinVault.startsWith — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:558](<../../../../../../../electron/domains/universe/vault-service.cjs#L558>)
-- path.isAbsolute — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:558](<../../../../../../../electron/domains/universe/vault-service.cjs#L558>)
-- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:559](<../../../../../../../electron/domains/universe/vault-service.cjs#L559>)
-- SUPPORTED_EXTENSIONS.has — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:560](<../../../../../../../electron/domains/universe/vault-service.cjs#L560>)
+- path.isAbsolute — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:492](<../../../../../../../electron/domains/universe/vault-service.cjs#L492>)
+- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:493](<../../../../../../../electron/domains/universe/vault-service.cjs#L493>)
+- path.resolve — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:494](<../../../../../../../electron/domains/universe/vault-service.cjs#L494>)
+- path.relative — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:495](<../../../../../../../electron/domains/universe/vault-service.cjs#L495>)
+- pathWithinVault.startsWith — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:496](<../../../../../../../electron/domains/universe/vault-service.cjs#L496>)
+- path.isAbsolute — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:496](<../../../../../../../electron/domains/universe/vault-service.cjs#L496>)
+- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:497](<../../../../../../../electron/domains/universe/vault-service.cjs#L497>)
+- SUPPORTED_EXTENSIONS.has — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:498](<../../../../../../../electron/domains/universe/vault-service.cjs#L498>)
 - 3 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
-- [electron/domains/universe/vault-service.test.cjs:306](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L306>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:309](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L309>) — static-call-site; coverage not established.
 - [electron/agent-memory-binding.test.cjs:13](<../../../../../../../electron/agent-memory-binding.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/ai/run-store.test.cjs:6](<../../../../../../../electron/ai/run-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:6](<../../../../../../../electron/document-ocr.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-93683eb2f309b50f"></a>
+<a id="s-bff3beca8eb9bcaa"></a>
 
 ## statVaultFile
 
-[electron/domains/universe/vault-service.cjs:565](<../../../../../../../electron/domains/universe/vault-service.cjs#L565>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:503](<../../../../../../../electron/domains/universe/vault-service.cjs#L503>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1836,25 +1693,25 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [resolveVaultFile](<vault-service.cjs.md#s-33166077e274dba1>) — [electron/domains/universe/vault-service.cjs:566](<../../../../../../../electron/domains/universe/vault-service.cjs#L566>)
+- [resolveVaultFile](<vault-service.cjs.md#s-cdd196de791f0b78>) — [electron/domains/universe/vault-service.cjs:504](<../../../../../../../electron/domains/universe/vault-service.cjs#L504>)
 
 **Called by (statically resolved):**
 
-- [readIndexedPdfText](<vault-service.cjs.md#s-af94c3891425ab49>) — [electron/domains/universe/vault-service.cjs:73](<../../../../../../../electron/domains/universe/vault-service.cjs#L73>)
-- [readVaultFile](<vault-service.cjs.md#s-9d052ebb9a7eb12e>) — [electron/domains/universe/vault-service.cjs:583](<../../../../../../../electron/domains/universe/vault-service.cjs#L583>)
-- [saveMarkdownFile.assertTarget](<vault-service.cjs.md#s-4d20dbb1a7098be3>) — [electron/domains/universe/vault-service.cjs:678](<../../../../../../../electron/domains/universe/vault-service.cjs#L678>)
-- [readPdfFile](<vault-service.cjs.md#s-c7c9c0d4ce6d660a>) — [electron/domains/universe/vault-service.cjs:717](<../../../../../../../electron/domains/universe/vault-service.cjs#L717>)
+- [readIndexedPdfText](<vault-service.cjs.md#s-b57d369d8538573b>) — [electron/domains/universe/vault-service.cjs:45](<../../../../../../../electron/domains/universe/vault-service.cjs#L45>)
+- [readVaultFile](<vault-service.cjs.md#s-fa33d262474b556f>) — [electron/domains/universe/vault-service.cjs:521](<../../../../../../../electron/domains/universe/vault-service.cjs#L521>)
+- [saveMarkdownFile.assertTarget](<vault-service.cjs.md#s-76c142b5560a922d>) — [electron/domains/universe/vault-service.cjs:616](<../../../../../../../electron/domains/universe/vault-service.cjs#L616>)
+- [readPdfFile](<vault-service.cjs.md#s-e39a9cf0a6b0260f>) — [electron/domains/universe/vault-service.cjs:655](<../../../../../../../electron/domains/universe/vault-service.cjs#L655>)
 
 Unresolved / external call sites: 13.
 
-- fs.realpath — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:567](<../../../../../../../electron/domains/universe/vault-service.cjs#L567>)
-- fs.realpath — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:568](<../../../../../../../electron/domains/universe/vault-service.cjs#L568>)
-- path.relative — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:569](<../../../../../../../electron/domains/universe/vault-service.cjs#L569>)
-- within.startsWith — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:570](<../../../../../../../electron/domains/universe/vault-service.cjs#L570>)
-- path.isAbsolute — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:570](<../../../../../../../electron/domains/universe/vault-service.cjs#L570>)
-- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:571](<../../../../../../../electron/domains/universe/vault-service.cjs#L571>)
-- path.extname(absolutePath).toLowerCase — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:572](<../../../../../../../electron/domains/universe/vault-service.cjs#L572>)
-- path.extname — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:572](<../../../../../../../electron/domains/universe/vault-service.cjs#L572>)
+- fs.realpath — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:505](<../../../../../../../electron/domains/universe/vault-service.cjs#L505>)
+- fs.realpath — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:506](<../../../../../../../electron/domains/universe/vault-service.cjs#L506>)
+- path.relative — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:507](<../../../../../../../electron/domains/universe/vault-service.cjs#L507>)
+- within.startsWith — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:508](<../../../../../../../electron/domains/universe/vault-service.cjs#L508>)
+- path.isAbsolute — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:508](<../../../../../../../electron/domains/universe/vault-service.cjs#L508>)
+- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:509](<../../../../../../../electron/domains/universe/vault-service.cjs#L509>)
+- path.extname(absolutePath).toLowerCase — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:510](<../../../../../../../electron/domains/universe/vault-service.cjs#L510>)
+- path.extname — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:510](<../../../../../../../electron/domains/universe/vault-service.cjs#L510>)
 - 5 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
@@ -1865,22 +1722,21 @@ Unresolved / external call sites: 13.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-637db3ca2051082b"></a>
+<a id="s-fcff207aa62f9353"></a>
 
-## statVaultFile.&lt;anonymous@575:51&gt;
+## statVaultFile.&lt;anonymous@513:51&gt;
 
-[electron/domains/universe/vault-service.cjs:575](<../../../../../../../electron/domains/universe/vault-service.cjs#L575>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:513](<../../../../../../../electron/domains/universe/vault-service.cjs#L513>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [statVaultFile](<vault-service.cjs.md#s-93683eb2f309b50f>).
+Lexical owner: [statVaultFile](<vault-service.cjs.md#s-bff3beca8eb9bcaa>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1890,7 +1746,7 @@ Returns: never (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [readableError](<vault-service.cjs.md#s-50024fae9ff2f43e>) — [electron/domains/universe/vault-service.cjs:576](<../../../../../../../electron/domains/universe/vault-service.cjs#L576>)
+- [readableError](<vault-service.cjs.md#s-e2bff65fd7ac46e4>) — [electron/domains/universe/vault-service.cjs:514](<../../../../../../../electron/domains/universe/vault-service.cjs#L514>)
 
 **Called by (statically resolved):**
 
@@ -1898,7 +1754,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:576](<../../../../../../../electron/domains/universe/vault-service.cjs#L576>)
+- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:514](<../../../../../../../electron/domains/universe/vault-service.cjs#L514>)
 
 **Related tests / acceptance harnesses:**
 
@@ -1908,16 +1764,15 @@ Unresolved / external call sites: 1.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-9d052ebb9a7eb12e"></a>
+<a id="s-fa33d262474b556f"></a>
 
 ## readVaultFile
 
-[electron/domains/universe/vault-service.cjs:582](<../../../../../../../electron/domains/universe/vault-service.cjs#L582>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:520](<../../../../../../../electron/domains/universe/vault-service.cjs#L520>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1936,57 +1791,56 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [statVaultFile](<vault-service.cjs.md#s-93683eb2f309b50f>) — [electron/domains/universe/vault-service.cjs:583](<../../../../../../../electron/domains/universe/vault-service.cjs#L583>)
-- [recognizeFile](<../../local-ocr.cjs.md#s-be136e28f61960a0>) — [electron/domains/universe/vault-service.cjs:599](<../../../../../../../electron/domains/universe/vault-service.cjs#L599>)
+- [statVaultFile](<vault-service.cjs.md#s-bff3beca8eb9bcaa>) — [electron/domains/universe/vault-service.cjs:521](<../../../../../../../electron/domains/universe/vault-service.cjs#L521>)
+- [recognizeFile](<../../local-ocr.cjs.md#s-be136e28f61960a0>) — [electron/domains/universe/vault-service.cjs:537](<../../../../../../../electron/domains/universe/vault-service.cjs#L537>)
 
 **Called by (statically resolved):**
 
 - [readResearchSource](<../../ai/research-knowledge.cjs.md#s-b8998956bc9beef7>) — [electron/ai/research-knowledge.cjs:39](<../../../../../../../electron/ai/research-knowledge.cjs#L39>)
 - [&lt;anonymous@12:3&gt;](<../../document-ocr.test.cjs.md#s-f5ecd73b921128cc>) — [electron/document-ocr.test.cjs:28](<../../../../../../../electron/document-ocr.test.cjs#L28>)
 - [readSourceText](<station-service.cjs.md#s-b15f015203af0811>) — [electron/domains/universe/station-service.cjs:30](<../../../../../../../electron/domains/universe/station-service.cjs#L30>)
-- [&lt;anonymous@88:102&gt;.&lt;anonymous@89:19&gt;](<vault-service.test.cjs.md#s-9657d5747d8b6a7a>) — [electron/domains/universe/vault-service.test.cjs:106](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L106>)
-- [&lt;anonymous@294:71&gt;.&lt;anonymous@295:19&gt;](<vault-service.test.cjs.md#s-04c9587d46f634e9>) — [electron/domains/universe/vault-service.test.cjs:301](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L301>)
+- [&lt;anonymous@91:102&gt;.&lt;anonymous@92:19&gt;](<vault-service.test.cjs.md#s-bffe3a3661387df8>) — [electron/domains/universe/vault-service.test.cjs:109](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L109>)
+- [&lt;anonymous@297:71&gt;.&lt;anonymous@298:19&gt;](<vault-service.test.cjs.md#s-dd190c4f95384732>) — [electron/domains/universe/vault-service.test.cjs:304](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L304>)
 - [&lt;anonymous@163:22&gt;.&lt;anonymous@181:35&gt;](<../../main.cjs.md#s-9dfcf178f71c6660>) — [electron/main.cjs:182](<../../../../../../../electron/main.cjs#L182>)
 
 Unresolved / external call sites: 25.
 
-- IMAGE_EXTENSIONS.has — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:587](<../../../../../../../electron/domains/universe/vault-service.cjs#L587>)
-- fs.stat — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:588](<../../../../../../../electron/domains/universe/vault-service.cjs#L588>)
-- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:590](<../../../../../../../electron/domains/universe/vault-service.cjs#L590>)
-- fs.readFile — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:591](<../../../../../../../electron/domains/universe/vault-service.cjs#L591>)
-- require("node:crypto") .createHash("sha256") .update(bytes) .digest — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:592](<../../../../../../../electron/domains/universe/vault-service.cjs#L592>)
-- require("node:crypto") .createHash("sha256") .update — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:592](<../../../../../../../electron/domains/universe/vault-service.cjs#L592>)
-- require("node:crypto") .createHash — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:592](<../../../../../../../electron/domains/universe/vault-service.cjs#L592>)
-- require — module-loader; [electron/domains/universe/vault-service.cjs:592](<../../../../../../../electron/domains/universe/vault-service.cjs#L592>)
+- IMAGE_EXTENSIONS.has — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:525](<../../../../../../../electron/domains/universe/vault-service.cjs#L525>)
+- fs.stat — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:526](<../../../../../../../electron/domains/universe/vault-service.cjs#L526>)
+- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:528](<../../../../../../../electron/domains/universe/vault-service.cjs#L528>)
+- fs.readFile — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:529](<../../../../../../../electron/domains/universe/vault-service.cjs#L529>)
+- require("node:crypto") .createHash("sha256") .update(bytes) .digest — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:530](<../../../../../../../electron/domains/universe/vault-service.cjs#L530>)
+- require("node:crypto") .createHash("sha256") .update — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:530](<../../../../../../../electron/domains/universe/vault-service.cjs#L530>)
+- require("node:crypto") .createHash — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:530](<../../../../../../../electron/domains/universe/vault-service.cjs#L530>)
+- require — module-loader; [electron/domains/universe/vault-service.cjs:530](<../../../../../../../electron/domains/universe/vault-service.cjs#L530>)
 - 17 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 - [electron/document-ocr.test.cjs:28](<../../../../../../../electron/document-ocr.test.cjs#L28>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:106](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L106>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:301](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L301>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:109](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L109>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:304](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L304>) — static-call-site; coverage not established.
 - [electron/agent-memory-binding.test.cjs:13](<../../../../../../../electron/agent-memory-binding.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/ai/run-store.test.cjs:6](<../../../../../../../electron/ai/run-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:6](<../../../../../../../electron/document-ocr.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-9dc1663e28f6055a"></a>
+<a id="s-45713aca86d27751"></a>
 
-## readVaultFile.&lt;anonymous@635:60&gt;
+## readVaultFile.&lt;anonymous@573:60&gt;
 
-[electron/domains/universe/vault-service.cjs:635](<../../../../../../../electron/domains/universe/vault-service.cjs#L635>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:573](<../../../../../../../electron/domains/universe/vault-service.cjs#L573>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [readVaultFile](<vault-service.cjs.md#s-9d052ebb9a7eb12e>).
+Lexical owner: [readVaultFile](<vault-service.cjs.md#s-fa33d262474b556f>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1996,7 +1850,7 @@ Returns: never (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [readableError](<vault-service.cjs.md#s-50024fae9ff2f43e>) — [electron/domains/universe/vault-service.cjs:636](<../../../../../../../electron/domains/universe/vault-service.cjs#L636>)
+- [readableError](<vault-service.cjs.md#s-e2bff65fd7ac46e4>) — [electron/domains/universe/vault-service.cjs:574](<../../../../../../../electron/domains/universe/vault-service.cjs#L574>)
 
 **Called by (statically resolved):**
 
@@ -2004,7 +1858,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:636](<../../../../../../../electron/domains/universe/vault-service.cjs#L636>)
+- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:574](<../../../../../../../electron/domains/universe/vault-service.cjs#L574>)
 
 **Related tests / acceptance harnesses:**
 
@@ -2014,16 +1868,15 @@ Unresolved / external call sites: 1.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-cd52a2c411cf82b4"></a>
+<a id="s-12b5a0535601e3df"></a>
 
 ## saveMarkdownFile
 
-[electron/domains/universe/vault-service.cjs:642](<../../../../../../../electron/domains/universe/vault-service.cjs#L642>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:580](<../../../../../../../electron/domains/universe/vault-service.cjs#L580>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -2042,68 +1895,67 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [resolveVaultFile](<vault-service.cjs.md#s-33166077e274dba1>) — [electron/domains/universe/vault-service.cjs:663](<../../../../../../../electron/domains/universe/vault-service.cjs#L663>)
-- [saveMarkdownFile.assertTarget](<vault-service.cjs.md#s-4d20dbb1a7098be3>) — [electron/domains/universe/vault-service.cjs:680](<../../../../../../../electron/domains/universe/vault-service.cjs#L680>)
-- [saveMarkdownFile.assertTarget](<vault-service.cjs.md#s-4d20dbb1a7098be3>) — [electron/domains/universe/vault-service.cjs:697](<../../../../../../../electron/domains/universe/vault-service.cjs#L697>)
+- [resolveVaultFile](<vault-service.cjs.md#s-cdd196de791f0b78>) — [electron/domains/universe/vault-service.cjs:601](<../../../../../../../electron/domains/universe/vault-service.cjs#L601>)
+- [saveMarkdownFile.assertTarget](<vault-service.cjs.md#s-76c142b5560a922d>) — [electron/domains/universe/vault-service.cjs:618](<../../../../../../../electron/domains/universe/vault-service.cjs#L618>)
+- [saveMarkdownFile.assertTarget](<vault-service.cjs.md#s-76c142b5560a922d>) — [electron/domains/universe/vault-service.cjs:635](<../../../../../../../electron/domains/universe/vault-service.cjs#L635>)
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@25:109&gt;.&lt;anonymous@26:19&gt;](<vault-service.test.cjs.md#s-f25bd5873cc3d0fb>) — [electron/domains/universe/vault-service.test.cjs:70](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L70>)
-- [&lt;anonymous@110:87&gt;.&lt;anonymous@111:19&gt;](<vault-service.test.cjs.md#s-747cc82fac192ba7>) — [electron/domains/universe/vault-service.test.cjs:121](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L121>)
-- [&lt;anonymous@110:87&gt;.&lt;anonymous@111:19&gt;](<vault-service.test.cjs.md#s-747cc82fac192ba7>) — [electron/domains/universe/vault-service.test.cjs:125](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L125>)
-- [&lt;anonymous@110:87&gt;.&lt;anonymous@111:19&gt;](<vault-service.test.cjs.md#s-747cc82fac192ba7>) — [electron/domains/universe/vault-service.test.cjs:129](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L129>)
-- [&lt;anonymous@139:95&gt;.&lt;anonymous@140:19&gt;](<vault-service.test.cjs.md#s-56af71076cd5a45f>) — [electron/domains/universe/vault-service.test.cjs:152](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L152>)
-- [&lt;anonymous@139:95&gt;.&lt;anonymous@140:19&gt;](<vault-service.test.cjs.md#s-56af71076cd5a45f>) — [electron/domains/universe/vault-service.test.cjs:155](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L155>)
-- [&lt;anonymous@139:95&gt;.&lt;anonymous@140:19&gt;](<vault-service.test.cjs.md#s-56af71076cd5a45f>) — [electron/domains/universe/vault-service.test.cjs:162](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L162>)
-- [&lt;anonymous@139:95&gt;.&lt;anonymous@140:19&gt;](<vault-service.test.cjs.md#s-56af71076cd5a45f>) — [electron/domains/universe/vault-service.test.cjs:166](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L166>)
-- [&lt;anonymous@183:57&gt;.&lt;anonymous@184:19&gt;](<vault-service.test.cjs.md#s-37e6f4ba38e6351f>) — [electron/domains/universe/vault-service.test.cjs:193](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L193>)
+- [&lt;anonymous@25:105&gt;.&lt;anonymous@26:19&gt;](<vault-service.test.cjs.md#s-f25bd5873cc3d0fb>) — [electron/domains/universe/vault-service.test.cjs:73](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L73>)
+- [&lt;anonymous@113:87&gt;.&lt;anonymous@114:19&gt;](<vault-service.test.cjs.md#s-84362f4f5e1427ad>) — [electron/domains/universe/vault-service.test.cjs:124](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L124>)
+- [&lt;anonymous@113:87&gt;.&lt;anonymous@114:19&gt;](<vault-service.test.cjs.md#s-84362f4f5e1427ad>) — [electron/domains/universe/vault-service.test.cjs:128](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L128>)
+- [&lt;anonymous@113:87&gt;.&lt;anonymous@114:19&gt;](<vault-service.test.cjs.md#s-84362f4f5e1427ad>) — [electron/domains/universe/vault-service.test.cjs:132](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L132>)
+- [&lt;anonymous@142:95&gt;.&lt;anonymous@143:19&gt;](<vault-service.test.cjs.md#s-6730c788a77540e8>) — [electron/domains/universe/vault-service.test.cjs:155](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L155>)
+- [&lt;anonymous@142:95&gt;.&lt;anonymous@143:19&gt;](<vault-service.test.cjs.md#s-6730c788a77540e8>) — [electron/domains/universe/vault-service.test.cjs:158](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L158>)
+- [&lt;anonymous@142:95&gt;.&lt;anonymous@143:19&gt;](<vault-service.test.cjs.md#s-6730c788a77540e8>) — [electron/domains/universe/vault-service.test.cjs:165](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L165>)
+- [&lt;anonymous@142:95&gt;.&lt;anonymous@143:19&gt;](<vault-service.test.cjs.md#s-6730c788a77540e8>) — [electron/domains/universe/vault-service.test.cjs:169](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L169>)
+- [&lt;anonymous@186:57&gt;.&lt;anonymous@187:19&gt;](<vault-service.test.cjs.md#s-c02019a20c7982e3>) — [electron/domains/universe/vault-service.test.cjs:196](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L196>)
 - [&lt;anonymous@163:22&gt;.&lt;anonymous@184:43&gt;.&lt;anonymous@188:43&gt;](<../../main.cjs.md#s-4cf7a1c7169a1bd8>) — [electron/main.cjs:189](<../../../../../../../electron/main.cjs#L189>)
 
 Unresolved / external call sites: 27.
 
-- Array.isArray — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:646](<../../../../../../../electron/domains/universe/vault-service.cjs#L646>)
-- Object.keys(input).some — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:647](<../../../../../../../electron/domains/universe/vault-service.cjs#L647>)
-- Object.keys — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:647](<../../../../../../../electron/domains/universe/vault-service.cjs#L647>)
-- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:658](<../../../../../../../electron/domains/universe/vault-service.cjs#L658>)
-- path.resolve — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:659](<../../../../../../../electron/domains/universe/vault-service.cjs#L659>)
-- path.resolve — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:659](<../../../../../../../electron/domains/universe/vault-service.cjs#L659>)
-- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:660](<../../../../../../../electron/domains/universe/vault-service.cjs#L660>)
-- Buffer.byteLength — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:661](<../../../../../../../electron/domains/universe/vault-service.cjs#L661>)
+- Array.isArray — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:584](<../../../../../../../electron/domains/universe/vault-service.cjs#L584>)
+- Object.keys(input).some — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:585](<../../../../../../../electron/domains/universe/vault-service.cjs#L585>)
+- Object.keys — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:585](<../../../../../../../electron/domains/universe/vault-service.cjs#L585>)
+- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:596](<../../../../../../../electron/domains/universe/vault-service.cjs#L596>)
+- path.resolve — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:597](<../../../../../../../electron/domains/universe/vault-service.cjs#L597>)
+- path.resolve — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:597](<../../../../../../../electron/domains/universe/vault-service.cjs#L597>)
+- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:598](<../../../../../../../electron/domains/universe/vault-service.cjs#L598>)
+- Buffer.byteLength — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:599](<../../../../../../../electron/domains/universe/vault-service.cjs#L599>)
 - 19 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
-- [electron/domains/universe/vault-service.test.cjs:70](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L70>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:121](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L121>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:125](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L125>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:129](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L129>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:152](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L152>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:73](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L73>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:124](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L124>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:128](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L128>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:132](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L132>) — static-call-site; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:155](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L155>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:162](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L162>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:166](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L166>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:193](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L193>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:158](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L158>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:165](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L165>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:169](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L169>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:196](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L196>) — static-call-site; coverage not established.
 - [electron/agent-memory-binding.test.cjs:13](<../../../../../../../electron/agent-memory-binding.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/ai/run-store.test.cjs:6](<../../../../../../../electron/ai/run-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:6](<../../../../../../../electron/document-ocr.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-7bd7eda322d695a9"></a>
+<a id="s-8215274ff77591a0"></a>
 
-## saveMarkdownFile.&lt;anonymous@648:7&gt;
+## saveMarkdownFile.&lt;anonymous@586:7&gt;
 
-[electron/domains/universe/vault-service.cjs:648](<../../../../../../../electron/domains/universe/vault-service.cjs#L648>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:586](<../../../../../../../electron/domains/universe/vault-service.cjs#L586>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [saveMarkdownFile](<vault-service.cjs.md#s-cd52a2c411cf82b4>).
+Lexical owner: [saveMarkdownFile](<vault-service.cjs.md#s-12b5a0535601e3df>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2121,7 +1973,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- &#91;"vaultPath", "relativePath", "content", "originalContent"&#93;.includes — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:649](<../../../../../../../electron/domains/universe/vault-service.cjs#L649>)
+- &#91;"vaultPath", "relativePath", "content", "originalContent"&#93;.includes — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:587](<../../../../../../../electron/domains/universe/vault-service.cjs#L587>)
 
 **Related tests / acceptance harnesses:**
 
@@ -2131,22 +1983,21 @@ Unresolved / external call sites: 1.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-4d20dbb1a7098be3"></a>
+<a id="s-76c142b5560a922d"></a>
 
 ## saveMarkdownFile.assertTarget
 
-[electron/domains/universe/vault-service.cjs:666](<../../../../../../../electron/domains/universe/vault-service.cjs#L666>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:604](<../../../../../../../electron/domains/universe/vault-service.cjs#L604>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [saveMarkdownFile](<vault-service.cjs.md#s-cd52a2c411cf82b4>).
+Lexical owner: [saveMarkdownFile](<vault-service.cjs.md#s-12b5a0535601e3df>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2156,23 +2007,23 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [statVaultFile](<vault-service.cjs.md#s-93683eb2f309b50f>) — [electron/domains/universe/vault-service.cjs:678](<../../../../../../../electron/domains/universe/vault-service.cjs#L678>)
+- [statVaultFile](<vault-service.cjs.md#s-bff3beca8eb9bcaa>) — [electron/domains/universe/vault-service.cjs:616](<../../../../../../../electron/domains/universe/vault-service.cjs#L616>)
 
 **Called by (statically resolved):**
 
-- [saveMarkdownFile](<vault-service.cjs.md#s-cd52a2c411cf82b4>) — [electron/domains/universe/vault-service.cjs:680](<../../../../../../../electron/domains/universe/vault-service.cjs#L680>)
-- [saveMarkdownFile](<vault-service.cjs.md#s-cd52a2c411cf82b4>) — [electron/domains/universe/vault-service.cjs:697](<../../../../../../../electron/domains/universe/vault-service.cjs#L697>)
+- [saveMarkdownFile](<vault-service.cjs.md#s-12b5a0535601e3df>) — [electron/domains/universe/vault-service.cjs:618](<../../../../../../../electron/domains/universe/vault-service.cjs#L618>)
+- [saveMarkdownFile](<vault-service.cjs.md#s-12b5a0535601e3df>) — [electron/domains/universe/vault-service.cjs:635](<../../../../../../../electron/domains/universe/vault-service.cjs#L635>)
 
 Unresolved / external call sites: 11.
 
-- path .relative(path.resolve(rootPath), absolutePath) .split — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:667](<../../../../../../../electron/domains/universe/vault-service.cjs#L667>)
-- path .relative — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:667](<../../../../../../../electron/domains/universe/vault-service.cjs#L667>)
-- path.resolve — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:668](<../../../../../../../electron/domains/universe/vault-service.cjs#L668>)
-- path.resolve — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:670](<../../../../../../../electron/domains/universe/vault-service.cjs#L670>)
-- IGNORED_DIRECTORIES.has — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:672](<../../../../../../../electron/domains/universe/vault-service.cjs#L672>)
-- part.toLowerCase — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:672](<../../../../../../../electron/domains/universe/vault-service.cjs#L672>)
-- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:673](<../../../../../../../electron/domains/universe/vault-service.cjs#L673>)
-- path.join — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:674](<../../../../../../../electron/domains/universe/vault-service.cjs#L674>)
+- path .relative(path.resolve(rootPath), absolutePath) .split — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:605](<../../../../../../../electron/domains/universe/vault-service.cjs#L605>)
+- path .relative — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:605](<../../../../../../../electron/domains/universe/vault-service.cjs#L605>)
+- path.resolve — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:606](<../../../../../../../electron/domains/universe/vault-service.cjs#L606>)
+- path.resolve — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:608](<../../../../../../../electron/domains/universe/vault-service.cjs#L608>)
+- IGNORED_DIRECTORIES.has — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:610](<../../../../../../../electron/domains/universe/vault-service.cjs#L610>)
+- part.toLowerCase — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:610](<../../../../../../../electron/domains/universe/vault-service.cjs#L610>)
+- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:611](<../../../../../../../electron/domains/universe/vault-service.cjs#L611>)
+- path.join — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:612](<../../../../../../../electron/domains/universe/vault-service.cjs#L612>)
 - 3 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
@@ -2183,22 +2034,21 @@ Unresolved / external call sites: 11.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-b6195502c44488b5"></a>
+<a id="s-4d15fa29bbffee07"></a>
 
-## saveMarkdownFile.&lt;anonymous@704:38&gt;
+## saveMarkdownFile.&lt;anonymous@642:38&gt;
 
-[electron/domains/universe/vault-service.cjs:704](<../../../../../../../electron/domains/universe/vault-service.cjs#L704>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:642](<../../../../../../../electron/domains/universe/vault-service.cjs#L642>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [saveMarkdownFile](<vault-service.cjs.md#s-cd52a2c411cf82b4>).
+Lexical owner: [saveMarkdownFile](<vault-service.cjs.md#s-12b5a0535601e3df>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2225,16 +2075,15 @@ Unresolved / external call sites: 0.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-c7c9c0d4ce6d660a"></a>
+<a id="s-e39a9cf0a6b0260f"></a>
 
 ## readPdfFile
 
-[electron/domains/universe/vault-service.cjs:716](<../../../../../../../electron/domains/universe/vault-service.cjs#L716>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:654](<../../../../../../../electron/domains/universe/vault-service.cjs#L654>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -2253,56 +2102,55 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [statVaultFile](<vault-service.cjs.md#s-93683eb2f309b50f>) — [electron/domains/universe/vault-service.cjs:717](<../../../../../../../electron/domains/universe/vault-service.cjs#L717>)
-- [indexPdf](<vault-service.cjs.md#s-dbad3d787aeabe3d>) — [electron/domains/universe/vault-service.cjs:724](<../../../../../../../electron/domains/universe/vault-service.cjs#L724>)
-- [readIndexedPdfText](<vault-service.cjs.md#s-af94c3891425ab49>) — [electron/domains/universe/vault-service.cjs:726](<../../../../../../../electron/domains/universe/vault-service.cjs#L726>)
-- [pdfIndexForRoot](<vault-service.cjs.md#s-0422f2df8593db65>) — [electron/domains/universe/vault-service.cjs:730](<../../../../../../../electron/domains/universe/vault-service.cjs#L730>)
+- [statVaultFile](<vault-service.cjs.md#s-bff3beca8eb9bcaa>) — [electron/domains/universe/vault-service.cjs:655](<../../../../../../../electron/domains/universe/vault-service.cjs#L655>)
+- [indexPdf](<vault-service.cjs.md#s-e97e26e5e986e47b>) — [electron/domains/universe/vault-service.cjs:662](<../../../../../../../electron/domains/universe/vault-service.cjs#L662>)
+- [readIndexedPdfText](<vault-service.cjs.md#s-b57d369d8538573b>) — [electron/domains/universe/vault-service.cjs:664](<../../../../../../../electron/domains/universe/vault-service.cjs#L664>)
+- [pdfIndexForRoot](<vault-service.cjs.md#s-77e272393c373325>) — [electron/domains/universe/vault-service.cjs:668](<../../../../../../../electron/domains/universe/vault-service.cjs#L668>)
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@294:71&gt;.&lt;anonymous@295:19&gt;](<vault-service.test.cjs.md#s-04c9587d46f634e9>) — [electron/domains/universe/vault-service.test.cjs:302](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L302>)
-- [&lt;anonymous@312:83&gt;.&lt;anonymous@313:19&gt;.&lt;anonymous@320:26&gt;](<vault-service.test.cjs.md#s-dc95a0568fad4ce5>) — [electron/domains/universe/vault-service.test.cjs:320](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L320>)
-- [&lt;anonymous@420:101&gt;.&lt;anonymous@423:19&gt;](<vault-service.test.cjs.md#s-42d090a3d8a42efb>) — [electron/domains/universe/vault-service.test.cjs:439](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L439>)
-- [&lt;anonymous@420:101&gt;.&lt;anonymous@423:19&gt;](<vault-service.test.cjs.md#s-42d090a3d8a42efb>) — [electron/domains/universe/vault-service.test.cjs:442](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L442>)
+- [&lt;anonymous@297:71&gt;.&lt;anonymous@298:19&gt;](<vault-service.test.cjs.md#s-dd190c4f95384732>) — [electron/domains/universe/vault-service.test.cjs:305](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L305>)
+- [&lt;anonymous@315:83&gt;.&lt;anonymous@316:19&gt;.&lt;anonymous@323:26&gt;](<vault-service.test.cjs.md#s-1a18873e644c7089>) — [electron/domains/universe/vault-service.test.cjs:323](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L323>)
+- [&lt;anonymous@423:101&gt;.&lt;anonymous@426:19&gt;](<vault-service.test.cjs.md#s-c556725fab4a6a91>) — [electron/domains/universe/vault-service.test.cjs:442](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L442>)
+- [&lt;anonymous@423:101&gt;.&lt;anonymous@426:19&gt;](<vault-service.test.cjs.md#s-c556725fab4a6a91>) — [electron/domains/universe/vault-service.test.cjs:445](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L445>)
 - [&lt;anonymous@163:22&gt;.&lt;anonymous@196:38&gt;](<../../main.cjs.md#s-9e3beccea25fb958>) — [electron/main.cjs:197](<../../../../../../../electron/main.cjs#L197>)
 
 Unresolved / external call sites: 6.
 
-- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:723](<../../../../../../../electron/domains/universe/vault-service.cjs#L723>)
-- pdfIndexForRoot(rootPath).get — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:730](<../../../../../../../electron/domains/universe/vault-service.cjs#L730>)
-- path.basename — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:736](<../../../../../../../electron/domains/universe/vault-service.cjs#L736>)
-- Uint8Array — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:740](<../../../../../../../electron/domains/universe/vault-service.cjs#L740>)
-- fs.readFile(absolutePath).catch — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:741](<../../../../../../../electron/domains/universe/vault-service.cjs#L741>)
-- fs.readFile — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:741](<../../../../../../../electron/domains/universe/vault-service.cjs#L741>)
+- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:661](<../../../../../../../electron/domains/universe/vault-service.cjs#L661>)
+- pdfIndexForRoot(rootPath).get — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:668](<../../../../../../../electron/domains/universe/vault-service.cjs#L668>)
+- path.basename — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:674](<../../../../../../../electron/domains/universe/vault-service.cjs#L674>)
+- Uint8Array — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:678](<../../../../../../../electron/domains/universe/vault-service.cjs#L678>)
+- fs.readFile(absolutePath).catch — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:679](<../../../../../../../electron/domains/universe/vault-service.cjs#L679>)
+- fs.readFile — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:679](<../../../../../../../electron/domains/universe/vault-service.cjs#L679>)
 
 **Related tests / acceptance harnesses:**
 
-- [electron/domains/universe/vault-service.test.cjs:302](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L302>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:320](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L320>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:439](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L439>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:305](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L305>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:323](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L323>) — static-call-site; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:442](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L442>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:445](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L445>) — static-call-site; coverage not established.
 - [electron/agent-memory-binding.test.cjs:13](<../../../../../../../electron/agent-memory-binding.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/ai/run-store.test.cjs:6](<../../../../../../../electron/ai/run-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:6](<../../../../../../../electron/document-ocr.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-e5305413d06cd8d0"></a>
+<a id="s-f7f2aa78f2199676"></a>
 
-## readPdfFile.&lt;anonymous@741:45&gt;
+## readPdfFile.&lt;anonymous@679:45&gt;
 
-[electron/domains/universe/vault-service.cjs:741](<../../../../../../../electron/domains/universe/vault-service.cjs#L741>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:679](<../../../../../../../electron/domains/universe/vault-service.cjs#L679>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [readPdfFile](<vault-service.cjs.md#s-c7c9c0d4ce6d660a>).
+Lexical owner: [readPdfFile](<vault-service.cjs.md#s-e39a9cf0a6b0260f>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2312,7 +2160,7 @@ Returns: never (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [readableError](<vault-service.cjs.md#s-50024fae9ff2f43e>) — [electron/domains/universe/vault-service.cjs:742](<../../../../../../../electron/domains/universe/vault-service.cjs#L742>)
+- [readableError](<vault-service.cjs.md#s-e2bff65fd7ac46e4>) — [electron/domains/universe/vault-service.cjs:680](<../../../../../../../electron/domains/universe/vault-service.cjs#L680>)
 
 **Called by (statically resolved):**
 
@@ -2320,7 +2168,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:742](<../../../../../../../electron/domains/universe/vault-service.cjs#L742>)
+- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:680](<../../../../../../../electron/domains/universe/vault-service.cjs#L680>)
 
 **Related tests / acceptance harnesses:**
 
@@ -2330,16 +2178,15 @@ Unresolved / external call sites: 1.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-6f7a8193acf8bef1"></a>
+<a id="s-3bd24490f02c4b73"></a>
 
 ## countMatches
 
-[electron/domains/universe/vault-service.cjs:748](<../../../../../../../electron/domains/universe/vault-service.cjs#L748>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:686](<../../../../../../../electron/domains/universe/vault-service.cjs#L686>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -2360,11 +2207,11 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [searchPdfText.&lt;anonymous@766:46&gt;](<vault-service.cjs.md#s-17c647c2ef9d6ba2>) — [electron/domains/universe/vault-service.cjs:779](<../../../../../../../electron/domains/universe/vault-service.cjs#L779>)
+- [searchPdfText.&lt;anonymous@704:46&gt;](<vault-service.cjs.md#s-47adf4371f540067>) — [electron/domains/universe/vault-service.cjs:717](<../../../../../../../electron/domains/universe/vault-service.cjs#L717>)
 
 Unresolved / external call sites: 1.
 
-- text.indexOf — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:752](<../../../../../../../electron/domains/universe/vault-service.cjs#L752>)
+- text.indexOf — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:690](<../../../../../../../electron/domains/universe/vault-service.cjs#L690>)
 
 **Related tests / acceptance harnesses:**
 
@@ -2374,16 +2221,15 @@ Unresolved / external call sites: 1.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-07da9c56591cfd22"></a>
+<a id="s-7a406254621878d1"></a>
 
 ## searchPdfText
 
-[electron/domains/universe/vault-service.cjs:761](<../../../../../../../electron/domains/universe/vault-service.cjs#L761>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:699](<../../../../../../../electron/domains/universe/vault-service.cjs#L699>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -2406,61 +2252,58 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@25:109&gt;.&lt;anonymous@26:19&gt;](<vault-service.test.cjs.md#s-f25bd5873cc3d0fb>) — [electron/domains/universe/vault-service.test.cjs:68](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L68>)
-- [&lt;anonymous@233:67&gt;.&lt;anonymous@234:19&gt;](<vault-service.test.cjs.md#s-20761303381ca479>) — [electron/domains/universe/vault-service.test.cjs:253](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L253>)
-- [&lt;anonymous@233:67&gt;.&lt;anonymous@234:19&gt;](<vault-service.test.cjs.md#s-20761303381ca479>) — [electron/domains/universe/vault-service.test.cjs:259](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L259>)
-- [&lt;anonymous@233:67&gt;.&lt;anonymous@234:19&gt;](<vault-service.test.cjs.md#s-20761303381ca479>) — [electron/domains/universe/vault-service.test.cjs:260](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L260>)
-- [&lt;anonymous@233:67&gt;.&lt;anonymous@234:19&gt;](<vault-service.test.cjs.md#s-20761303381ca479>) — [electron/domains/universe/vault-service.test.cjs:263](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L263>)
-- [&lt;anonymous@324:81&gt;.&lt;anonymous@325:19&gt;.&lt;anonymous@326:15&gt;](<vault-service.test.cjs.md#s-3bdd108fff03ced1>) — [electron/domains/universe/vault-service.test.cjs:344](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L344>)
-- [&lt;anonymous@324:81&gt;.&lt;anonymous@325:19&gt;.&lt;anonymous@326:15&gt;](<vault-service.test.cjs.md#s-3bdd108fff03ced1>) — [electron/domains/universe/vault-service.test.cjs:345](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L345>)
-- [&lt;anonymous@324:81&gt;.&lt;anonymous@325:19&gt;.&lt;anonymous@326:15&gt;](<vault-service.test.cjs.md#s-3bdd108fff03ced1>) — [electron/domains/universe/vault-service.test.cjs:346](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L346>)
-- [&lt;anonymous@324:81&gt;.&lt;anonymous@325:19&gt;.&lt;anonymous@326:15&gt;](<vault-service.test.cjs.md#s-3bdd108fff03ced1>) — [electron/domains/universe/vault-service.test.cjs:347](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L347>)
-- [&lt;anonymous@358:82&gt;.&lt;anonymous@359:19&gt;](<vault-service.test.cjs.md#s-590b12cd4f528cc1>) — [electron/domains/universe/vault-service.test.cjs:363](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L363>)
+- [&lt;anonymous@236:67&gt;.&lt;anonymous@237:19&gt;](<vault-service.test.cjs.md#s-a41e2a9478bfe70e>) — [electron/domains/universe/vault-service.test.cjs:256](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L256>)
+- [&lt;anonymous@236:67&gt;.&lt;anonymous@237:19&gt;](<vault-service.test.cjs.md#s-a41e2a9478bfe70e>) — [electron/domains/universe/vault-service.test.cjs:262](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L262>)
+- [&lt;anonymous@236:67&gt;.&lt;anonymous@237:19&gt;](<vault-service.test.cjs.md#s-a41e2a9478bfe70e>) — [electron/domains/universe/vault-service.test.cjs:263](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L263>)
+- [&lt;anonymous@236:67&gt;.&lt;anonymous@237:19&gt;](<vault-service.test.cjs.md#s-a41e2a9478bfe70e>) — [electron/domains/universe/vault-service.test.cjs:266](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L266>)
+- [&lt;anonymous@327:81&gt;.&lt;anonymous@328:19&gt;.&lt;anonymous@329:15&gt;](<vault-service.test.cjs.md#s-617dcae3adc21d04>) — [electron/domains/universe/vault-service.test.cjs:347](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L347>)
+- [&lt;anonymous@327:81&gt;.&lt;anonymous@328:19&gt;.&lt;anonymous@329:15&gt;](<vault-service.test.cjs.md#s-617dcae3adc21d04>) — [electron/domains/universe/vault-service.test.cjs:348](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L348>)
+- [&lt;anonymous@327:81&gt;.&lt;anonymous@328:19&gt;.&lt;anonymous@329:15&gt;](<vault-service.test.cjs.md#s-617dcae3adc21d04>) — [electron/domains/universe/vault-service.test.cjs:349](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L349>)
+- [&lt;anonymous@327:81&gt;.&lt;anonymous@328:19&gt;.&lt;anonymous@329:15&gt;](<vault-service.test.cjs.md#s-617dcae3adc21d04>) — [electron/domains/universe/vault-service.test.cjs:350](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L350>)
+- [&lt;anonymous@361:82&gt;.&lt;anonymous@362:19&gt;](<vault-service.test.cjs.md#s-8bbe468323fa22ca>) — [electron/domains/universe/vault-service.test.cjs:366](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L366>)
 - [&lt;anonymous@163:22&gt;.&lt;anonymous@199:37&gt;](<../../main.cjs.md#s-48c58059f8ea15ee>) — [electron/main.cjs:200](<../../../../../../../electron/main.cjs#L200>)
 
 Unresolved / external call sites: 6.
 
-- pdfIndexes.get — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:762](<../../../../../../../electron/domains/universe/vault-service.cjs#L762>)
-- path.resolve — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:762](<../../../../../../../electron/domains/universe/vault-service.cjs#L762>)
-- rawQuery.trim().toLocaleLowerCase — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:764](<../../../../../../../electron/domains/universe/vault-service.cjs#L764>)
-- rawQuery.trim — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:764](<../../../../../../../electron/domains/universe/vault-service.cjs#L764>)
-- &#91;...pdfTextIndex.entries()&#93;.flatMap — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:766](<../../../../../../../electron/domains/universe/vault-service.cjs#L766>)
-- pdfTextIndex.entries — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:766](<../../../../../../../electron/domains/universe/vault-service.cjs#L766>)
+- pdfIndexes.get — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:700](<../../../../../../../electron/domains/universe/vault-service.cjs#L700>)
+- path.resolve — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:700](<../../../../../../../electron/domains/universe/vault-service.cjs#L700>)
+- rawQuery.trim().toLocaleLowerCase — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:702](<../../../../../../../electron/domains/universe/vault-service.cjs#L702>)
+- rawQuery.trim — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:702](<../../../../../../../electron/domains/universe/vault-service.cjs#L702>)
+- &#91;...pdfTextIndex.entries()&#93;.flatMap — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:704](<../../../../../../../electron/domains/universe/vault-service.cjs#L704>)
+- pdfTextIndex.entries — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:704](<../../../../../../../electron/domains/universe/vault-service.cjs#L704>)
 
 **Related tests / acceptance harnesses:**
 
-- [electron/domains/universe/vault-service.test.cjs:68](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L68>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:253](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L253>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:259](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L259>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:260](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L260>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:256](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L256>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:262](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L262>) — static-call-site; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:263](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L263>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:344](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L344>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:345](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L345>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:346](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L346>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:266](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L266>) — static-call-site; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:347](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L347>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:363](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L363>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:348](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L348>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:349](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L349>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:350](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L350>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:366](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L366>) — static-call-site; coverage not established.
 - [electron/agent-memory-binding.test.cjs:13](<../../../../../../../electron/agent-memory-binding.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/ai/run-store.test.cjs:6](<../../../../../../../electron/ai/run-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:6](<../../../../../../../electron/document-ocr.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-17c647c2ef9d6ba2"></a>
+<a id="s-47adf4371f540067"></a>
 
-## searchPdfText.&lt;anonymous@766:46&gt;
+## searchPdfText.&lt;anonymous@704:46&gt;
 
-[electron/domains/universe/vault-service.cjs:766](<../../../../../../../electron/domains/universe/vault-service.cjs#L766>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:704](<../../../../../../../electron/domains/universe/vault-service.cjs#L704>) · ArrowFunction · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [searchPdfText](<vault-service.cjs.md#s-07da9c56591cfd22>).
+Lexical owner: [searchPdfText](<vault-service.cjs.md#s-7a406254621878d1>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2470,7 +2313,7 @@ Returns: {} (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [countMatches](<vault-service.cjs.md#s-6f7a8193acf8bef1>) — [electron/domains/universe/vault-service.cjs:779](<../../../../../../../electron/domains/universe/vault-service.cjs#L779>)
+- [countMatches](<vault-service.cjs.md#s-3bd24490f02c4b73>) — [electron/domains/universe/vault-service.cjs:717](<../../../../../../../electron/domains/universe/vault-service.cjs#L717>)
 
 **Called by (statically resolved):**
 
@@ -2478,12 +2321,12 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 6.
 
-- record.text.toLocaleLowerCase — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:767](<../../../../../../../electron/domains/universe/vault-service.cjs#L767>)
-- normalizedText.indexOf — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:768](<../../../../../../../electron/domains/universe/vault-service.cjs#L768>)
-- Math.max — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:770](<../../../../../../../electron/domains/universe/vault-service.cjs#L770>)
-- Math.min — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:771](<../../../../../../../electron/domains/universe/vault-service.cjs#L771>)
-- path.basename — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:778](<../../../../../../../electron/domains/universe/vault-service.cjs#L778>)
-- record.text.slice — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:780](<../../../../../../../electron/domains/universe/vault-service.cjs#L780>)
+- record.text.toLocaleLowerCase — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:705](<../../../../../../../electron/domains/universe/vault-service.cjs#L705>)
+- normalizedText.indexOf — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:706](<../../../../../../../electron/domains/universe/vault-service.cjs#L706>)
+- Math.max — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:708](<../../../../../../../electron/domains/universe/vault-service.cjs#L708>)
+- Math.min — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:709](<../../../../../../../electron/domains/universe/vault-service.cjs#L709>)
+- path.basename — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:716](<../../../../../../../electron/domains/universe/vault-service.cjs#L716>)
+- record.text.slice — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:718](<../../../../../../../electron/domains/universe/vault-service.cjs#L718>)
 
 **Related tests / acceptance harnesses:**
 
@@ -2493,16 +2336,15 @@ Unresolved / external call sites: 6.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-c4600a9a0b9e04ff"></a>
+<a id="s-b792cf71dc9aa0f4"></a>
 
 ## getIndexedPdfText
 
-[electron/domains/universe/vault-service.cjs:786](<../../../../../../../electron/domains/universe/vault-service.cjs#L786>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:724](<../../../../../../../electron/domains/universe/vault-service.cjs#L724>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -2525,13 +2367,13 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [readIndexedPdfText](<vault-service.cjs.md#s-af94c3891425ab49>) — [electron/domains/universe/vault-service.cjs:122](<../../../../../../../electron/domains/universe/vault-service.cjs#L122>)
+- [readIndexedPdfText](<vault-service.cjs.md#s-b57d369d8538573b>) — [electron/domains/universe/vault-service.cjs:94](<../../../../../../../electron/domains/universe/vault-service.cjs#L94>)
 
 Unresolved / external call sites: 3.
 
-- pdfIndexes.get(path.resolve(rootPath))?.get — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:788](<../../../../../../../electron/domains/universe/vault-service.cjs#L788>)
-- pdfIndexes.get — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:788](<../../../../../../../electron/domains/universe/vault-service.cjs#L788>)
-- path.resolve — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:788](<../../../../../../../electron/domains/universe/vault-service.cjs#L788>)
+- pdfIndexes.get(path.resolve(rootPath))?.get — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:726](<../../../../../../../electron/domains/universe/vault-service.cjs#L726>)
+- pdfIndexes.get — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:726](<../../../../../../../electron/domains/universe/vault-service.cjs#L726>)
+- path.resolve — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:726](<../../../../../../../electron/domains/universe/vault-service.cjs#L726>)
 
 **Related tests / acceptance harnesses:**
 
@@ -2541,16 +2383,15 @@ Unresolved / external call sites: 3.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-11f97228db17e5f8"></a>
+<a id="s-714a6e51f635952a"></a>
 
 ## statVaultSource
 
-[electron/domains/universe/vault-service.cjs:793](<../../../../../../../electron/domains/universe/vault-service.cjs#L793>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:731](<../../../../../../../electron/domains/universe/vault-service.cjs#L731>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 Validates an existing portable Vault reference without reading source contents or following links.
 
@@ -2569,40 +2410,34 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [isEngineBundle](<vault-service.cjs.md#s-6e47ad18abd23012>) — [electron/domains/universe/vault-service.cjs:827](<../../../../../../../electron/domains/universe/vault-service.cjs#L827>)
+No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [registerWorldViewIpc."knowledge-reveal"](<../../core/ipc/worldview-ipc.cjs.md#s-dfb9b12a2bb8154c>) — [electron/core/ipc/worldview-ipc.cjs:248](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L248>)
-- [registerWorldViewIpc.reveal](<../../core/ipc/worldview-ipc.cjs.md#s-a5a132a600c633a3>) — [electron/core/ipc/worldview-ipc.cjs:267](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L267>)
+- [registerWorldViewIpc."knowledge-reveal"](<../../core/ipc/worldview-ipc.cjs.md#s-d5a23fbe1c3ce54d>) — [electron/core/ipc/worldview-ipc.cjs:40](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L40>)
+- [registerWorldViewIpc.reveal](<../../core/ipc/worldview-ipc.cjs.md#s-0771a8eee4fcfbba>) — [electron/core/ipc/worldview-ipc.cjs:50](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L50>)
 - [resolveSources](<../entity/worldview-store.cjs.md#s-c5e1330f84c72b28>) — [electron/domains/entity/worldview-store.cjs:154](<../../../../../../../electron/domains/entity/worldview-store.cjs#L154>)
 - [assignWorldViewFiles.assignFiles](<../entity/worldview-store.cjs.md#s-6fb69637a7e981f0>) — [electron/domains/entity/worldview-store.cjs:300](<../../../../../../../electron/domains/entity/worldview-store.cjs#L300>)
 - [&lt;anonymous@313:70&gt;.&lt;anonymous@314:22&gt;](<../entity/worldview-store.test.cjs.md#s-a06957cf3fc441cf>) — [electron/domains/entity/worldview-store.test.cjs:325](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L325>)
 - [&lt;anonymous@313:70&gt;.&lt;anonymous@314:22&gt;](<../entity/worldview-store.test.cjs.md#s-a06957cf3fc441cf>) — [electron/domains/entity/worldview-store.test.cjs:348](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L348>)
-- [listVaultMetadata](<vault-service.cjs.md#s-2d9f46608e712f74>) — [electron/domains/universe/vault-service.cjs:858](<../../../../../../../electron/domains/universe/vault-service.cjs#L858>)
-- [listVaultMetadata.visit](<vault-service.cjs.md#s-604816a14bfe3464>) — [electron/domains/universe/vault-service.cjs:865](<../../../../../../../electron/domains/universe/vault-service.cjs#L865>)
-- [listVaultMetadata.visit](<vault-service.cjs.md#s-604816a14bfe3464>) — [electron/domains/universe/vault-service.cjs:886](<../../../../../../../electron/domains/universe/vault-service.cjs#L886>)
-- [readVaultPreview](<vault-service.cjs.md#s-729160f41f814b5f>) — [electron/domains/universe/vault-service.cjs:939](<../../../../../../../electron/domains/universe/vault-service.cjs#L939>)
+- [listVaultMetadata](<vault-service.cjs.md#s-a79190f93f10cebe>) — [electron/domains/universe/vault-service.cjs:794](<../../../../../../../electron/domains/universe/vault-service.cjs#L794>)
+- [listVaultMetadata.visit](<vault-service.cjs.md#s-af9710c88d89ba48>) — [electron/domains/universe/vault-service.cjs:801](<../../../../../../../electron/domains/universe/vault-service.cjs#L801>)
+- [listVaultMetadata.visit](<vault-service.cjs.md#s-af9710c88d89ba48>) — [electron/domains/universe/vault-service.cjs:817](<../../../../../../../electron/domains/universe/vault-service.cjs#L817>)
+- [readVaultPreview](<vault-service.cjs.md#s-99bf52d0ee2a836e>) — [electron/domains/universe/vault-service.cjs:870](<../../../../../../../electron/domains/universe/vault-service.cjs#L870>)
 - [inspectSource](<../../engines/backend-identity/identity-compiler.cjs.md#s-93b9911298f38ef7>) — [electron/engines/backend-identity/identity-compiler.cjs:65](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L65>)
 - [inspectSource](<../../engines/backend-identity/identity-compiler.cjs.md#s-93b9911298f38ef7>) — [electron/engines/backend-identity/identity-compiler.cjs:120](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L120>)
-- [snapshot](<../../excel-service.cjs.md#s-4cfcb979c9dcd95e>) — [electron/excel-service.cjs:20](<../../../../../../../electron/excel-service.cjs#L20>)
-- [snapshot](<../../excel-service.cjs.md#s-4cfcb979c9dcd95e>) — [electron/excel-service.cjs:29](<../../../../../../../electron/excel-service.cjs#L29>)
-- [snapshot](<../../excel-service.cjs.md#s-4cfcb979c9dcd95e>) — [electron/excel-service.cjs:46](<../../../../../../../electron/excel-service.cjs#L46>)
-- [createExcelService.load](<../../excel-service.cjs.md#s-64735e7127d8128a>) — [electron/excel-service.cjs:121](<../../../../../../../electron/excel-service.cjs#L121>)
-- [createImageParserService.readImage](<../../image-parser-service.cjs.md#s-f9c02a54ee8eb54b>) — [electron/image-parser-service.cjs:81](<../../../../../../../electron/image-parser-service.cjs#L81>)
-- [createImageParserService.readImage](<../../image-parser-service.cjs.md#s-f9c02a54ee8eb54b>) — [electron/image-parser-service.cjs:93](<../../../../../../../electron/image-parser-service.cjs#L93>)
 
-Unresolved / external call sites: 27.
+Unresolved / external call sites: 25.
 
-- /&#91;\\\\:\\0&#93;/.test — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:797](<../../../../../../../electron/domains/universe/vault-service.cjs#L797>)
-- path.isAbsolute — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:798](<../../../../../../../electron/domains/universe/vault-service.cjs#L798>)
-- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:800](<../../../../../../../electron/domains/universe/vault-service.cjs#L800>)
-- relativePath.split — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:801](<../../../../../../../electron/domains/universe/vault-service.cjs#L801>)
-- Set — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:802](<../../../../../../../electron/domains/universe/vault-service.cjs#L802>)
-- parts.some — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:804](<../../../../../../../electron/domains/universe/vault-service.cjs#L804>)
-- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:817](<../../../../../../../electron/domains/universe/vault-service.cjs#L817>)
-- fs.realpath — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:820](<../../../../../../../electron/domains/universe/vault-service.cjs#L820>)
-- 19 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
+- /&#91;\\\\:\\0&#93;/.test — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:735](<../../../../../../../electron/domains/universe/vault-service.cjs#L735>)
+- path.isAbsolute — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:736](<../../../../../../../electron/domains/universe/vault-service.cjs#L736>)
+- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:738](<../../../../../../../electron/domains/universe/vault-service.cjs#L738>)
+- relativePath.split — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:739](<../../../../../../../electron/domains/universe/vault-service.cjs#L739>)
+- Set — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:740](<../../../../../../../electron/domains/universe/vault-service.cjs#L740>)
+- parts.some — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:742](<../../../../../../../electron/domains/universe/vault-service.cjs#L742>)
+- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:755](<../../../../../../../electron/domains/universe/vault-service.cjs#L755>)
+- fs.realpath — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:758](<../../../../../../../electron/domains/universe/vault-service.cjs#L758>)
+- 17 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
@@ -2614,22 +2449,21 @@ Unresolved / external call sites: 27.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-5ab0d26a9450dcaa"></a>
+<a id="s-7be651413a48c566"></a>
 
 ## statVaultSource.invalidPart
 
-[electron/domains/universe/vault-service.cjs:805](<../../../../../../../electron/domains/universe/vault-service.cjs#L805>) · FunctionExpression · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:743](<../../../../../../../electron/domains/universe/vault-service.cjs#L743>) · FunctionExpression · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 Rejects traversal and application-owned metadata from source selection.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [statVaultSource](<vault-service.cjs.md#s-11f97228db17e5f8>).
+Lexical owner: [statVaultSource](<vault-service.cjs.md#s-714a6e51f635952a>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2647,8 +2481,8 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- reserved.has — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:812](<../../../../../../../electron/domains/universe/vault-service.cjs#L812>)
-- part.toLowerCase — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:812](<../../../../../../../electron/domains/universe/vault-service.cjs#L812>)
+- reserved.has — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:750](<../../../../../../../electron/domains/universe/vault-service.cjs#L750>)
+- part.toLowerCase — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:750](<../../../../../../../electron/domains/universe/vault-service.cjs#L750>)
 
 **Related tests / acceptance harnesses:**
 
@@ -2658,16 +2492,15 @@ Unresolved / external call sites: 2.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-2d9f46608e712f74"></a>
+<a id="s-a79190f93f10cebe"></a>
 
 ## listVaultMetadata
 
-[electron/domains/universe/vault-service.cjs:852](<../../../../../../../electron/domains/universe/vault-service.cjs#L852>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:788](<../../../../../../../electron/domains/universe/vault-service.cjs#L788>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 Lists/browses Universe or searches filenames recursively using stat metadata only; never calls a parser.
 
@@ -2686,26 +2519,25 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [statVaultSource](<vault-service.cjs.md#s-11f97228db17e5f8>) — [electron/domains/universe/vault-service.cjs:858](<../../../../../../../electron/domains/universe/vault-service.cjs#L858>)
-- [listVaultMetadata.visit](<vault-service.cjs.md#s-604816a14bfe3464>) — [electron/domains/universe/vault-service.cjs:900](<../../../../../../../electron/domains/universe/vault-service.cjs#L900>)
+- [statVaultSource](<vault-service.cjs.md#s-714a6e51f635952a>) — [electron/domains/universe/vault-service.cjs:794](<../../../../../../../electron/domains/universe/vault-service.cjs#L794>)
+- [listVaultMetadata.visit](<vault-service.cjs.md#s-af9710c88d89ba48>) — [electron/domains/universe/vault-service.cjs:831](<../../../../../../../electron/domains/universe/vault-service.cjs#L831>)
 
 **Called by (statically resolved):**
 
-- [registerWorldViewIpc.list](<../../core/ipc/worldview-ipc.cjs.md#s-7258a0f93c86a762>) — [electron/core/ipc/worldview-ipc.cjs:258](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L258>)
+- [registerWorldViewIpc.list](<../../core/ipc/worldview-ipc.cjs.md#s-0aa80155a541eef1>) — [electron/core/ipc/worldview-ipc.cjs:46](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L46>)
 - [&lt;anonymous@136:94&gt;.&lt;anonymous@137:22&gt;](<../entity/worldview-store.test.cjs.md#s-088e8df121489d59>) — [electron/domains/entity/worldview-store.test.cjs:166](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L166>)
 - [&lt;anonymous@136:94&gt;.&lt;anonymous@137:22&gt;](<../entity/worldview-store.test.cjs.md#s-088e8df121489d59>) — [electron/domains/entity/worldview-store.test.cjs:171](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L171>)
 - [&lt;anonymous@136:94&gt;.&lt;anonymous@137:22&gt;](<../entity/worldview-store.test.cjs.md#s-088e8df121489d59>) — [electron/domains/entity/worldview-store.test.cjs:175](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L175>)
 - [&lt;anonymous@313:70&gt;.&lt;anonymous@314:22&gt;](<../entity/worldview-store.test.cjs.md#s-a06957cf3fc441cf>) — [electron/domains/entity/worldview-store.test.cjs:350](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L350>)
-- [&lt;anonymous@188:85&gt;.&lt;anonymous@189:23&gt;](<../../tag-association.test.cjs.md#s-859129d99165c8ec>) — [electron/tag-association.test.cjs:221](<../../../../../../../electron/tag-association.test.cjs#L221>)
 
 Unresolved / external call sites: 6.
 
-- input.query.trim().toLowerCase().slice — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:856](<../../../../../../../electron/domains/universe/vault-service.cjs#L856>)
-- input.query.trim().toLowerCase — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:856](<../../../../../../../electron/domains/universe/vault-service.cjs#L856>)
-- input.query.trim — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:856](<../../../../../../../electron/domains/universe/vault-service.cjs#L856>)
-- start.stats.isDirectory — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:859](<../../../../../../../electron/domains/universe/vault-service.cjs#L859>)
-- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:859](<../../../../../../../electron/domains/universe/vault-service.cjs#L859>)
-- entries.sort — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:901](<../../../../../../../electron/domains/universe/vault-service.cjs#L901>)
+- input.query.trim().toLowerCase().slice — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:792](<../../../../../../../electron/domains/universe/vault-service.cjs#L792>)
+- input.query.trim().toLowerCase — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:792](<../../../../../../../electron/domains/universe/vault-service.cjs#L792>)
+- input.query.trim — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:792](<../../../../../../../electron/domains/universe/vault-service.cjs#L792>)
+- start.stats.isDirectory — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:795](<../../../../../../../electron/domains/universe/vault-service.cjs#L795>)
+- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:795](<../../../../../../../electron/domains/universe/vault-service.cjs#L795>)
+- entries.sort — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:832](<../../../../../../../electron/domains/universe/vault-service.cjs#L832>)
 
 **Related tests / acceptance harnesses:**
 
@@ -2713,29 +2545,27 @@ Unresolved / external call sites: 6.
 - [electron/domains/entity/worldview-store.test.cjs:171](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L171>) — static-call-site; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:175](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L175>) — static-call-site; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:350](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L350>) — static-call-site; coverage not established.
-- [electron/tag-association.test.cjs:221](<../../../../../../../electron/tag-association.test.cjs#L221>) — static-call-site; coverage not established.
 - [electron/agent-memory-binding.test.cjs:13](<../../../../../../../electron/agent-memory-binding.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/ai/run-store.test.cjs:6](<../../../../../../../electron/ai/run-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:6](<../../../../../../../electron/document-ocr.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-604816a14bfe3464"></a>
+<a id="s-af9710c88d89ba48"></a>
 
 ## listVaultMetadata.visit
 
-[electron/domains/universe/vault-service.cjs:864](<../../../../../../../electron/domains/universe/vault-service.cjs#L864>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:800](<../../../../../../../electron/domains/universe/vault-service.cjs#L800>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 Visits real directory entries; search traverses folders but publishes only matching files.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [listVaultMetadata](<vault-service.cjs.md#s-2d9f46608e712f74>).
+Lexical owner: [listVaultMetadata](<vault-service.cjs.md#s-a79190f93f10cebe>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2745,27 +2575,26 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [statVaultSource](<vault-service.cjs.md#s-11f97228db17e5f8>) — [electron/domains/universe/vault-service.cjs:865](<../../../../../../../electron/domains/universe/vault-service.cjs#L865>)
-- [isEngineBundle](<vault-service.cjs.md#s-6e47ad18abd23012>) — [electron/domains/universe/vault-service.cjs:883](<../../../../../../../electron/domains/universe/vault-service.cjs#L883>)
-- [statVaultSource](<vault-service.cjs.md#s-11f97228db17e5f8>) — [electron/domains/universe/vault-service.cjs:886](<../../../../../../../electron/domains/universe/vault-service.cjs#L886>)
-- [listVaultMetadata.visit](<vault-service.cjs.md#s-604816a14bfe3464>) — [electron/domains/universe/vault-service.cjs:888](<../../../../../../../electron/domains/universe/vault-service.cjs#L888>)
+- [statVaultSource](<vault-service.cjs.md#s-714a6e51f635952a>) — [electron/domains/universe/vault-service.cjs:801](<../../../../../../../electron/domains/universe/vault-service.cjs#L801>)
+- [statVaultSource](<vault-service.cjs.md#s-714a6e51f635952a>) — [electron/domains/universe/vault-service.cjs:817](<../../../../../../../electron/domains/universe/vault-service.cjs#L817>)
+- [listVaultMetadata.visit](<vault-service.cjs.md#s-af9710c88d89ba48>) — [electron/domains/universe/vault-service.cjs:819](<../../../../../../../electron/domains/universe/vault-service.cjs#L819>)
 
 **Called by (statically resolved):**
 
-- [listVaultMetadata.visit](<vault-service.cjs.md#s-604816a14bfe3464>) — [electron/domains/universe/vault-service.cjs:888](<../../../../../../../electron/domains/universe/vault-service.cjs#L888>)
-- [listVaultMetadata](<vault-service.cjs.md#s-2d9f46608e712f74>) — [electron/domains/universe/vault-service.cjs:900](<../../../../../../../electron/domains/universe/vault-service.cjs#L900>)
+- [listVaultMetadata.visit](<vault-service.cjs.md#s-af9710c88d89ba48>) — [electron/domains/universe/vault-service.cjs:819](<../../../../../../../electron/domains/universe/vault-service.cjs#L819>)
+- [listVaultMetadata](<vault-service.cjs.md#s-a79190f93f10cebe>) — [electron/domains/universe/vault-service.cjs:831](<../../../../../../../electron/domains/universe/vault-service.cjs#L831>)
 
-Unresolved / external call sites: 16.
+Unresolved / external call sites: 14.
 
-- fs.readdir — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:866](<../../../../../../../electron/domains/universe/vault-service.cjs#L866>)
-- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:870](<../../../../../../../electron/domains/universe/vault-service.cjs#L870>)
-- item.isSymbolicLink — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:874](<../../../../../../../electron/domains/universe/vault-service.cjs#L874>)
-- IGNORED_DIRECTORIES.has — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:875](<../../../../../../../electron/domains/universe/vault-service.cjs#L875>)
-- item.name.toLowerCase — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:875](<../../../../../../../electron/domains/universe/vault-service.cjs#L875>)
-- item.name.toLowerCase — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:876](<../../../../../../../electron/domains/universe/vault-service.cjs#L876>)
-- path.posix.join — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:879](<../../../../../../../electron/domains/universe/vault-service.cjs#L879>)
-- item.isDirectory — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:882](<../../../../../../../electron/domains/universe/vault-service.cjs#L882>)
-- 8 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
+- fs.readdir — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:802](<../../../../../../../electron/domains/universe/vault-service.cjs#L802>)
+- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:806](<../../../../../../../electron/domains/universe/vault-service.cjs#L806>)
+- item.isSymbolicLink — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:810](<../../../../../../../electron/domains/universe/vault-service.cjs#L810>)
+- IGNORED_DIRECTORIES.has — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:811](<../../../../../../../electron/domains/universe/vault-service.cjs#L811>)
+- item.name.toLowerCase — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:811](<../../../../../../../electron/domains/universe/vault-service.cjs#L811>)
+- item.name.toLowerCase — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:812](<../../../../../../../electron/domains/universe/vault-service.cjs#L812>)
+- path.posix.join — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:815](<../../../../../../../electron/domains/universe/vault-service.cjs#L815>)
+- source.stats.isDirectory — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:818](<../../../../../../../electron/domains/universe/vault-service.cjs#L818>)
+- 6 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
@@ -2775,22 +2604,21 @@ Unresolved / external call sites: 16.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-7b4d0544b63a8a57"></a>
+<a id="s-da4252c235ecc832"></a>
 
 ## listVaultMetadata.compareEntries
 
-[electron/domains/universe/vault-service.cjs:902](<../../../../../../../electron/domains/universe/vault-service.cjs#L902>) · FunctionExpression · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:833](<../../../../../../../electron/domains/universe/vault-service.cjs#L833>) · FunctionExpression · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 Lists navigation containers first with deterministic filename ordering.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [listVaultMetadata](<vault-service.cjs.md#s-2d9f46608e712f74>).
+Lexical owner: [listVaultMetadata](<vault-service.cjs.md#s-a79190f93f10cebe>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2809,7 +2637,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- a.relativePath.localeCompare — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:908](<../../../../../../../electron/domains/universe/vault-service.cjs#L908>)
+- a.relativePath.localeCompare — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:839](<../../../../../../../electron/domains/universe/vault-service.cjs#L839>)
 
 **Related tests / acceptance harnesses:**
 
@@ -2819,16 +2647,15 @@ Unresolved / external call sites: 1.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.
 
-<a id="s-729160f41f814b5f"></a>
+<a id="s-99bf52d0ee2a836e"></a>
 
 ## readVaultPreview
 
-[electron/domains/universe/vault-service.cjs:938](<../../../../../../../electron/domains/universe/vault-service.cjs#L938>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
+[electron/domains/universe/vault-service.cjs:869](<../../../../../../../electron/domains/universe/vault-service.cjs#L869>) · FunctionDeclaration · production · [Vault and stations](<../../../../../modules/vault.md>)
 
 Reads original bytes only for presentation after existing Vault containment checks; never runs extraction or OCR.
 
@@ -2847,22 +2674,22 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [statVaultSource](<vault-service.cjs.md#s-11f97228db17e5f8>) — [electron/domains/universe/vault-service.cjs:939](<../../../../../../../electron/domains/universe/vault-service.cjs#L939>)
+- [statVaultSource](<vault-service.cjs.md#s-714a6e51f635952a>) — [electron/domains/universe/vault-service.cjs:870](<../../../../../../../electron/domains/universe/vault-service.cjs#L870>)
 
 **Called by (statically resolved):**
 
-- [previewKnowledgeSource.previewSource](<../knowledge/knowledge-store.cjs.md#s-99313261c10e747c>) — [electron/domains/knowledge/knowledge-store.cjs:133](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L133>)
+- [previewKnowledgeSource.previewSource](<../knowledge/knowledge-store.cjs.md#s-7bbe281df15093b6>) — [electron/domains/knowledge/knowledge-store.cjs:125](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L125>)
 
 Unresolved / external call sites: 11.
 
-- source.stats.isFile — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:940](<../../../../../../../electron/domains/universe/vault-service.cjs#L940>)
-- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:941](<../../../../../../../electron/domains/universe/vault-service.cjs#L941>)
-- source.entry.extension.toLowerCase — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:942](<../../../../../../../electron/domains/universe/vault-service.cjs#L942>)
-- &#91;".md", ".markdown", ".csv"&#93;.includes — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:949](<../../../../../../../electron/domains/universe/vault-service.cjs#L949>)
-- &#91;".png", ".jpg", ".jpeg"&#93;.includes — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:950](<../../../../../../../electron/domains/universe/vault-service.cjs#L950>)
-- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:959](<../../../../../../../electron/domains/universe/vault-service.cjs#L959>)
-- fs.readFile — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:962](<../../../../../../../electron/domains/universe/vault-service.cjs#L962>)
-- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:964](<../../../../../../../electron/domains/universe/vault-service.cjs#L964>)
+- source.stats.isFile — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:871](<../../../../../../../electron/domains/universe/vault-service.cjs#L871>)
+- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:872](<../../../../../../../electron/domains/universe/vault-service.cjs#L872>)
+- source.entry.extension.toLowerCase — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:873](<../../../../../../../electron/domains/universe/vault-service.cjs#L873>)
+- &#91;".md", ".markdown", ".csv"&#93;.includes — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:880](<../../../../../../../electron/domains/universe/vault-service.cjs#L880>)
+- &#91;".png", ".jpg", ".jpeg"&#93;.includes — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:881](<../../../../../../../electron/domains/universe/vault-service.cjs#L881>)
+- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:890](<../../../../../../../electron/domains/universe/vault-service.cjs#L890>)
+- fs.readFile — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:893](<../../../../../../../electron/domains/universe/vault-service.cjs#L893>)
+- Error — external-or-dynamic-dispatch; [electron/domains/universe/vault-service.cjs:895](<../../../../../../../electron/domains/universe/vault-service.cjs#L895>)
 - 3 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
@@ -2873,7 +2700,6 @@ Unresolved / external call sites: 11.
 - [electron/domains/entity/worldview-store.test.cjs:10](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:6](<../../../../../../../electron/domains/universe/station-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:15](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L15>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:285](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L285>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:369](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L369>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:422](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L422>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:21](<../../../../../../../electron/tag-association.test.cjs#L21>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:288](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L288>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:372](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L372>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:425](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L425>) — file-import-only; coverage not established.

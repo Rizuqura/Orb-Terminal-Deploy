@@ -93,7 +93,7 @@ const runSchema = z
             errorCode: z.string().nullable(),
           }),
         ),
-        transport: z.enum(["direct", "litellm"]),
+        transport: z.literal("direct"),
         reasoningTokens: z.number().int().nonnegative().nullable(),
         debug: z
           .object({

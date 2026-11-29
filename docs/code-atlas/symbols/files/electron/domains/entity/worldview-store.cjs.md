@@ -70,23 +70,15 @@ Unresolved / external call sites: 9.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:15](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L15>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:13](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:11](<../../../../../../../electron/backend-identity.test.cjs#L11>) — file-import-only; coverage not established.
-- [electron/daily-price.test.cjs:24](<../../../../../../../electron/daily-price.test.cjs#L24>) — file-import-only; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
 - [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
-- [electron/engine-packages.test.cjs:18](<../../../../../../../electron/engine-packages.test.cjs#L18>) — file-import-only; coverage not established.
-- [electron/engine-signing.test.cjs:198](<../../../../../../../electron/engine-signing.test.cjs#L198>) — file-import-only; coverage not established.
-- [electron/excel-service.test.cjs:13](<../../../../../../../electron/excel-service.test.cjs#L13>) — file-import-only; coverage not established.
-- [electron/financial-service.test.cjs:19](<../../../../../../../electron/financial-service.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/image-parser.test.cjs:20](<../../../../../../../electron/image-parser.test.cjs#L20>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:17](<../../../../../../../electron/tag-association.test.cjs#L17>) — file-import-only; coverage not established.
-- [electron/yahoo-engine-contract.test.cjs:209](<../../../../../../../electron/yahoo-engine-contract.test.cjs#L209>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:8](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L8>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
 
 <a id="s-bb71db40dfd0a072"></a>
 
@@ -124,23 +116,15 @@ Unresolved / external call sites: 9.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:15](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L15>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:13](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:11](<../../../../../../../electron/backend-identity.test.cjs#L11>) — file-import-only; coverage not established.
-- [electron/daily-price.test.cjs:24](<../../../../../../../electron/daily-price.test.cjs#L24>) — file-import-only; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
 - [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
-- [electron/engine-packages.test.cjs:18](<../../../../../../../electron/engine-packages.test.cjs#L18>) — file-import-only; coverage not established.
-- [electron/engine-signing.test.cjs:198](<../../../../../../../electron/engine-signing.test.cjs#L198>) — file-import-only; coverage not established.
-- [electron/excel-service.test.cjs:13](<../../../../../../../electron/excel-service.test.cjs#L13>) — file-import-only; coverage not established.
-- [electron/financial-service.test.cjs:19](<../../../../../../../electron/financial-service.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/image-parser.test.cjs:20](<../../../../../../../electron/image-parser.test.cjs#L20>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:17](<../../../../../../../electron/tag-association.test.cjs#L17>) — file-import-only; coverage not established.
-- [electron/yahoo-engine-contract.test.cjs:209](<../../../../../../../electron/yahoo-engine-contract.test.cjs#L209>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:8](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L8>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
 
 <a id="s-319b9208e3cd4d4d"></a>
 
@@ -181,23 +165,15 @@ Unresolved / external call sites: 2.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:15](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L15>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:13](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:11](<../../../../../../../electron/backend-identity.test.cjs#L11>) — file-import-only; coverage not established.
-- [electron/daily-price.test.cjs:24](<../../../../../../../electron/daily-price.test.cjs#L24>) — file-import-only; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
 - [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
-- [electron/engine-packages.test.cjs:18](<../../../../../../../electron/engine-packages.test.cjs#L18>) — file-import-only; coverage not established.
-- [electron/engine-signing.test.cjs:198](<../../../../../../../electron/engine-signing.test.cjs#L198>) — file-import-only; coverage not established.
-- [electron/excel-service.test.cjs:13](<../../../../../../../electron/excel-service.test.cjs#L13>) — file-import-only; coverage not established.
-- [electron/financial-service.test.cjs:19](<../../../../../../../electron/financial-service.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/image-parser.test.cjs:20](<../../../../../../../electron/image-parser.test.cjs#L20>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:17](<../../../../../../../electron/tag-association.test.cjs#L17>) — file-import-only; coverage not established.
-- [electron/yahoo-engine-contract.test.cjs:209](<../../../../../../../electron/yahoo-engine-contract.test.cjs#L209>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:8](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L8>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
 
 <a id="s-c8761a1b2b8d150a"></a>
 
@@ -234,23 +210,15 @@ Unresolved / external call sites: 2.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:15](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L15>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:13](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:11](<../../../../../../../electron/backend-identity.test.cjs#L11>) — file-import-only; coverage not established.
-- [electron/daily-price.test.cjs:24](<../../../../../../../electron/daily-price.test.cjs#L24>) — file-import-only; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
 - [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
-- [electron/engine-packages.test.cjs:18](<../../../../../../../electron/engine-packages.test.cjs#L18>) — file-import-only; coverage not established.
-- [electron/engine-signing.test.cjs:198](<../../../../../../../electron/engine-signing.test.cjs#L198>) — file-import-only; coverage not established.
-- [electron/excel-service.test.cjs:13](<../../../../../../../electron/excel-service.test.cjs#L13>) — file-import-only; coverage not established.
-- [electron/financial-service.test.cjs:19](<../../../../../../../electron/financial-service.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/image-parser.test.cjs:20](<../../../../../../../electron/image-parser.test.cjs#L20>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:17](<../../../../../../../electron/tag-association.test.cjs#L17>) — file-import-only; coverage not established.
-- [electron/yahoo-engine-contract.test.cjs:209](<../../../../../../../electron/yahoo-engine-contract.test.cjs#L209>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:8](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L8>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
 
 <a id="s-84fad9c12df63177"></a>
 
@@ -293,23 +261,15 @@ Unresolved / external call sites: 11.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:15](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L15>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:13](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:11](<../../../../../../../electron/backend-identity.test.cjs#L11>) — file-import-only; coverage not established.
-- [electron/daily-price.test.cjs:24](<../../../../../../../electron/daily-price.test.cjs#L24>) — file-import-only; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
 - [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
-- [electron/engine-packages.test.cjs:18](<../../../../../../../electron/engine-packages.test.cjs#L18>) — file-import-only; coverage not established.
-- [electron/engine-signing.test.cjs:198](<../../../../../../../electron/engine-signing.test.cjs#L198>) — file-import-only; coverage not established.
-- [electron/excel-service.test.cjs:13](<../../../../../../../electron/excel-service.test.cjs#L13>) — file-import-only; coverage not established.
-- [electron/financial-service.test.cjs:19](<../../../../../../../electron/financial-service.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/image-parser.test.cjs:20](<../../../../../../../electron/image-parser.test.cjs#L20>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:17](<../../../../../../../electron/tag-association.test.cjs#L17>) — file-import-only; coverage not established.
-- [electron/yahoo-engine-contract.test.cjs:209](<../../../../../../../electron/yahoo-engine-contract.test.cjs#L209>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:8](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L8>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
 
 <a id="s-0758221ee28cde99"></a>
 
@@ -348,23 +308,15 @@ Unresolved / external call sites: 3.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:15](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L15>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:13](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:11](<../../../../../../../electron/backend-identity.test.cjs#L11>) — file-import-only; coverage not established.
-- [electron/daily-price.test.cjs:24](<../../../../../../../electron/daily-price.test.cjs#L24>) — file-import-only; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
 - [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
-- [electron/engine-packages.test.cjs:18](<../../../../../../../electron/engine-packages.test.cjs#L18>) — file-import-only; coverage not established.
-- [electron/engine-signing.test.cjs:198](<../../../../../../../electron/engine-signing.test.cjs#L198>) — file-import-only; coverage not established.
-- [electron/excel-service.test.cjs:13](<../../../../../../../electron/excel-service.test.cjs#L13>) — file-import-only; coverage not established.
-- [electron/financial-service.test.cjs:19](<../../../../../../../electron/financial-service.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/image-parser.test.cjs:20](<../../../../../../../electron/image-parser.test.cjs#L20>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:17](<../../../../../../../electron/tag-association.test.cjs#L17>) — file-import-only; coverage not established.
-- [electron/yahoo-engine-contract.test.cjs:209](<../../../../../../../electron/yahoo-engine-contract.test.cjs#L209>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:8](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L8>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
 
 <a id="s-c5630fa0b3895f83"></a>
 
@@ -414,23 +366,15 @@ Unresolved / external call sites: 6.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:15](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L15>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:13](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:11](<../../../../../../../electron/backend-identity.test.cjs#L11>) — file-import-only; coverage not established.
-- [electron/daily-price.test.cjs:24](<../../../../../../../electron/daily-price.test.cjs#L24>) — file-import-only; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
 - [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
-- [electron/engine-packages.test.cjs:18](<../../../../../../../electron/engine-packages.test.cjs#L18>) — file-import-only; coverage not established.
-- [electron/engine-signing.test.cjs:198](<../../../../../../../electron/engine-signing.test.cjs#L198>) — file-import-only; coverage not established.
-- [electron/excel-service.test.cjs:13](<../../../../../../../electron/excel-service.test.cjs#L13>) — file-import-only; coverage not established.
-- [electron/financial-service.test.cjs:19](<../../../../../../../electron/financial-service.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/image-parser.test.cjs:20](<../../../../../../../electron/image-parser.test.cjs#L20>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:17](<../../../../../../../electron/tag-association.test.cjs#L17>) — file-import-only; coverage not established.
-- [electron/yahoo-engine-contract.test.cjs:209](<../../../../../../../electron/yahoo-engine-contract.test.cjs#L209>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:8](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L8>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
 
 <a id="s-c5e1330f84c72b28"></a>
 
@@ -453,7 +397,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [statVaultSource](<../universe/vault-service.cjs.md#s-11f97228db17e5f8>) — [electron/domains/entity/worldview-store.cjs:154](<../../../../../../../electron/domains/entity/worldview-store.cjs#L154>)
+- [statVaultSource](<../universe/vault-service.cjs.md#s-714a6e51f635952a>) — [electron/domains/entity/worldview-store.cjs:154](<../../../../../../../electron/domains/entity/worldview-store.cjs#L154>)
 
 **Called by (statically resolved):**
 
@@ -467,23 +411,15 @@ Unresolved / external call sites: 3.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:15](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L15>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:13](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:11](<../../../../../../../electron/backend-identity.test.cjs#L11>) — file-import-only; coverage not established.
-- [electron/daily-price.test.cjs:24](<../../../../../../../electron/daily-price.test.cjs#L24>) — file-import-only; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
 - [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
-- [electron/engine-packages.test.cjs:18](<../../../../../../../electron/engine-packages.test.cjs#L18>) — file-import-only; coverage not established.
-- [electron/engine-signing.test.cjs:198](<../../../../../../../electron/engine-signing.test.cjs#L198>) — file-import-only; coverage not established.
-- [electron/excel-service.test.cjs:13](<../../../../../../../electron/excel-service.test.cjs#L13>) — file-import-only; coverage not established.
-- [electron/financial-service.test.cjs:19](<../../../../../../../electron/financial-service.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/image-parser.test.cjs:20](<../../../../../../../electron/image-parser.test.cjs#L20>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:17](<../../../../../../../electron/tag-association.test.cjs#L17>) — file-import-only; coverage not established.
-- [electron/yahoo-engine-contract.test.cjs:209](<../../../../../../../electron/yahoo-engine-contract.test.cjs#L209>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:8](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L8>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
 
 <a id="s-b56e96b379cad19e"></a>
 
@@ -521,23 +457,15 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:15](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L15>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:13](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:11](<../../../../../../../electron/backend-identity.test.cjs#L11>) — file-import-only; coverage not established.
-- [electron/daily-price.test.cjs:24](<../../../../../../../electron/daily-price.test.cjs#L24>) — file-import-only; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
 - [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
-- [electron/engine-packages.test.cjs:18](<../../../../../../../electron/engine-packages.test.cjs#L18>) — file-import-only; coverage not established.
-- [electron/engine-signing.test.cjs:198](<../../../../../../../electron/engine-signing.test.cjs#L198>) — file-import-only; coverage not established.
-- [electron/excel-service.test.cjs:13](<../../../../../../../electron/excel-service.test.cjs#L13>) — file-import-only; coverage not established.
-- [electron/financial-service.test.cjs:19](<../../../../../../../electron/financial-service.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/image-parser.test.cjs:20](<../../../../../../../electron/image-parser.test.cjs#L20>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:17](<../../../../../../../electron/tag-association.test.cjs#L17>) — file-import-only; coverage not established.
-- [electron/yahoo-engine-contract.test.cjs:209](<../../../../../../../electron/yahoo-engine-contract.test.cjs#L209>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:8](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L8>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
 
 <a id="s-caa7e4c7a75a9eac"></a>
 
@@ -582,23 +510,15 @@ Unresolved / external call sites: 10.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:15](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L15>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:13](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:11](<../../../../../../../electron/backend-identity.test.cjs#L11>) — file-import-only; coverage not established.
-- [electron/daily-price.test.cjs:24](<../../../../../../../electron/daily-price.test.cjs#L24>) — file-import-only; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
 - [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
-- [electron/engine-packages.test.cjs:18](<../../../../../../../electron/engine-packages.test.cjs#L18>) — file-import-only; coverage not established.
-- [electron/engine-signing.test.cjs:198](<../../../../../../../electron/engine-signing.test.cjs#L198>) — file-import-only; coverage not established.
-- [electron/excel-service.test.cjs:13](<../../../../../../../electron/excel-service.test.cjs#L13>) — file-import-only; coverage not established.
-- [electron/financial-service.test.cjs:19](<../../../../../../../electron/financial-service.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/image-parser.test.cjs:20](<../../../../../../../electron/image-parser.test.cjs#L20>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:17](<../../../../../../../electron/tag-association.test.cjs#L17>) — file-import-only; coverage not established.
-- [electron/yahoo-engine-contract.test.cjs:209](<../../../../../../../electron/yahoo-engine-contract.test.cjs#L209>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:8](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L8>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
 
 <a id="s-83d719d5ceffe392"></a>
 
@@ -633,23 +553,15 @@ Unresolved / external call sites: 1.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:15](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L15>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:13](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:11](<../../../../../../../electron/backend-identity.test.cjs#L11>) — file-import-only; coverage not established.
-- [electron/daily-price.test.cjs:24](<../../../../../../../electron/daily-price.test.cjs#L24>) — file-import-only; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
 - [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
-- [electron/engine-packages.test.cjs:18](<../../../../../../../electron/engine-packages.test.cjs#L18>) — file-import-only; coverage not established.
-- [electron/engine-signing.test.cjs:198](<../../../../../../../electron/engine-signing.test.cjs#L198>) — file-import-only; coverage not established.
-- [electron/excel-service.test.cjs:13](<../../../../../../../electron/excel-service.test.cjs#L13>) — file-import-only; coverage not established.
-- [electron/financial-service.test.cjs:19](<../../../../../../../electron/financial-service.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/image-parser.test.cjs:20](<../../../../../../../electron/image-parser.test.cjs#L20>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:17](<../../../../../../../electron/tag-association.test.cjs#L17>) — file-import-only; coverage not established.
-- [electron/yahoo-engine-contract.test.cjs:209](<../../../../../../../electron/yahoo-engine-contract.test.cjs#L209>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:8](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L8>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
 
 <a id="s-a583aea177bcd28a"></a>
 
@@ -685,23 +597,15 @@ Unresolved / external call sites: 2.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:15](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L15>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:13](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:11](<../../../../../../../electron/backend-identity.test.cjs#L11>) — file-import-only; coverage not established.
-- [electron/daily-price.test.cjs:24](<../../../../../../../electron/daily-price.test.cjs#L24>) — file-import-only; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
 - [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
-- [electron/engine-packages.test.cjs:18](<../../../../../../../electron/engine-packages.test.cjs#L18>) — file-import-only; coverage not established.
-- [electron/engine-signing.test.cjs:198](<../../../../../../../electron/engine-signing.test.cjs#L198>) — file-import-only; coverage not established.
-- [electron/excel-service.test.cjs:13](<../../../../../../../electron/excel-service.test.cjs#L13>) — file-import-only; coverage not established.
-- [electron/financial-service.test.cjs:19](<../../../../../../../electron/financial-service.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/image-parser.test.cjs:20](<../../../../../../../electron/image-parser.test.cjs#L20>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:17](<../../../../../../../electron/tag-association.test.cjs#L17>) — file-import-only; coverage not established.
-- [electron/yahoo-engine-contract.test.cjs:209](<../../../../../../../electron/yahoo-engine-contract.test.cjs#L209>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:8](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L8>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
 
 <a id="s-27e76430a050e3b9"></a>
 
@@ -744,23 +648,15 @@ Unresolved / external call sites: 5.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:15](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L15>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:13](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:11](<../../../../../../../electron/backend-identity.test.cjs#L11>) — file-import-only; coverage not established.
-- [electron/daily-price.test.cjs:24](<../../../../../../../electron/daily-price.test.cjs#L24>) — file-import-only; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
 - [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
-- [electron/engine-packages.test.cjs:18](<../../../../../../../electron/engine-packages.test.cjs#L18>) — file-import-only; coverage not established.
-- [electron/engine-signing.test.cjs:198](<../../../../../../../electron/engine-signing.test.cjs#L198>) — file-import-only; coverage not established.
-- [electron/excel-service.test.cjs:13](<../../../../../../../electron/excel-service.test.cjs#L13>) — file-import-only; coverage not established.
-- [electron/financial-service.test.cjs:19](<../../../../../../../electron/financial-service.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/image-parser.test.cjs:20](<../../../../../../../electron/image-parser.test.cjs#L20>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:17](<../../../../../../../electron/tag-association.test.cjs#L17>) — file-import-only; coverage not established.
-- [electron/yahoo-engine-contract.test.cjs:209](<../../../../../../../electron/yahoo-engine-contract.test.cjs#L209>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:8](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L8>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
 
 <a id="s-d896ef794577c95a"></a>
 
@@ -795,23 +691,15 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:15](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L15>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:13](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:11](<../../../../../../../electron/backend-identity.test.cjs#L11>) — file-import-only; coverage not established.
-- [electron/daily-price.test.cjs:24](<../../../../../../../electron/daily-price.test.cjs#L24>) — file-import-only; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
 - [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
-- [electron/engine-packages.test.cjs:18](<../../../../../../../electron/engine-packages.test.cjs#L18>) — file-import-only; coverage not established.
-- [electron/engine-signing.test.cjs:198](<../../../../../../../electron/engine-signing.test.cjs#L198>) — file-import-only; coverage not established.
-- [electron/excel-service.test.cjs:13](<../../../../../../../electron/excel-service.test.cjs#L13>) — file-import-only; coverage not established.
-- [electron/financial-service.test.cjs:19](<../../../../../../../electron/financial-service.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/image-parser.test.cjs:20](<../../../../../../../electron/image-parser.test.cjs#L20>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:17](<../../../../../../../electron/tag-association.test.cjs#L17>) — file-import-only; coverage not established.
-- [electron/yahoo-engine-contract.test.cjs:209](<../../../../../../../electron/yahoo-engine-contract.test.cjs#L209>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:8](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L8>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
 
 <a id="s-c00565dd66b525dc"></a>
 
@@ -852,23 +740,15 @@ Unresolved / external call sites: 4.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:15](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L15>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:13](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:11](<../../../../../../../electron/backend-identity.test.cjs#L11>) — file-import-only; coverage not established.
-- [electron/daily-price.test.cjs:24](<../../../../../../../electron/daily-price.test.cjs#L24>) — file-import-only; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
 - [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
-- [electron/engine-packages.test.cjs:18](<../../../../../../../electron/engine-packages.test.cjs#L18>) — file-import-only; coverage not established.
-- [electron/engine-signing.test.cjs:198](<../../../../../../../electron/engine-signing.test.cjs#L198>) — file-import-only; coverage not established.
-- [electron/excel-service.test.cjs:13](<../../../../../../../electron/excel-service.test.cjs#L13>) — file-import-only; coverage not established.
-- [electron/financial-service.test.cjs:19](<../../../../../../../electron/financial-service.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/image-parser.test.cjs:20](<../../../../../../../electron/image-parser.test.cjs#L20>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:17](<../../../../../../../electron/tag-association.test.cjs#L17>) — file-import-only; coverage not established.
-- [electron/yahoo-engine-contract.test.cjs:209](<../../../../../../../electron/yahoo-engine-contract.test.cjs#L209>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:8](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L8>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
 
 <a id="s-73965e4f60cae9f4"></a>
 
@@ -908,23 +788,15 @@ Unresolved / external call sites: 4.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:15](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L15>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:13](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:11](<../../../../../../../electron/backend-identity.test.cjs#L11>) — file-import-only; coverage not established.
-- [electron/daily-price.test.cjs:24](<../../../../../../../electron/daily-price.test.cjs#L24>) — file-import-only; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
 - [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
-- [electron/engine-packages.test.cjs:18](<../../../../../../../electron/engine-packages.test.cjs#L18>) — file-import-only; coverage not established.
-- [electron/engine-signing.test.cjs:198](<../../../../../../../electron/engine-signing.test.cjs#L198>) — file-import-only; coverage not established.
-- [electron/excel-service.test.cjs:13](<../../../../../../../electron/excel-service.test.cjs#L13>) — file-import-only; coverage not established.
-- [electron/financial-service.test.cjs:19](<../../../../../../../electron/financial-service.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/image-parser.test.cjs:20](<../../../../../../../electron/image-parser.test.cjs#L20>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:17](<../../../../../../../electron/tag-association.test.cjs#L17>) — file-import-only; coverage not established.
-- [electron/yahoo-engine-contract.test.cjs:209](<../../../../../../../electron/yahoo-engine-contract.test.cjs#L209>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:8](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L8>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
 
 <a id="s-d20617f10dde11c0"></a>
 
@@ -957,23 +829,15 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:15](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L15>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:13](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:11](<../../../../../../../electron/backend-identity.test.cjs#L11>) — file-import-only; coverage not established.
-- [electron/daily-price.test.cjs:24](<../../../../../../../electron/daily-price.test.cjs#L24>) — file-import-only; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
 - [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
-- [electron/engine-packages.test.cjs:18](<../../../../../../../electron/engine-packages.test.cjs#L18>) — file-import-only; coverage not established.
-- [electron/engine-signing.test.cjs:198](<../../../../../../../electron/engine-signing.test.cjs#L198>) — file-import-only; coverage not established.
-- [electron/excel-service.test.cjs:13](<../../../../../../../electron/excel-service.test.cjs#L13>) — file-import-only; coverage not established.
-- [electron/financial-service.test.cjs:19](<../../../../../../../electron/financial-service.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/image-parser.test.cjs:20](<../../../../../../../electron/image-parser.test.cjs#L20>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:17](<../../../../../../../electron/tag-association.test.cjs#L17>) — file-import-only; coverage not established.
-- [electron/yahoo-engine-contract.test.cjs:209](<../../../../../../../electron/yahoo-engine-contract.test.cjs#L209>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:8](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L8>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
 
 <a id="s-6fb69637a7e981f0"></a>
 
@@ -997,7 +861,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 - [readRecord](<worldview-store.cjs.md#s-c5630fa0b3895f83>) — [electron/domains/entity/worldview-store.cjs:293](<../../../../../../../electron/domains/entity/worldview-store.cjs#L293>)
 - [entityFromRecord](<worldview-store.cjs.md#s-36add00d304ae43d>) — [electron/domains/entity/worldview-store.cjs:294](<../../../../../../../electron/domains/entity/worldview-store.cjs#L294>)
-- [statVaultSource](<../universe/vault-service.cjs.md#s-11f97228db17e5f8>) — [electron/domains/entity/worldview-store.cjs:300](<../../../../../../../electron/domains/entity/worldview-store.cjs#L300>)
+- [statVaultSource](<../universe/vault-service.cjs.md#s-714a6e51f635952a>) — [electron/domains/entity/worldview-store.cjs:300](<../../../../../../../electron/domains/entity/worldview-store.cjs#L300>)
 - [Entity.attachSource](<model/Entity.cjs.md#s-d5d81e31b65f24bf>) — [electron/domains/entity/worldview-store.cjs:305](<../../../../../../../electron/domains/entity/worldview-store.cjs#L305>)
 - [Entity.getSnapshot](<model/Entity.cjs.md#s-8a8fd069f9bac4e4>) — [electron/domains/entity/worldview-store.cjs:314](<../../../../../../../electron/domains/entity/worldview-store.cjs#L314>)
 - [writeTextAtomic](<../../core/persistence/json-store.cjs.md#s-eaf1fb4e46036574>) — [electron/domains/entity/worldview-store.cjs:333](<../../../../../../../electron/domains/entity/worldview-store.cjs#L333>)
@@ -1023,23 +887,15 @@ Unresolved / external call sites: 9.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:15](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L15>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:13](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:11](<../../../../../../../electron/backend-identity.test.cjs#L11>) — file-import-only; coverage not established.
-- [electron/daily-price.test.cjs:24](<../../../../../../../electron/daily-price.test.cjs#L24>) — file-import-only; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
 - [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
-- [electron/engine-packages.test.cjs:18](<../../../../../../../electron/engine-packages.test.cjs#L18>) — file-import-only; coverage not established.
-- [electron/engine-signing.test.cjs:198](<../../../../../../../electron/engine-signing.test.cjs#L198>) — file-import-only; coverage not established.
-- [electron/excel-service.test.cjs:13](<../../../../../../../electron/excel-service.test.cjs#L13>) — file-import-only; coverage not established.
-- [electron/financial-service.test.cjs:19](<../../../../../../../electron/financial-service.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/image-parser.test.cjs:20](<../../../../../../../electron/image-parser.test.cjs#L20>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:17](<../../../../../../../electron/tag-association.test.cjs#L17>) — file-import-only; coverage not established.
-- [electron/yahoo-engine-contract.test.cjs:209](<../../../../../../../electron/yahoo-engine-contract.test.cjs#L209>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:8](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L8>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
 
 <a id="s-4b728c167ede280f"></a>
 
@@ -1072,23 +928,15 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:15](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L15>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:13](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:11](<../../../../../../../electron/backend-identity.test.cjs#L11>) — file-import-only; coverage not established.
-- [electron/daily-price.test.cjs:24](<../../../../../../../electron/daily-price.test.cjs#L24>) — file-import-only; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
 - [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
-- [electron/engine-packages.test.cjs:18](<../../../../../../../electron/engine-packages.test.cjs#L18>) — file-import-only; coverage not established.
-- [electron/engine-signing.test.cjs:198](<../../../../../../../electron/engine-signing.test.cjs#L198>) — file-import-only; coverage not established.
-- [electron/excel-service.test.cjs:13](<../../../../../../../electron/excel-service.test.cjs#L13>) — file-import-only; coverage not established.
-- [electron/financial-service.test.cjs:19](<../../../../../../../electron/financial-service.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/image-parser.test.cjs:20](<../../../../../../../electron/image-parser.test.cjs#L20>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:17](<../../../../../../../electron/tag-association.test.cjs#L17>) — file-import-only; coverage not established.
-- [electron/yahoo-engine-contract.test.cjs:209](<../../../../../../../electron/yahoo-engine-contract.test.cjs#L209>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:8](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L8>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
 
 <a id="s-d4221a2596c157b4"></a>
 
@@ -1122,23 +970,15 @@ Unresolved / external call sites: 1.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:15](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L15>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:13](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:11](<../../../../../../../electron/backend-identity.test.cjs#L11>) — file-import-only; coverage not established.
-- [electron/daily-price.test.cjs:24](<../../../../../../../electron/daily-price.test.cjs#L24>) — file-import-only; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
 - [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
-- [electron/engine-packages.test.cjs:18](<../../../../../../../electron/engine-packages.test.cjs#L18>) — file-import-only; coverage not established.
-- [electron/engine-signing.test.cjs:198](<../../../../../../../electron/engine-signing.test.cjs#L198>) — file-import-only; coverage not established.
-- [electron/excel-service.test.cjs:13](<../../../../../../../electron/excel-service.test.cjs#L13>) — file-import-only; coverage not established.
-- [electron/financial-service.test.cjs:19](<../../../../../../../electron/financial-service.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/image-parser.test.cjs:20](<../../../../../../../electron/image-parser.test.cjs#L20>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:17](<../../../../../../../electron/tag-association.test.cjs#L17>) — file-import-only; coverage not established.
-- [electron/yahoo-engine-contract.test.cjs:209](<../../../../../../../electron/yahoo-engine-contract.test.cjs#L209>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:8](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L8>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
 
 <a id="s-26d2c1647879e990"></a>
 
@@ -1172,23 +1012,15 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:15](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L15>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:13](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:11](<../../../../../../../electron/backend-identity.test.cjs#L11>) — file-import-only; coverage not established.
-- [electron/daily-price.test.cjs:24](<../../../../../../../electron/daily-price.test.cjs#L24>) — file-import-only; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
 - [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
-- [electron/engine-packages.test.cjs:18](<../../../../../../../electron/engine-packages.test.cjs#L18>) — file-import-only; coverage not established.
-- [electron/engine-signing.test.cjs:198](<../../../../../../../electron/engine-signing.test.cjs#L198>) — file-import-only; coverage not established.
-- [electron/excel-service.test.cjs:13](<../../../../../../../electron/excel-service.test.cjs#L13>) — file-import-only; coverage not established.
-- [electron/financial-service.test.cjs:19](<../../../../../../../electron/financial-service.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/image-parser.test.cjs:20](<../../../../../../../electron/image-parser.test.cjs#L20>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:17](<../../../../../../../electron/tag-association.test.cjs#L17>) — file-import-only; coverage not established.
-- [electron/yahoo-engine-contract.test.cjs:209](<../../../../../../../electron/yahoo-engine-contract.test.cjs#L209>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:8](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L8>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
 
 <a id="s-70e7f08c811c0303"></a>
 
@@ -1226,23 +1058,15 @@ Unresolved / external call sites: 2.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:15](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L15>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:13](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:11](<../../../../../../../electron/backend-identity.test.cjs#L11>) — file-import-only; coverage not established.
-- [electron/daily-price.test.cjs:24](<../../../../../../../electron/daily-price.test.cjs#L24>) — file-import-only; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
 - [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
-- [electron/engine-packages.test.cjs:18](<../../../../../../../electron/engine-packages.test.cjs#L18>) — file-import-only; coverage not established.
-- [electron/engine-signing.test.cjs:198](<../../../../../../../electron/engine-signing.test.cjs#L198>) — file-import-only; coverage not established.
-- [electron/excel-service.test.cjs:13](<../../../../../../../electron/excel-service.test.cjs#L13>) — file-import-only; coverage not established.
-- [electron/financial-service.test.cjs:19](<../../../../../../../electron/financial-service.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/image-parser.test.cjs:20](<../../../../../../../electron/image-parser.test.cjs#L20>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:17](<../../../../../../../electron/tag-association.test.cjs#L17>) — file-import-only; coverage not established.
-- [electron/yahoo-engine-contract.test.cjs:209](<../../../../../../../electron/yahoo-engine-contract.test.cjs#L209>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:8](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L8>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
 
 <a id="s-207b02cadaf17fb3"></a>
 
@@ -1284,23 +1108,15 @@ Unresolved / external call sites: 3.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:15](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L15>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:13](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:11](<../../../../../../../electron/backend-identity.test.cjs#L11>) — file-import-only; coverage not established.
-- [electron/daily-price.test.cjs:24](<../../../../../../../electron/daily-price.test.cjs#L24>) — file-import-only; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
 - [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
-- [electron/engine-packages.test.cjs:18](<../../../../../../../electron/engine-packages.test.cjs#L18>) — file-import-only; coverage not established.
-- [electron/engine-signing.test.cjs:198](<../../../../../../../electron/engine-signing.test.cjs#L198>) — file-import-only; coverage not established.
-- [electron/excel-service.test.cjs:13](<../../../../../../../electron/excel-service.test.cjs#L13>) — file-import-only; coverage not established.
-- [electron/financial-service.test.cjs:19](<../../../../../../../electron/financial-service.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/image-parser.test.cjs:20](<../../../../../../../electron/image-parser.test.cjs#L20>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:17](<../../../../../../../electron/tag-association.test.cjs#L17>) — file-import-only; coverage not established.
-- [electron/yahoo-engine-contract.test.cjs:209](<../../../../../../../electron/yahoo-engine-contract.test.cjs#L209>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:8](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L8>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
 
 <a id="s-58946a1d1bf33726"></a>
 
@@ -1333,23 +1149,15 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:15](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L15>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:13](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:11](<../../../../../../../electron/backend-identity.test.cjs#L11>) — file-import-only; coverage not established.
-- [electron/daily-price.test.cjs:24](<../../../../../../../electron/daily-price.test.cjs#L24>) — file-import-only; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
 - [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
-- [electron/engine-packages.test.cjs:18](<../../../../../../../electron/engine-packages.test.cjs#L18>) — file-import-only; coverage not established.
-- [electron/engine-signing.test.cjs:198](<../../../../../../../electron/engine-signing.test.cjs#L198>) — file-import-only; coverage not established.
-- [electron/excel-service.test.cjs:13](<../../../../../../../electron/excel-service.test.cjs#L13>) — file-import-only; coverage not established.
-- [electron/financial-service.test.cjs:19](<../../../../../../../electron/financial-service.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/image-parser.test.cjs:20](<../../../../../../../electron/image-parser.test.cjs#L20>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:17](<../../../../../../../electron/tag-association.test.cjs#L17>) — file-import-only; coverage not established.
-- [electron/yahoo-engine-contract.test.cjs:209](<../../../../../../../electron/yahoo-engine-contract.test.cjs#L209>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:8](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L8>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
 
 <a id="s-d7d7a538d1ec4149"></a>
 
@@ -1384,23 +1192,15 @@ Unresolved / external call sites: 1.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:15](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L15>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:13](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:11](<../../../../../../../electron/backend-identity.test.cjs#L11>) — file-import-only; coverage not established.
-- [electron/daily-price.test.cjs:24](<../../../../../../../electron/daily-price.test.cjs#L24>) — file-import-only; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
 - [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
-- [electron/engine-packages.test.cjs:18](<../../../../../../../electron/engine-packages.test.cjs#L18>) — file-import-only; coverage not established.
-- [electron/engine-signing.test.cjs:198](<../../../../../../../electron/engine-signing.test.cjs#L198>) — file-import-only; coverage not established.
-- [electron/excel-service.test.cjs:13](<../../../../../../../electron/excel-service.test.cjs#L13>) — file-import-only; coverage not established.
-- [electron/financial-service.test.cjs:19](<../../../../../../../electron/financial-service.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/image-parser.test.cjs:20](<../../../../../../../electron/image-parser.test.cjs#L20>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:17](<../../../../../../../electron/tag-association.test.cjs#L17>) — file-import-only; coverage not established.
-- [electron/yahoo-engine-contract.test.cjs:209](<../../../../../../../electron/yahoo-engine-contract.test.cjs#L209>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:8](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L8>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
 
 <a id="s-b60cf8fc21009244"></a>
 
@@ -1437,23 +1237,15 @@ Unresolved / external call sites: 2.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:15](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L15>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:13](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:11](<../../../../../../../electron/backend-identity.test.cjs#L11>) — file-import-only; coverage not established.
-- [electron/daily-price.test.cjs:24](<../../../../../../../electron/daily-price.test.cjs#L24>) — file-import-only; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
 - [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
-- [electron/engine-packages.test.cjs:18](<../../../../../../../electron/engine-packages.test.cjs#L18>) — file-import-only; coverage not established.
-- [electron/engine-signing.test.cjs:198](<../../../../../../../electron/engine-signing.test.cjs#L198>) — file-import-only; coverage not established.
-- [electron/excel-service.test.cjs:13](<../../../../../../../electron/excel-service.test.cjs#L13>) — file-import-only; coverage not established.
-- [electron/financial-service.test.cjs:19](<../../../../../../../electron/financial-service.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/image-parser.test.cjs:20](<../../../../../../../electron/image-parser.test.cjs#L20>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:17](<../../../../../../../electron/tag-association.test.cjs#L17>) — file-import-only; coverage not established.
-- [electron/yahoo-engine-contract.test.cjs:209](<../../../../../../../electron/yahoo-engine-contract.test.cjs#L209>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:8](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L8>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
 
 <a id="s-36add00d304ae43d"></a>
 
@@ -1489,23 +1281,15 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:15](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L15>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:13](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:11](<../../../../../../../electron/backend-identity.test.cjs#L11>) — file-import-only; coverage not established.
-- [electron/daily-price.test.cjs:24](<../../../../../../../electron/daily-price.test.cjs#L24>) — file-import-only; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
 - [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
-- [electron/engine-packages.test.cjs:18](<../../../../../../../electron/engine-packages.test.cjs#L18>) — file-import-only; coverage not established.
-- [electron/engine-signing.test.cjs:198](<../../../../../../../electron/engine-signing.test.cjs#L198>) — file-import-only; coverage not established.
-- [electron/excel-service.test.cjs:13](<../../../../../../../electron/excel-service.test.cjs#L13>) — file-import-only; coverage not established.
-- [electron/financial-service.test.cjs:19](<../../../../../../../electron/financial-service.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/image-parser.test.cjs:20](<../../../../../../../electron/image-parser.test.cjs#L20>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:17](<../../../../../../../electron/tag-association.test.cjs#L17>) — file-import-only; coverage not established.
-- [electron/yahoo-engine-contract.test.cjs:209](<../../../../../../../electron/yahoo-engine-contract.test.cjs#L209>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:8](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L8>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
 
 <a id="s-0bc55610e941689d"></a>
 
@@ -1541,23 +1325,15 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:15](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L15>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:13](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:11](<../../../../../../../electron/backend-identity.test.cjs#L11>) — file-import-only; coverage not established.
-- [electron/daily-price.test.cjs:24](<../../../../../../../electron/daily-price.test.cjs#L24>) — file-import-only; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
 - [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
-- [electron/engine-packages.test.cjs:18](<../../../../../../../electron/engine-packages.test.cjs#L18>) — file-import-only; coverage not established.
-- [electron/engine-signing.test.cjs:198](<../../../../../../../electron/engine-signing.test.cjs#L198>) — file-import-only; coverage not established.
-- [electron/excel-service.test.cjs:13](<../../../../../../../electron/excel-service.test.cjs#L13>) — file-import-only; coverage not established.
-- [electron/financial-service.test.cjs:19](<../../../../../../../electron/financial-service.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/image-parser.test.cjs:20](<../../../../../../../electron/image-parser.test.cjs#L20>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:17](<../../../../../../../electron/tag-association.test.cjs#L17>) — file-import-only; coverage not established.
-- [electron/yahoo-engine-contract.test.cjs:209](<../../../../../../../electron/yahoo-engine-contract.test.cjs#L209>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:8](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L8>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
 
 <a id="s-3bdb886213b684fe"></a>
 
@@ -1594,23 +1370,15 @@ Unresolved / external call sites: 1.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:15](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L15>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:13](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:11](<../../../../../../../electron/backend-identity.test.cjs#L11>) — file-import-only; coverage not established.
-- [electron/daily-price.test.cjs:24](<../../../../../../../electron/daily-price.test.cjs#L24>) — file-import-only; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
 - [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
-- [electron/engine-packages.test.cjs:18](<../../../../../../../electron/engine-packages.test.cjs#L18>) — file-import-only; coverage not established.
-- [electron/engine-signing.test.cjs:198](<../../../../../../../electron/engine-signing.test.cjs#L198>) — file-import-only; coverage not established.
-- [electron/excel-service.test.cjs:13](<../../../../../../../electron/excel-service.test.cjs#L13>) — file-import-only; coverage not established.
-- [electron/financial-service.test.cjs:19](<../../../../../../../electron/financial-service.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/image-parser.test.cjs:20](<../../../../../../../electron/image-parser.test.cjs#L20>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:17](<../../../../../../../electron/tag-association.test.cjs#L17>) — file-import-only; coverage not established.
-- [electron/yahoo-engine-contract.test.cjs:209](<../../../../../../../electron/yahoo-engine-contract.test.cjs#L209>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:8](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L8>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
 
 <a id="s-7893d386a67f06d9"></a>
 
@@ -1653,23 +1421,15 @@ Unresolved / external call sites: 4.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:15](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L15>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:13](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:11](<../../../../../../../electron/backend-identity.test.cjs#L11>) — file-import-only; coverage not established.
-- [electron/daily-price.test.cjs:24](<../../../../../../../electron/daily-price.test.cjs#L24>) — file-import-only; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
 - [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
-- [electron/engine-packages.test.cjs:18](<../../../../../../../electron/engine-packages.test.cjs#L18>) — file-import-only; coverage not established.
-- [electron/engine-signing.test.cjs:198](<../../../../../../../electron/engine-signing.test.cjs#L198>) — file-import-only; coverage not established.
-- [electron/excel-service.test.cjs:13](<../../../../../../../electron/excel-service.test.cjs#L13>) — file-import-only; coverage not established.
-- [electron/financial-service.test.cjs:19](<../../../../../../../electron/financial-service.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/image-parser.test.cjs:20](<../../../../../../../electron/image-parser.test.cjs#L20>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:17](<../../../../../../../electron/tag-association.test.cjs#L17>) — file-import-only; coverage not established.
-- [electron/yahoo-engine-contract.test.cjs:209](<../../../../../../../electron/yahoo-engine-contract.test.cjs#L209>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:8](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L8>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
 
 <a id="s-800a4cbef09b01fa"></a>
 
@@ -1704,20 +1464,12 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:15](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L15>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:13](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L13>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:11](<../../../../../../../electron/backend-identity.test.cjs#L11>) — file-import-only; coverage not established.
-- [electron/daily-price.test.cjs:24](<../../../../../../../electron/daily-price.test.cjs#L24>) — file-import-only; coverage not established.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
 - [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
-- [electron/engine-packages.test.cjs:18](<../../../../../../../electron/engine-packages.test.cjs#L18>) — file-import-only; coverage not established.
-- [electron/engine-signing.test.cjs:198](<../../../../../../../electron/engine-signing.test.cjs#L198>) — file-import-only; coverage not established.
-- [electron/excel-service.test.cjs:13](<../../../../../../../electron/excel-service.test.cjs#L13>) — file-import-only; coverage not established.
-- [electron/financial-service.test.cjs:19](<../../../../../../../electron/financial-service.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/image-parser.test.cjs:20](<../../../../../../../electron/image-parser.test.cjs#L20>) — file-import-only; coverage not established.
-- [electron/tag-association.test.cjs:17](<../../../../../../../electron/tag-association.test.cjs#L17>) — file-import-only; coverage not established.
-- [electron/yahoo-engine-contract.test.cjs:209](<../../../../../../../electron/yahoo-engine-contract.test.cjs#L209>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:8](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L8>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.

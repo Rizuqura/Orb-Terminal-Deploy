@@ -76,8 +76,8 @@ Returns: any (compiler-inferred). Implementation present.
 **Called by (statically resolved):**
 
 - [validateConversation](<../chat/conversation-store.cjs.md#s-8fcc95a0b5a57e3e>) — [electron/ai/chat/conversation-store.cjs:27](<../../../../../../../electron/ai/chat/conversation-store.cjs#L27>)
-- [FrontOfficeService.read](<service.cjs.md#s-7f2a6e1324a6fdf5>) — [electron/ai/llm-front-office/service.cjs:137](<../../../../../../../electron/ai/llm-front-office/service.cjs#L137>)
-- [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>) — [electron/ai/llm-front-office/service.cjs:349](<../../../../../../../electron/ai/llm-front-office/service.cjs#L349>)
+- [FrontOfficeService.read](<service.cjs.md#s-561aac27e3acb76d>) — [electron/ai/llm-front-office/service.cjs:135](<../../../../../../../electron/ai/llm-front-office/service.cjs#L135>)
+- [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>) — [electron/ai/llm-front-office/service.cjs:347](<../../../../../../../electron/ai/llm-front-office/service.cjs#L347>)
 
 Unresolved / external call sites: 10.
 
@@ -455,7 +455,7 @@ Returns: any (compiler-inferred). Implementation present.
 **Calls (statically resolved):**
 
 - [parse](<../../shared/validation.cjs.md#s-f29367528a73f24d>) — [electron/ai/llm-front-office/conversation-manager.cjs:121](<../../../../../../../electron/ai/llm-front-office/conversation-manager.cjs#L121>)
-- [validateConfig](<experiment-contracts.cjs.md#s-3012ca16a371ad08>) — [electron/ai/llm-front-office/conversation-manager.cjs:122](<../../../../../../../electron/ai/llm-front-office/conversation-manager.cjs#L122>)
+- [validateConfig](<experiment-contracts.cjs.md#s-ba8deea41288e5d6>) — [electron/ai/llm-front-office/conversation-manager.cjs:122](<../../../../../../../electron/ai/llm-front-office/conversation-manager.cjs#L122>)
 - [validateTrace](<contracts.cjs.md#s-a8858a20a10ec890>) — [electron/ai/llm-front-office/conversation-manager.cjs:123](<../../../../../../../electron/ai/llm-front-office/conversation-manager.cjs#L123>)
 - [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/llm-front-office/conversation-manager.cjs:133](<../../../../../../../electron/ai/llm-front-office/conversation-manager.cjs#L133>)
 

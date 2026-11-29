@@ -28,10 +28,6 @@
     "atlas:generate": "node scripts/code-atlas.cjs",
     "atlas:check": "node scripts/code-atlas.cjs --check",
     "test:atlas": "node --test scripts/code-atlas/atlas.test.cjs",
-    "engine": "node scripts/orbistry-engine.cjs",
-    "test:engine:registry": "node --test electron/engine-packages.test.cjs",
-    "test:m72:live": "node scripts/m72-live-proof.cjs",
-    "test:m74:live": "node scripts/m72-live-proof.cjs",
     "test": "node --experimental-strip-types --test \"electron/**/*.test.cjs\" \"features/**/*.test.cjs\" \"scripts/code-atlas/*.test.cjs\" \"tests/integration/**/*.test.cjs\"",
     "typecheck": "tsc --noEmit",
     "test:chat:live": "node scripts/chat-live-acceptance.cjs",
@@ -53,8 +49,6 @@
     "test:startup:electron": "npm run build && node scripts/acceptance/electron-startup-smoke.cjs",
     "test:knowledge:electron": "npm run build && node scripts/acceptance/electron-knowledge-smoke.cjs",
     "test:construction:electron": "npm run build && node scripts/acceptance/electron-construction-smoke.cjs",
-    "test:engine:electron": "npm run build && node scripts/acceptance/electron-engine-smoke.cjs",
-    "test:engine:chat:live": "node scripts/engine-chat-live.cjs",
     "test:appearance:electron": "npm run build && node scripts/acceptance/electron-appearance-smoke.cjs",
     "test:box-agents:electron": "npm run build && node scripts/acceptance/electron-box-agents-smoke.cjs",
     "test:add-agent:electron": "npm run build && node scripts/acceptance/electron-add-agent-smoke.cjs",
@@ -72,16 +66,13 @@
     "test:worldview:legacy-generation:electron": "npm run build && node scripts/acceptance/electron-worldview-smoke.cjs",
     "test:identity:electron": "npm run build && node scripts/acceptance/electron-backend-identity-smoke.cjs",
     "test:entity-agents:electron": "npm run build && node scripts/acceptance/electron-entity-agents-smoke.cjs",
-    "test:entity-runtime:live": "npm run build && node scripts/acceptance/electron-entity-runtime-live.cjs"
+    "test:identity:runtime": "node scripts/acceptance/electron-entity-runtime-live.cjs"
   },
   "dependencies": {
     "@napi-rs/canvas": "^1.0.13",
     "js-yaml": "^4.3.2",
     "pdfjs-dist": "^6.2.108",
     "sax": "1.6.1",
-    "ssf": "0.11.2",
-    "unzipper": "0.12.5",
-    "yahoo-finance2": "4.0.6",
     "zod": "^4.6.7"
   },
   "devDependencies": {
@@ -115,7 +106,6 @@
     "files": [
       "out/**/*",
       "electron/**/*",
-      "packages/yahoo-finance/src/**/*",
       "!electron/**/*.test.cjs",
       "!electron/**/*.d.cts",
       "!electron/ai/policies/orbistry-host-policy-v19.md",

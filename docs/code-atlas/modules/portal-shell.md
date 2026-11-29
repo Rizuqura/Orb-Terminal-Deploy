@@ -30,7 +30,7 @@ Literal runtime production-file imports only; lazy imports are included. Type, t
 - [Agent workspace and construction (Portal)](<portal-agents.md>): 2 import sites; example [components/app-shell.tsx:24](<../../../components/app-shell.tsx#L24>).
 - [Conversation presentation](<portal-chat.md>): 3 import sites; example [components/app-shell.tsx:5](<../../../components/app-shell.tsx#L5>).
 - [Document workspace](<portal-documents.md>): 2 import sites; example [components/app-shell.tsx:7](<../../../components/app-shell.tsx#L7>).
-- [Settings and Engine list](<portal-settings.md>): 1 import sites; example [components/app-shell.tsx:23](<../../../components/app-shell.tsx#L23>).
+- [Model settings](<portal-settings.md>): 1 import sites; example [components/app-shell.tsx:23](<../../../components/app-shell.tsx#L23>).
 - [WorldView and Knowledge Cards (Portal)](<portal-worldview.md>): 1 import sites; example [components/app-shell.tsx:9](<../../../components/app-shell.tsx#L9>).
 
 ## Depended on by

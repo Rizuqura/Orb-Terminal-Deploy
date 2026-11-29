@@ -16,109 +16,98 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 - [readPdf](<preload.cjs.md#s-d3bdfdff874fdc49>) (ArrowFunction)
 - [search](<preload.cjs.md#s-19d0c6fd258f160e>) (ArrowFunction)
 - [request](<preload.cjs.md#s-bd772dc088a23dfe>) (ArrowFunction)
-- [getState](<preload.cjs.md#s-6d9eb6d3d3632905>) (ArrowFunction)
-- [create](<preload.cjs.md#s-11e84739d0d16d15>) (ArrowFunction)
-- [rename](<preload.cjs.md#s-09fb0575ad376c83>) (ArrowFunction)
-- [delete](<preload.cjs.md#s-d222325500392b73>) (ArrowFunction)
-- [setAssignments](<preload.cjs.md#s-ada58f8b5f9453ed>) (ArrowFunction)
-- [suggestions](<preload.cjs.md#s-5cbf8308467a090c>) (ArrowFunction)
-- [reattach](<preload.cjs.md#s-526fad37fb32712c>) (ArrowFunction)
-- [deleteAgent](<preload.cjs.md#s-a8d3a40fd5cf21c2>) (ArrowFunction)
-- [clearEntityAgentChat](<preload.cjs.md#s-d7a2d212f13065de>) (ArrowFunction)
-- [engineDefinitions](<preload.cjs.md#s-cd796039c90a29b8>) (ArrowFunction)
-- [enginePackageCatalog](<preload.cjs.md#s-87ee5e0f428dab4c>) (ArrowFunction)
-- [listEntityAgents](<preload.cjs.md#s-1786b91eb433ede7>) (ArrowFunction)
-- [assignEntityAgent](<preload.cjs.md#s-450f0ef91d16573c>) (ArrowFunction)
-- [removeEntityAgent](<preload.cjs.md#s-99c1df7f495428fc>) (ArrowFunction)
-- [openEntityAgent](<preload.cjs.md#s-3b36f6c195a90b10>) (ArrowFunction)
-- [retrieveEntityAgentKnowledge](<preload.cjs.md#s-cd23168aad6afc01>) (ArrowFunction)
-- [sendEntityAgent](<preload.cjs.md#s-5bb1db9dc87b285e>) (ArrowFunction)
-- [executeEntityAgent](<preload.cjs.md#s-dbafd5e5a02a38d8>) (ArrowFunction)
-- [proposeEntityAgent](<preload.cjs.md#s-3763771a70c1bc3f>) (ArrowFunction)
-- [decideEntityAgentRequest](<preload.cjs.md#s-90f53589f7a87568>) (ArrowFunction)
-- [engineState](<preload.cjs.md#s-4152e551f6866a15>) (ArrowFunction)
-- [chooseEngineFolder](<preload.cjs.md#s-eb1aedea7bad502a>) (ArrowFunction)
-- [probeEngine](<preload.cjs.md#s-de93f71fedd60865>) (ArrowFunction)
-- [executeEngine](<preload.cjs.md#s-f9b67752f5136258>) (ArrowFunction)
-- [cancelEngine](<preload.cjs.md#s-6a3127b96542cdf6>) (ArrowFunction)
-- [openEngineReport](<preload.cjs.md#s-fe1b40e0fd007c28>) (ArrowFunction)
-- [connectCredential](<preload.cjs.md#s-d92b75ee01fa5ad4>) (ArrowFunction)
-- [providedModels](<preload.cjs.md#s-20a2a5434cb3f7ff>) (ArrowFunction)
-- [modelFavorites](<preload.cjs.md#s-fd94cda73d5ed3a7>) (ArrowFunction)
-- [frontOfficeState](<preload.cjs.md#s-eeea8521212c7ad0>) (ArrowFunction)
-- [frontOfficeConfig](<preload.cjs.md#s-573e2d92c6f17c18>) (ArrowFunction)
-- [frontOfficeRefresh](<preload.cjs.md#s-5e9ac333e354a9ae>) (ArrowFunction)
-- [frontOfficeOverride](<preload.cjs.md#s-1ddd2dab85814ba6>) (ArrowFunction)
-- [frontOfficeEvidence](<preload.cjs.md#s-0e0710cc47ebc2a1>) (ArrowFunction)
-- [frontOfficeFavorite](<preload.cjs.md#s-c04af7df8199db75>) (ArrowFunction)
-- [frontOfficeHealth](<preload.cjs.md#s-74711f9e03dab405>) (ArrowFunction)
-- [frontOfficeList](<preload.cjs.md#s-98a31dad8d9f200a>) (ArrowFunction)
-- [frontOfficeRead](<preload.cjs.md#s-93fda9f315c76277>) (ArrowFunction)
-- [frontOfficeCreate](<preload.cjs.md#s-c67f5149ab93ae3c>) (ArrowFunction)
-- [frontOfficeDelete](<preload.cjs.md#s-bc6f7aff7e71a8c2>) (ArrowFunction)
-- [frontOfficeExport](<preload.cjs.md#s-3bbe96423bda6a41>) (ArrowFunction)
-- [frontOfficeChat](<preload.cjs.md#s-976f248fac148e85>) (ArrowFunction)
-- [onFrontOfficeEvent](<preload.cjs.md#s-db712c8f063f2fbd>) (ArrowFunction)
-- [onFrontOfficeEvent.listener](<preload.cjs.md#s-d7beef4365453cef>) (ArrowFunction)
-- [onFrontOfficeEvent.&lt;anonymous@145:14&gt;](<preload.cjs.md#s-75b251d961ab3219>) (ArrowFunction)
-- [providerUsage](<preload.cjs.md#s-1770d4556dba92b8>) (ArrowFunction)
-- [openRouterUsage](<preload.cjs.md#s-d3d9813b1fcd5417>) (ArrowFunction)
-- [onUsageChanged](<preload.cjs.md#s-fb0dbd2b8742061b>) (ArrowFunction)
-- [onUsageChanged.listener](<preload.cjs.md#s-756c50cef8d886b0>) (ArrowFunction)
-- [onUsageChanged.&lt;anonymous@152:14&gt;](<preload.cjs.md#s-ef6970f260b29584>) (ArrowFunction)
-- [getAgent](<preload.cjs.md#s-a5ef30a7d7b0d423>) (ArrowFunction)
-- [listAgents](<preload.cjs.md#s-dee15a64f1aae54c>) (ArrowFunction)
-- [createAgent](<preload.cjs.md#s-65fa5f5b33bbfb49>) (ArrowFunction)
-- [getVaultIdentity](<preload.cjs.md#s-c0a48cc86a801054>) (ArrowFunction)
-- [saveAgentConstruction](<preload.cjs.md#s-05ffb78c85d5f754>) (ArrowFunction)
-- [previewConstructionBox](<preload.cjs.md#s-dd01a30bf3b78489>) (ArrowFunction)
-- [listConstructionFiles](<preload.cjs.md#s-5b12711255f597a8>) (ArrowFunction)
-- [previewConstructionFile](<preload.cjs.md#s-68bdfcfd57b43f1c>) (ArrowFunction)
-- [proposeKnowledge](<preload.cjs.md#s-8244edc13d93f3a6>) (ArrowFunction)
-- [retrieveKnowledge](<preload.cjs.md#s-359af2c22c099a44>) (ArrowFunction)
-- [saveAgent](<preload.cjs.md#s-d8b7f6facd957cd5>) (ArrowFunction)
-- [chooseAgentAvatar](<preload.cjs.md#s-2bf2c53bf9968373>) (ArrowFunction)
-- [chooseAgentBackdrop](<preload.cjs.md#s-9d6922c1cb1cff52>) (ArrowFunction)
-- [previewBoxSelection](<preload.cjs.md#s-03a062e069a2f5f5>) (ArrowFunction)
-- [inspectContextBox](<preload.cjs.md#s-f18685333cdb2231>) (ArrowFunction)
-- [editContextBox](<preload.cjs.md#s-c9da628b339eeeef>) (ArrowFunction)
-- [switchContextBox](<preload.cjs.md#s-4b1454efaf8cd92b>) (ArrowFunction)
-- [listContextBoxes](<preload.cjs.md#s-2b79bd7c6a42ac4a>) (ArrowFunction)
-- [saveContextBox](<preload.cjs.md#s-fe67338ecc567809>) (ArrowFunction)
-- [renameContextBox](<preload.cjs.md#s-1002221dfe00ed95>) (ArrowFunction)
-- [checkConversation](<preload.cjs.md#s-d22c45a928d4e8e9>) (ArrowFunction)
-- [pullModel](<preload.cjs.md#s-bfddeb7c435f0d41>) (ArrowFunction)
-- [pullStatus](<preload.cjs.md#s-9f5df0e571db504f>) (ArrowFunction)
-- [cancelPull](<preload.cjs.md#s-6529d945902122fe>) (ArrowFunction)
-- [onPull](<preload.cjs.md#s-cb89d357c40bc4e4>) (ArrowFunction)
-- [onPull.listener](<preload.cjs.md#s-5c68649836defb3a>) (ArrowFunction)
-- [onPull.&lt;anonymous@185:14&gt;](<preload.cjs.md#s-f1d872aa512ef97d>) (ArrowFunction)
-- [handshake](<preload.cjs.md#s-5cd7596a75e6a6c7>) (ArrowFunction)
-- [models](<preload.cjs.md#s-d80dd0d35f81ea00>) (ArrowFunction)
-- [checkRemoteModel](<preload.cjs.md#s-441c2534a13fec7f>) (ArrowFunction)
-- [stopModelChecks](<preload.cjs.md#s-a729879124375d3c>) (ArrowFunction)
-- [checkNvidiaModel](<preload.cjs.md#s-da89236c09f873a9>) (ArrowFunction)
-- [settings](<preload.cjs.md#s-0703291104fef272>) (ArrowFunction)
-- [saveCredential](<preload.cjs.md#s-a13ba2823a8fd597>) (ArrowFunction)
-- [removeCredential](<preload.cjs.md#s-dd2a236a8e300d13>) (ArrowFunction)
-- [context](<preload.cjs.md#s-942020597a529f6d>) (ArrowFunction)
-- [listConversations](<preload.cjs.md#s-e59ff6f671c22c03>) (ArrowFunction)
-- [createConversation](<preload.cjs.md#s-4b9cf9aa253480de>) (ArrowFunction)
-- [renameConversation](<preload.cjs.md#s-e5bdc98caf44b79a>) (ArrowFunction)
-- [deleteConversation](<preload.cjs.md#s-5d1fd8122dbe73a4>) (ArrowFunction)
-- [deleteMessage](<preload.cjs.md#s-195aa8c8199b8294>) (ArrowFunction)
-- [clearConversations](<preload.cjs.md#s-0b86fd9e5bac1c71>) (ArrowFunction)
-- [resumeConversation](<preload.cjs.md#s-3da7206aba17f7d2>) (ArrowFunction)
-- [gatewayActivity](<preload.cjs.md#s-9ce3f3da055fb8ce>) (ArrowFunction)
-- [refreshSource](<preload.cjs.md#s-d1ba6790614c985d>) (ArrowFunction)
-- [onEvent](<preload.cjs.md#s-d36018c50de9ad21>) (ArrowFunction)
-- [onEvent.listener](<preload.cjs.md#s-c14d6e72a63fb6cb>) (ArrowFunction)
-- [onEvent.&lt;anonymous@208:14&gt;](<preload.cjs.md#s-1ef6aec8eb3b8219>) (ArrowFunction)
-- [getStatus](<preload.cjs.md#s-5cde05d1745ba95a>) (ArrowFunction)
-- [listModels](<preload.cjs.md#s-8d37f3e271dc2b52>) (ArrowFunction)
-- [testModel](<preload.cjs.md#s-195ec81d39d79fed>) (ArrowFunction)
-- [chat](<preload.cjs.md#s-fb493003cd182a1e>) (ArrowFunction)
-- [cancel](<preload.cjs.md#s-a8f8ef5cd02631ed>) (ArrowFunction)
+- [getState](<preload.cjs.md#s-03362e45ccc73bba>) (ArrowFunction)
+- [create](<preload.cjs.md#s-1d28a47e3a216807>) (ArrowFunction)
+- [rename](<preload.cjs.md#s-51fc524ff4795a37>) (ArrowFunction)
+- [delete](<preload.cjs.md#s-9c73ad484b78cb4b>) (ArrowFunction)
+- [setAssignments](<preload.cjs.md#s-716810df6e00b293>) (ArrowFunction)
+- [suggestions](<preload.cjs.md#s-be5f055d8d84abce>) (ArrowFunction)
+- [reattach](<preload.cjs.md#s-e3632a8d202837f4>) (ArrowFunction)
+- [deleteAgent](<preload.cjs.md#s-63e11b66c4af4a71>) (ArrowFunction)
+- [clearEntityAgentChat](<preload.cjs.md#s-b5bc215f14927261>) (ArrowFunction)
+- [listEntityAgents](<preload.cjs.md#s-0beaf065755fc49a>) (ArrowFunction)
+- [assignEntityAgent](<preload.cjs.md#s-c5bacc266d0968e1>) (ArrowFunction)
+- [removeEntityAgent](<preload.cjs.md#s-db01bf6e3be74095>) (ArrowFunction)
+- [openEntityAgent](<preload.cjs.md#s-ea0aa06c24635de7>) (ArrowFunction)
+- [retrieveEntityAgentKnowledge](<preload.cjs.md#s-758131e416f836d9>) (ArrowFunction)
+- [sendEntityAgent](<preload.cjs.md#s-2f2bcfe9067ea36a>) (ArrowFunction)
+- [connectCredential](<preload.cjs.md#s-a339734a80a1977b>) (ArrowFunction)
+- [providedModels](<preload.cjs.md#s-ada58f8b5f9453ed>) (ArrowFunction)
+- [modelFavorites](<preload.cjs.md#s-6a70de7385865e95>) (ArrowFunction)
+- [frontOfficeState](<preload.cjs.md#s-b49096f943864c7e>) (ArrowFunction)
+- [frontOfficeConfig](<preload.cjs.md#s-f674a047a7adfe1c>) (ArrowFunction)
+- [frontOfficeRefresh](<preload.cjs.md#s-b19fb52799f4b086>) (ArrowFunction)
+- [frontOfficeOverride](<preload.cjs.md#s-8961837e5331089c>) (ArrowFunction)
+- [frontOfficeEvidence](<preload.cjs.md#s-f3c6937d82c47d47>) (ArrowFunction)
+- [frontOfficeFavorite](<preload.cjs.md#s-2c46e9654e0966ca>) (ArrowFunction)
+- [frontOfficeHealth](<preload.cjs.md#s-aca801c67a4d92b0>) (ArrowFunction)
+- [frontOfficeList](<preload.cjs.md#s-7a4ce0c82d7ecf82>) (ArrowFunction)
+- [frontOfficeRead](<preload.cjs.md#s-fa55d7f34cfe516d>) (ArrowFunction)
+- [frontOfficeCreate](<preload.cjs.md#s-99c1df7f495428fc>) (ArrowFunction)
+- [frontOfficeDelete](<preload.cjs.md#s-6e853af5e89ad3b5>) (ArrowFunction)
+- [frontOfficeExport](<preload.cjs.md#s-83a939a51a224d5b>) (ArrowFunction)
+- [frontOfficeChat](<preload.cjs.md#s-4b194937a3697494>) (ArrowFunction)
+- [onFrontOfficeEvent](<preload.cjs.md#s-ce2acfcb3655a639>) (ArrowFunction)
+- [onFrontOfficeEvent.listener](<preload.cjs.md#s-ee4388cb1c50466f>) (ArrowFunction)
+- [onFrontOfficeEvent.&lt;anonymous@114:14&gt;](<preload.cjs.md#s-17cdddf88c5b415e>) (ArrowFunction)
+- [providerUsage](<preload.cjs.md#s-706b1f2f6810ec0a>) (ArrowFunction)
+- [openRouterUsage](<preload.cjs.md#s-939677ffc502f616>) (ArrowFunction)
+- [onUsageChanged](<preload.cjs.md#s-a973e671bf4a27a8>) (ArrowFunction)
+- [onUsageChanged.listener](<preload.cjs.md#s-759153ec120c473e>) (ArrowFunction)
+- [onUsageChanged.&lt;anonymous@121:14&gt;](<preload.cjs.md#s-efeb6cfcc9d46531>) (ArrowFunction)
+- [getAgent](<preload.cjs.md#s-40349ae3e32301b7>) (ArrowFunction)
+- [listAgents](<preload.cjs.md#s-e3f6cb581538ffe4>) (ArrowFunction)
+- [createAgent](<preload.cjs.md#s-0baedb2f15bc84df>) (ArrowFunction)
+- [getVaultIdentity](<preload.cjs.md#s-7d8cdaf328292b9c>) (ArrowFunction)
+- [saveAgentConstruction](<preload.cjs.md#s-a27ff3f204790948>) (ArrowFunction)
+- [previewConstructionBox](<preload.cjs.md#s-3b684ee0c53d91bc>) (ArrowFunction)
+- [listConstructionFiles](<preload.cjs.md#s-c0c488a4806c324a>) (ArrowFunction)
+- [previewConstructionFile](<preload.cjs.md#s-34963372b628d0cc>) (ArrowFunction)
+- [proposeKnowledge](<preload.cjs.md#s-451d8e0f49258c0b>) (ArrowFunction)
+- [retrieveKnowledge](<preload.cjs.md#s-74711f9e03dab405>) (ArrowFunction)
+- [saveAgent](<preload.cjs.md#s-6a6ccadbb2aabbf4>) (ArrowFunction)
+- [chooseAgentAvatar](<preload.cjs.md#s-db145d7e6dc44735>) (ArrowFunction)
+- [chooseAgentBackdrop](<preload.cjs.md#s-5e8cfa6eab53936f>) (ArrowFunction)
+- [previewBoxSelection](<preload.cjs.md#s-100ef123af4b0d02>) (ArrowFunction)
+- [inspectContextBox](<preload.cjs.md#s-406bf21beac8c600>) (ArrowFunction)
+- [editContextBox](<preload.cjs.md#s-7ec0ee7b6f4613d7>) (ArrowFunction)
+- [switchContextBox](<preload.cjs.md#s-f35607b2d2f4d019>) (ArrowFunction)
+- [listContextBoxes](<preload.cjs.md#s-ab2925fc8150a00a>) (ArrowFunction)
+- [saveContextBox](<preload.cjs.md#s-196626992ec3d0eb>) (ArrowFunction)
+- [renameContextBox](<preload.cjs.md#s-010cc0a6791d64e1>) (ArrowFunction)
+- [checkConversation](<preload.cjs.md#s-ed6887580fea1603>) (ArrowFunction)
+- [pullModel](<preload.cjs.md#s-00f84468ba06ba10>) (ArrowFunction)
+- [pullStatus](<preload.cjs.md#s-0251cd810bc83302>) (ArrowFunction)
+- [cancelPull](<preload.cjs.md#s-f567037a3dd2ca5a>) (ArrowFunction)
+- [onPull](<preload.cjs.md#s-85a3b1a63f6dee53>) (ArrowFunction)
+- [onPull.listener](<preload.cjs.md#s-1826fc74284c63e9>) (ArrowFunction)
+- [onPull.&lt;anonymous@154:14&gt;](<preload.cjs.md#s-2f76b57b00e887b5>) (ArrowFunction)
+- [handshake](<preload.cjs.md#s-ba9d6cca7312905e>) (ArrowFunction)
+- [models](<preload.cjs.md#s-220de116ef98be38>) (ArrowFunction)
+- [checkRemoteModel](<preload.cjs.md#s-fcd9c186adbae31c>) (ArrowFunction)
+- [stopModelChecks](<preload.cjs.md#s-a596d018b93c8593>) (ArrowFunction)
+- [checkNvidiaModel](<preload.cjs.md#s-ed574f6014a93335>) (ArrowFunction)
+- [settings](<preload.cjs.md#s-abbaa3bd66fa4bee>) (ArrowFunction)
+- [saveCredential](<preload.cjs.md#s-07adb678f2f277ef>) (ArrowFunction)
+- [removeCredential](<preload.cjs.md#s-d28889366d069fe3>) (ArrowFunction)
+- [context](<preload.cjs.md#s-5f94654e9e765c2c>) (ArrowFunction)
+- [listConversations](<preload.cjs.md#s-946020acf5c0df4a>) (ArrowFunction)
+- [createConversation](<preload.cjs.md#s-b9452c7a540bf07a>) (ArrowFunction)
+- [renameConversation](<preload.cjs.md#s-132f681d30660566>) (ArrowFunction)
+- [deleteConversation](<preload.cjs.md#s-218ee78769ec8bc5>) (ArrowFunction)
+- [deleteMessage](<preload.cjs.md#s-f6c02d67e66ba21b>) (ArrowFunction)
+- [clearConversations](<preload.cjs.md#s-975a585a455a5ae4>) (ArrowFunction)
+- [resumeConversation](<preload.cjs.md#s-9d317280feec49c6>) (ArrowFunction)
+- [gatewayActivity](<preload.cjs.md#s-c8c25fea3a7e37fa>) (ArrowFunction)
+- [refreshSource](<preload.cjs.md#s-31cae3667dc1fe8a>) (ArrowFunction)
+- [onEvent](<preload.cjs.md#s-9e9324773e932ffc>) (ArrowFunction)
+- [onEvent.listener](<preload.cjs.md#s-e02ad531055ba33c>) (ArrowFunction)
+- [onEvent.&lt;anonymous@177:14&gt;](<preload.cjs.md#s-23136e201a4cc3f9>) (ArrowFunction)
+- [getStatus](<preload.cjs.md#s-bfddeb7c435f0d41>) (ArrowFunction)
+- [listModels](<preload.cjs.md#s-9f5df0e571db504f>) (ArrowFunction)
+- [testModel](<preload.cjs.md#s-d6c9b3e817490be0>) (ArrowFunction)
+- [chat](<preload.cjs.md#s-41931625a8cde4b4>) (ArrowFunction)
+- [cancel](<preload.cjs.md#s-56df37dfde95648a>) (ArrowFunction)
 
 <a id="s-9a713cb8fe9d7cd8"></a>
 
@@ -172,89 +161,78 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [deleteAgent](<preload.cjs.md#s-a8d3a40fd5cf21c2>) — [electron/preload.cjs:99](<../../../../../electron/preload.cjs#L99>)
-- [clearEntityAgentChat](<preload.cjs.md#s-d7a2d212f13065de>) — [electron/preload.cjs:101](<../../../../../electron/preload.cjs#L101>)
-- [engineDefinitions](<preload.cjs.md#s-cd796039c90a29b8>) — [electron/preload.cjs:102](<../../../../../electron/preload.cjs#L102>)
-- [enginePackageCatalog](<preload.cjs.md#s-87ee5e0f428dab4c>) — [electron/preload.cjs:104](<../../../../../electron/preload.cjs#L104>)
-- [listEntityAgents](<preload.cjs.md#s-1786b91eb433ede7>) — [electron/preload.cjs:105](<../../../../../electron/preload.cjs#L105>)
-- [assignEntityAgent](<preload.cjs.md#s-450f0ef91d16573c>) — [electron/preload.cjs:106](<../../../../../electron/preload.cjs#L106>)
-- [removeEntityAgent](<preload.cjs.md#s-99c1df7f495428fc>) — [electron/preload.cjs:107](<../../../../../electron/preload.cjs#L107>)
-- [openEntityAgent](<preload.cjs.md#s-3b36f6c195a90b10>) — [electron/preload.cjs:108](<../../../../../electron/preload.cjs#L108>)
-- [retrieveEntityAgentKnowledge](<preload.cjs.md#s-cd23168aad6afc01>) — [electron/preload.cjs:110](<../../../../../electron/preload.cjs#L110>)
-- [sendEntityAgent](<preload.cjs.md#s-5bb1db9dc87b285e>) — [electron/preload.cjs:111](<../../../../../electron/preload.cjs#L111>)
-- [executeEntityAgent](<preload.cjs.md#s-dbafd5e5a02a38d8>) — [electron/preload.cjs:112](<../../../../../electron/preload.cjs#L112>)
-- [proposeEntityAgent](<preload.cjs.md#s-3763771a70c1bc3f>) — [electron/preload.cjs:113](<../../../../../electron/preload.cjs#L113>)
-- [decideEntityAgentRequest](<preload.cjs.md#s-90f53589f7a87568>) — [electron/preload.cjs:115](<../../../../../electron/preload.cjs#L115>)
-- [engineState](<preload.cjs.md#s-4152e551f6866a15>) — [electron/preload.cjs:116](<../../../../../electron/preload.cjs#L116>)
-- [chooseEngineFolder](<preload.cjs.md#s-eb1aedea7bad502a>) — [electron/preload.cjs:117](<../../../../../electron/preload.cjs#L117>)
-- [probeEngine](<preload.cjs.md#s-de93f71fedd60865>) — [electron/preload.cjs:118](<../../../../../electron/preload.cjs#L118>)
-- [executeEngine](<preload.cjs.md#s-f9b67752f5136258>) — [electron/preload.cjs:119](<../../../../../electron/preload.cjs#L119>)
-- [cancelEngine](<preload.cjs.md#s-6a3127b96542cdf6>) — [electron/preload.cjs:120](<../../../../../electron/preload.cjs#L120>)
-- [openEngineReport](<preload.cjs.md#s-fe1b40e0fd007c28>) — [electron/preload.cjs:121](<../../../../../electron/preload.cjs#L121>)
-- [connectCredential](<preload.cjs.md#s-d92b75ee01fa5ad4>) — [electron/preload.cjs:122](<../../../../../electron/preload.cjs#L122>)
-- [providedModels](<preload.cjs.md#s-20a2a5434cb3f7ff>) — [electron/preload.cjs:123](<../../../../../electron/preload.cjs#L123>)
-- [modelFavorites](<preload.cjs.md#s-fd94cda73d5ed3a7>) — [electron/preload.cjs:124](<../../../../../electron/preload.cjs#L124>)
-- [frontOfficeState](<preload.cjs.md#s-eeea8521212c7ad0>) — [electron/preload.cjs:125](<../../../../../electron/preload.cjs#L125>)
-- [frontOfficeConfig](<preload.cjs.md#s-573e2d92c6f17c18>) — [electron/preload.cjs:126](<../../../../../electron/preload.cjs#L126>)
-- [frontOfficeRefresh](<preload.cjs.md#s-5e9ac333e354a9ae>) — [electron/preload.cjs:128](<../../../../../electron/preload.cjs#L128>)
-- [frontOfficeOverride](<preload.cjs.md#s-1ddd2dab85814ba6>) — [electron/preload.cjs:130](<../../../../../electron/preload.cjs#L130>)
-- [frontOfficeEvidence](<preload.cjs.md#s-0e0710cc47ebc2a1>) — [electron/preload.cjs:132](<../../../../../electron/preload.cjs#L132>)
-- [frontOfficeFavorite](<preload.cjs.md#s-c04af7df8199db75>) — [electron/preload.cjs:134](<../../../../../electron/preload.cjs#L134>)
-- [frontOfficeHealth](<preload.cjs.md#s-74711f9e03dab405>) — [electron/preload.cjs:135](<../../../../../electron/preload.cjs#L135>)
-- [frontOfficeList](<preload.cjs.md#s-98a31dad8d9f200a>) — [electron/preload.cjs:136](<../../../../../electron/preload.cjs#L136>)
-- [frontOfficeRead](<preload.cjs.md#s-93fda9f315c76277>) — [electron/preload.cjs:137](<../../../../../electron/preload.cjs#L137>)
-- [frontOfficeCreate](<preload.cjs.md#s-c67f5149ab93ae3c>) — [electron/preload.cjs:138](<../../../../../electron/preload.cjs#L138>)
-- [frontOfficeDelete](<preload.cjs.md#s-bc6f7aff7e71a8c2>) — [electron/preload.cjs:139](<../../../../../electron/preload.cjs#L139>)
-- [frontOfficeExport](<preload.cjs.md#s-3bbe96423bda6a41>) — [electron/preload.cjs:140](<../../../../../electron/preload.cjs#L140>)
-- [frontOfficeChat](<preload.cjs.md#s-976f248fac148e85>) — [electron/preload.cjs:141](<../../../../../electron/preload.cjs#L141>)
-- [providerUsage](<preload.cjs.md#s-1770d4556dba92b8>) — [electron/preload.cjs:147](<../../../../../electron/preload.cjs#L147>)
-- [openRouterUsage](<preload.cjs.md#s-d3d9813b1fcd5417>) — [electron/preload.cjs:148](<../../../../../electron/preload.cjs#L148>)
-- [getAgent](<preload.cjs.md#s-a5ef30a7d7b0d423>) — [electron/preload.cjs:154](<../../../../../electron/preload.cjs#L154>)
-- [listAgents](<preload.cjs.md#s-dee15a64f1aae54c>) — [electron/preload.cjs:155](<../../../../../electron/preload.cjs#L155>)
-- [createAgent](<preload.cjs.md#s-65fa5f5b33bbfb49>) — [electron/preload.cjs:156](<../../../../../electron/preload.cjs#L156>)
-- [getVaultIdentity](<preload.cjs.md#s-c0a48cc86a801054>) — [electron/preload.cjs:157](<../../../../../electron/preload.cjs#L157>)
-- [saveAgentConstruction](<preload.cjs.md#s-05ffb78c85d5f754>) — [electron/preload.cjs:159](<../../../../../electron/preload.cjs#L159>)
-- [previewConstructionBox](<preload.cjs.md#s-dd01a30bf3b78489>) — [electron/preload.cjs:161](<../../../../../electron/preload.cjs#L161>)
-- [listConstructionFiles](<preload.cjs.md#s-5b12711255f597a8>) — [electron/preload.cjs:162](<../../../../../electron/preload.cjs#L162>)
-- [previewConstructionFile](<preload.cjs.md#s-68bdfcfd57b43f1c>) — [electron/preload.cjs:164](<../../../../../electron/preload.cjs#L164>)
-- [proposeKnowledge](<preload.cjs.md#s-8244edc13d93f3a6>) — [electron/preload.cjs:165](<../../../../../electron/preload.cjs#L165>)
-- [retrieveKnowledge](<preload.cjs.md#s-359af2c22c099a44>) — [electron/preload.cjs:166](<../../../../../electron/preload.cjs#L166>)
-- [saveAgent](<preload.cjs.md#s-d8b7f6facd957cd5>) — [electron/preload.cjs:167](<../../../../../electron/preload.cjs#L167>)
-- [chooseAgentAvatar](<preload.cjs.md#s-2bf2c53bf9968373>) — [electron/preload.cjs:168](<../../../../../electron/preload.cjs#L168>)
-- [chooseAgentBackdrop](<preload.cjs.md#s-9d6922c1cb1cff52>) — [electron/preload.cjs:169](<../../../../../electron/preload.cjs#L169>)
-- [previewBoxSelection](<preload.cjs.md#s-03a062e069a2f5f5>) — [electron/preload.cjs:171](<../../../../../electron/preload.cjs#L171>)
-- [inspectContextBox](<preload.cjs.md#s-f18685333cdb2231>) — [electron/preload.cjs:172](<../../../../../electron/preload.cjs#L172>)
-- [editContextBox](<preload.cjs.md#s-c9da628b339eeeef>) — [electron/preload.cjs:173](<../../../../../electron/preload.cjs#L173>)
-- [switchContextBox](<preload.cjs.md#s-4b1454efaf8cd92b>) — [electron/preload.cjs:174](<../../../../../electron/preload.cjs#L174>)
-- [listContextBoxes](<preload.cjs.md#s-2b79bd7c6a42ac4a>) — [electron/preload.cjs:175](<../../../../../electron/preload.cjs#L175>)
-- [saveContextBox](<preload.cjs.md#s-fe67338ecc567809>) — [electron/preload.cjs:176](<../../../../../electron/preload.cjs#L176>)
-- [renameContextBox](<preload.cjs.md#s-1002221dfe00ed95>) — [electron/preload.cjs:177](<../../../../../electron/preload.cjs#L177>)
-- [checkConversation](<preload.cjs.md#s-d22c45a928d4e8e9>) — [electron/preload.cjs:178](<../../../../../electron/preload.cjs#L178>)
-- [pullModel](<preload.cjs.md#s-bfddeb7c435f0d41>) — [electron/preload.cjs:179](<../../../../../electron/preload.cjs#L179>)
-- [pullStatus](<preload.cjs.md#s-9f5df0e571db504f>) — [electron/preload.cjs:180](<../../../../../electron/preload.cjs#L180>)
-- [cancelPull](<preload.cjs.md#s-6529d945902122fe>) — [electron/preload.cjs:181](<../../../../../electron/preload.cjs#L181>)
-- [models](<preload.cjs.md#s-d80dd0d35f81ea00>) — [electron/preload.cjs:188](<../../../../../electron/preload.cjs#L188>)
-- [checkRemoteModel](<preload.cjs.md#s-441c2534a13fec7f>) — [electron/preload.cjs:189](<../../../../../electron/preload.cjs#L189>)
-- [stopModelChecks](<preload.cjs.md#s-a729879124375d3c>) — [electron/preload.cjs:190](<../../../../../electron/preload.cjs#L190>)
-- [checkNvidiaModel](<preload.cjs.md#s-da89236c09f873a9>) — [electron/preload.cjs:191](<../../../../../electron/preload.cjs#L191>)
-- [settings](<preload.cjs.md#s-0703291104fef272>) — [electron/preload.cjs:192](<../../../../../electron/preload.cjs#L192>)
-- [saveCredential](<preload.cjs.md#s-a13ba2823a8fd597>) — [electron/preload.cjs:193](<../../../../../electron/preload.cjs#L193>)
-- [removeCredential](<preload.cjs.md#s-dd2a236a8e300d13>) — [electron/preload.cjs:194](<../../../../../electron/preload.cjs#L194>)
-- [context](<preload.cjs.md#s-942020597a529f6d>) — [electron/preload.cjs:195](<../../../../../electron/preload.cjs#L195>)
-- [listConversations](<preload.cjs.md#s-e59ff6f671c22c03>) — [electron/preload.cjs:196](<../../../../../electron/preload.cjs#L196>)
-- [createConversation](<preload.cjs.md#s-4b9cf9aa253480de>) — [electron/preload.cjs:197](<../../../../../electron/preload.cjs#L197>)
-- [renameConversation](<preload.cjs.md#s-e5bdc98caf44b79a>) — [electron/preload.cjs:198](<../../../../../electron/preload.cjs#L198>)
-- [deleteConversation](<preload.cjs.md#s-5d1fd8122dbe73a4>) — [electron/preload.cjs:199](<../../../../../electron/preload.cjs#L199>)
-- [deleteMessage](<preload.cjs.md#s-195aa8c8199b8294>) — [electron/preload.cjs:200](<../../../../../electron/preload.cjs#L200>)
-- [clearConversations](<preload.cjs.md#s-0b86fd9e5bac1c71>) — [electron/preload.cjs:201](<../../../../../electron/preload.cjs#L201>)
-- [resumeConversation](<preload.cjs.md#s-3da7206aba17f7d2>) — [electron/preload.cjs:202](<../../../../../electron/preload.cjs#L202>)
-- [gatewayActivity](<preload.cjs.md#s-9ce3f3da055fb8ce>) — [electron/preload.cjs:203](<../../../../../electron/preload.cjs#L203>)
-- [refreshSource](<preload.cjs.md#s-d1ba6790614c985d>) — [electron/preload.cjs:204](<../../../../../electron/preload.cjs#L204>)
-- [getStatus](<preload.cjs.md#s-5cde05d1745ba95a>) — [electron/preload.cjs:210](<../../../../../electron/preload.cjs#L210>)
-- [listModels](<preload.cjs.md#s-8d37f3e271dc2b52>) — [electron/preload.cjs:211](<../../../../../electron/preload.cjs#L211>)
-- [testModel](<preload.cjs.md#s-195ec81d39d79fed>) — [electron/preload.cjs:212](<../../../../../electron/preload.cjs#L212>)
-- [chat](<preload.cjs.md#s-fb493003cd182a1e>) — [electron/preload.cjs:213](<../../../../../electron/preload.cjs#L213>)
-- [cancel](<preload.cjs.md#s-a8f8ef5cd02631ed>) — [electron/preload.cjs:214](<../../../../../electron/preload.cjs#L214>)
+- [deleteAgent](<preload.cjs.md#s-63e11b66c4af4a71>) — [electron/preload.cjs:81](<../../../../../electron/preload.cjs#L81>)
+- [clearEntityAgentChat](<preload.cjs.md#s-b5bc215f14927261>) — [electron/preload.cjs:83](<../../../../../electron/preload.cjs#L83>)
+- [listEntityAgents](<preload.cjs.md#s-0beaf065755fc49a>) — [electron/preload.cjs:84](<../../../../../electron/preload.cjs#L84>)
+- [assignEntityAgent](<preload.cjs.md#s-c5bacc266d0968e1>) — [electron/preload.cjs:85](<../../../../../electron/preload.cjs#L85>)
+- [removeEntityAgent](<preload.cjs.md#s-db01bf6e3be74095>) — [electron/preload.cjs:86](<../../../../../electron/preload.cjs#L86>)
+- [openEntityAgent](<preload.cjs.md#s-ea0aa06c24635de7>) — [electron/preload.cjs:87](<../../../../../electron/preload.cjs#L87>)
+- [retrieveEntityAgentKnowledge](<preload.cjs.md#s-758131e416f836d9>) — [electron/preload.cjs:89](<../../../../../electron/preload.cjs#L89>)
+- [sendEntityAgent](<preload.cjs.md#s-2f2bcfe9067ea36a>) — [electron/preload.cjs:90](<../../../../../electron/preload.cjs#L90>)
+- [connectCredential](<preload.cjs.md#s-a339734a80a1977b>) — [electron/preload.cjs:91](<../../../../../electron/preload.cjs#L91>)
+- [providedModels](<preload.cjs.md#s-ada58f8b5f9453ed>) — [electron/preload.cjs:92](<../../../../../electron/preload.cjs#L92>)
+- [modelFavorites](<preload.cjs.md#s-6a70de7385865e95>) — [electron/preload.cjs:93](<../../../../../electron/preload.cjs#L93>)
+- [frontOfficeState](<preload.cjs.md#s-b49096f943864c7e>) — [electron/preload.cjs:94](<../../../../../electron/preload.cjs#L94>)
+- [frontOfficeConfig](<preload.cjs.md#s-f674a047a7adfe1c>) — [electron/preload.cjs:95](<../../../../../electron/preload.cjs#L95>)
+- [frontOfficeRefresh](<preload.cjs.md#s-b19fb52799f4b086>) — [electron/preload.cjs:97](<../../../../../electron/preload.cjs#L97>)
+- [frontOfficeOverride](<preload.cjs.md#s-8961837e5331089c>) — [electron/preload.cjs:99](<../../../../../electron/preload.cjs#L99>)
+- [frontOfficeEvidence](<preload.cjs.md#s-f3c6937d82c47d47>) — [electron/preload.cjs:101](<../../../../../electron/preload.cjs#L101>)
+- [frontOfficeFavorite](<preload.cjs.md#s-2c46e9654e0966ca>) — [electron/preload.cjs:103](<../../../../../electron/preload.cjs#L103>)
+- [frontOfficeHealth](<preload.cjs.md#s-aca801c67a4d92b0>) — [electron/preload.cjs:104](<../../../../../electron/preload.cjs#L104>)
+- [frontOfficeList](<preload.cjs.md#s-7a4ce0c82d7ecf82>) — [electron/preload.cjs:105](<../../../../../electron/preload.cjs#L105>)
+- [frontOfficeRead](<preload.cjs.md#s-fa55d7f34cfe516d>) — [electron/preload.cjs:106](<../../../../../electron/preload.cjs#L106>)
+- [frontOfficeCreate](<preload.cjs.md#s-99c1df7f495428fc>) — [electron/preload.cjs:107](<../../../../../electron/preload.cjs#L107>)
+- [frontOfficeDelete](<preload.cjs.md#s-6e853af5e89ad3b5>) — [electron/preload.cjs:108](<../../../../../electron/preload.cjs#L108>)
+- [frontOfficeExport](<preload.cjs.md#s-83a939a51a224d5b>) — [electron/preload.cjs:109](<../../../../../electron/preload.cjs#L109>)
+- [frontOfficeChat](<preload.cjs.md#s-4b194937a3697494>) — [electron/preload.cjs:110](<../../../../../electron/preload.cjs#L110>)
+- [providerUsage](<preload.cjs.md#s-706b1f2f6810ec0a>) — [electron/preload.cjs:116](<../../../../../electron/preload.cjs#L116>)
+- [openRouterUsage](<preload.cjs.md#s-939677ffc502f616>) — [electron/preload.cjs:117](<../../../../../electron/preload.cjs#L117>)
+- [getAgent](<preload.cjs.md#s-40349ae3e32301b7>) — [electron/preload.cjs:123](<../../../../../electron/preload.cjs#L123>)
+- [listAgents](<preload.cjs.md#s-e3f6cb581538ffe4>) — [electron/preload.cjs:124](<../../../../../electron/preload.cjs#L124>)
+- [createAgent](<preload.cjs.md#s-0baedb2f15bc84df>) — [electron/preload.cjs:125](<../../../../../electron/preload.cjs#L125>)
+- [getVaultIdentity](<preload.cjs.md#s-7d8cdaf328292b9c>) — [electron/preload.cjs:126](<../../../../../electron/preload.cjs#L126>)
+- [saveAgentConstruction](<preload.cjs.md#s-a27ff3f204790948>) — [electron/preload.cjs:128](<../../../../../electron/preload.cjs#L128>)
+- [previewConstructionBox](<preload.cjs.md#s-3b684ee0c53d91bc>) — [electron/preload.cjs:130](<../../../../../electron/preload.cjs#L130>)
+- [listConstructionFiles](<preload.cjs.md#s-c0c488a4806c324a>) — [electron/preload.cjs:131](<../../../../../electron/preload.cjs#L131>)
+- [previewConstructionFile](<preload.cjs.md#s-34963372b628d0cc>) — [electron/preload.cjs:133](<../../../../../electron/preload.cjs#L133>)
+- [proposeKnowledge](<preload.cjs.md#s-451d8e0f49258c0b>) — [electron/preload.cjs:134](<../../../../../electron/preload.cjs#L134>)
+- [retrieveKnowledge](<preload.cjs.md#s-74711f9e03dab405>) — [electron/preload.cjs:135](<../../../../../electron/preload.cjs#L135>)
+- [saveAgent](<preload.cjs.md#s-6a6ccadbb2aabbf4>) — [electron/preload.cjs:136](<../../../../../electron/preload.cjs#L136>)
+- [chooseAgentAvatar](<preload.cjs.md#s-db145d7e6dc44735>) — [electron/preload.cjs:137](<../../../../../electron/preload.cjs#L137>)
+- [chooseAgentBackdrop](<preload.cjs.md#s-5e8cfa6eab53936f>) — [electron/preload.cjs:138](<../../../../../electron/preload.cjs#L138>)
+- [previewBoxSelection](<preload.cjs.md#s-100ef123af4b0d02>) — [electron/preload.cjs:140](<../../../../../electron/preload.cjs#L140>)
+- [inspectContextBox](<preload.cjs.md#s-406bf21beac8c600>) — [electron/preload.cjs:141](<../../../../../electron/preload.cjs#L141>)
+- [editContextBox](<preload.cjs.md#s-7ec0ee7b6f4613d7>) — [electron/preload.cjs:142](<../../../../../electron/preload.cjs#L142>)
+- [switchContextBox](<preload.cjs.md#s-f35607b2d2f4d019>) — [electron/preload.cjs:143](<../../../../../electron/preload.cjs#L143>)
+- [listContextBoxes](<preload.cjs.md#s-ab2925fc8150a00a>) — [electron/preload.cjs:144](<../../../../../electron/preload.cjs#L144>)
+- [saveContextBox](<preload.cjs.md#s-196626992ec3d0eb>) — [electron/preload.cjs:145](<../../../../../electron/preload.cjs#L145>)
+- [renameContextBox](<preload.cjs.md#s-010cc0a6791d64e1>) — [electron/preload.cjs:146](<../../../../../electron/preload.cjs#L146>)
+- [checkConversation](<preload.cjs.md#s-ed6887580fea1603>) — [electron/preload.cjs:147](<../../../../../electron/preload.cjs#L147>)
+- [pullModel](<preload.cjs.md#s-00f84468ba06ba10>) — [electron/preload.cjs:148](<../../../../../electron/preload.cjs#L148>)
+- [pullStatus](<preload.cjs.md#s-0251cd810bc83302>) — [electron/preload.cjs:149](<../../../../../electron/preload.cjs#L149>)
+- [cancelPull](<preload.cjs.md#s-f567037a3dd2ca5a>) — [electron/preload.cjs:150](<../../../../../electron/preload.cjs#L150>)
+- [models](<preload.cjs.md#s-220de116ef98be38>) — [electron/preload.cjs:157](<../../../../../electron/preload.cjs#L157>)
+- [checkRemoteModel](<preload.cjs.md#s-fcd9c186adbae31c>) — [electron/preload.cjs:158](<../../../../../electron/preload.cjs#L158>)
+- [stopModelChecks](<preload.cjs.md#s-a596d018b93c8593>) — [electron/preload.cjs:159](<../../../../../electron/preload.cjs#L159>)
+- [checkNvidiaModel](<preload.cjs.md#s-ed574f6014a93335>) — [electron/preload.cjs:160](<../../../../../electron/preload.cjs#L160>)
+- [settings](<preload.cjs.md#s-abbaa3bd66fa4bee>) — [electron/preload.cjs:161](<../../../../../electron/preload.cjs#L161>)
+- [saveCredential](<preload.cjs.md#s-07adb678f2f277ef>) — [electron/preload.cjs:162](<../../../../../electron/preload.cjs#L162>)
+- [removeCredential](<preload.cjs.md#s-d28889366d069fe3>) — [electron/preload.cjs:163](<../../../../../electron/preload.cjs#L163>)
+- [context](<preload.cjs.md#s-5f94654e9e765c2c>) — [electron/preload.cjs:164](<../../../../../electron/preload.cjs#L164>)
+- [listConversations](<preload.cjs.md#s-946020acf5c0df4a>) — [electron/preload.cjs:165](<../../../../../electron/preload.cjs#L165>)
+- [createConversation](<preload.cjs.md#s-b9452c7a540bf07a>) — [electron/preload.cjs:166](<../../../../../electron/preload.cjs#L166>)
+- [renameConversation](<preload.cjs.md#s-132f681d30660566>) — [electron/preload.cjs:167](<../../../../../electron/preload.cjs#L167>)
+- [deleteConversation](<preload.cjs.md#s-218ee78769ec8bc5>) — [electron/preload.cjs:168](<../../../../../electron/preload.cjs#L168>)
+- [deleteMessage](<preload.cjs.md#s-f6c02d67e66ba21b>) — [electron/preload.cjs:169](<../../../../../electron/preload.cjs#L169>)
+- [clearConversations](<preload.cjs.md#s-975a585a455a5ae4>) — [electron/preload.cjs:170](<../../../../../electron/preload.cjs#L170>)
+- [resumeConversation](<preload.cjs.md#s-9d317280feec49c6>) — [electron/preload.cjs:171](<../../../../../electron/preload.cjs#L171>)
+- [gatewayActivity](<preload.cjs.md#s-c8c25fea3a7e37fa>) — [electron/preload.cjs:172](<../../../../../electron/preload.cjs#L172>)
+- [refreshSource](<preload.cjs.md#s-31cae3667dc1fe8a>) — [electron/preload.cjs:173](<../../../../../electron/preload.cjs#L173>)
+- [getStatus](<preload.cjs.md#s-bfddeb7c435f0d41>) — [electron/preload.cjs:179](<../../../../../electron/preload.cjs#L179>)
+- [listModels](<preload.cjs.md#s-9f5df0e571db504f>) — [electron/preload.cjs:180](<../../../../../electron/preload.cjs#L180>)
+- [testModel](<preload.cjs.md#s-d6c9b3e817490be0>) — [electron/preload.cjs:181](<../../../../../electron/preload.cjs#L181>)
+- [chat](<preload.cjs.md#s-41931625a8cde4b4>) — [electron/preload.cjs:182](<../../../../../electron/preload.cjs#L182>)
+- [cancel](<preload.cjs.md#s-56df37dfde95648a>) — [electron/preload.cjs:183](<../../../../../electron/preload.cjs#L183>)
 
 Unresolved / external call sites: 2.
 
@@ -533,20 +511,20 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 4.
 
-- &#91; "load", "knowledge-note", "image-preview", "image-knowledge", "image-parse", "image-status", "image-cancel", "tag-search", "tag-index", "tag-associations", "tag-rebuild", "connec — external-or-dynamic-dispatch; [electron/preload.cjs:37](<../../../../../electron/preload.cjs#L37>)
-- Error — external-or-dynamic-dispatch; [electron/preload.cjs:80](<../../../../../electron/preload.cjs#L80>)
-- ipcRenderer.invoke — external-or-dynamic-dispatch; [electron/preload.cjs:81](<../../../../../electron/preload.cjs#L81>)
-- Error — external-or-dynamic-dispatch; [electron/preload.cjs:83](<../../../../../electron/preload.cjs#L83>)
+- &#91; "load", "knowledge-note", "connector-create", "connector-update", "connector-delete", "save", "delete", "list", "assign", "unassign", "reveal", "knowledge-load", "identity-status — external-or-dynamic-dispatch; [electron/preload.cjs:37](<../../../../../electron/preload.cjs#L37>)
+- Error — external-or-dynamic-dispatch; [electron/preload.cjs:62](<../../../../../electron/preload.cjs#L62>)
+- ipcRenderer.invoke — external-or-dynamic-dispatch; [electron/preload.cjs:63](<../../../../../electron/preload.cjs#L63>)
+- Error — external-or-dynamic-dispatch; [electron/preload.cjs:65](<../../../../../electron/preload.cjs#L65>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-6d9eb6d3d3632905"></a>
+<a id="s-03362e45ccc73bba"></a>
 
 ## getState
 
-[electron/preload.cjs:88](<../../../../../electron/preload.cjs#L88>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+[electron/preload.cjs:70](<../../../../../electron/preload.cjs#L70>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -570,17 +548,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- ipcRenderer.invoke — external-or-dynamic-dispatch; [electron/preload.cjs:88](<../../../../../electron/preload.cjs#L88>)
+- ipcRenderer.invoke — external-or-dynamic-dispatch; [electron/preload.cjs:70](<../../../../../electron/preload.cjs#L70>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-11e84739d0d16d15"></a>
+<a id="s-1d28a47e3a216807"></a>
 
 ## create
 
-[electron/preload.cjs:89](<../../../../../electron/preload.cjs#L89>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+[electron/preload.cjs:71](<../../../../../electron/preload.cjs#L71>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -604,17 +582,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- ipcRenderer.invoke — external-or-dynamic-dispatch; [electron/preload.cjs:89](<../../../../../electron/preload.cjs#L89>)
+- ipcRenderer.invoke — external-or-dynamic-dispatch; [electron/preload.cjs:71](<../../../../../electron/preload.cjs#L71>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-09fb0575ad376c83"></a>
+<a id="s-51fc524ff4795a37"></a>
 
 ## rename
 
-[electron/preload.cjs:90](<../../../../../electron/preload.cjs#L90>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+[electron/preload.cjs:72](<../../../../../electron/preload.cjs#L72>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -639,17 +617,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- ipcRenderer.invoke — external-or-dynamic-dispatch; [electron/preload.cjs:90](<../../../../../electron/preload.cjs#L90>)
+- ipcRenderer.invoke — external-or-dynamic-dispatch; [electron/preload.cjs:72](<../../../../../electron/preload.cjs#L72>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-d222325500392b73"></a>
+<a id="s-9c73ad484b78cb4b"></a>
 
 ## delete
 
-[electron/preload.cjs:91](<../../../../../electron/preload.cjs#L91>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+[electron/preload.cjs:73](<../../../../../electron/preload.cjs#L73>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -673,17 +651,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- ipcRenderer.invoke — external-or-dynamic-dispatch; [electron/preload.cjs:91](<../../../../../electron/preload.cjs#L91>)
+- ipcRenderer.invoke — external-or-dynamic-dispatch; [electron/preload.cjs:73](<../../../../../electron/preload.cjs#L73>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-ada58f8b5f9453ed"></a>
+<a id="s-716810df6e00b293"></a>
 
 ## setAssignments
 
-[electron/preload.cjs:92](<../../../../../electron/preload.cjs#L92>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+[electron/preload.cjs:74](<../../../../../electron/preload.cjs#L74>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -709,17 +687,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- ipcRenderer.invoke — external-or-dynamic-dispatch; [electron/preload.cjs:93](<../../../../../electron/preload.cjs#L93>)
+- ipcRenderer.invoke — external-or-dynamic-dispatch; [electron/preload.cjs:75](<../../../../../electron/preload.cjs#L75>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-5cbf8308467a090c"></a>
+<a id="s-be5f055d8d84abce"></a>
 
 ## suggestions
 
-[electron/preload.cjs:94](<../../../../../electron/preload.cjs#L94>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+[electron/preload.cjs:76](<../../../../../electron/preload.cjs#L76>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -743,17 +721,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- ipcRenderer.invoke — external-or-dynamic-dispatch; [electron/preload.cjs:94](<../../../../../electron/preload.cjs#L94>)
+- ipcRenderer.invoke — external-or-dynamic-dispatch; [electron/preload.cjs:76](<../../../../../electron/preload.cjs#L76>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-526fad37fb32712c"></a>
+<a id="s-e3632a8d202837f4"></a>
 
 ## reattach
 
-[electron/preload.cjs:95](<../../../../../electron/preload.cjs#L95>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+[electron/preload.cjs:77](<../../../../../electron/preload.cjs#L77>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -778,17 +756,479 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- ipcRenderer.invoke — external-or-dynamic-dispatch; [electron/preload.cjs:96](<../../../../../electron/preload.cjs#L96>)
+- ipcRenderer.invoke — external-or-dynamic-dispatch; [electron/preload.cjs:78](<../../../../../electron/preload.cjs#L78>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-a8d3a40fd5cf21c2"></a>
+<a id="s-63e11b66c4af4a71"></a>
 
 ## deleteAgent
 
-[electron/preload.cjs:99](<../../../../../electron/preload.cjs#L99>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+[electron/preload.cjs:81](<../../../../../electron/preload.cjs#L81>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| input | any | compiler-inferred | required |
+
+Returns: unknown (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:81](<../../../../../electron/preload.cjs#L81>)
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-b5bc215f14927261"></a>
+
+## clearEntityAgentChat
+
+[electron/preload.cjs:82](<../../../../../electron/preload.cjs#L82>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| input | any | compiler-inferred | required |
+
+Returns: unknown (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:83](<../../../../../electron/preload.cjs#L83>)
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-0beaf065755fc49a"></a>
+
+## listEntityAgents
+
+[electron/preload.cjs:84](<../../../../../electron/preload.cjs#L84>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| input | any | compiler-inferred | required |
+
+Returns: unknown (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:84](<../../../../../electron/preload.cjs#L84>)
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-c5bacc266d0968e1"></a>
+
+## assignEntityAgent
+
+[electron/preload.cjs:85](<../../../../../electron/preload.cjs#L85>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| input | any | compiler-inferred | required |
+
+Returns: unknown (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:85](<../../../../../electron/preload.cjs#L85>)
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-db01bf6e3be74095"></a>
+
+## removeEntityAgent
+
+[electron/preload.cjs:86](<../../../../../electron/preload.cjs#L86>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| input | any | compiler-inferred | required |
+
+Returns: unknown (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:86](<../../../../../electron/preload.cjs#L86>)
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-ea0aa06c24635de7"></a>
+
+## openEntityAgent
+
+[electron/preload.cjs:87](<../../../../../electron/preload.cjs#L87>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| input | any | compiler-inferred | required |
+
+Returns: unknown (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:87](<../../../../../electron/preload.cjs#L87>)
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-758131e416f836d9"></a>
+
+## retrieveEntityAgentKnowledge
+
+[electron/preload.cjs:88](<../../../../../electron/preload.cjs#L88>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| input | any | compiler-inferred | required |
+
+Returns: unknown (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:89](<../../../../../electron/preload.cjs#L89>)
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-2f2bcfe9067ea36a"></a>
+
+## sendEntityAgent
+
+[electron/preload.cjs:90](<../../../../../electron/preload.cjs#L90>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| input | any | compiler-inferred | required |
+
+Returns: unknown (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:90](<../../../../../electron/preload.cjs#L90>)
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-a339734a80a1977b"></a>
+
+## connectCredential
+
+[electron/preload.cjs:91](<../../../../../electron/preload.cjs#L91>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| input | any | compiler-inferred | required |
+
+Returns: unknown (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:91](<../../../../../electron/preload.cjs#L91>)
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-ada58f8b5f9453ed"></a>
+
+## providedModels
+
+[electron/preload.cjs:92](<../../../../../electron/preload.cjs#L92>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| (none) | — | source syntax | — |
+
+Returns: unknown (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:92](<../../../../../electron/preload.cjs#L92>)
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-6a70de7385865e95"></a>
+
+## modelFavorites
+
+[electron/preload.cjs:93](<../../../../../electron/preload.cjs#L93>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| (none) | — | source syntax | — |
+
+Returns: unknown (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:93](<../../../../../electron/preload.cjs#L93>)
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-b49096f943864c7e"></a>
+
+## frontOfficeState
+
+[electron/preload.cjs:94](<../../../../../electron/preload.cjs#L94>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| task | any | compiler-inferred | required |
+
+Returns: unknown (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:94](<../../../../../electron/preload.cjs#L94>)
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-f674a047a7adfe1c"></a>
+
+## frontOfficeConfig
+
+[electron/preload.cjs:95](<../../../../../electron/preload.cjs#L95>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| input | any | compiler-inferred | required |
+
+Returns: unknown (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:95](<../../../../../electron/preload.cjs#L95>)
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-b19fb52799f4b086"></a>
+
+## frontOfficeRefresh
+
+[electron/preload.cjs:96](<../../../../../electron/preload.cjs#L96>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| provider | any | compiler-inferred | required |
+
+Returns: unknown (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:97](<../../../../../electron/preload.cjs#L97>)
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-8961837e5331089c"></a>
+
+## frontOfficeOverride
+
+[electron/preload.cjs:98](<../../../../../electron/preload.cjs#L98>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -817,9 +1257,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-d7a2d212f13065de"></a>
+<a id="s-f3c6937d82c47d47"></a>
 
-## clearEntityAgentChat
+## frontOfficeEvidence
 
 [electron/preload.cjs:100](<../../../../../electron/preload.cjs#L100>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -850,9 +1290,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-cd796039c90a29b8"></a>
+<a id="s-2c46e9654e0966ca"></a>
 
-## engineDefinitions
+## frontOfficeFavorite
 
 [electron/preload.cjs:102](<../../../../../electron/preload.cjs#L102>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -864,13 +1304,13 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| (none) | — | source syntax | — |
+| input | any | compiler-inferred | required |
 
 Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:102](<../../../../../electron/preload.cjs#L102>)
+- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:103](<../../../../../electron/preload.cjs#L103>)
 
 **Called by (statically resolved):**
 
@@ -883,11 +1323,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-87ee5e0f428dab4c"></a>
+<a id="s-aca801c67a4d92b0"></a>
 
-## enginePackageCatalog
+## frontOfficeHealth
 
-[electron/preload.cjs:103](<../../../../../electron/preload.cjs#L103>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+[electron/preload.cjs:104](<../../../../../electron/preload.cjs#L104>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -897,7 +1337,7 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| input | any | compiler-inferred | required |
+| (none) | — | source syntax | — |
 
 Returns: unknown (compiler-inferred). Implementation present.
 
@@ -916,9 +1356,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-1786b91eb433ede7"></a>
+<a id="s-7a4ce0c82d7ecf82"></a>
 
-## listEntityAgents
+## frontOfficeList
 
 [electron/preload.cjs:105](<../../../../../electron/preload.cjs#L105>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -930,7 +1370,7 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| input | any | compiler-inferred | required |
+| (none) | — | source syntax | — |
 
 Returns: unknown (compiler-inferred). Implementation present.
 
@@ -949,9 +1389,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-450f0ef91d16573c"></a>
+<a id="s-fa55d7f34cfe516d"></a>
 
-## assignEntityAgent
+## frontOfficeRead
 
 [electron/preload.cjs:106](<../../../../../electron/preload.cjs#L106>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -963,7 +1403,7 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| input | any | compiler-inferred | required |
+| id | any | compiler-inferred | required |
 
 Returns: unknown (compiler-inferred). Implementation present.
 
@@ -984,7 +1424,7 @@ No direct static call/import association found; coverage unknown.
 
 <a id="s-99c1df7f495428fc"></a>
 
-## removeEntityAgent
+## frontOfficeCreate
 
 [electron/preload.cjs:107](<../../../../../electron/preload.cjs#L107>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -996,7 +1436,7 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| input | any | compiler-inferred | required |
+| (none) | — | source syntax | — |
 
 Returns: unknown (compiler-inferred). Implementation present.
 
@@ -1015,9 +1455,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-3b36f6c195a90b10"></a>
+<a id="s-6e853af5e89ad3b5"></a>
 
-## openEntityAgent
+## frontOfficeDelete
 
 [electron/preload.cjs:108](<../../../../../electron/preload.cjs#L108>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -1029,7 +1469,7 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| input | any | compiler-inferred | required |
+| id | any | compiler-inferred | required |
 
 Returns: unknown (compiler-inferred). Implementation present.
 
@@ -1048,11 +1488,44 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-cd23168aad6afc01"></a>
+<a id="s-83a939a51a224d5b"></a>
 
-## retrieveEntityAgentKnowledge
+## frontOfficeExport
 
 [electron/preload.cjs:109](<../../../../../electron/preload.cjs#L109>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| format | any | compiler-inferred | required |
+
+Returns: unknown (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:109](<../../../../../electron/preload.cjs#L109>)
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-4b194937a3697494"></a>
+
+## frontOfficeChat
+
+[electron/preload.cjs:110](<../../../../../electron/preload.cjs#L110>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1081,9 +1554,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-5bb1db9dc87b285e"></a>
+<a id="s-ce2acfcb3655a639"></a>
 
-## sendEntityAgent
+## onFrontOfficeEvent
 
 [electron/preload.cjs:111](<../../../../../electron/preload.cjs#L111>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -1095,28 +1568,29 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| input | any | compiler-inferred | required |
+| callback | any | compiler-inferred | required |
 
-Returns: unknown (compiler-inferred). Implementation present.
+Returns: () =&gt; any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:111](<../../../../../electron/preload.cjs#L111>)
+No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 0.
+Unresolved / external call sites: 1.
 
+- ipcRenderer.on — external-or-dynamic-dispatch; [electron/preload.cjs:113](<../../../../../electron/preload.cjs#L113>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-dbafd5e5a02a38d8"></a>
+<a id="s-ee4388cb1c50466f"></a>
 
-## executeEntityAgent
+## onFrontOfficeEvent.listener
 
 [electron/preload.cjs:112](<../../../../../electron/preload.cjs#L112>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -1124,65 +1598,34 @@ No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
+Lexical owner: [onFrontOfficeEvent](<preload.cjs.md#s-ce2acfcb3655a639>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| input | any | compiler-inferred | required |
+| _ | any | compiler-inferred | required |
+| value | any | compiler-inferred | required |
 
-Returns: unknown (compiler-inferred). Implementation present.
+Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:112](<../../../../../electron/preload.cjs#L112>)
+No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 0.
+Unresolved / external call sites: 1.
 
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-3763771a70c1bc3f"></a>
-
-## proposeEntityAgent
-
-[electron/preload.cjs:113](<../../../../../electron/preload.cjs#L113>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| input | any | compiler-inferred | required |
-
-Returns: unknown (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:113](<../../../../../electron/preload.cjs#L113>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
+- callback — external-or-dynamic-dispatch; [electron/preload.cjs:112](<../../../../../electron/preload.cjs#L112>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-90f53589f7a87568"></a>
+<a id="s-17cdddf88c5b415e"></a>
 
-## decideEntityAgentRequest
+## onFrontOfficeEvent.&lt;anonymous@114:14&gt;
 
 [electron/preload.cjs:114](<../../../../../electron/preload.cjs#L114>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -1190,32 +1633,33 @@ No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
+Lexical owner: [onFrontOfficeEvent](<preload.cjs.md#s-ce2acfcb3655a639>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| input | any | compiler-inferred | required |
+| (none) | — | source syntax | — |
 
-Returns: unknown (compiler-inferred). Implementation present.
+Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:115](<../../../../../electron/preload.cjs#L115>)
+No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 0.
+Unresolved / external call sites: 1.
 
+- ipcRenderer.removeListener — external-or-dynamic-dispatch; [electron/preload.cjs:114](<../../../../../electron/preload.cjs#L114>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-4152e551f6866a15"></a>
+<a id="s-706b1f2f6810ec0a"></a>
 
-## engineState
+## providerUsage
 
 [electron/preload.cjs:116](<../../../../../electron/preload.cjs#L116>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -1227,7 +1671,7 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| (none) | — | source syntax | — |
+| input | any | compiler-inferred | required |
 
 Returns: unknown (compiler-inferred). Implementation present.
 
@@ -1246,9 +1690,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-eb1aedea7bad502a"></a>
+<a id="s-939677ffc502f616"></a>
 
-## chooseEngineFolder
+## openRouterUsage
 
 [electron/preload.cjs:117](<../../../../../electron/preload.cjs#L117>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -1260,7 +1704,7 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| (none) | — | source syntax | — |
+| input | any | compiler-inferred | required |
 
 Returns: unknown (compiler-inferred). Implementation present.
 
@@ -1279,9 +1723,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-de93f71fedd60865"></a>
+<a id="s-a973e671bf4a27a8"></a>
 
-## probeEngine
+## onUsageChanged
 
 [electron/preload.cjs:118](<../../../../../electron/preload.cjs#L118>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -1293,28 +1737,29 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| (none) | — | source syntax | — |
+| callback | any | compiler-inferred | required |
 
-Returns: unknown (compiler-inferred). Implementation present.
+Returns: () =&gt; any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:118](<../../../../../electron/preload.cjs#L118>)
+No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 0.
+Unresolved / external call sites: 1.
 
+- ipcRenderer.on — external-or-dynamic-dispatch; [electron/preload.cjs:120](<../../../../../electron/preload.cjs#L120>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-f9b67752f5136258"></a>
+<a id="s-759153ec120c473e"></a>
 
-## executeEngine
+## onUsageChanged.listener
 
 [electron/preload.cjs:119](<../../../../../electron/preload.cjs#L119>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -1322,65 +1767,33 @@ No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| input | any | compiler-inferred | required |
-
-Returns: unknown (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:119](<../../../../../electron/preload.cjs#L119>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-6a3127b96542cdf6"></a>
-
-## cancelEngine
-
-[electron/preload.cjs:120](<../../../../../electron/preload.cjs#L120>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
+Lexical owner: [onUsageChanged](<preload.cjs.md#s-a973e671bf4a27a8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
 | (none) | — | source syntax | — |
 
-Returns: unknown (compiler-inferred). Implementation present.
+Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:120](<../../../../../electron/preload.cjs#L120>)
+No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 0.
+Unresolved / external call sites: 1.
 
+- callback — external-or-dynamic-dispatch; [electron/preload.cjs:119](<../../../../../electron/preload.cjs#L119>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-fe1b40e0fd007c28"></a>
+<a id="s-efeb6cfcc9d46531"></a>
 
-## openEngineReport
+## onUsageChanged.&lt;anonymous@121:14&gt;
 
 [electron/preload.cjs:121](<../../../../../electron/preload.cjs#L121>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -1388,65 +1801,33 @@ No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
+Lexical owner: [onUsageChanged](<preload.cjs.md#s-a973e671bf4a27a8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| input | any | compiler-inferred | required |
+| (none) | — | source syntax | — |
 
-Returns: unknown (compiler-inferred). Implementation present.
+Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:121](<../../../../../electron/preload.cjs#L121>)
+No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 0.
+Unresolved / external call sites: 1.
 
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-d92b75ee01fa5ad4"></a>
-
-## connectCredential
-
-[electron/preload.cjs:122](<../../../../../electron/preload.cjs#L122>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| input | any | compiler-inferred | required |
-
-Returns: unknown (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:122](<../../../../../electron/preload.cjs#L122>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
+- ipcRenderer.removeListener — external-or-dynamic-dispatch; [electron/preload.cjs:121](<../../../../../electron/preload.cjs#L121>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-20a2a5434cb3f7ff"></a>
+<a id="s-40349ae3e32301b7"></a>
 
-## providedModels
+## getAgent
 
 [electron/preload.cjs:123](<../../../../../electron/preload.cjs#L123>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -1458,7 +1839,7 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| (none) | — | source syntax | — |
+| id | any | compiler-inferred | required |
 
 Returns: unknown (compiler-inferred). Implementation present.
 
@@ -1477,9 +1858,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-fd94cda73d5ed3a7"></a>
+<a id="s-e3f6cb581538ffe4"></a>
 
-## modelFavorites
+## listAgents
 
 [electron/preload.cjs:124](<../../../../../electron/preload.cjs#L124>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -1510,9 +1891,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-eeea8521212c7ad0"></a>
+<a id="s-0baedb2f15bc84df"></a>
 
-## frontOfficeState
+## createAgent
 
 [electron/preload.cjs:125](<../../../../../electron/preload.cjs#L125>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -1524,7 +1905,7 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| task | any | compiler-inferred | required |
+| input | any | compiler-inferred | required |
 
 Returns: unknown (compiler-inferred). Implementation present.
 
@@ -1543,9 +1924,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-573e2d92c6f17c18"></a>
+<a id="s-7d8cdaf328292b9c"></a>
 
-## frontOfficeConfig
+## getVaultIdentity
 
 [electron/preload.cjs:126](<../../../../../electron/preload.cjs#L126>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -1557,7 +1938,7 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| input | any | compiler-inferred | required |
+| (none) | — | source syntax | — |
 
 Returns: unknown (compiler-inferred). Implementation present.
 
@@ -1576,9 +1957,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-5e9ac333e354a9ae"></a>
+<a id="s-a27ff3f204790948"></a>
 
-## frontOfficeRefresh
+## saveAgentConstruction
 
 [electron/preload.cjs:127](<../../../../../electron/preload.cjs#L127>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -1590,7 +1971,7 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| provider | any | compiler-inferred | required |
+| input | any | compiler-inferred | required |
 
 Returns: unknown (compiler-inferred). Implementation present.
 
@@ -1609,9 +1990,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-1ddd2dab85814ba6"></a>
+<a id="s-3b684ee0c53d91bc"></a>
 
-## frontOfficeOverride
+## previewConstructionBox
 
 [electron/preload.cjs:129](<../../../../../electron/preload.cjs#L129>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -1642,11 +2023,44 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-0e0710cc47ebc2a1"></a>
+<a id="s-c0c488a4806c324a"></a>
 
-## frontOfficeEvidence
+## listConstructionFiles
 
 [electron/preload.cjs:131](<../../../../../electron/preload.cjs#L131>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| (none) | — | source syntax | — |
+
+Returns: unknown (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:131](<../../../../../electron/preload.cjs#L131>)
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-34963372b628d0cc"></a>
+
+## previewConstructionFile
+
+[electron/preload.cjs:132](<../../../../../electron/preload.cjs#L132>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1662,7 +2076,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:132](<../../../../../electron/preload.cjs#L132>)
+- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:133](<../../../../../electron/preload.cjs#L133>)
 
 **Called by (statically resolved):**
 
@@ -1675,11 +2089,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-c04af7df8199db75"></a>
+<a id="s-451d8e0f49258c0b"></a>
 
-## frontOfficeFavorite
+## proposeKnowledge
 
-[electron/preload.cjs:133](<../../../../../electron/preload.cjs#L133>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+[electron/preload.cjs:134](<../../../../../electron/preload.cjs#L134>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1710,7 +2124,7 @@ No direct static call/import association found; coverage unknown.
 
 <a id="s-74711f9e03dab405"></a>
 
-## frontOfficeHealth
+## retrieveKnowledge
 
 [electron/preload.cjs:135](<../../../../../electron/preload.cjs#L135>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -1722,7 +2136,7 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| (none) | — | source syntax | — |
+| input | any | compiler-inferred | required |
 
 Returns: unknown (compiler-inferred). Implementation present.
 
@@ -1741,9 +2155,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-98a31dad8d9f200a"></a>
+<a id="s-6a6ccadbb2aabbf4"></a>
 
-## frontOfficeList
+## saveAgent
 
 [electron/preload.cjs:136](<../../../../../electron/preload.cjs#L136>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -1755,7 +2169,7 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| (none) | — | source syntax | — |
+| input | any | compiler-inferred | required |
 
 Returns: unknown (compiler-inferred). Implementation present.
 
@@ -1774,9 +2188,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-93fda9f315c76277"></a>
+<a id="s-db145d7e6dc44735"></a>
 
-## frontOfficeRead
+## chooseAgentAvatar
 
 [electron/preload.cjs:137](<../../../../../electron/preload.cjs#L137>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -1788,7 +2202,7 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| id | any | compiler-inferred | required |
+| (none) | — | source syntax | — |
 
 Returns: unknown (compiler-inferred). Implementation present.
 
@@ -1807,9 +2221,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-c67f5149ab93ae3c"></a>
+<a id="s-5e8cfa6eab53936f"></a>
 
-## frontOfficeCreate
+## chooseAgentBackdrop
 
 [electron/preload.cjs:138](<../../../../../electron/preload.cjs#L138>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -1821,7 +2235,7 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| (none) | — | source syntax | — |
+| kind | any | compiler-inferred | required |
 
 Returns: unknown (compiler-inferred). Implementation present.
 
@@ -1840,9 +2254,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-bc6f7aff7e71a8c2"></a>
+<a id="s-100ef123af4b0d02"></a>
 
-## frontOfficeDelete
+## previewBoxSelection
 
 [electron/preload.cjs:139](<../../../../../electron/preload.cjs#L139>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -1854,40 +2268,7 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| id | any | compiler-inferred | required |
-
-Returns: unknown (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:139](<../../../../../electron/preload.cjs#L139>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-3bbe96423bda6a41"></a>
-
-## frontOfficeExport
-
-[electron/preload.cjs:140](<../../../../../electron/preload.cjs#L140>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| format | any | compiler-inferred | required |
+| paths | any | compiler-inferred | required |
 
 Returns: unknown (compiler-inferred). Implementation present.
 
@@ -1906,9 +2287,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-976f248fac148e85"></a>
+<a id="s-406bf21beac8c600"></a>
 
-## frontOfficeChat
+## inspectContextBox
 
 [electron/preload.cjs:141](<../../../../../electron/preload.cjs#L141>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -1920,7 +2301,7 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| input | any | compiler-inferred | required |
+| id | any | compiler-inferred | required |
 
 Returns: unknown (compiler-inferred). Implementation present.
 
@@ -1939,9 +2320,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-db712c8f063f2fbd"></a>
+<a id="s-7ec0ee7b6f4613d7"></a>
 
-## onFrontOfficeEvent
+## editContextBox
 
 [electron/preload.cjs:142](<../../../../../electron/preload.cjs#L142>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -1953,29 +2334,28 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| callback | any | compiler-inferred | required |
+| input | any | compiler-inferred | required |
 
-Returns: () =&gt; any (compiler-inferred). Implementation present.
+Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-No resolved sites. This does not prove absence of runtime callers or callees.
+- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:142](<../../../../../electron/preload.cjs#L142>)
 
 **Called by (statically resolved):**
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 1.
+Unresolved / external call sites: 0.
 
-- ipcRenderer.on — external-or-dynamic-dispatch; [electron/preload.cjs:144](<../../../../../electron/preload.cjs#L144>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-d7beef4365453cef"></a>
+<a id="s-f35607b2d2f4d019"></a>
 
-## onFrontOfficeEvent.listener
+## switchContextBox
 
 [electron/preload.cjs:143](<../../../../../electron/preload.cjs#L143>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -1983,34 +2363,65 @@ No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [onFrontOfficeEvent](<preload.cjs.md#s-db712c8f063f2fbd>).
+Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| _ | any | compiler-inferred | required |
-| value | any | compiler-inferred | required |
+| input | any | compiler-inferred | required |
 
-Returns: any (compiler-inferred). Implementation present.
+Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-No resolved sites. This does not prove absence of runtime callers or callees.
+- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:143](<../../../../../electron/preload.cjs#L143>)
 
 **Called by (statically resolved):**
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 1.
+Unresolved / external call sites: 0.
 
-- callback — external-or-dynamic-dispatch; [electron/preload.cjs:143](<../../../../../electron/preload.cjs#L143>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-75b251d961ab3219"></a>
+<a id="s-ab2925fc8150a00a"></a>
 
-## onFrontOfficeEvent.&lt;anonymous@145:14&gt;
+## listContextBoxes
+
+[electron/preload.cjs:144](<../../../../../electron/preload.cjs#L144>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| (none) | — | source syntax | — |
+
+Returns: unknown (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:144](<../../../../../electron/preload.cjs#L144>)
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-196626992ec3d0eb"></a>
+
+## saveContextBox
 
 [electron/preload.cjs:145](<../../../../../electron/preload.cjs#L145>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -2018,33 +2429,65 @@ No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [onFrontOfficeEvent](<preload.cjs.md#s-db712c8f063f2fbd>).
+Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| (none) | — | source syntax | — |
+| input | any | compiler-inferred | required |
 
-Returns: any (compiler-inferred). Implementation present.
+Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-No resolved sites. This does not prove absence of runtime callers or callees.
+- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:145](<../../../../../electron/preload.cjs#L145>)
 
 **Called by (statically resolved):**
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 1.
+Unresolved / external call sites: 0.
 
-- ipcRenderer.removeListener — external-or-dynamic-dispatch; [electron/preload.cjs:145](<../../../../../electron/preload.cjs#L145>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-1770d4556dba92b8"></a>
+<a id="s-010cc0a6791d64e1"></a>
 
-## providerUsage
+## renameContextBox
+
+[electron/preload.cjs:146](<../../../../../electron/preload.cjs#L146>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| input | any | compiler-inferred | required |
+
+Returns: unknown (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:146](<../../../../../electron/preload.cjs#L146>)
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-ed6887580fea1603"></a>
+
+## checkConversation
 
 [electron/preload.cjs:147](<../../../../../electron/preload.cjs#L147>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -2056,7 +2499,7 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| input | any | compiler-inferred | required |
+| id | any | compiler-inferred | required |
 
 Returns: unknown (compiler-inferred). Implementation present.
 
@@ -2075,9 +2518,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-d3d9813b1fcd5417"></a>
+<a id="s-00f84468ba06ba10"></a>
 
-## openRouterUsage
+## pullModel
 
 [electron/preload.cjs:148](<../../../../../electron/preload.cjs#L148>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -2089,7 +2532,7 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| input | any | compiler-inferred | required |
+| model | any | compiler-inferred | required |
 
 Returns: unknown (compiler-inferred). Implementation present.
 
@@ -2108,11 +2551,77 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-fb0dbd2b8742061b"></a>
+<a id="s-0251cd810bc83302"></a>
 
-## onUsageChanged
+## pullStatus
 
 [electron/preload.cjs:149](<../../../../../electron/preload.cjs#L149>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| (none) | — | source syntax | — |
+
+Returns: unknown (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:149](<../../../../../electron/preload.cjs#L149>)
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-f567037a3dd2ca5a"></a>
+
+## cancelPull
+
+[electron/preload.cjs:150](<../../../../../electron/preload.cjs#L150>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| model | any | compiler-inferred | required |
+
+Returns: unknown (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:150](<../../../../../electron/preload.cjs#L150>)
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-85a3b1a63f6dee53"></a>
+
+## onPull
+
+[electron/preload.cjs:151](<../../../../../electron/preload.cjs#L151>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -2136,49 +2645,15 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- ipcRenderer.on — external-or-dynamic-dispatch; [electron/preload.cjs:151](<../../../../../electron/preload.cjs#L151>)
+- ipcRenderer.on — external-or-dynamic-dispatch; [electron/preload.cjs:153](<../../../../../electron/preload.cjs#L153>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-756c50cef8d886b0"></a>
+<a id="s-1826fc74284c63e9"></a>
 
-## onUsageChanged.listener
-
-[electron/preload.cjs:150](<../../../../../electron/preload.cjs#L150>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [onUsageChanged](<preload.cjs.md#s-fb0dbd2b8742061b>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 1.
-
-- callback — external-or-dynamic-dispatch; [electron/preload.cjs:150](<../../../../../electron/preload.cjs#L150>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-ef6970f260b29584"></a>
-
-## onUsageChanged.&lt;anonymous@152:14&gt;
+## onPull.listener
 
 [electron/preload.cjs:152](<../../../../../electron/preload.cjs#L152>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -2186,7 +2661,42 @@ No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [onUsageChanged](<preload.cjs.md#s-fb0dbd2b8742061b>).
+Lexical owner: [onPull](<preload.cjs.md#s-85a3b1a63f6dee53>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| _ | any | compiler-inferred | required |
+| value | any | compiler-inferred | required |
+
+Returns: any (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 1.
+
+- callback — external-or-dynamic-dispatch; [electron/preload.cjs:152](<../../../../../electron/preload.cjs#L152>)
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-2f76b57b00e887b5"></a>
+
+## onPull.&lt;anonymous@154:14&gt;
+
+[electron/preload.cjs:154](<../../../../../electron/preload.cjs#L154>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [onPull](<preload.cjs.md#s-85a3b1a63f6dee53>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2204,81 +2714,15 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- ipcRenderer.removeListener — external-or-dynamic-dispatch; [electron/preload.cjs:152](<../../../../../electron/preload.cjs#L152>)
+- ipcRenderer.removeListener — external-or-dynamic-dispatch; [electron/preload.cjs:154](<../../../../../electron/preload.cjs#L154>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-a5ef30a7d7b0d423"></a>
+<a id="s-ba9d6cca7312905e"></a>
 
-## getAgent
-
-[electron/preload.cjs:154](<../../../../../electron/preload.cjs#L154>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| id | any | compiler-inferred | required |
-
-Returns: unknown (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:154](<../../../../../electron/preload.cjs#L154>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-dee15a64f1aae54c"></a>
-
-## listAgents
-
-[electron/preload.cjs:155](<../../../../../electron/preload.cjs#L155>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: unknown (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:155](<../../../../../electron/preload.cjs#L155>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-65fa5f5b33bbfb49"></a>
-
-## createAgent
+## handshake
 
 [electron/preload.cjs:156](<../../../../../electron/preload.cjs#L156>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -2290,28 +2734,29 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| input | any | compiler-inferred | required |
+| version | any | compiler-inferred | required |
 
-Returns: unknown (compiler-inferred). Implementation present.
+Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:156](<../../../../../electron/preload.cjs#L156>)
+No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 0.
+Unresolved / external call sites: 1.
 
+- ipcRenderer.invoke — external-or-dynamic-dispatch; [electron/preload.cjs:156](<../../../../../electron/preload.cjs#L156>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-c0a48cc86a801054"></a>
+<a id="s-220de116ef98be38"></a>
 
-## getVaultIdentity
+## models
 
 [electron/preload.cjs:157](<../../../../../electron/preload.cjs#L157>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -2342,9 +2787,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-05ffb78c85d5f754"></a>
+<a id="s-fcd9c186adbae31c"></a>
 
-## saveAgentConstruction
+## checkRemoteModel
 
 [electron/preload.cjs:158](<../../../../../electron/preload.cjs#L158>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -2357,6 +2802,39 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
 | input | any | compiler-inferred | required |
+
+Returns: unknown (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:158](<../../../../../electron/preload.cjs#L158>)
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-a596d018b93c8593"></a>
+
+## stopModelChecks
+
+[electron/preload.cjs:159](<../../../../../electron/preload.cjs#L159>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| (none) | — | source syntax | — |
 
 Returns: unknown (compiler-inferred). Implementation present.
 
@@ -2375,11 +2853,44 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-dd01a30bf3b78489"></a>
+<a id="s-ed574f6014a93335"></a>
 
-## previewConstructionBox
+## checkNvidiaModel
 
 [electron/preload.cjs:160](<../../../../../electron/preload.cjs#L160>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| model | any | compiler-inferred | required |
+
+Returns: unknown (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:160](<../../../../../electron/preload.cjs#L160>)
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-abbaa3bd66fa4bee"></a>
+
+## settings
+
+[electron/preload.cjs:161](<../../../../../electron/preload.cjs#L161>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -2408,9 +2919,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-5b12711255f597a8"></a>
+<a id="s-07adb678f2f277ef"></a>
 
-## listConstructionFiles
+## saveCredential
 
 [electron/preload.cjs:162](<../../../../../electron/preload.cjs#L162>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -2422,7 +2933,7 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| (none) | — | source syntax | — |
+| input | any | compiler-inferred | required |
 
 Returns: unknown (compiler-inferred). Implementation present.
 
@@ -2441,11 +2952,44 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-68bdfcfd57b43f1c"></a>
+<a id="s-d28889366d069fe3"></a>
 
-## previewConstructionFile
+## removeCredential
 
 [electron/preload.cjs:163](<../../../../../electron/preload.cjs#L163>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| input | any | compiler-inferred | required |
+
+Returns: unknown (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:163](<../../../../../electron/preload.cjs#L163>)
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-5f94654e9e765c2c"></a>
+
+## context
+
+[electron/preload.cjs:164](<../../../../../electron/preload.cjs#L164>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -2474,9 +3018,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-8244edc13d93f3a6"></a>
+<a id="s-946020acf5c0df4a"></a>
 
-## proposeKnowledge
+## listConversations
 
 [electron/preload.cjs:165](<../../../../../electron/preload.cjs#L165>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -2488,7 +3032,7 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| input | any | compiler-inferred | required |
+| (none) | — | source syntax | — |
 
 Returns: unknown (compiler-inferred). Implementation present.
 
@@ -2507,9 +3051,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-359af2c22c099a44"></a>
+<a id="s-b9452c7a540bf07a"></a>
 
-## retrieveKnowledge
+## createConversation
 
 [electron/preload.cjs:166](<../../../../../electron/preload.cjs#L166>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -2540,9 +3084,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-d8b7f6facd957cd5"></a>
+<a id="s-132f681d30660566"></a>
 
-## saveAgent
+## renameConversation
 
 [electron/preload.cjs:167](<../../../../../electron/preload.cjs#L167>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -2573,9 +3117,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-2bf2c53bf9968373"></a>
+<a id="s-218ee78769ec8bc5"></a>
 
-## chooseAgentAvatar
+## deleteConversation
 
 [electron/preload.cjs:168](<../../../../../electron/preload.cjs#L168>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -2587,7 +3131,7 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| (none) | — | source syntax | — |
+| id | any | compiler-inferred | required |
 
 Returns: unknown (compiler-inferred). Implementation present.
 
@@ -2606,9 +3150,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-9d6922c1cb1cff52"></a>
+<a id="s-f6c02d67e66ba21b"></a>
 
-## chooseAgentBackdrop
+## deleteMessage
 
 [electron/preload.cjs:169](<../../../../../electron/preload.cjs#L169>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -2620,7 +3164,7 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| kind | any | compiler-inferred | required |
+| input | any | compiler-inferred | required |
 
 Returns: unknown (compiler-inferred). Implementation present.
 
@@ -2639,9 +3183,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-03a062e069a2f5f5"></a>
+<a id="s-975a585a455a5ae4"></a>
 
-## previewBoxSelection
+## clearConversations
 
 [electron/preload.cjs:170](<../../../../../electron/preload.cjs#L170>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -2653,7 +3197,40 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| paths | any | compiler-inferred | required |
+| (none) | — | source syntax | — |
+
+Returns: unknown (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:170](<../../../../../electron/preload.cjs#L170>)
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-9d317280feec49c6"></a>
+
+## resumeConversation
+
+[electron/preload.cjs:171](<../../../../../electron/preload.cjs#L171>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| id | any | compiler-inferred | required |
 
 Returns: unknown (compiler-inferred). Implementation present.
 
@@ -2672,9 +3249,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-f18685333cdb2231"></a>
+<a id="s-c8c25fea3a7e37fa"></a>
 
-## inspectContextBox
+## gatewayActivity
 
 [electron/preload.cjs:172](<../../../../../electron/preload.cjs#L172>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -2705,9 +3282,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-c9da628b339eeeef"></a>
+<a id="s-31cae3667dc1fe8a"></a>
 
-## editContextBox
+## refreshSource
 
 [electron/preload.cjs:173](<../../../../../electron/preload.cjs#L173>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -2719,7 +3296,7 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| input | any | compiler-inferred | required |
+| (none) | — | source syntax | — |
 
 Returns: unknown (compiler-inferred). Implementation present.
 
@@ -2738,9 +3315,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-4b1454efaf8cd92b"></a>
+<a id="s-9e9324773e932ffc"></a>
 
-## switchContextBox
+## onEvent
 
 [electron/preload.cjs:174](<../../../../../electron/preload.cjs#L174>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -2752,28 +3329,29 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| input | any | compiler-inferred | required |
+| callback | any | compiler-inferred | required |
 
-Returns: unknown (compiler-inferred). Implementation present.
+Returns: () =&gt; any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:174](<../../../../../electron/preload.cjs#L174>)
+No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 0.
+Unresolved / external call sites: 1.
 
+- ipcRenderer.on — external-or-dynamic-dispatch; [electron/preload.cjs:176](<../../../../../electron/preload.cjs#L176>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-2b79bd7c6a42ac4a"></a>
+<a id="s-e02ad531055ba33c"></a>
 
-## listContextBoxes
+## onEvent.listener
 
 [electron/preload.cjs:175](<../../../../../electron/preload.cjs#L175>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -2781,65 +3359,34 @@ No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
+Lexical owner: [onEvent](<preload.cjs.md#s-9e9324773e932ffc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| (none) | — | source syntax | — |
+| _ | any | compiler-inferred | required |
+| value | any | compiler-inferred | required |
 
-Returns: unknown (compiler-inferred). Implementation present.
+Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:175](<../../../../../electron/preload.cjs#L175>)
+No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 0.
+Unresolved / external call sites: 1.
 
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-fe67338ecc567809"></a>
-
-## saveContextBox
-
-[electron/preload.cjs:176](<../../../../../electron/preload.cjs#L176>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| input | any | compiler-inferred | required |
-
-Returns: unknown (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:176](<../../../../../electron/preload.cjs#L176>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
+- callback — external-or-dynamic-dispatch; [electron/preload.cjs:175](<../../../../../electron/preload.cjs#L175>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-1002221dfe00ed95"></a>
+<a id="s-23136e201a4cc3f9"></a>
 
-## renameContextBox
+## onEvent.&lt;anonymous@177:14&gt;
 
 [electron/preload.cjs:177](<../../../../../electron/preload.cjs#L177>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -2847,57 +3394,25 @@ No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
+Lexical owner: [onEvent](<preload.cjs.md#s-9e9324773e932ffc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| input | any | compiler-inferred | required |
+| (none) | — | source syntax | — |
 
-Returns: unknown (compiler-inferred). Implementation present.
+Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:177](<../../../../../electron/preload.cjs#L177>)
+No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 0.
+Unresolved / external call sites: 1.
 
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-d22c45a928d4e8e9"></a>
-
-## checkConversation
-
-[electron/preload.cjs:178](<../../../../../electron/preload.cjs#L178>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| id | any | compiler-inferred | required |
-
-Returns: unknown (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:178](<../../../../../electron/preload.cjs#L178>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
+- ipcRenderer.removeListener — external-or-dynamic-dispatch; [electron/preload.cjs:177](<../../../../../electron/preload.cjs#L177>)
 
 **Related tests / acceptance harnesses:**
 
@@ -2905,7 +3420,7 @@ No direct static call/import association found; coverage unknown.
 
 <a id="s-bfddeb7c435f0d41"></a>
 
-## pullModel
+## getStatus
 
 [electron/preload.cjs:179](<../../../../../electron/preload.cjs#L179>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -2917,7 +3432,7 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| model | any | compiler-inferred | required |
+| (none) | — | source syntax | — |
 
 Returns: unknown (compiler-inferred). Implementation present.
 
@@ -2938,7 +3453,7 @@ No direct static call/import association found; coverage unknown.
 
 <a id="s-9f5df0e571db504f"></a>
 
-## pullStatus
+## listModels
 
 [electron/preload.cjs:180](<../../../../../electron/preload.cjs#L180>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -2969,9 +3484,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-6529d945902122fe"></a>
+<a id="s-d6c9b3e817490be0"></a>
 
-## cancelPull
+## testModel
 
 [electron/preload.cjs:181](<../../../../../electron/preload.cjs#L181>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -3002,9 +3517,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-cb89d357c40bc4e4"></a>
+<a id="s-41931625a8cde4b4"></a>
 
-## onPull
+## chat
 
 [electron/preload.cjs:182](<../../../../../electron/preload.cjs#L182>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
@@ -3016,183 +3531,13 @@ Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| callback | any | compiler-inferred | required |
-
-Returns: () =&gt; any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 1.
-
-- ipcRenderer.on — external-or-dynamic-dispatch; [electron/preload.cjs:184](<../../../../../electron/preload.cjs#L184>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-5c68649836defb3a"></a>
-
-## onPull.listener
-
-[electron/preload.cjs:183](<../../../../../electron/preload.cjs#L183>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [onPull](<preload.cjs.md#s-cb89d357c40bc4e4>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| _ | any | compiler-inferred | required |
-| value | any | compiler-inferred | required |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 1.
-
-- callback — external-or-dynamic-dispatch; [electron/preload.cjs:183](<../../../../../electron/preload.cjs#L183>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-f1d872aa512ef97d"></a>
-
-## onPull.&lt;anonymous@185:14&gt;
-
-[electron/preload.cjs:185](<../../../../../electron/preload.cjs#L185>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [onPull](<preload.cjs.md#s-cb89d357c40bc4e4>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 1.
-
-- ipcRenderer.removeListener — external-or-dynamic-dispatch; [electron/preload.cjs:185](<../../../../../electron/preload.cjs#L185>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-5cd7596a75e6a6c7"></a>
-
-## handshake
-
-[electron/preload.cjs:187](<../../../../../electron/preload.cjs#L187>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| version | any | compiler-inferred | required |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 1.
-
-- ipcRenderer.invoke — external-or-dynamic-dispatch; [electron/preload.cjs:187](<../../../../../electron/preload.cjs#L187>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-d80dd0d35f81ea00"></a>
-
-## models
-
-[electron/preload.cjs:188](<../../../../../electron/preload.cjs#L188>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: unknown (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:188](<../../../../../electron/preload.cjs#L188>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-441c2534a13fec7f"></a>
-
-## checkRemoteModel
-
-[electron/preload.cjs:189](<../../../../../electron/preload.cjs#L189>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
 | input | any | compiler-inferred | required |
 
 Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:189](<../../../../../electron/preload.cjs#L189>)
+- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:182](<../../../../../electron/preload.cjs#L182>)
 
 **Called by (statically resolved):**
 
@@ -3205,741 +3550,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-a729879124375d3c"></a>
-
-## stopModelChecks
-
-[electron/preload.cjs:190](<../../../../../electron/preload.cjs#L190>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: unknown (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:190](<../../../../../electron/preload.cjs#L190>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-da89236c09f873a9"></a>
-
-## checkNvidiaModel
-
-[electron/preload.cjs:191](<../../../../../electron/preload.cjs#L191>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| model | any | compiler-inferred | required |
-
-Returns: unknown (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:191](<../../../../../electron/preload.cjs#L191>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-0703291104fef272"></a>
-
-## settings
-
-[electron/preload.cjs:192](<../../../../../electron/preload.cjs#L192>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| input | any | compiler-inferred | required |
-
-Returns: unknown (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:192](<../../../../../electron/preload.cjs#L192>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-a13ba2823a8fd597"></a>
-
-## saveCredential
-
-[electron/preload.cjs:193](<../../../../../electron/preload.cjs#L193>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| input | any | compiler-inferred | required |
-
-Returns: unknown (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:193](<../../../../../electron/preload.cjs#L193>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-dd2a236a8e300d13"></a>
-
-## removeCredential
-
-[electron/preload.cjs:194](<../../../../../electron/preload.cjs#L194>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| input | any | compiler-inferred | required |
-
-Returns: unknown (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:194](<../../../../../electron/preload.cjs#L194>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-942020597a529f6d"></a>
-
-## context
-
-[electron/preload.cjs:195](<../../../../../electron/preload.cjs#L195>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| input | any | compiler-inferred | required |
-
-Returns: unknown (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:195](<../../../../../electron/preload.cjs#L195>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-e59ff6f671c22c03"></a>
-
-## listConversations
-
-[electron/preload.cjs:196](<../../../../../electron/preload.cjs#L196>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: unknown (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:196](<../../../../../electron/preload.cjs#L196>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-4b9cf9aa253480de"></a>
-
-## createConversation
-
-[electron/preload.cjs:197](<../../../../../electron/preload.cjs#L197>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| input | any | compiler-inferred | required |
-
-Returns: unknown (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:197](<../../../../../electron/preload.cjs#L197>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-e5bdc98caf44b79a"></a>
-
-## renameConversation
-
-[electron/preload.cjs:198](<../../../../../electron/preload.cjs#L198>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| input | any | compiler-inferred | required |
-
-Returns: unknown (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:198](<../../../../../electron/preload.cjs#L198>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-5d1fd8122dbe73a4"></a>
-
-## deleteConversation
-
-[electron/preload.cjs:199](<../../../../../electron/preload.cjs#L199>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| id | any | compiler-inferred | required |
-
-Returns: unknown (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:199](<../../../../../electron/preload.cjs#L199>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-195aa8c8199b8294"></a>
-
-## deleteMessage
-
-[electron/preload.cjs:200](<../../../../../electron/preload.cjs#L200>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| input | any | compiler-inferred | required |
-
-Returns: unknown (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:200](<../../../../../electron/preload.cjs#L200>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-0b86fd9e5bac1c71"></a>
-
-## clearConversations
-
-[electron/preload.cjs:201](<../../../../../electron/preload.cjs#L201>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: unknown (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:201](<../../../../../electron/preload.cjs#L201>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-3da7206aba17f7d2"></a>
-
-## resumeConversation
-
-[electron/preload.cjs:202](<../../../../../electron/preload.cjs#L202>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| id | any | compiler-inferred | required |
-
-Returns: unknown (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:202](<../../../../../electron/preload.cjs#L202>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-9ce3f3da055fb8ce"></a>
-
-## gatewayActivity
-
-[electron/preload.cjs:203](<../../../../../electron/preload.cjs#L203>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| id | any | compiler-inferred | required |
-
-Returns: unknown (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:203](<../../../../../electron/preload.cjs#L203>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-d1ba6790614c985d"></a>
-
-## refreshSource
-
-[electron/preload.cjs:204](<../../../../../electron/preload.cjs#L204>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: unknown (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:204](<../../../../../electron/preload.cjs#L204>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-d36018c50de9ad21"></a>
-
-## onEvent
-
-[electron/preload.cjs:205](<../../../../../electron/preload.cjs#L205>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| callback | any | compiler-inferred | required |
-
-Returns: () =&gt; any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 1.
-
-- ipcRenderer.on — external-or-dynamic-dispatch; [electron/preload.cjs:207](<../../../../../electron/preload.cjs#L207>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-c14d6e72a63fb6cb"></a>
-
-## onEvent.listener
-
-[electron/preload.cjs:206](<../../../../../electron/preload.cjs#L206>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [onEvent](<preload.cjs.md#s-d36018c50de9ad21>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| _ | any | compiler-inferred | required |
-| value | any | compiler-inferred | required |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 1.
-
-- callback — external-or-dynamic-dispatch; [electron/preload.cjs:206](<../../../../../electron/preload.cjs#L206>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-1ef6aec8eb3b8219"></a>
-
-## onEvent.&lt;anonymous@208:14&gt;
-
-[electron/preload.cjs:208](<../../../../../electron/preload.cjs#L208>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [onEvent](<preload.cjs.md#s-d36018c50de9ad21>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 1.
-
-- ipcRenderer.removeListener — external-or-dynamic-dispatch; [electron/preload.cjs:208](<../../../../../electron/preload.cjs#L208>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-5cde05d1745ba95a"></a>
-
-## getStatus
-
-[electron/preload.cjs:210](<../../../../../electron/preload.cjs#L210>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: unknown (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:210](<../../../../../electron/preload.cjs#L210>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-8d37f3e271dc2b52"></a>
-
-## listModels
-
-[electron/preload.cjs:211](<../../../../../electron/preload.cjs#L211>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: unknown (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:211](<../../../../../electron/preload.cjs#L211>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-195ec81d39d79fed"></a>
-
-## testModel
-
-[electron/preload.cjs:212](<../../../../../electron/preload.cjs#L212>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| model | any | compiler-inferred | required |
-
-Returns: unknown (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:212](<../../../../../electron/preload.cjs#L212>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-fb493003cd182a1e"></a>
-
-## chat
-
-[electron/preload.cjs:213](<../../../../../electron/preload.cjs#L213>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/preload.cjs](<preload.cjs.md#s-9a713cb8fe9d7cd8>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| input | any | compiler-inferred | required |
-
-Returns: unknown (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:213](<../../../../../electron/preload.cjs#L213>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-a8f8ef5cd02631ed"></a>
+<a id="s-56df37dfde95648a"></a>
 
 ## cancel
 
-[electron/preload.cjs:214](<../../../../../electron/preload.cjs#L214>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
+[electron/preload.cjs:183](<../../../../../electron/preload.cjs#L183>) · ArrowFunction · production · [Electron composition and IPC security](<../../../modules/desktop.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -3955,7 +3570,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:214](<../../../../../electron/preload.cjs#L214>)
+- [invokeModel](<preload.cjs.md#s-d0e6ec869ea04381>) — [electron/preload.cjs:183](<../../../../../electron/preload.cjs#L183>)
 
 **Called by (statically resolved):**
 

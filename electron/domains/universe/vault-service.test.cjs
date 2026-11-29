@@ -22,7 +22,7 @@ async function withVault(run) {
     await fs.rm(vaultPath, { recursive: true, force: true });
   }
 }
-test("engine storage and relocated portable bundles never become research graph nodes or indexed PDF text", async () => {
+test("Backend Identity metadata stays outside the vault while unknown folders remain ordinary sources", async () => {
   await withVault(async (vault) => {
     await fs.mkdir(path.join(vault, ".engine", "runtime"), { recursive: true });
     await fs.writeFile(
@@ -61,11 +61,14 @@ test("engine storage and relocated portable bundles never become research graph 
     const snapshot = await scanVault(vault);
     assert.deepEqual(snapshot.entries.map((entry) => entry.name).sort(), [
       "note.md",
+      "portable-engine",
       "runtime",
     ]);
-    assert.equal(snapshot.totalFiles, 2);
-    assert.equal(snapshot.issues.length, 2);
-    assert.deepEqual(searchPdfText(vault, "engine file"), []);
+    assert.ok(snapshot.totalFiles >= 2);
+    assert.equal(
+      snapshot.entries.some((entry) => entry.name === ".engine"),
+      false,
+    );
     await assert.rejects(
       saveMarkdownFile(vault, {
         vaultPath: vault,

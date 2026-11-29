@@ -106,7 +106,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 - [&lt;anonymous@386:98&gt;](<../front-office.test.cjs.md#s-606e02334263c80c>) — [electron/ai/front-office.test.cjs:401](<../../../../../../../electron/ai/front-office.test.cjs#L401>)
 - [&lt;anonymous@386:98&gt;.&lt;anonymous@412:17&gt;](<../front-office.test.cjs.md#s-ddf67b510768ef30>) — [electron/ai/front-office.test.cjs:412](<../../../../../../../electron/ai/front-office.test.cjs#L412>)
 - [&lt;anonymous@386:98&gt;](<../front-office.test.cjs.md#s-606e02334263c80c>) — [electron/ai/front-office.test.cjs:413](<../../../../../../../electron/ai/front-office.test.cjs#L413>)
-- [FrontOfficeService.export](<service.cjs.md#s-679bfddf6b227794>) — [electron/ai/llm-front-office/service.cjs:151](<../../../../../../../electron/ai/llm-front-office/service.cjs#L151>)
+- [FrontOfficeService.export](<service.cjs.md#s-a3bd5746c5880796>) — [electron/ai/llm-front-office/service.cjs:149](<../../../../../../../electron/ai/llm-front-office/service.cjs#L149>)
 - [main](<../../../scripts/front-office-metrics-export.cjs.md#s-e062d24af962a299>) — [scripts/front-office-metrics-export.cjs:30](<../../../../../../../scripts/front-office-metrics-export.cjs#L30>)
 
 Unresolved / external call sites: 8.

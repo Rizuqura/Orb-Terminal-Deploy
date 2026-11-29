@@ -8,17 +8,17 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 
 - [electron/ai/credential-store.cjs](<credential-store.cjs.md#s-51bf10c31e41a7f0>) (Module)
 - [schema](<credential-store.cjs.md#s-d39f126b5538dbe2>) (SchemaBinding)
-- [validateCredentialState](<credential-store.cjs.md#s-f2db6513cc372f52>) (FunctionDeclaration)
-- [CredentialStore](<credential-store.cjs.md#s-90257819fdcf0fd6>) (ClassDeclaration)
-- [CredentialStore.constructor](<credential-store.cjs.md#s-c8610b530f19a67b>) (Constructor)
-- [CredentialStore.available](<credential-store.cjs.md#s-3fa1acaec69ee0d3>) (MethodDeclaration)
-- [CredentialStore.read](<credential-store.cjs.md#s-d15c3cc48d069164>) (MethodDeclaration)
-- [CredentialStore.status](<credential-store.cjs.md#s-2729a6958f70a533>) (MethodDeclaration)
-- [CredentialStore.save](<credential-store.cjs.md#s-b962c2d90c2198fb>) (MethodDeclaration)
-- [CredentialStore.save.&lt;anonymous@96:23&gt;](<credential-store.cjs.md#s-7e005c5bc580859a>) (ArrowFunction)
-- [CredentialStore.remove](<credential-store.cjs.md#s-1a9435f7bfed95f1>) (MethodDeclaration)
-- [CredentialStore.remove.&lt;anonymous@119:23&gt;](<credential-store.cjs.md#s-ae8ee4c2eb5cdd01>) (ArrowFunction)
-- [CredentialStore.get](<credential-store.cjs.md#s-0c057213a95118a0>) (MethodDeclaration)
+- [validateCredentialState](<credential-store.cjs.md#s-731a1033b83097a0>) (FunctionDeclaration)
+- [CredentialStore](<credential-store.cjs.md#s-ceace3674828cd5c>) (ClassDeclaration)
+- [CredentialStore.constructor](<credential-store.cjs.md#s-c3ec2387b1e982dc>) (Constructor)
+- [CredentialStore.available](<credential-store.cjs.md#s-5d79dce1672016ec>) (MethodDeclaration)
+- [CredentialStore.read](<credential-store.cjs.md#s-f2534d2eb1417e1f>) (MethodDeclaration)
+- [CredentialStore.status](<credential-store.cjs.md#s-6deac3cdad9379fd>) (MethodDeclaration)
+- [CredentialStore.save](<credential-store.cjs.md#s-90de1f87bcc17c41>) (MethodDeclaration)
+- [CredentialStore.save.&lt;anonymous@90:23&gt;](<credential-store.cjs.md#s-bbfc70920175a20a>) (ArrowFunction)
+- [CredentialStore.remove](<credential-store.cjs.md#s-0d88914ec492727c>) (MethodDeclaration)
+- [CredentialStore.remove.&lt;anonymous@113:23&gt;](<credential-store.cjs.md#s-51efeca07e433874>) (ArrowFunction)
+- [CredentialStore.get](<credential-store.cjs.md#s-99efcd0ee33c1552>) (MethodDeclaration)
 
 <a id="s-51bf10c31e41a7f0"></a>
 
@@ -72,7 +72,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 28.
+Unresolved / external call sites: 23.
 
 - z .object({ schemaVersion: z.literal(1), gemini: z .string() .max(16384) .regex(/^&#91;A-Za-z0-9+/&#93;+={0,2}$/) .nullable(), }) .extend({ huggingface: z .string() .max(16384) .regex(/^&#91;A — external-or-dynamic-dispatch; [electron/ai/credential-store.cjs:11](<../../../../../../electron/ai/credential-store.cjs#L11>)
 - z .object({ schemaVersion: z.literal(1), gemini: z .string() .max(16384) .regex(/^&#91;A-Za-z0-9+/&#93;+={0,2}$/) .nullable(), }) .extend — external-or-dynamic-dispatch; [electron/ai/credential-store.cjs:11](<../../../../../../electron/ai/credential-store.cjs#L11>)
@@ -82,18 +82,18 @@ Unresolved / external call sites: 28.
 - z .string() .max(16384) .regex — external-or-dynamic-dispatch; [electron/ai/credential-store.cjs:14](<../../../../../../electron/ai/credential-store.cjs#L14>)
 - z .string() .max — external-or-dynamic-dispatch; [electron/ai/credential-store.cjs:14](<../../../../../../electron/ai/credential-store.cjs#L14>)
 - z .string — external-or-dynamic-dispatch; [electron/ai/credential-store.cjs:14](<../../../../../../electron/ai/credential-store.cjs#L14>)
-- 20 additional sites in [symbol-index.json](<../../../symbol-index.json>).
+- 15 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/credential-store.test.cjs:6](<../../../../../../electron/ai/credential-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:15](<../../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L15>) — file-import-only; coverage not established.
 
-<a id="s-f2db6513cc372f52"></a>
+<a id="s-731a1033b83097a0"></a>
 
 ## validateCredentialState
 
-[electron/ai/credential-store.cjs:49](<../../../../../../electron/ai/credential-store.cjs#L49>) · FunctionDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/credential-store.cjs:43](<../../../../../../electron/ai/credential-store.cjs#L43>) · FunctionDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 Validates encrypted storage metadata without decrypting or exposing invalid field values. Used by normal reads and reset preflight; malformed state throws a safe storage error.
 
@@ -111,7 +111,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [ModelRuntimeError.constructor](<../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/credential-store.cjs:52](<../../../../../../electron/ai/credential-store.cjs#L52>)
+- [ModelRuntimeError.constructor](<../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/credential-store.cjs:46](<../../../../../../electron/ai/credential-store.cjs#L46>)
 
 **Called by (statically resolved):**
 
@@ -119,18 +119,18 @@ Returns: any (compiler-inferred). Implementation present.
 
 Unresolved / external call sites: 1.
 
-- schema.safeParse — external-or-dynamic-dispatch; [electron/ai/credential-store.cjs:50](<../../../../../../electron/ai/credential-store.cjs#L50>)
+- schema.safeParse — external-or-dynamic-dispatch; [electron/ai/credential-store.cjs:44](<../../../../../../electron/ai/credential-store.cjs#L44>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/credential-store.test.cjs:6](<../../../../../../electron/ai/credential-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:15](<../../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L15>) — file-import-only; coverage not established.
 
-<a id="s-90257819fdcf0fd6"></a>
+<a id="s-ceace3674828cd5c"></a>
 
 ## CredentialStore
 
-[electron/ai/credential-store.cjs:59](<../../../../../../electron/ai/credential-store.cjs#L59>) · ClassDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/credential-store.cjs:53](<../../../../../../electron/ai/credential-store.cjs#L53>) · ClassDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -156,17 +156,17 @@ Unresolved / external call sites: 0.
 - [electron/ai/credential-store.test.cjs:6](<../../../../../../electron/ai/credential-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:15](<../../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L15>) — file-import-only; coverage not established.
 
-<a id="s-c8610b530f19a67b"></a>
+<a id="s-c3ec2387b1e982dc"></a>
 
 ## CredentialStore.constructor
 
-[electron/ai/credential-store.cjs:60](<../../../../../../electron/ai/credential-store.cjs#L60>) · Constructor · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/credential-store.cjs:54](<../../../../../../electron/ai/credential-store.cjs#L54>) · Constructor · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [CredentialStore](<credential-store.cjs.md#s-90257819fdcf0fd6>).
+Lexical owner: [CredentialStore](<credential-store.cjs.md#s-ceace3674828cd5c>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -177,50 +177,46 @@ Returns: CredentialStore (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [serialQueue](<../core/persistence/json-store.cjs.md#s-a8a605453bc9a09a>) — [electron/ai/credential-store.cjs:63](<../../../../../../electron/ai/credential-store.cjs#L63>)
+- [serialQueue](<../core/persistence/json-store.cjs.md#s-a8a605453bc9a09a>) — [electron/ai/credential-store.cjs:57](<../../../../../../electron/ai/credential-store.cjs#L57>)
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@9:103&gt;](<credential-store.test.cjs.md#s-27d516b1dd4e29d8>) — [electron/ai/credential-store.test.cjs:19](<../../../../../../electron/ai/credential-store.test.cjs#L19>)
-- [&lt;anonymous@9:103&gt;](<credential-store.test.cjs.md#s-27d516b1dd4e29d8>) — [electron/ai/credential-store.test.cjs:30](<../../../../../../electron/ai/credential-store.test.cjs#L30>)
-- [&lt;anonymous@38:111&gt;](<credential-store.test.cjs.md#s-41d9b576a3217edf>) — [electron/ai/credential-store.test.cjs:46](<../../../../../../electron/ai/credential-store.test.cjs#L46>)
-- [&lt;anonymous@38:111&gt;](<credential-store.test.cjs.md#s-41d9b576a3217edf>) — [electron/ai/credential-store.test.cjs:57](<../../../../../../electron/ai/credential-store.test.cjs#L57>)
-- [&lt;anonymous@65:90&gt;](<credential-store.test.cjs.md#s-41942de9f72c69b3>) — [electron/ai/credential-store.test.cjs:73](<../../../../../../electron/ai/credential-store.test.cjs#L73>)
-- [&lt;anonymous@65:90&gt;](<credential-store.test.cjs.md#s-41942de9f72c69b3>) — [electron/ai/credential-store.test.cjs:77](<../../../../../../electron/ai/credential-store.test.cjs#L77>)
-- [&lt;anonymous@117:111&gt;](<credential-store.test.cjs.md#s-71d4ff2d5e585ea6>) — [electron/ai/credential-store.test.cjs:127](<../../../../../../electron/ai/credential-store.test.cjs#L127>)
-- [&lt;anonymous@117:111&gt;](<credential-store.test.cjs.md#s-71d4ff2d5e585ea6>) — [electron/ai/credential-store.test.cjs:137](<../../../../../../electron/ai/credential-store.test.cjs#L137>)
+- [&lt;anonymous@9:111&gt;](<credential-store.test.cjs.md#s-aad1779139eb9465>) — [electron/ai/credential-store.test.cjs:17](<../../../../../../electron/ai/credential-store.test.cjs#L17>)
+- [&lt;anonymous@9:111&gt;](<credential-store.test.cjs.md#s-aad1779139eb9465>) — [electron/ai/credential-store.test.cjs:28](<../../../../../../electron/ai/credential-store.test.cjs#L28>)
+- [&lt;anonymous@36:90&gt;](<credential-store.test.cjs.md#s-974e4ec44b888715>) — [electron/ai/credential-store.test.cjs:44](<../../../../../../electron/ai/credential-store.test.cjs#L44>)
+- [&lt;anonymous@36:90&gt;](<credential-store.test.cjs.md#s-974e4ec44b888715>) — [electron/ai/credential-store.test.cjs:48](<../../../../../../electron/ai/credential-store.test.cjs#L48>)
+- [&lt;anonymous@88:111&gt;](<credential-store.test.cjs.md#s-cf72c2b16faedb2f>) — [electron/ai/credential-store.test.cjs:98](<../../../../../../electron/ai/credential-store.test.cjs#L98>)
+- [&lt;anonymous@88:111&gt;](<credential-store.test.cjs.md#s-cf72c2b16faedb2f>) — [electron/ai/credential-store.test.cjs:108](<../../../../../../electron/ai/credential-store.test.cjs#L108>)
 - [&lt;anonymous@163:22&gt;](<../main.cjs.md#s-2232a6bfcb723f81>) — [electron/main.cjs:225](<../../../../../../electron/main.cjs#L225>)
 - [scripts/nvidia-thinking-probe-main.cjs](<../../scripts/nvidia-thinking-probe-main.cjs.md#s-5c41525186c69ba8>) — [scripts/nvidia-thinking-probe-main.cjs:49](<../../../../../../scripts/nvidia-thinking-probe-main.cjs#L49>)
-- [scripts/provider-rca-main.cjs](<../../scripts/provider-rca-main.cjs.md#s-b21a107abae20886>) — [scripts/provider-rca-main.cjs:51](<../../../../../../scripts/provider-rca-main.cjs#L51>)
+- [scripts/provider-rca-main.cjs](<../../scripts/provider-rca-main.cjs.md#s-b21a107abae20886>) — [scripts/provider-rca-main.cjs:50](<../../../../../../scripts/provider-rca-main.cjs#L50>)
 
 Unresolved / external call sites: 1.
 
-- path.join — external-or-dynamic-dispatch; [electron/ai/credential-store.cjs:61](<../../../../../../electron/ai/credential-store.cjs#L61>)
+- path.join — external-or-dynamic-dispatch; [electron/ai/credential-store.cjs:55](<../../../../../../electron/ai/credential-store.cjs#L55>)
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/credential-store.test.cjs:19](<../../../../../../electron/ai/credential-store.test.cjs#L19>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:30](<../../../../../../electron/ai/credential-store.test.cjs#L30>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:46](<../../../../../../electron/ai/credential-store.test.cjs#L46>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:57](<../../../../../../electron/ai/credential-store.test.cjs#L57>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:73](<../../../../../../electron/ai/credential-store.test.cjs#L73>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:77](<../../../../../../electron/ai/credential-store.test.cjs#L77>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:127](<../../../../../../electron/ai/credential-store.test.cjs#L127>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:137](<../../../../../../electron/ai/credential-store.test.cjs#L137>) — static-call-site; coverage not established.
+- [electron/ai/credential-store.test.cjs:17](<../../../../../../electron/ai/credential-store.test.cjs#L17>) — static-call-site; coverage not established.
+- [electron/ai/credential-store.test.cjs:28](<../../../../../../electron/ai/credential-store.test.cjs#L28>) — static-call-site; coverage not established.
+- [electron/ai/credential-store.test.cjs:44](<../../../../../../electron/ai/credential-store.test.cjs#L44>) — static-call-site; coverage not established.
+- [electron/ai/credential-store.test.cjs:48](<../../../../../../electron/ai/credential-store.test.cjs#L48>) — static-call-site; coverage not established.
+- [electron/ai/credential-store.test.cjs:98](<../../../../../../electron/ai/credential-store.test.cjs#L98>) — static-call-site; coverage not established.
+- [electron/ai/credential-store.test.cjs:108](<../../../../../../electron/ai/credential-store.test.cjs#L108>) — static-call-site; coverage not established.
 - [electron/ai/credential-store.test.cjs:6](<../../../../../../electron/ai/credential-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:15](<../../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L15>) — file-import-only; coverage not established.
 
-<a id="s-3fa1acaec69ee0d3"></a>
+<a id="s-5d79dce1672016ec"></a>
 
 ## CredentialStore.available
 
-[electron/ai/credential-store.cjs:65](<../../../../../../electron/ai/credential-store.cjs#L65>) · MethodDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/credential-store.cjs:59](<../../../../../../electron/ai/credential-store.cjs#L59>) · MethodDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [CredentialStore](<credential-store.cjs.md#s-90257819fdcf0fd6>).
+Lexical owner: [CredentialStore](<credential-store.cjs.md#s-ceace3674828cd5c>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -234,31 +230,31 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [CredentialStore.status](<credential-store.cjs.md#s-2729a6958f70a533>) — [electron/ai/credential-store.cjs:91](<../../../../../../electron/ai/credential-store.cjs#L91>)
-- [CredentialStore.save.&lt;anonymous@96:23&gt;](<credential-store.cjs.md#s-7e005c5bc580859a>) — [electron/ai/credential-store.cjs:97](<../../../../../../electron/ai/credential-store.cjs#L97>)
-- [CredentialStore.get](<credential-store.cjs.md#s-0c057213a95118a0>) — [electron/ai/credential-store.cjs:136](<../../../../../../electron/ai/credential-store.cjs#L136>)
+- [CredentialStore.status](<credential-store.cjs.md#s-6deac3cdad9379fd>) — [electron/ai/credential-store.cjs:85](<../../../../../../electron/ai/credential-store.cjs#L85>)
+- [CredentialStore.save.&lt;anonymous@90:23&gt;](<credential-store.cjs.md#s-bbfc70920175a20a>) — [electron/ai/credential-store.cjs:91](<../../../../../../electron/ai/credential-store.cjs#L91>)
+- [CredentialStore.get](<credential-store.cjs.md#s-99efcd0ee33c1552>) — [electron/ai/credential-store.cjs:130](<../../../../../../electron/ai/credential-store.cjs#L130>)
 
 Unresolved / external call sites: 2.
 
-- this.encryption.isEncryptionAvailable — external-or-dynamic-dispatch; [electron/ai/credential-store.cjs:67](<../../../../../../electron/ai/credential-store.cjs#L67>)
-- this.encryption.getSelectedStorageBackend — external-or-dynamic-dispatch; [electron/ai/credential-store.cjs:68](<../../../../../../electron/ai/credential-store.cjs#L68>)
+- this.encryption.isEncryptionAvailable — external-or-dynamic-dispatch; [electron/ai/credential-store.cjs:61](<../../../../../../electron/ai/credential-store.cjs#L61>)
+- this.encryption.getSelectedStorageBackend — external-or-dynamic-dispatch; [electron/ai/credential-store.cjs:62](<../../../../../../electron/ai/credential-store.cjs#L62>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/credential-store.test.cjs:6](<../../../../../../electron/ai/credential-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:15](<../../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L15>) — file-import-only; coverage not established.
 
-<a id="s-d15c3cc48d069164"></a>
+<a id="s-f2534d2eb1417e1f"></a>
 
 ## CredentialStore.read
 
-[electron/ai/credential-store.cjs:72](<../../../../../../electron/ai/credential-store.cjs#L72>) · MethodDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/credential-store.cjs:66](<../../../../../../electron/ai/credential-store.cjs#L66>) · MethodDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 Reads and validates encrypted configuration without decrypting keys; missing state gets an empty schema and malformed storage produces a content-free error.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [CredentialStore](<credential-store.cjs.md#s-90257819fdcf0fd6>).
+Lexical owner: [CredentialStore](<credential-store.cjs.md#s-ceace3674828cd5c>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -268,37 +264,37 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [readJson](<../core/persistence/json-store.cjs.md#s-7f9e3b493f3ab942>) — [electron/ai/credential-store.cjs:74](<../../../../../../electron/ai/credential-store.cjs#L74>)
-- [ModelRuntimeError.constructor](<../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/credential-store.cjs:80](<../../../../../../electron/ai/credential-store.cjs#L80>)
+- [readJson](<../core/persistence/json-store.cjs.md#s-7f9e3b493f3ab942>) — [electron/ai/credential-store.cjs:68](<../../../../../../electron/ai/credential-store.cjs#L68>)
+- [ModelRuntimeError.constructor](<../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/credential-store.cjs:74](<../../../../../../electron/ai/credential-store.cjs#L74>)
 
 **Called by (statically resolved):**
 
-- [CredentialStore.status](<credential-store.cjs.md#s-2729a6958f70a533>) — [electron/ai/credential-store.cjs:88](<../../../../../../electron/ai/credential-store.cjs#L88>)
-- [CredentialStore.save.&lt;anonymous@96:23&gt;](<credential-store.cjs.md#s-7e005c5bc580859a>) — [electron/ai/credential-store.cjs:102](<../../../../../../electron/ai/credential-store.cjs#L102>)
-- [CredentialStore.remove.&lt;anonymous@119:23&gt;](<credential-store.cjs.md#s-ae8ee4c2eb5cdd01>) — [electron/ai/credential-store.cjs:120](<../../../../../../electron/ai/credential-store.cjs#L120>)
-- [CredentialStore.get](<credential-store.cjs.md#s-0c057213a95118a0>) — [electron/ai/credential-store.cjs:130](<../../../../../../electron/ai/credential-store.cjs#L130>)
-- [&lt;anonymous@117:111&gt;](<credential-store.test.cjs.md#s-71d4ff2d5e585ea6>) — [electron/ai/credential-store.test.cjs:158](<../../../../../../electron/ai/credential-store.test.cjs#L158>)
+- [CredentialStore.status](<credential-store.cjs.md#s-6deac3cdad9379fd>) — [electron/ai/credential-store.cjs:82](<../../../../../../electron/ai/credential-store.cjs#L82>)
+- [CredentialStore.save.&lt;anonymous@90:23&gt;](<credential-store.cjs.md#s-bbfc70920175a20a>) — [electron/ai/credential-store.cjs:96](<../../../../../../electron/ai/credential-store.cjs#L96>)
+- [CredentialStore.remove.&lt;anonymous@113:23&gt;](<credential-store.cjs.md#s-51efeca07e433874>) — [electron/ai/credential-store.cjs:114](<../../../../../../electron/ai/credential-store.cjs#L114>)
+- [CredentialStore.get](<credential-store.cjs.md#s-99efcd0ee33c1552>) — [electron/ai/credential-store.cjs:124](<../../../../../../electron/ai/credential-store.cjs#L124>)
+- [&lt;anonymous@88:111&gt;](<credential-store.test.cjs.md#s-cf72c2b16faedb2f>) — [electron/ai/credential-store.test.cjs:129](<../../../../../../electron/ai/credential-store.test.cjs#L129>)
 
 Unresolved / external call sites: 0.
 
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/credential-store.test.cjs:158](<../../../../../../electron/ai/credential-store.test.cjs#L158>) — static-call-site; coverage not established.
+- [electron/ai/credential-store.test.cjs:129](<../../../../../../electron/ai/credential-store.test.cjs#L129>) — static-call-site; coverage not established.
 - [electron/ai/credential-store.test.cjs:6](<../../../../../../electron/ai/credential-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:15](<../../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L15>) — file-import-only; coverage not established.
 
-<a id="s-2729a6958f70a533"></a>
+<a id="s-6deac3cdad9379fd"></a>
 
 ## CredentialStore.status
 
-[electron/ai/credential-store.cjs:86](<../../../../../../electron/ai/credential-store.cjs#L86>) · MethodDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/credential-store.cjs:80](<../../../../../../electron/ai/credential-store.cjs#L80>) · MethodDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [CredentialStore](<credential-store.cjs.md#s-90257819fdcf0fd6>).
+Lexical owner: [CredentialStore](<credential-store.cjs.md#s-ceace3674828cd5c>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -308,44 +304,42 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [parse](<../shared/validation.cjs.md#s-f29367528a73f24d>) — [electron/ai/credential-store.cjs:87](<../../../../../../electron/ai/credential-store.cjs#L87>)
-- [CredentialStore.read](<credential-store.cjs.md#s-d15c3cc48d069164>) — [electron/ai/credential-store.cjs:88](<../../../../../../electron/ai/credential-store.cjs#L88>)
-- [CredentialStore.available](<credential-store.cjs.md#s-3fa1acaec69ee0d3>) — [electron/ai/credential-store.cjs:91](<../../../../../../electron/ai/credential-store.cjs#L91>)
+- [parse](<../shared/validation.cjs.md#s-f29367528a73f24d>) — [electron/ai/credential-store.cjs:81](<../../../../../../electron/ai/credential-store.cjs#L81>)
+- [CredentialStore.read](<credential-store.cjs.md#s-f2534d2eb1417e1f>) — [electron/ai/credential-store.cjs:82](<../../../../../../electron/ai/credential-store.cjs#L82>)
+- [CredentialStore.available](<credential-store.cjs.md#s-5d79dce1672016ec>) — [electron/ai/credential-store.cjs:85](<../../../../../../electron/ai/credential-store.cjs#L85>)
 
 **Called by (statically resolved):**
 
-- [CredentialStore.save.&lt;anonymous@96:23&gt;](<credential-store.cjs.md#s-7e005c5bc580859a>) — [electron/ai/credential-store.cjs:114](<../../../../../../electron/ai/credential-store.cjs#L114>)
-- [CredentialStore.remove.&lt;anonymous@119:23&gt;](<credential-store.cjs.md#s-ae8ee4c2eb5cdd01>) — [electron/ai/credential-store.cjs:123](<../../../../../../electron/ai/credential-store.cjs#L123>)
-- [&lt;anonymous@9:103&gt;](<credential-store.test.cjs.md#s-27d516b1dd4e29d8>) — [electron/ai/credential-store.test.cjs:35](<../../../../../../electron/ai/credential-store.test.cjs#L35>)
-- [&lt;anonymous@65:90&gt;](<credential-store.test.cjs.md#s-41942de9f72c69b3>) — [electron/ai/credential-store.test.cjs:75](<../../../../../../electron/ai/credential-store.test.cjs#L75>)
-- [&lt;anonymous@117:111&gt;](<credential-store.test.cjs.md#s-71d4ff2d5e585ea6>) — [electron/ai/credential-store.test.cjs:128](<../../../../../../electron/ai/credential-store.test.cjs#L128>)
-- [&lt;anonymous@117:111&gt;](<credential-store.test.cjs.md#s-71d4ff2d5e585ea6>) — [electron/ai/credential-store.test.cjs:156](<../../../../../../electron/ai/credential-store.test.cjs#L156>)
-- [discover](<../../scripts/provider-rca-main.cjs.md#s-e8bb39151ce98975>) — [scripts/provider-rca-main.cjs:114](<../../../../../../scripts/provider-rca-main.cjs#L114>)
+- [CredentialStore.save.&lt;anonymous@90:23&gt;](<credential-store.cjs.md#s-bbfc70920175a20a>) — [electron/ai/credential-store.cjs:108](<../../../../../../electron/ai/credential-store.cjs#L108>)
+- [CredentialStore.remove.&lt;anonymous@113:23&gt;](<credential-store.cjs.md#s-51efeca07e433874>) — [electron/ai/credential-store.cjs:117](<../../../../../../electron/ai/credential-store.cjs#L117>)
+- [&lt;anonymous@36:90&gt;](<credential-store.test.cjs.md#s-974e4ec44b888715>) — [electron/ai/credential-store.test.cjs:46](<../../../../../../electron/ai/credential-store.test.cjs#L46>)
+- [&lt;anonymous@88:111&gt;](<credential-store.test.cjs.md#s-cf72c2b16faedb2f>) — [electron/ai/credential-store.test.cjs:99](<../../../../../../electron/ai/credential-store.test.cjs#L99>)
+- [&lt;anonymous@88:111&gt;](<credential-store.test.cjs.md#s-cf72c2b16faedb2f>) — [electron/ai/credential-store.test.cjs:127](<../../../../../../electron/ai/credential-store.test.cjs#L127>)
+- [discover](<../../scripts/provider-rca-main.cjs.md#s-3166c7d528e2e375>) — [scripts/provider-rca-main.cjs:113](<../../../../../../scripts/provider-rca-main.cjs#L113>)
 
 Unresolved / external call sites: 1.
 
-- Boolean — external-or-dynamic-dispatch; [electron/ai/credential-store.cjs:90](<../../../../../../electron/ai/credential-store.cjs#L90>)
+- Boolean — external-or-dynamic-dispatch; [electron/ai/credential-store.cjs:84](<../../../../../../electron/ai/credential-store.cjs#L84>)
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/credential-store.test.cjs:35](<../../../../../../electron/ai/credential-store.test.cjs#L35>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:75](<../../../../../../electron/ai/credential-store.test.cjs#L75>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:128](<../../../../../../electron/ai/credential-store.test.cjs#L128>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:156](<../../../../../../electron/ai/credential-store.test.cjs#L156>) — static-call-site; coverage not established.
+- [electron/ai/credential-store.test.cjs:46](<../../../../../../electron/ai/credential-store.test.cjs#L46>) — static-call-site; coverage not established.
+- [electron/ai/credential-store.test.cjs:99](<../../../../../../electron/ai/credential-store.test.cjs#L99>) — static-call-site; coverage not established.
+- [electron/ai/credential-store.test.cjs:127](<../../../../../../electron/ai/credential-store.test.cjs#L127>) — static-call-site; coverage not established.
 - [electron/ai/credential-store.test.cjs:6](<../../../../../../electron/ai/credential-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:15](<../../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L15>) — file-import-only; coverage not established.
 
-<a id="s-b962c2d90c2198fb"></a>
+<a id="s-90de1f87bcc17c41"></a>
 
 ## CredentialStore.save
 
-[electron/ai/credential-store.cjs:94](<../../../../../../electron/ai/credential-store.cjs#L94>) · MethodDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/credential-store.cjs:88](<../../../../../../electron/ai/credential-store.cjs#L88>) · MethodDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [CredentialStore](<credential-store.cjs.md#s-90257819fdcf0fd6>).
+Lexical owner: [CredentialStore](<credential-store.cjs.md#s-ceace3674828cd5c>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -355,53 +349,49 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [parseCredential](<schemas.cjs.md#s-b69a42e30e64ae53>) — [electron/ai/credential-store.cjs:95](<../../../../../../electron/ai/credential-store.cjs#L95>)
+- [parseCredential](<schemas.cjs.md#s-b69a42e30e64ae53>) — [electron/ai/credential-store.cjs:89](<../../../../../../electron/ai/credential-store.cjs#L89>)
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@9:103&gt;](<credential-store.test.cjs.md#s-27d516b1dd4e29d8>) — [electron/ai/credential-store.test.cjs:20](<../../../../../../electron/ai/credential-store.test.cjs#L20>)
-- [&lt;anonymous@9:103&gt;](<credential-store.test.cjs.md#s-27d516b1dd4e29d8>) — [electron/ai/credential-store.test.cjs:24](<../../../../../../electron/ai/credential-store.test.cjs#L24>)
-- [&lt;anonymous@38:111&gt;](<credential-store.test.cjs.md#s-41d9b576a3217edf>) — [electron/ai/credential-store.test.cjs:47](<../../../../../../electron/ai/credential-store.test.cjs#L47>)
-- [&lt;anonymous@38:111&gt;](<credential-store.test.cjs.md#s-41d9b576a3217edf>) — [electron/ai/credential-store.test.cjs:48](<../../../../../../electron/ai/credential-store.test.cjs#L48>)
-- [&lt;anonymous@38:111&gt;](<credential-store.test.cjs.md#s-41d9b576a3217edf>) — [electron/ai/credential-store.test.cjs:49](<../../../../../../electron/ai/credential-store.test.cjs#L49>)
-- [&lt;anonymous@65:90&gt;](<credential-store.test.cjs.md#s-41942de9f72c69b3>) — [electron/ai/credential-store.test.cjs:74](<../../../../../../electron/ai/credential-store.test.cjs#L74>)
-- [&lt;anonymous@65:90&gt;](<credential-store.test.cjs.md#s-41942de9f72c69b3>) — [electron/ai/credential-store.test.cjs:76](<../../../../../../electron/ai/credential-store.test.cjs#L76>)
-- [&lt;anonymous@117:111&gt;](<credential-store.test.cjs.md#s-71d4ff2d5e585ea6>) — [electron/ai/credential-store.test.cjs:131](<../../../../../../electron/ai/credential-store.test.cjs#L131>)
-- [&lt;anonymous@117:111&gt;.&lt;anonymous@141:5&gt;](<credential-store.test.cjs.md#s-2577029ac0180e45>) — [electron/ai/credential-store.test.cjs:141](<../../../../../../electron/ai/credential-store.test.cjs#L141>)
-- [&lt;anonymous@117:111&gt;](<credential-store.test.cjs.md#s-71d4ff2d5e585ea6>) — [electron/ai/credential-store.test.cjs:149](<../../../../../../electron/ai/credential-store.test.cjs#L149>)
-- [&lt;anonymous@117:111&gt;](<credential-store.test.cjs.md#s-71d4ff2d5e585ea6>) — [electron/ai/credential-store.test.cjs:163](<../../../../../../electron/ai/credential-store.test.cjs#L163>)
+- [&lt;anonymous@9:111&gt;](<credential-store.test.cjs.md#s-aad1779139eb9465>) — [electron/ai/credential-store.test.cjs:18](<../../../../../../electron/ai/credential-store.test.cjs#L18>)
+- [&lt;anonymous@9:111&gt;](<credential-store.test.cjs.md#s-aad1779139eb9465>) — [electron/ai/credential-store.test.cjs:19](<../../../../../../electron/ai/credential-store.test.cjs#L19>)
+- [&lt;anonymous@9:111&gt;](<credential-store.test.cjs.md#s-aad1779139eb9465>) — [electron/ai/credential-store.test.cjs:20](<../../../../../../electron/ai/credential-store.test.cjs#L20>)
+- [&lt;anonymous@36:90&gt;](<credential-store.test.cjs.md#s-974e4ec44b888715>) — [electron/ai/credential-store.test.cjs:45](<../../../../../../electron/ai/credential-store.test.cjs#L45>)
+- [&lt;anonymous@36:90&gt;](<credential-store.test.cjs.md#s-974e4ec44b888715>) — [electron/ai/credential-store.test.cjs:47](<../../../../../../electron/ai/credential-store.test.cjs#L47>)
+- [&lt;anonymous@88:111&gt;](<credential-store.test.cjs.md#s-cf72c2b16faedb2f>) — [electron/ai/credential-store.test.cjs:102](<../../../../../../electron/ai/credential-store.test.cjs#L102>)
+- [&lt;anonymous@88:111&gt;.&lt;anonymous@112:5&gt;](<credential-store.test.cjs.md#s-7f1a4a9e0ba4a5d9>) — [electron/ai/credential-store.test.cjs:112](<../../../../../../electron/ai/credential-store.test.cjs#L112>)
+- [&lt;anonymous@88:111&gt;](<credential-store.test.cjs.md#s-cf72c2b16faedb2f>) — [electron/ai/credential-store.test.cjs:120](<../../../../../../electron/ai/credential-store.test.cjs#L120>)
+- [&lt;anonymous@88:111&gt;](<credential-store.test.cjs.md#s-cf72c2b16faedb2f>) — [electron/ai/credential-store.test.cjs:134](<../../../../../../electron/ai/credential-store.test.cjs#L134>)
 
 Unresolved / external call sites: 1.
 
-- this.queue — signature-only-candidate; [electron/ai/credential-store.cjs:96](<../../../../../../electron/ai/credential-store.cjs#L96>)
+- this.queue — signature-only-candidate; [electron/ai/credential-store.cjs:90](<../../../../../../electron/ai/credential-store.cjs#L90>)
 
 **Related tests / acceptance harnesses:**
 
+- [electron/ai/credential-store.test.cjs:18](<../../../../../../electron/ai/credential-store.test.cjs#L18>) — static-call-site; coverage not established.
+- [electron/ai/credential-store.test.cjs:19](<../../../../../../electron/ai/credential-store.test.cjs#L19>) — static-call-site; coverage not established.
 - [electron/ai/credential-store.test.cjs:20](<../../../../../../electron/ai/credential-store.test.cjs#L20>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:24](<../../../../../../electron/ai/credential-store.test.cjs#L24>) — static-call-site; coverage not established.
+- [electron/ai/credential-store.test.cjs:45](<../../../../../../electron/ai/credential-store.test.cjs#L45>) — static-call-site; coverage not established.
 - [electron/ai/credential-store.test.cjs:47](<../../../../../../electron/ai/credential-store.test.cjs#L47>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:48](<../../../../../../electron/ai/credential-store.test.cjs#L48>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:49](<../../../../../../electron/ai/credential-store.test.cjs#L49>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:74](<../../../../../../electron/ai/credential-store.test.cjs#L74>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:76](<../../../../../../electron/ai/credential-store.test.cjs#L76>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:131](<../../../../../../electron/ai/credential-store.test.cjs#L131>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:141](<../../../../../../electron/ai/credential-store.test.cjs#L141>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:149](<../../../../../../electron/ai/credential-store.test.cjs#L149>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:163](<../../../../../../electron/ai/credential-store.test.cjs#L163>) — static-call-site; coverage not established.
+- [electron/ai/credential-store.test.cjs:102](<../../../../../../electron/ai/credential-store.test.cjs#L102>) — static-call-site; coverage not established.
+- [electron/ai/credential-store.test.cjs:112](<../../../../../../electron/ai/credential-store.test.cjs#L112>) — static-call-site; coverage not established.
+- [electron/ai/credential-store.test.cjs:120](<../../../../../../electron/ai/credential-store.test.cjs#L120>) — static-call-site; coverage not established.
+- [electron/ai/credential-store.test.cjs:134](<../../../../../../electron/ai/credential-store.test.cjs#L134>) — static-call-site; coverage not established.
 - [electron/ai/credential-store.test.cjs:6](<../../../../../../electron/ai/credential-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:15](<../../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L15>) — file-import-only; coverage not established.
 
-<a id="s-7e005c5bc580859a"></a>
+<a id="s-bbfc70920175a20a"></a>
 
-## CredentialStore.save.&lt;anonymous@96:23&gt;
+## CredentialStore.save.&lt;anonymous@90:23&gt;
 
-[electron/ai/credential-store.cjs:96](<../../../../../../electron/ai/credential-store.cjs#L96>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/credential-store.cjs:90](<../../../../../../electron/ai/credential-store.cjs#L90>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [CredentialStore.save](<credential-store.cjs.md#s-b962c2d90c2198fb>).
+Lexical owner: [CredentialStore.save](<credential-store.cjs.md#s-90de1f87bcc17c41>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -411,12 +401,12 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [CredentialStore.available](<credential-store.cjs.md#s-3fa1acaec69ee0d3>) — [electron/ai/credential-store.cjs:97](<../../../../../../electron/ai/credential-store.cjs#L97>)
-- [ModelRuntimeError.constructor](<../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/credential-store.cjs:98](<../../../../../../electron/ai/credential-store.cjs#L98>)
-- [CredentialStore.read](<credential-store.cjs.md#s-d15c3cc48d069164>) — [electron/ai/credential-store.cjs:102](<../../../../../../electron/ai/credential-store.cjs#L102>)
-- [ModelRuntimeError.constructor](<../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/credential-store.cjs:108](<../../../../../../electron/ai/credential-store.cjs#L108>)
-- [writeJson](<../core/persistence/json-store.cjs.md#s-5030c6156f98dba1>) — [electron/ai/credential-store.cjs:113](<../../../../../../electron/ai/credential-store.cjs#L113>)
-- [CredentialStore.status](<credential-store.cjs.md#s-2729a6958f70a533>) — [electron/ai/credential-store.cjs:114](<../../../../../../electron/ai/credential-store.cjs#L114>)
+- [CredentialStore.available](<credential-store.cjs.md#s-5d79dce1672016ec>) — [electron/ai/credential-store.cjs:91](<../../../../../../electron/ai/credential-store.cjs#L91>)
+- [ModelRuntimeError.constructor](<../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/credential-store.cjs:92](<../../../../../../electron/ai/credential-store.cjs#L92>)
+- [CredentialStore.read](<credential-store.cjs.md#s-f2534d2eb1417e1f>) — [electron/ai/credential-store.cjs:96](<../../../../../../electron/ai/credential-store.cjs#L96>)
+- [ModelRuntimeError.constructor](<../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/credential-store.cjs:102](<../../../../../../electron/ai/credential-store.cjs#L102>)
+- [writeJson](<../core/persistence/json-store.cjs.md#s-5030c6156f98dba1>) — [electron/ai/credential-store.cjs:107](<../../../../../../electron/ai/credential-store.cjs#L107>)
+- [CredentialStore.status](<credential-store.cjs.md#s-6deac3cdad9379fd>) — [electron/ai/credential-store.cjs:108](<../../../../../../electron/ai/credential-store.cjs#L108>)
 
 **Called by (statically resolved):**
 
@@ -424,25 +414,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- this.encryption .encryptString(apiKey) .toString — external-or-dynamic-dispatch; [electron/ai/credential-store.cjs:104](<../../../../../../electron/ai/credential-store.cjs#L104>)
-- this.encryption .encryptString — external-or-dynamic-dispatch; [electron/ai/credential-store.cjs:104](<../../../../../../electron/ai/credential-store.cjs#L104>)
+- this.encryption .encryptString(apiKey) .toString — external-or-dynamic-dispatch; [electron/ai/credential-store.cjs:98](<../../../../../../electron/ai/credential-store.cjs#L98>)
+- this.encryption .encryptString — external-or-dynamic-dispatch; [electron/ai/credential-store.cjs:98](<../../../../../../electron/ai/credential-store.cjs#L98>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/credential-store.test.cjs:6](<../../../../../../electron/ai/credential-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:15](<../../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L15>) — file-import-only; coverage not established.
 
-<a id="s-1a9435f7bfed95f1"></a>
+<a id="s-0d88914ec492727c"></a>
 
 ## CredentialStore.remove
 
-[electron/ai/credential-store.cjs:117](<../../../../../../electron/ai/credential-store.cjs#L117>) · MethodDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/credential-store.cjs:111](<../../../../../../electron/ai/credential-store.cjs#L111>) · MethodDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [CredentialStore](<credential-store.cjs.md#s-90257819fdcf0fd6>).
+Lexical owner: [CredentialStore](<credential-store.cjs.md#s-ceace3674828cd5c>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -452,39 +442,37 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [parse](<../shared/validation.cjs.md#s-f29367528a73f24d>) — [electron/ai/credential-store.cjs:118](<../../../../../../electron/ai/credential-store.cjs#L118>)
+- [parse](<../shared/validation.cjs.md#s-f29367528a73f24d>) — [electron/ai/credential-store.cjs:112](<../../../../../../electron/ai/credential-store.cjs#L112>)
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@9:103&gt;](<credential-store.test.cjs.md#s-27d516b1dd4e29d8>) — [electron/ai/credential-store.test.cjs:33](<../../../../../../electron/ai/credential-store.test.cjs#L33>)
-- [&lt;anonymous@38:111&gt;](<credential-store.test.cjs.md#s-41d9b576a3217edf>) — [electron/ai/credential-store.test.cjs:59](<../../../../../../electron/ai/credential-store.test.cjs#L59>)
-- [&lt;anonymous@65:90&gt;](<credential-store.test.cjs.md#s-41942de9f72c69b3>) — [electron/ai/credential-store.test.cjs:84](<../../../../../../electron/ai/credential-store.test.cjs#L84>)
-- [&lt;anonymous@117:111&gt;](<credential-store.test.cjs.md#s-71d4ff2d5e585ea6>) — [electron/ai/credential-store.test.cjs:155](<../../../../../../electron/ai/credential-store.test.cjs#L155>)
+- [&lt;anonymous@9:111&gt;](<credential-store.test.cjs.md#s-aad1779139eb9465>) — [electron/ai/credential-store.test.cjs:30](<../../../../../../electron/ai/credential-store.test.cjs#L30>)
+- [&lt;anonymous@36:90&gt;](<credential-store.test.cjs.md#s-974e4ec44b888715>) — [electron/ai/credential-store.test.cjs:55](<../../../../../../electron/ai/credential-store.test.cjs#L55>)
+- [&lt;anonymous@88:111&gt;](<credential-store.test.cjs.md#s-cf72c2b16faedb2f>) — [electron/ai/credential-store.test.cjs:126](<../../../../../../electron/ai/credential-store.test.cjs#L126>)
 
 Unresolved / external call sites: 1.
 
-- this.queue — signature-only-candidate; [electron/ai/credential-store.cjs:119](<../../../../../../electron/ai/credential-store.cjs#L119>)
+- this.queue — signature-only-candidate; [electron/ai/credential-store.cjs:113](<../../../../../../electron/ai/credential-store.cjs#L113>)
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/credential-store.test.cjs:33](<../../../../../../electron/ai/credential-store.test.cjs#L33>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:59](<../../../../../../electron/ai/credential-store.test.cjs#L59>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:84](<../../../../../../electron/ai/credential-store.test.cjs#L84>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:155](<../../../../../../electron/ai/credential-store.test.cjs#L155>) — static-call-site; coverage not established.
+- [electron/ai/credential-store.test.cjs:30](<../../../../../../electron/ai/credential-store.test.cjs#L30>) — static-call-site; coverage not established.
+- [electron/ai/credential-store.test.cjs:55](<../../../../../../electron/ai/credential-store.test.cjs#L55>) — static-call-site; coverage not established.
+- [electron/ai/credential-store.test.cjs:126](<../../../../../../electron/ai/credential-store.test.cjs#L126>) — static-call-site; coverage not established.
 - [electron/ai/credential-store.test.cjs:6](<../../../../../../electron/ai/credential-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:15](<../../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L15>) — file-import-only; coverage not established.
 
-<a id="s-ae8ee4c2eb5cdd01"></a>
+<a id="s-51efeca07e433874"></a>
 
-## CredentialStore.remove.&lt;anonymous@119:23&gt;
+## CredentialStore.remove.&lt;anonymous@113:23&gt;
 
-[electron/ai/credential-store.cjs:119](<../../../../../../electron/ai/credential-store.cjs#L119>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/credential-store.cjs:113](<../../../../../../electron/ai/credential-store.cjs#L113>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [CredentialStore.remove](<credential-store.cjs.md#s-1a9435f7bfed95f1>).
+Lexical owner: [CredentialStore.remove](<credential-store.cjs.md#s-0d88914ec492727c>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -494,9 +482,9 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [CredentialStore.read](<credential-store.cjs.md#s-d15c3cc48d069164>) — [electron/ai/credential-store.cjs:120](<../../../../../../electron/ai/credential-store.cjs#L120>)
-- [writeJson](<../core/persistence/json-store.cjs.md#s-5030c6156f98dba1>) — [electron/ai/credential-store.cjs:122](<../../../../../../electron/ai/credential-store.cjs#L122>)
-- [CredentialStore.status](<credential-store.cjs.md#s-2729a6958f70a533>) — [electron/ai/credential-store.cjs:123](<../../../../../../electron/ai/credential-store.cjs#L123>)
+- [CredentialStore.read](<credential-store.cjs.md#s-f2534d2eb1417e1f>) — [electron/ai/credential-store.cjs:114](<../../../../../../electron/ai/credential-store.cjs#L114>)
+- [writeJson](<../core/persistence/json-store.cjs.md#s-5030c6156f98dba1>) — [electron/ai/credential-store.cjs:116](<../../../../../../electron/ai/credential-store.cjs#L116>)
+- [CredentialStore.status](<credential-store.cjs.md#s-6deac3cdad9379fd>) — [electron/ai/credential-store.cjs:117](<../../../../../../electron/ai/credential-store.cjs#L117>)
 
 **Called by (statically resolved):**
 
@@ -510,17 +498,17 @@ Unresolved / external call sites: 0.
 - [electron/ai/credential-store.test.cjs:6](<../../../../../../electron/ai/credential-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:15](<../../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L15>) — file-import-only; coverage not established.
 
-<a id="s-0c057213a95118a0"></a>
+<a id="s-99efcd0ee33c1552"></a>
 
 ## CredentialStore.get
 
-[electron/ai/credential-store.cjs:128](<../../../../../../electron/ai/credential-store.cjs#L128>) · MethodDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/credential-store.cjs:122](<../../../../../../electron/ai/credential-store.cjs#L122>) · MethodDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 Decrypts only the selected provider key through OS storage; missing or invalid credentials fail without returning ciphertext or parser details.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [CredentialStore](<credential-store.cjs.md#s-90257819fdcf0fd6>).
+Lexical owner: [CredentialStore](<credential-store.cjs.md#s-ceace3674828cd5c>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -530,50 +518,46 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [parse](<../shared/validation.cjs.md#s-f29367528a73f24d>) — [electron/ai/credential-store.cjs:129](<../../../../../../electron/ai/credential-store.cjs#L129>)
-- [CredentialStore.read](<credential-store.cjs.md#s-d15c3cc48d069164>) — [electron/ai/credential-store.cjs:130](<../../../../../../electron/ai/credential-store.cjs#L130>)
-- [ModelRuntimeError.constructor](<../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/credential-store.cjs:132](<../../../../../../electron/ai/credential-store.cjs#L132>)
-- [CredentialStore.available](<credential-store.cjs.md#s-3fa1acaec69ee0d3>) — [electron/ai/credential-store.cjs:136](<../../../../../../electron/ai/credential-store.cjs#L136>)
-- [ModelRuntimeError.constructor](<../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/credential-store.cjs:137](<../../../../../../electron/ai/credential-store.cjs#L137>)
-- [parse](<../shared/validation.cjs.md#s-f29367528a73f24d>) — [electron/ai/credential-store.cjs:142](<../../../../../../electron/ai/credential-store.cjs#L142>)
-- [ModelRuntimeError.constructor](<../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/credential-store.cjs:149](<../../../../../../electron/ai/credential-store.cjs#L149>)
+- [parse](<../shared/validation.cjs.md#s-f29367528a73f24d>) — [electron/ai/credential-store.cjs:123](<../../../../../../electron/ai/credential-store.cjs#L123>)
+- [CredentialStore.read](<credential-store.cjs.md#s-f2534d2eb1417e1f>) — [electron/ai/credential-store.cjs:124](<../../../../../../electron/ai/credential-store.cjs#L124>)
+- [ModelRuntimeError.constructor](<../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/credential-store.cjs:126](<../../../../../../electron/ai/credential-store.cjs#L126>)
+- [CredentialStore.available](<credential-store.cjs.md#s-5d79dce1672016ec>) — [electron/ai/credential-store.cjs:130](<../../../../../../electron/ai/credential-store.cjs#L130>)
+- [ModelRuntimeError.constructor](<../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/credential-store.cjs:131](<../../../../../../electron/ai/credential-store.cjs#L131>)
+- [parse](<../shared/validation.cjs.md#s-f29367528a73f24d>) — [electron/ai/credential-store.cjs:136](<../../../../../../electron/ai/credential-store.cjs#L136>)
+- [ModelRuntimeError.constructor](<../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/credential-store.cjs:143](<../../../../../../electron/ai/credential-store.cjs#L143>)
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@9:103&gt;](<credential-store.test.cjs.md#s-27d516b1dd4e29d8>) — [electron/ai/credential-store.test.cjs:30](<../../../../../../electron/ai/credential-store.test.cjs#L30>)
-- [&lt;anonymous@9:103&gt;](<credential-store.test.cjs.md#s-27d516b1dd4e29d8>) — [electron/ai/credential-store.test.cjs:34](<../../../../../../electron/ai/credential-store.test.cjs#L34>)
-- [&lt;anonymous@38:111&gt;](<credential-store.test.cjs.md#s-41d9b576a3217edf>) — [electron/ai/credential-store.test.cjs:58](<../../../../../../electron/ai/credential-store.test.cjs#L58>)
-- [&lt;anonymous@38:111&gt;](<credential-store.test.cjs.md#s-41d9b576a3217edf>) — [electron/ai/credential-store.test.cjs:60](<../../../../../../electron/ai/credential-store.test.cjs#L60>)
-- [&lt;anonymous@38:111&gt;](<credential-store.test.cjs.md#s-41d9b576a3217edf>) — [electron/ai/credential-store.test.cjs:61](<../../../../../../electron/ai/credential-store.test.cjs#L61>)
-- [&lt;anonymous@38:111&gt;](<credential-store.test.cjs.md#s-41d9b576a3217edf>) — [electron/ai/credential-store.test.cjs:62](<../../../../../../electron/ai/credential-store.test.cjs#L62>)
-- [&lt;anonymous@65:90&gt;](<credential-store.test.cjs.md#s-41942de9f72c69b3>) — [electron/ai/credential-store.test.cjs:78](<../../../../../../electron/ai/credential-store.test.cjs#L78>)
-- [&lt;anonymous@65:90&gt;](<credential-store.test.cjs.md#s-41942de9f72c69b3>) — [electron/ai/credential-store.test.cjs:79](<../../../../../../electron/ai/credential-store.test.cjs#L79>)
-- [&lt;anonymous@65:90&gt;](<credential-store.test.cjs.md#s-41942de9f72c69b3>) — [electron/ai/credential-store.test.cjs:85](<../../../../../../electron/ai/credential-store.test.cjs#L85>)
-- [&lt;anonymous@65:90&gt;](<credential-store.test.cjs.md#s-41942de9f72c69b3>) — [electron/ai/credential-store.test.cjs:86](<../../../../../../electron/ai/credential-store.test.cjs#L86>)
-- [&lt;anonymous@117:111&gt;](<credential-store.test.cjs.md#s-71d4ff2d5e585ea6>) — [electron/ai/credential-store.test.cjs:129](<../../../../../../electron/ai/credential-store.test.cjs#L129>)
-- [&lt;anonymous@117:111&gt;](<credential-store.test.cjs.md#s-71d4ff2d5e585ea6>) — [electron/ai/credential-store.test.cjs:137](<../../../../../../electron/ai/credential-store.test.cjs#L137>)
-- [&lt;anonymous@117:111&gt;](<credential-store.test.cjs.md#s-71d4ff2d5e585ea6>) — [electron/ai/credential-store.test.cjs:154](<../../../../../../electron/ai/credential-store.test.cjs#L154>)
-- [discover](<../../scripts/provider-rca-main.cjs.md#s-e8bb39151ce98975>) — [scripts/provider-rca-main.cjs:125](<../../../../../../scripts/provider-rca-main.cjs#L125>)
+- [&lt;anonymous@9:111&gt;](<credential-store.test.cjs.md#s-aad1779139eb9465>) — [electron/ai/credential-store.test.cjs:29](<../../../../../../electron/ai/credential-store.test.cjs#L29>)
+- [&lt;anonymous@9:111&gt;](<credential-store.test.cjs.md#s-aad1779139eb9465>) — [electron/ai/credential-store.test.cjs:31](<../../../../../../electron/ai/credential-store.test.cjs#L31>)
+- [&lt;anonymous@9:111&gt;](<credential-store.test.cjs.md#s-aad1779139eb9465>) — [electron/ai/credential-store.test.cjs:32](<../../../../../../electron/ai/credential-store.test.cjs#L32>)
+- [&lt;anonymous@9:111&gt;](<credential-store.test.cjs.md#s-aad1779139eb9465>) — [electron/ai/credential-store.test.cjs:33](<../../../../../../electron/ai/credential-store.test.cjs#L33>)
+- [&lt;anonymous@36:90&gt;](<credential-store.test.cjs.md#s-974e4ec44b888715>) — [electron/ai/credential-store.test.cjs:49](<../../../../../../electron/ai/credential-store.test.cjs#L49>)
+- [&lt;anonymous@36:90&gt;](<credential-store.test.cjs.md#s-974e4ec44b888715>) — [electron/ai/credential-store.test.cjs:50](<../../../../../../electron/ai/credential-store.test.cjs#L50>)
+- [&lt;anonymous@36:90&gt;](<credential-store.test.cjs.md#s-974e4ec44b888715>) — [electron/ai/credential-store.test.cjs:56](<../../../../../../electron/ai/credential-store.test.cjs#L56>)
+- [&lt;anonymous@36:90&gt;](<credential-store.test.cjs.md#s-974e4ec44b888715>) — [electron/ai/credential-store.test.cjs:57](<../../../../../../electron/ai/credential-store.test.cjs#L57>)
+- [&lt;anonymous@88:111&gt;](<credential-store.test.cjs.md#s-cf72c2b16faedb2f>) — [electron/ai/credential-store.test.cjs:100](<../../../../../../electron/ai/credential-store.test.cjs#L100>)
+- [&lt;anonymous@88:111&gt;](<credential-store.test.cjs.md#s-cf72c2b16faedb2f>) — [electron/ai/credential-store.test.cjs:108](<../../../../../../electron/ai/credential-store.test.cjs#L108>)
+- [&lt;anonymous@88:111&gt;](<credential-store.test.cjs.md#s-cf72c2b16faedb2f>) — [electron/ai/credential-store.test.cjs:125](<../../../../../../electron/ai/credential-store.test.cjs#L125>)
+- [discover](<../../scripts/provider-rca-main.cjs.md#s-3166c7d528e2e375>) — [scripts/provider-rca-main.cjs:124](<../../../../../../scripts/provider-rca-main.cjs#L124>)
 
 Unresolved / external call sites: 2.
 
-- this.encryption.decryptString — external-or-dynamic-dispatch; [electron/ai/credential-store.cjs:144](<../../../../../../electron/ai/credential-store.cjs#L144>)
-- Buffer.from — external-or-dynamic-dispatch; [electron/ai/credential-store.cjs:145](<../../../../../../electron/ai/credential-store.cjs#L145>)
+- this.encryption.decryptString — external-or-dynamic-dispatch; [electron/ai/credential-store.cjs:138](<../../../../../../electron/ai/credential-store.cjs#L138>)
+- Buffer.from — external-or-dynamic-dispatch; [electron/ai/credential-store.cjs:139](<../../../../../../electron/ai/credential-store.cjs#L139>)
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/credential-store.test.cjs:30](<../../../../../../electron/ai/credential-store.test.cjs#L30>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:34](<../../../../../../electron/ai/credential-store.test.cjs#L34>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:58](<../../../../../../electron/ai/credential-store.test.cjs#L58>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:60](<../../../../../../electron/ai/credential-store.test.cjs#L60>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:61](<../../../../../../electron/ai/credential-store.test.cjs#L61>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:62](<../../../../../../electron/ai/credential-store.test.cjs#L62>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:78](<../../../../../../electron/ai/credential-store.test.cjs#L78>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:79](<../../../../../../electron/ai/credential-store.test.cjs#L79>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:85](<../../../../../../electron/ai/credential-store.test.cjs#L85>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:86](<../../../../../../electron/ai/credential-store.test.cjs#L86>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:129](<../../../../../../electron/ai/credential-store.test.cjs#L129>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:137](<../../../../../../electron/ai/credential-store.test.cjs#L137>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:154](<../../../../../../electron/ai/credential-store.test.cjs#L154>) — static-call-site; coverage not established.
+- [electron/ai/credential-store.test.cjs:29](<../../../../../../electron/ai/credential-store.test.cjs#L29>) — static-call-site; coverage not established.
+- [electron/ai/credential-store.test.cjs:31](<../../../../../../electron/ai/credential-store.test.cjs#L31>) — static-call-site; coverage not established.
+- [electron/ai/credential-store.test.cjs:32](<../../../../../../electron/ai/credential-store.test.cjs#L32>) — static-call-site; coverage not established.
+- [electron/ai/credential-store.test.cjs:33](<../../../../../../electron/ai/credential-store.test.cjs#L33>) — static-call-site; coverage not established.
+- [electron/ai/credential-store.test.cjs:49](<../../../../../../electron/ai/credential-store.test.cjs#L49>) — static-call-site; coverage not established.
+- [electron/ai/credential-store.test.cjs:50](<../../../../../../electron/ai/credential-store.test.cjs#L50>) — static-call-site; coverage not established.
+- [electron/ai/credential-store.test.cjs:56](<../../../../../../electron/ai/credential-store.test.cjs#L56>) — static-call-site; coverage not established.
+- [electron/ai/credential-store.test.cjs:57](<../../../../../../electron/ai/credential-store.test.cjs#L57>) — static-call-site; coverage not established.
+- [electron/ai/credential-store.test.cjs:100](<../../../../../../electron/ai/credential-store.test.cjs#L100>) — static-call-site; coverage not established.
+- [electron/ai/credential-store.test.cjs:108](<../../../../../../electron/ai/credential-store.test.cjs#L108>) — static-call-site; coverage not established.
+- [electron/ai/credential-store.test.cjs:125](<../../../../../../electron/ai/credential-store.test.cjs#L125>) — static-call-site; coverage not established.
 - [electron/ai/credential-store.test.cjs:6](<../../../../../../electron/ai/credential-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live-main.cjs:15](<../../../../../../scripts/acceptance/electron-entity-runtime-live-main.cjs#L15>) — file-import-only; coverage not established.

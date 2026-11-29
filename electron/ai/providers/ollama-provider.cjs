@@ -183,7 +183,7 @@ class OllamaProvider {
       let body;
       try {
         body = maxResponseBytes
-          ? await require("../engine-chat.cjs").readJson(response)
+          ? await require("../read-limited-json.cjs").readLimitedJson(response, maxResponseBytes)
           : await response.json();
       } catch {
         if (externalSignal?.aborted)

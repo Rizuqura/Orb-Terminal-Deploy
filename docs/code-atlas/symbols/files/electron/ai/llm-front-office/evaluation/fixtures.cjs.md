@@ -96,7 +96,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 - [&lt;anonymous@30:96&gt;](<../../front-office-evaluation.test.cjs.md#s-a08e1d1c9e356e45>) — [electron/ai/front-office-evaluation.test.cjs:32](<../../../../../../../../electron/ai/front-office-evaluation.test.cjs#L32>)
 - [&lt;anonymous@90:82&gt;](<../../front-office-evaluation.test.cjs.md#s-1e5e8271eb49354b>) — [electron/ai/front-office-evaluation.test.cjs:94](<../../../../../../../../electron/ai/front-office-evaluation.test.cjs#L94>)
 - [&lt;anonymous@164:78&gt;](<../../front-office-evaluation.test.cjs.md#s-2485d4aeddeadc95>) — [electron/ai/front-office-evaluation.test.cjs:166](<../../../../../../../../electron/ai/front-office-evaluation.test.cjs#L166>)
-- [main](<../../../../scripts/front-office-benchmark.cjs.md#s-8f8223991922089c>) — [scripts/front-office-benchmark.cjs:67](<../../../../../../../../scripts/front-office-benchmark.cjs#L67>)
+- [main](<../../../../scripts/front-office-benchmark.cjs.md#s-d442b73ca4bde2b7>) — [scripts/front-office-benchmark.cjs:64](<../../../../../../../../scripts/front-office-benchmark.cjs#L64>)
 
 Unresolved / external call sites: 12.
 

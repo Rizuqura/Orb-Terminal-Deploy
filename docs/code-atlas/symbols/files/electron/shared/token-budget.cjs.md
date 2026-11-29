@@ -33,7 +33,7 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [tests/integration/architecture-contract.test.cjs:233](<../../../../../../tests/integration/architecture-contract.test.cjs#L233>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:248](<../../../../../../tests/integration/architecture-contract.test.cjs#L248>) — file-import-only; coverage not established.
 
 <a id="s-81eabfdb3a44d606"></a>
 
@@ -88,7 +88,7 @@ Unresolved / external call sites: 1.
 - [electron/ai/runtime-context.test.cjs:87](<../../../../../../electron/ai/runtime-context.test.cjs#L87>) — static-call-site; coverage not established.
 - [electron/ai/runtime-context.test.cjs:94](<../../../../../../electron/ai/runtime-context.test.cjs#L94>) — static-call-site; coverage not established.
 - [electron/ai/runtime-context.test.cjs:248](<../../../../../../electron/ai/runtime-context.test.cjs#L248>) — static-call-site; coverage not established.
-- [tests/integration/architecture-contract.test.cjs:233](<../../../../../../tests/integration/architecture-contract.test.cjs#L233>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:248](<../../../../../../tests/integration/architecture-contract.test.cjs#L248>) — file-import-only; coverage not established.
 
 <a id="s-ccd8938284713377"></a>
 
@@ -124,4 +124,4 @@ Unresolved / external call sites: 2.
 
 **Related tests / acceptance harnesses:**
 
-- [tests/integration/architecture-contract.test.cjs:233](<../../../../../../tests/integration/architecture-contract.test.cjs#L233>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:248](<../../../../../../tests/integration/architecture-contract.test.cjs#L248>) — file-import-only; coverage not established.

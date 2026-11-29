@@ -1,6 +1,6 @@
 # features/model-settings/provided-models.tsx: symbols
 
-[Atlas](<../../../../README.md>) / [Settings and Engine list](<../../../../modules/portal-settings.md>) / [features/model-settings/provided-models.tsx:1](<../../../../../../features/model-settings/provided-models.tsx#L1>)
+[Atlas](<../../../../README.md>) / [Model settings](<../../../../modules/portal-settings.md>) / [features/model-settings/provided-models.tsx:1](<../../../../../../features/model-settings/provided-models.tsx#L1>)
 
 Compiler-inferred contracts exclude external/global types. No static relationship establishes execution, authorization or coverage.
 
@@ -22,7 +22,7 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 
 ## features/model-settings/provided-models.tsx
 
-[features/model-settings/provided-models.tsx:1](<../../../../../../features/model-settings/provided-models.tsx#L1>) · Module · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/provided-models.tsx:1](<../../../../../../features/model-settings/provided-models.tsx#L1>) · Module · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 Source-file initialization scope; call edges here describe top-level expressions.
 
@@ -47,7 +47,7 @@ No direct static call/import association found; coverage unknown.
 
 ## ProvidedModels
 
-[features/model-settings/provided-models.tsx:7](<../../../../../../features/model-settings/provided-models.tsx#L7>) · FunctionDeclaration · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/provided-models.tsx:7](<../../../../../../features/model-settings/provided-models.tsx#L7>) · FunctionDeclaration · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 This surface consumes only the backend's public, non-executable projection.
 
@@ -88,7 +88,7 @@ No direct static call/import association found; coverage unknown.
 
 ## ProvidedModels.&lt;anonymous@12:13&gt;
 
-[features/model-settings/provided-models.tsx:12](<../../../../../../features/model-settings/provided-models.tsx#L12>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/provided-models.tsx:12](<../../../../../../features/model-settings/provided-models.tsx#L12>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -129,7 +129,7 @@ No direct static call/import association found; coverage unknown.
 
 ## ProvidedModels.&lt;anonymous@12:13&gt;.&lt;anonymous@24:13&gt;
 
-[features/model-settings/provided-models.tsx:24](<../../../../../../features/model-settings/provided-models.tsx#L24>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/provided-models.tsx:24](<../../../../../../features/model-settings/provided-models.tsx#L24>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -163,7 +163,7 @@ No direct static call/import association found; coverage unknown.
 
 ## ProvidedModels.&lt;anonymous@12:13&gt;.&lt;anonymous@27:14&gt;
 
-[features/model-settings/provided-models.tsx:27](<../../../../../../features/model-settings/provided-models.tsx#L27>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/provided-models.tsx:27](<../../../../../../features/model-settings/provided-models.tsx#L27>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -197,7 +197,7 @@ No direct static call/import association found; coverage unknown.
 
 ## ProvidedModels.&lt;anonymous@12:13&gt;.&lt;anonymous@33:16&gt;
 
-[features/model-settings/provided-models.tsx:33](<../../../../../../features/model-settings/provided-models.tsx#L33>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/provided-models.tsx:33](<../../../../../../features/model-settings/provided-models.tsx#L33>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -231,7 +231,7 @@ No direct static call/import association found; coverage unknown.
 
 ## ProvidedModels.&lt;anonymous@12:13&gt;.&lt;anonymous@36:12&gt;
 
-[features/model-settings/provided-models.tsx:36](<../../../../../../features/model-settings/provided-models.tsx#L36>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/provided-models.tsx:36](<../../../../../../features/model-settings/provided-models.tsx#L36>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -264,7 +264,7 @@ No direct static call/import association found; coverage unknown.
 
 ## ProvidedModels.&lt;anonymous@54:20&gt;
 
-[features/model-settings/provided-models.tsx:54](<../../../../../../features/model-settings/provided-models.tsx#L54>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/provided-models.tsx:54](<../../../../../../features/model-settings/provided-models.tsx#L54>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -298,7 +298,7 @@ No direct static call/import association found; coverage unknown.
 
 ## ProvidedModels.&lt;anonymous@54:20&gt;.&lt;anonymous@54:38&gt;
 
-[features/model-settings/provided-models.tsx:54](<../../../../../../features/model-settings/provided-models.tsx#L54>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/provided-models.tsx:54](<../../../../../../features/model-settings/provided-models.tsx#L54>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -331,7 +331,7 @@ No direct static call/import association found; coverage unknown.
 
 ## ProvidedModels.&lt;anonymous@67:23&gt;
 
-[features/model-settings/provided-models.tsx:67](<../../../../../../features/model-settings/provided-models.tsx#L67>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/provided-models.tsx:67](<../../../../../../features/model-settings/provided-models.tsx#L67>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -367,7 +367,7 @@ No direct static call/import association found; coverage unknown.
 
 ## ProvidedModels.&lt;anonymous@67:23&gt;.&lt;anonymous@79:43&gt;
 
-[features/model-settings/provided-models.tsx:79](<../../../../../../features/model-settings/provided-models.tsx#L79>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/provided-models.tsx:79](<../../../../../../features/model-settings/provided-models.tsx#L79>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 

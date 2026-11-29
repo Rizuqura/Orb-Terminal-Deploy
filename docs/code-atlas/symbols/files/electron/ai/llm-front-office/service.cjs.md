@@ -14,48 +14,48 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 - [FrontOfficeService.saveConfig.&lt;anonymous@68:35&gt;](<service.cjs.md#s-dd2d34f78ddfb2f5>) (ArrowFunction)
 - [FrontOfficeService.state](<service.cjs.md#s-a7a702002917ed3c>) (MethodDeclaration)
 - [FrontOfficeService.state.&lt;anonymous@90:38&gt;](<service.cjs.md#s-9912cf46430bf707>) (ArrowFunction)
-- [FrontOfficeService.refresh](<service.cjs.md#s-71ba26240e913d00>) (MethodDeclaration)
-- [FrontOfficeService.refresh.&lt;anonymous@110:35&gt;](<service.cjs.md#s-f9dead8d0c8b23a5>) (ArrowFunction)
-- [FrontOfficeService.create](<service.cjs.md#s-af46696ef252c855>) (MethodDeclaration)
-- [FrontOfficeService.create.&lt;anonymous@114:35&gt;](<service.cjs.md#s-eac939f128022394>) (ArrowFunction)
-- [FrontOfficeService.list](<service.cjs.md#s-964fdfc164ba63a8>) (MethodDeclaration)
-- [FrontOfficeService.list.&lt;anonymous@131:7&gt;](<service.cjs.md#s-c67a557029495577>) (ArrowFunction)
-- [FrontOfficeService.read](<service.cjs.md#s-7f2a6e1324a6fdf5>) (MethodDeclaration)
-- [FrontOfficeService.remove](<service.cjs.md#s-eb120acf79486031>) (MethodDeclaration)
-- [FrontOfficeService.remove.&lt;anonymous@143:35&gt;](<service.cjs.md#s-3bd9c6dfeb6b1c1d>) (ArrowFunction)
-- [FrontOfficeService.export](<service.cjs.md#s-679bfddf6b227794>) (MethodDeclaration)
-- [FrontOfficeService.health](<service.cjs.md#s-7a3bf0a6b37163a3>) (MethodDeclaration)
-- [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>) (MethodDeclaration)
-- [FrontOfficeService.run.&lt;anonymous@165:41&gt;](<service.cjs.md#s-b460c5eea32aef9a>) (ArrowFunction)
-- [FrontOfficeService.run.&lt;anonymous@180:29&gt;](<service.cjs.md#s-ec924bb158244026>) (ArrowFunction)
-- [FrontOfficeService.run.event](<service.cjs.md#s-924a2fa9a75ada52>) (ArrowFunction)
-- [FrontOfficeService.run.trace](<service.cjs.md#s-556246f1cd0e8466>) (ArrowFunction)
-- [FrontOfficeService.run.trace.&lt;anonymous@235:39&gt;](<service.cjs.md#s-243543779ebbcd00>) (ArrowFunction)
-- [FrontOfficeService.run.trace.&lt;anonymous@238:38&gt;](<service.cjs.md#s-934e5eed540e35fc>) (ArrowFunction)
-- [FrontOfficeService.run.trace.&lt;anonymous@238:38&gt;.&lt;anonymous@240:13&gt;](<service.cjs.md#s-9ef4fc391731d572>) (ArrowFunction)
-- [FrontOfficeService.run.trace.&lt;anonymous@263:37&gt;](<service.cjs.md#s-bd504a29514ea6aa>) (ArrowFunction)
-- [FrontOfficeService.run.trace.&lt;anonymous@264:27&gt;](<service.cjs.md#s-adde78a5fd34ca2b>) (ArrowFunction)
-- [FrontOfficeService.run.trace.&lt;anonymous@267:16&gt;](<service.cjs.md#s-db5530832de9f9ab>) (ArrowFunction)
-- [FrontOfficeService.run.trace.&lt;anonymous@268:19&gt;](<service.cjs.md#s-2baeed91dc5d5c40>) (ArrowFunction)
-- [FrontOfficeService.run.trace.&lt;anonymous@272:13&gt;](<service.cjs.md#s-5ae289ab75decaac>) (ArrowFunction)
-- [FrontOfficeService.run.record](<service.cjs.md#s-961115bd723b45e2>) (ArrowFunction)
-- [FrontOfficeService.run.&lt;anonymous@336:9&gt;](<service.cjs.md#s-f27cf96faf254130>) (ArrowFunction)
-- [FrontOfficeService.run.&lt;anonymous@362:9&gt;](<service.cjs.md#s-2fec8ec4ff0ab632>) (ArrowFunction)
-- [FrontOfficeService.run.&lt;anonymous@367:38&gt;](<service.cjs.md#s-f38559f9fb5cbce3>) (ArrowFunction)
-- [FrontOfficeService.run.&lt;anonymous@414:38&gt;](<service.cjs.md#s-cb521b490144c193>) (ArrowFunction)
-- [FrontOfficeService.run.&lt;anonymous@423:58&gt;](<service.cjs.md#s-f006e5120a1ad9ab>) (ArrowFunction)
-- [FrontOfficeService.run.&lt;anonymous@454:9&gt;](<service.cjs.md#s-5bdc143d091089fe>) (ArrowFunction)
-- [FrontOfficeService.run.&lt;anonymous@486:9&gt;](<service.cjs.md#s-2fb1888590276161>) (ArrowFunction)
-- [FrontOfficeService.run.&lt;anonymous@486:9&gt;.onStage](<service.cjs.md#s-086d72ec98a912be>) (ArrowFunction)
-- [FrontOfficeService.run.&lt;anonymous@486:9&gt;.onContent](<service.cjs.md#s-2ed91ae89be641d6>) (ArrowFunction)
-- [FrontOfficeService.run.onAttempt](<service.cjs.md#s-00f5ed80de785e95>) (ArrowFunction)
-- [FrontOfficeService.run.&lt;anonymous@562:58&gt;](<service.cjs.md#s-5ef942f376b88731>) (ArrowFunction)
-- [FrontOfficeService.run.&lt;anonymous@562:58&gt;.&lt;anonymous@565:27&gt;](<service.cjs.md#s-5ffa493580583aae>) (ArrowFunction)
-- [FrontOfficeService.run.safe](<service.cjs.md#s-970c96bc8219debb>) (SchemaBinding)
-- [FrontOfficeService.run.&lt;anonymous@644:18&gt;](<service.cjs.md#s-9e369b3a76e3048d>) (ArrowFunction)
-- [FrontOfficeService.run.&lt;anonymous@644:18&gt;.&lt;anonymous@645:28&gt;](<service.cjs.md#s-6728b7fe74839938>) (ArrowFunction)
-- [FrontOfficeService.run.&lt;anonymous@675:67&gt;](<service.cjs.md#s-ba7ca118db5ef7ab>) (ArrowFunction)
-- [FrontOfficeService.run.&lt;anonymous@675:67&gt;.&lt;anonymous@678:29&gt;](<service.cjs.md#s-3710fe2c881ff6ce>) (ArrowFunction)
+- [FrontOfficeService.refresh](<service.cjs.md#s-cd953d425b4456e6>) (MethodDeclaration)
+- [FrontOfficeService.refresh.&lt;anonymous@108:35&gt;](<service.cjs.md#s-496b450c6a9676c1>) (ArrowFunction)
+- [FrontOfficeService.create](<service.cjs.md#s-2d6f8c5eebea1a72>) (MethodDeclaration)
+- [FrontOfficeService.create.&lt;anonymous@112:35&gt;](<service.cjs.md#s-d274c804cae5dd20>) (ArrowFunction)
+- [FrontOfficeService.list](<service.cjs.md#s-85d7fde088b9a4b8>) (MethodDeclaration)
+- [FrontOfficeService.list.&lt;anonymous@129:7&gt;](<service.cjs.md#s-bb8bc6f6de2050d4>) (ArrowFunction)
+- [FrontOfficeService.read](<service.cjs.md#s-561aac27e3acb76d>) (MethodDeclaration)
+- [FrontOfficeService.remove](<service.cjs.md#s-c55b55e05e10a83f>) (MethodDeclaration)
+- [FrontOfficeService.remove.&lt;anonymous@141:35&gt;](<service.cjs.md#s-9b02f33b5949af05>) (ArrowFunction)
+- [FrontOfficeService.export](<service.cjs.md#s-a3bd5746c5880796>) (MethodDeclaration)
+- [FrontOfficeService.health](<service.cjs.md#s-bcb4b20912142cf8>) (MethodDeclaration)
+- [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>) (MethodDeclaration)
+- [FrontOfficeService.run.&lt;anonymous@163:41&gt;](<service.cjs.md#s-572f2af1f1f55d52>) (ArrowFunction)
+- [FrontOfficeService.run.&lt;anonymous@178:29&gt;](<service.cjs.md#s-90ee0094074e0d77>) (ArrowFunction)
+- [FrontOfficeService.run.event](<service.cjs.md#s-1a09364e8572bb9e>) (ArrowFunction)
+- [FrontOfficeService.run.trace](<service.cjs.md#s-27dba7a1f46aed4a>) (ArrowFunction)
+- [FrontOfficeService.run.trace.&lt;anonymous@233:39&gt;](<service.cjs.md#s-247cdbe01b6ca521>) (ArrowFunction)
+- [FrontOfficeService.run.trace.&lt;anonymous@236:38&gt;](<service.cjs.md#s-4d3d56b283058379>) (ArrowFunction)
+- [FrontOfficeService.run.trace.&lt;anonymous@236:38&gt;.&lt;anonymous@238:13&gt;](<service.cjs.md#s-78ef6cfc4f35cc74>) (ArrowFunction)
+- [FrontOfficeService.run.trace.&lt;anonymous@261:37&gt;](<service.cjs.md#s-eb4150fca0028677>) (ArrowFunction)
+- [FrontOfficeService.run.trace.&lt;anonymous@262:27&gt;](<service.cjs.md#s-0be68d2828d032ef>) (ArrowFunction)
+- [FrontOfficeService.run.trace.&lt;anonymous@265:16&gt;](<service.cjs.md#s-00341d7ee0efd9fe>) (ArrowFunction)
+- [FrontOfficeService.run.trace.&lt;anonymous@266:19&gt;](<service.cjs.md#s-72a29875d0d19642>) (ArrowFunction)
+- [FrontOfficeService.run.trace.&lt;anonymous@270:13&gt;](<service.cjs.md#s-f21e72da1616a395>) (ArrowFunction)
+- [FrontOfficeService.run.record](<service.cjs.md#s-d6e79c1583bad16f>) (ArrowFunction)
+- [FrontOfficeService.run.&lt;anonymous@334:9&gt;](<service.cjs.md#s-fa1c5e274c1ccac4>) (ArrowFunction)
+- [FrontOfficeService.run.&lt;anonymous@360:9&gt;](<service.cjs.md#s-f74ce4f478796b81>) (ArrowFunction)
+- [FrontOfficeService.run.&lt;anonymous@365:38&gt;](<service.cjs.md#s-05330a2b262d4ca1>) (ArrowFunction)
+- [FrontOfficeService.run.&lt;anonymous@412:38&gt;](<service.cjs.md#s-a2a288c954a94e66>) (ArrowFunction)
+- [FrontOfficeService.run.&lt;anonymous@421:58&gt;](<service.cjs.md#s-a782a7cf506f8dfd>) (ArrowFunction)
+- [FrontOfficeService.run.&lt;anonymous@452:9&gt;](<service.cjs.md#s-104ecfd72f098207>) (ArrowFunction)
+- [FrontOfficeService.run.&lt;anonymous@484:9&gt;](<service.cjs.md#s-f159a7eb4d789ef1>) (ArrowFunction)
+- [FrontOfficeService.run.&lt;anonymous@484:9&gt;.onStage](<service.cjs.md#s-eb4a64e994a2d60b>) (ArrowFunction)
+- [FrontOfficeService.run.&lt;anonymous@484:9&gt;.onContent](<service.cjs.md#s-de8c4f5d2cc98564>) (ArrowFunction)
+- [FrontOfficeService.run.onAttempt](<service.cjs.md#s-568240c20875f232>) (ArrowFunction)
+- [FrontOfficeService.run.&lt;anonymous@560:58&gt;](<service.cjs.md#s-1537363654a456dc>) (ArrowFunction)
+- [FrontOfficeService.run.&lt;anonymous@560:58&gt;.&lt;anonymous@563:27&gt;](<service.cjs.md#s-9e4aec5a082b29ba>) (ArrowFunction)
+- [FrontOfficeService.run.safe](<service.cjs.md#s-9e83504421bf3468>) (SchemaBinding)
+- [FrontOfficeService.run.&lt;anonymous@642:18&gt;](<service.cjs.md#s-d9ad0ccb0a4e2fec>) (ArrowFunction)
+- [FrontOfficeService.run.&lt;anonymous@642:18&gt;.&lt;anonymous@643:28&gt;](<service.cjs.md#s-636f70767bb1aa03>) (ArrowFunction)
+- [FrontOfficeService.run.&lt;anonymous@673:67&gt;](<service.cjs.md#s-43308ba0f149b19c>) (ArrowFunction)
+- [FrontOfficeService.run.&lt;anonymous@673:67&gt;.&lt;anonymous@676:29&gt;](<service.cjs.md#s-cdea909f10565126>) (ArrowFunction)
 
 <a id="s-fa801c9be8534668"></a>
 
@@ -134,7 +134,7 @@ Lexical owner: [FrontOfficeService](<service.cjs.md#s-41d8c00a3c49fea2>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| {     directory,     service,     registry,     credentials,     clientFactory = createLLMClient,   } | { directory: any; service: any; registry: any; credentials: any; clientFactory?: ({ model, transport, config, registry, credentials }: { model: any; transport: any; config: any; registry: any; credentials: any; }) =&gt; { complete(request: any): unknown; }; } | compiler-inferred | required |
+| {     directory,     service,     registry,     credentials,     clientFactory = createLLMClient,   } | { directory: any; service: any; registry: any; credentials: any; clientFactory?: ({ model, config, registry }: { model: any; config: any; registry: any; }) =&gt; { complete(request: any): unknown; }; } | compiler-inferred | required |
 
 Returns: FrontOfficeService (compiler-inferred). Implementation present.
 
@@ -177,16 +177,15 @@ Returns: unknown (compiler-inferred). Implementation present.
 **Calls (statically resolved):**
 
 - [readJson](<../../core/persistence/json-store.cjs.md#s-7f9e3b493f3ab942>) — [electron/ai/llm-front-office/service.cjs:57](<../../../../../../../electron/ai/llm-front-office/service.cjs#L57>)
-- [defaultConfig](<experiment-contracts.cjs.md#s-fc7106338dbce48b>) — [electron/ai/llm-front-office/service.cjs:57](<../../../../../../../electron/ai/llm-front-office/service.cjs#L57>)
+- [defaultConfig](<experiment-contracts.cjs.md#s-34da979e2a21b4c8>) — [electron/ai/llm-front-office/service.cjs:57](<../../../../../../../electron/ai/llm-front-office/service.cjs#L57>)
 - [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/llm-front-office/service.cjs:59](<../../../../../../../electron/ai/llm-front-office/service.cjs#L59>)
 
 **Called by (statically resolved):**
 
 - [FrontOfficeService.state](<service.cjs.md#s-a7a702002917ed3c>) — [electron/ai/llm-front-office/service.cjs:85](<../../../../../../../electron/ai/llm-front-office/service.cjs#L85>)
-- [FrontOfficeService.create.&lt;anonymous@114:35&gt;](<service.cjs.md#s-eac939f128022394>) — [electron/ai/llm-front-office/service.cjs:115](<../../../../../../../electron/ai/llm-front-office/service.cjs#L115>)
-- [FrontOfficeService.export](<service.cjs.md#s-679bfddf6b227794>) — [electron/ai/llm-front-office/service.cjs:150](<../../../../../../../electron/ai/llm-front-office/service.cjs#L150>)
-- [FrontOfficeService.health](<service.cjs.md#s-7a3bf0a6b37163a3>) — [electron/ai/llm-front-office/service.cjs:161](<../../../../../../../electron/ai/llm-front-office/service.cjs#L161>)
-- [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>) — [electron/ai/llm-front-office/service.cjs:324](<../../../../../../../electron/ai/llm-front-office/service.cjs#L324>)
+- [FrontOfficeService.create.&lt;anonymous@112:35&gt;](<service.cjs.md#s-d274c804cae5dd20>) — [electron/ai/llm-front-office/service.cjs:113](<../../../../../../../electron/ai/llm-front-office/service.cjs#L113>)
+- [FrontOfficeService.export](<service.cjs.md#s-a3bd5746c5880796>) — [electron/ai/llm-front-office/service.cjs:148](<../../../../../../../electron/ai/llm-front-office/service.cjs#L148>)
+- [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>) — [electron/ai/llm-front-office/service.cjs:322](<../../../../../../../electron/ai/llm-front-office/service.cjs#L322>)
 
 Unresolved / external call sites: 0.
 
@@ -215,7 +214,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [validateConfig](<experiment-contracts.cjs.md#s-3012ca16a371ad08>) — [electron/ai/llm-front-office/service.cjs:67](<../../../../../../../electron/ai/llm-front-office/service.cjs#L67>)
+- [validateConfig](<experiment-contracts.cjs.md#s-ba8deea41288e5d6>) — [electron/ai/llm-front-office/service.cjs:67](<../../../../../../../electron/ai/llm-front-office/service.cjs#L67>)
 
 **Called by (statically resolved):**
 
@@ -291,12 +290,11 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 4.
+Unresolved / external call sites: 3.
 
 - require("./experiment-contracts.cjs").z.enum — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:76](<../../../../../../../electron/ai/llm-front-office/service.cjs#L76>)
 - require — module-loader; [electron/ai/llm-front-office/service.cjs:76](<../../../../../../../electron/ai/llm-front-office/service.cjs#L76>)
 - catalog.profiles.map — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:90](<../../../../../../../electron/ai/llm-front-office/service.cjs#L90>)
-- this.credentials.status — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:103](<../../../../../../../electron/ai/llm-front-office/service.cjs#L103>)
 
 **Related tests / acceptance harnesses:**
 
@@ -338,11 +336,11 @@ Unresolved / external call sites: 2.
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-71ba26240e913d00"></a>
+<a id="s-cd953d425b4456e6"></a>
 
 ## FrontOfficeService.refresh
 
-[electron/ai/llm-front-office/service.cjs:108](<../../../../../../../electron/ai/llm-front-office/service.cjs#L108>) · MethodDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:106](<../../../../../../../electron/ai/llm-front-office/service.cjs#L106>) · MethodDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 Refresh exactly the requested provider's metadata; no inference.
 
@@ -358,7 +356,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [parse](<../../shared/validation.cjs.md#s-f29367528a73f24d>) — [electron/ai/llm-front-office/service.cjs:109](<../../../../../../../electron/ai/llm-front-office/service.cjs#L109>)
+- [parse](<../../shared/validation.cjs.md#s-f29367528a73f24d>) — [electron/ai/llm-front-office/service.cjs:107](<../../../../../../../electron/ai/llm-front-office/service.cjs#L107>)
 
 **Called by (statically resolved):**
 
@@ -366,24 +364,24 @@ Returns: any (compiler-inferred). Implementation present.
 
 Unresolved / external call sites: 1.
 
-- this.service.exclusive — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:110](<../../../../../../../electron/ai/llm-front-office/service.cjs#L110>)
+- this.service.exclusive — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:108](<../../../../../../../electron/ai/llm-front-office/service.cjs#L108>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/front-office-engine.test.cjs:292](<../../../../../../../electron/ai/front-office-engine.test.cjs#L292>) — static-call-site; coverage not established.
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-f9dead8d0c8b23a5"></a>
+<a id="s-496b450c6a9676c1"></a>
 
-## FrontOfficeService.refresh.&lt;anonymous@110:35&gt;
+## FrontOfficeService.refresh.&lt;anonymous@108:35&gt;
 
-[electron/ai/llm-front-office/service.cjs:110](<../../../../../../../electron/ai/llm-front-office/service.cjs#L110>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:108](<../../../../../../../electron/ai/llm-front-office/service.cjs#L108>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.refresh](<service.cjs.md#s-71ba26240e913d00>).
+Lexical owner: [FrontOfficeService.refresh](<service.cjs.md#s-cd953d425b4456e6>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -393,7 +391,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [CapabilityRegistry.refresh](<model-registry.cjs.md#s-b5ae09b9bc2eb626>) — [electron/ai/llm-front-office/service.cjs:110](<../../../../../../../electron/ai/llm-front-office/service.cjs#L110>)
+- [CapabilityRegistry.refresh](<model-registry.cjs.md#s-b5ae09b9bc2eb626>) — [electron/ai/llm-front-office/service.cjs:108](<../../../../../../../electron/ai/llm-front-office/service.cjs#L108>)
 
 **Called by (statically resolved):**
 
@@ -406,11 +404,11 @@ Unresolved / external call sites: 0.
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-af46696ef252c855"></a>
+<a id="s-2d6f8c5eebea1a72"></a>
 
 ## FrontOfficeService.create
 
-[electron/ai/llm-front-office/service.cjs:113](<../../../../../../../electron/ai/llm-front-office/service.cjs#L113>) · MethodDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:111](<../../../../../../../electron/ai/llm-front-office/service.cjs#L111>) · MethodDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 Create a new durable experiment with an optional manual session pin.
 
@@ -434,24 +432,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- this.service.exclusive — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:114](<../../../../../../../electron/ai/llm-front-office/service.cjs#L114>)
+- this.service.exclusive — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:112](<../../../../../../../electron/ai/llm-front-office/service.cjs#L112>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/front-office-engine.test.cjs:293](<../../../../../../../electron/ai/front-office-engine.test.cjs#L293>) — static-call-site; coverage not established.
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-eac939f128022394"></a>
+<a id="s-d274c804cae5dd20"></a>
 
-## FrontOfficeService.create.&lt;anonymous@114:35&gt;
+## FrontOfficeService.create.&lt;anonymous@112:35&gt;
 
-[electron/ai/llm-front-office/service.cjs:114](<../../../../../../../electron/ai/llm-front-office/service.cjs#L114>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:112](<../../../../../../../electron/ai/llm-front-office/service.cjs#L112>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.create](<service.cjs.md#s-af46696ef252c855>).
+Lexical owner: [FrontOfficeService.create](<service.cjs.md#s-2d6f8c5eebea1a72>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -461,8 +459,8 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [FrontOfficeService.config](<service.cjs.md#s-95e5d1f18e4f39b6>) — [electron/ai/llm-front-office/service.cjs:115](<../../../../../../../electron/ai/llm-front-office/service.cjs#L115>)
-- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/llm-front-office/service.cjs:117](<../../../../../../../electron/ai/llm-front-office/service.cjs#L117>)
+- [FrontOfficeService.config](<service.cjs.md#s-95e5d1f18e4f39b6>) — [electron/ai/llm-front-office/service.cjs:113](<../../../../../../../electron/ai/llm-front-office/service.cjs#L113>)
+- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/llm-front-office/service.cjs:115](<../../../../../../../electron/ai/llm-front-office/service.cjs#L115>)
 
 **Called by (statically resolved):**
 
@@ -470,18 +468,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- (await this.service.store(vault)).store.createExperimental — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:121](<../../../../../../../electron/ai/llm-front-office/service.cjs#L121>)
-- this.service.store — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:121](<../../../../../../../electron/ai/llm-front-office/service.cjs#L121>)
+- (await this.service.store(vault)).store.createExperimental — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:119](<../../../../../../../electron/ai/llm-front-office/service.cjs#L119>)
+- this.service.store — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:119](<../../../../../../../electron/ai/llm-front-office/service.cjs#L119>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-964fdfc164ba63a8"></a>
+<a id="s-85d7fde088b9a4b8"></a>
 
 ## FrontOfficeService.list
 
-[electron/ai/llm-front-office/service.cjs:129](<../../../../../../../electron/ai/llm-front-office/service.cjs#L129>) · MethodDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:127](<../../../../../../../electron/ai/llm-front-office/service.cjs#L127>) · MethodDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 List only explicit experimental conversations from the shared persistence.
 
@@ -505,25 +503,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 3.
 
-- (await (await this.service.store(vault)).store.list()).filter — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:130](<../../../../../../../electron/ai/llm-front-office/service.cjs#L130>)
-- (await this.service.store(vault)).store.list — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:130](<../../../../../../../electron/ai/llm-front-office/service.cjs#L130>)
-- this.service.store — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:130](<../../../../../../../electron/ai/llm-front-office/service.cjs#L130>)
+- (await (await this.service.store(vault)).store.list()).filter — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:128](<../../../../../../../electron/ai/llm-front-office/service.cjs#L128>)
+- (await this.service.store(vault)).store.list — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:128](<../../../../../../../electron/ai/llm-front-office/service.cjs#L128>)
+- this.service.store — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:128](<../../../../../../../electron/ai/llm-front-office/service.cjs#L128>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-c67a557029495577"></a>
+<a id="s-bb8bc6f6de2050d4"></a>
 
-## FrontOfficeService.list.&lt;anonymous@131:7&gt;
+## FrontOfficeService.list.&lt;anonymous@129:7&gt;
 
-[electron/ai/llm-front-office/service.cjs:131](<../../../../../../../electron/ai/llm-front-office/service.cjs#L131>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:129](<../../../../../../../electron/ai/llm-front-office/service.cjs#L129>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.list](<service.cjs.md#s-964fdfc164ba63a8>).
+Lexical owner: [FrontOfficeService.list](<service.cjs.md#s-85d7fde088b9a4b8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -546,11 +544,11 @@ Unresolved / external call sites: 0.
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-7f2a6e1324a6fdf5"></a>
+<a id="s-561aac27e3acb76d"></a>
 
 ## FrontOfficeService.read
 
-[electron/ai/llm-front-office/service.cjs:135](<../../../../../../../electron/ai/llm-front-office/service.cjs#L135>) · MethodDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:133](<../../../../../../../electron/ai/llm-front-office/service.cjs#L133>) · MethodDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 Read an experiment and reject normal agent conversation IDs.
 
@@ -567,27 +565,27 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [validId](<../chat/conversation-store.cjs.md#s-24af4829fceb24b2>) — [electron/ai/llm-front-office/service.cjs:136](<../../../../../../../electron/ai/llm-front-office/service.cjs#L136>)
-- [validateExperimentalConversation](<conversation-manager.cjs.md#s-3193bd9ab35b1def>) — [electron/ai/llm-front-office/service.cjs:137](<../../../../../../../electron/ai/llm-front-office/service.cjs#L137>)
+- [validId](<../chat/conversation-store.cjs.md#s-24af4829fceb24b2>) — [electron/ai/llm-front-office/service.cjs:134](<../../../../../../../electron/ai/llm-front-office/service.cjs#L134>)
+- [validateExperimentalConversation](<conversation-manager.cjs.md#s-3193bd9ab35b1def>) — [electron/ai/llm-front-office/service.cjs:135](<../../../../../../../electron/ai/llm-front-office/service.cjs#L135>)
 
 **Called by (statically resolved):**
 
-- [FrontOfficeService.remove.&lt;anonymous@143:35&gt;](<service.cjs.md#s-3bd9c6dfeb6b1c1d>) — [electron/ai/llm-front-office/service.cjs:144](<../../../../../../../electron/ai/llm-front-office/service.cjs#L144>)
+- [FrontOfficeService.remove.&lt;anonymous@141:35&gt;](<service.cjs.md#s-9b02f33b5949af05>) — [electron/ai/llm-front-office/service.cjs:142](<../../../../../../../electron/ai/llm-front-office/service.cjs#L142>)
 
 Unresolved / external call sites: 2.
 
-- (await this.service.store(vault)).store.read — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:138](<../../../../../../../electron/ai/llm-front-office/service.cjs#L138>)
-- this.service.store — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:138](<../../../../../../../electron/ai/llm-front-office/service.cjs#L138>)
+- (await this.service.store(vault)).store.read — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:136](<../../../../../../../electron/ai/llm-front-office/service.cjs#L136>)
+- this.service.store — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:136](<../../../../../../../electron/ai/llm-front-office/service.cjs#L136>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-eb120acf79486031"></a>
+<a id="s-c55b55e05e10a83f"></a>
 
 ## FrontOfficeService.remove
 
-[electron/ai/llm-front-office/service.cjs:142](<../../../../../../../electron/ai/llm-front-office/service.cjs#L142>) · MethodDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:140](<../../../../../../../electron/ai/llm-front-office/service.cjs#L140>) · MethodDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 Delete one explicit experiment; other chat modes and immutable runs are preserved.
 
@@ -612,23 +610,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- this.service.exclusive — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:143](<../../../../../../../electron/ai/llm-front-office/service.cjs#L143>)
+- this.service.exclusive — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:141](<../../../../../../../electron/ai/llm-front-office/service.cjs#L141>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-3bd9c6dfeb6b1c1d"></a>
+<a id="s-9b02f33b5949af05"></a>
 
-## FrontOfficeService.remove.&lt;anonymous@143:35&gt;
+## FrontOfficeService.remove.&lt;anonymous@141:35&gt;
 
-[electron/ai/llm-front-office/service.cjs:143](<../../../../../../../electron/ai/llm-front-office/service.cjs#L143>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:141](<../../../../../../../electron/ai/llm-front-office/service.cjs#L141>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.remove](<service.cjs.md#s-eb120acf79486031>).
+Lexical owner: [FrontOfficeService.remove](<service.cjs.md#s-c55b55e05e10a83f>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -638,7 +636,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [FrontOfficeService.read](<service.cjs.md#s-7f2a6e1324a6fdf5>) — [electron/ai/llm-front-office/service.cjs:144](<../../../../../../../electron/ai/llm-front-office/service.cjs#L144>)
+- [FrontOfficeService.read](<service.cjs.md#s-561aac27e3acb76d>) — [electron/ai/llm-front-office/service.cjs:142](<../../../../../../../electron/ai/llm-front-office/service.cjs#L142>)
 
 **Called by (statically resolved):**
 
@@ -646,18 +644,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- (await this.service.store(vault)).store.remove — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:145](<../../../../../../../electron/ai/llm-front-office/service.cjs#L145>)
-- this.service.store — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:145](<../../../../../../../electron/ai/llm-front-office/service.cjs#L145>)
+- (await this.service.store(vault)).store.remove — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:143](<../../../../../../../electron/ai/llm-front-office/service.cjs#L143>)
+- this.service.store — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:143](<../../../../../../../electron/ai/llm-front-office/service.cjs#L143>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-679bfddf6b227794"></a>
+<a id="s-a3bd5746c5880796"></a>
 
 ## FrontOfficeService.export
 
-[electron/ai/llm-front-office/service.cjs:149](<../../../../../../../electron/ai/llm-front-office/service.cjs#L149>) · MethodDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:147](<../../../../../../../electron/ai/llm-front-office/service.cjs#L147>) · MethodDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 Export only retained content-free metrics.
 
@@ -674,9 +672,9 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [FrontOfficeService.config](<service.cjs.md#s-95e5d1f18e4f39b6>) — [electron/ai/llm-front-office/service.cjs:150](<../../../../../../../electron/ai/llm-front-office/service.cjs#L150>)
-- [exportTraces](<export.cjs.md#s-6d6bd3fd1a1029c5>) — [electron/ai/llm-front-office/service.cjs:151](<../../../../../../../electron/ai/llm-front-office/service.cjs#L151>)
-- [retainedTraces](<telemetry-store.cjs.md#s-5e8b948ed705de3f>) — [electron/ai/llm-front-office/service.cjs:152](<../../../../../../../electron/ai/llm-front-office/service.cjs#L152>)
+- [FrontOfficeService.config](<service.cjs.md#s-95e5d1f18e4f39b6>) — [electron/ai/llm-front-office/service.cjs:148](<../../../../../../../electron/ai/llm-front-office/service.cjs#L148>)
+- [exportTraces](<export.cjs.md#s-6d6bd3fd1a1029c5>) — [electron/ai/llm-front-office/service.cjs:149](<../../../../../../../electron/ai/llm-front-office/service.cjs#L149>)
+- [retainedTraces](<telemetry-store.cjs.md#s-5e8b948ed705de3f>) — [electron/ai/llm-front-office/service.cjs:150](<../../../../../../../electron/ai/llm-front-office/service.cjs#L150>)
 
 **Called by (statically resolved):**
 
@@ -684,17 +682,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- this.service.store — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:153](<../../../../../../../electron/ai/llm-front-office/service.cjs#L153>)
+- this.service.store — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:151](<../../../../../../../electron/ai/llm-front-office/service.cjs#L151>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-7a3bf0a6b37163a3"></a>
+<a id="s-bcb4b20912142cf8"></a>
 
 ## FrontOfficeService.health
 
-[electron/ai/llm-front-office/service.cjs:160](<../../../../../../../electron/ai/llm-front-office/service.cjs#L160>) · MethodDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:158](<../../../../../../../electron/ai/llm-front-office/service.cjs#L158>) · MethodDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 Reachability is not proof of the server version or provider quota.
 
@@ -710,8 +708,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [gatewayHealth](<provider-gateway.cjs.md#s-9b77cb86cb8f8044>) — [electron/ai/llm-front-office/service.cjs:161](<../../../../../../../electron/ai/llm-front-office/service.cjs#L161>)
-- [FrontOfficeService.config](<service.cjs.md#s-95e5d1f18e4f39b6>) — [electron/ai/llm-front-office/service.cjs:161](<../../../../../../../electron/ai/llm-front-office/service.cjs#L161>)
+No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
@@ -724,11 +721,11 @@ Unresolved / external call sites: 0.
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-3bd2f92cf25a76d2"></a>
+<a id="s-35fb4862e76d752b"></a>
 
 ## FrontOfficeService.run
 
-[electron/ai/llm-front-office/service.cjs:165](<../../../../../../../electron/ai/llm-front-office/service.cjs#L165>) · MethodDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:163](<../../../../../../../electron/ai/llm-front-office/service.cjs#L163>) · MethodDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 Run one idempotent, owner-cancellable experiment; full history is preflighted and never truncated.
 
@@ -748,39 +745,39 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [normalizeRequest](<request-intake.cjs.md#s-dce03177be57ca82>) — [electron/ai/llm-front-office/service.cjs:166](<../../../../../../../electron/ai/llm-front-office/service.cjs#L166>)
-- [createBaselineObserver](<observability.cjs.md#s-22e889ac7364e45a>) — [electron/ai/llm-front-office/service.cjs:185](<../../../../../../../electron/ai/llm-front-office/service.cjs#L185>)
-- [FrontOfficeService.config](<service.cjs.md#s-95e5d1f18e4f39b6>) — [electron/ai/llm-front-office/service.cjs:324](<../../../../../../../electron/ai/llm-front-office/service.cjs#L324>)
-- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/llm-front-office/service.cjs:331](<../../../../../../../electron/ai/llm-front-office/service.cjs#L331>)
-- [validateExperimentalConversation](<conversation-manager.cjs.md#s-3193bd9ab35b1def>) — [electron/ai/llm-front-office/service.cjs:349](<../../../../../../../electron/ai/llm-front-office/service.cjs#L349>)
-- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/llm-front-office/service.cjs:370](<../../../../../../../electron/ai/llm-front-office/service.cjs#L370>)
-- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/llm-front-office/service.cjs:375](<../../../../../../../electron/ai/llm-front-office/service.cjs#L375>)
-- [readModelRun](<../run-store.cjs.md#s-260afe334a71b9ae>) — [electron/ai/llm-front-office/service.cjs:384](<../../../../../../../electron/ai/llm-front-office/service.cjs#L384>)
-- [conversationMessages](<request-intake.cjs.md#s-5b3f5a0d78c3210f>) — [electron/ai/llm-front-office/service.cjs:387](<../../../../../../../electron/ai/llm-front-office/service.cjs#L387>)
-- [buildRequirements](<request-intake.cjs.md#s-f61e93055c3b336b>) — [electron/ai/llm-front-office/service.cjs:390](<../../../../../../../electron/ai/llm-front-office/service.cjs#L390>)
-- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/llm-front-office/service.cjs:403](<../../../../../../../electron/ai/llm-front-office/service.cjs#L403>)
-- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/llm-front-office/service.cjs:417](<../../../../../../../electron/ai/llm-front-office/service.cjs#L417>)
-- [FrontOfficeService.run.event](<service.cjs.md#s-924a2fa9a75ada52>) — [electron/ai/llm-front-office/service.cjs:443](<../../../../../../../electron/ai/llm-front-office/service.cjs#L443>)
-- [CapabilityRegistry.state](<model-registry.cjs.md#s-d044d93a77290e89>) — [electron/ai/llm-front-office/service.cjs:444](<../../../../../../../electron/ai/llm-front-office/service.cjs#L444>)
-- [routeModels](<model-router.cjs.md#s-221cf971a662b0c2>) — [electron/ai/llm-front-office/service.cjs:449](<../../../../../../../electron/ai/llm-front-office/service.cjs#L449>)
-- [FrontOfficeService.run.event](<service.cjs.md#s-924a2fa9a75ada52>) — [electron/ai/llm-front-office/service.cjs:472](<../../../../../../../electron/ai/llm-front-office/service.cjs#L472>)
-- [ReliabilityController.execute](<reliability.cjs.md#s-aa433ce578b4dcf5>) — [electron/ai/llm-front-office/service.cjs:483](<../../../../../../../electron/ai/llm-front-office/service.cjs#L483>)
-- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/llm-front-office/service.cjs:541](<../../../../../../../electron/ai/llm-front-office/service.cjs#L541>)
-- [processResponse](<response-processor.cjs.md#s-ebdd2b90b3896156>) — [electron/ai/llm-front-office/service.cjs:546](<../../../../../../../electron/ai/llm-front-office/service.cjs#L546>)
-- [FrontOfficeService.run.record](<service.cjs.md#s-961115bd723b45e2>) — [electron/ai/llm-front-office/service.cjs:556](<../../../../../../../electron/ai/llm-front-office/service.cjs#L556>)
-- [createModelRun](<../run-store.cjs.md#s-0abf05c0db6341b7>) — [electron/ai/llm-front-office/service.cjs:558](<../../../../../../../electron/ai/llm-front-office/service.cjs#L558>)
-- [recordTrace](<telemetry-store.cjs.md#s-42b043391a6c38c4>) — [electron/ai/llm-front-office/service.cjs:571](<../../../../../../../electron/ai/llm-front-office/service.cjs#L571>)
-- [FrontOfficeService.run.event](<service.cjs.md#s-924a2fa9a75ada52>) — [electron/ai/llm-front-office/service.cjs:577](<../../../../../../../electron/ai/llm-front-office/service.cjs#L577>)
-- [FrontOfficeService.run.event](<service.cjs.md#s-924a2fa9a75ada52>) — [electron/ai/llm-front-office/service.cjs:583](<../../../../../../../electron/ai/llm-front-office/service.cjs#L583>)
-- [FrontOfficeService.run.event](<service.cjs.md#s-924a2fa9a75ada52>) — [electron/ai/llm-front-office/service.cjs:594](<../../../../../../../electron/ai/llm-front-office/service.cjs#L594>)
-- [FrontOfficeService.run.event](<service.cjs.md#s-924a2fa9a75ada52>) — [electron/ai/llm-front-office/service.cjs:623](<../../../../../../../electron/ai/llm-front-office/service.cjs#L623>)
-- [publicError](<errors.cjs.md#s-0825bc2120fdfa6d>) — [electron/ai/llm-front-office/service.cjs:630](<../../../../../../../electron/ai/llm-front-office/service.cjs#L630>)
-- [FrontOfficeService.run.record](<service.cjs.md#s-961115bd723b45e2>) — [electron/ai/llm-front-office/service.cjs:673](<../../../../../../../electron/ai/llm-front-office/service.cjs#L673>)
-- [createModelRun](<../run-store.cjs.md#s-0abf05c0db6341b7>) — [electron/ai/llm-front-office/service.cjs:674](<../../../../../../../electron/ai/llm-front-office/service.cjs#L674>)
-- [recordTrace](<telemetry-store.cjs.md#s-42b043391a6c38c4>) — [electron/ai/llm-front-office/service.cjs:683](<../../../../../../../electron/ai/llm-front-office/service.cjs#L683>)
-- [FrontOfficeService.run.event](<service.cjs.md#s-924a2fa9a75ada52>) — [electron/ai/llm-front-office/service.cjs:692](<../../../../../../../electron/ai/llm-front-office/service.cjs#L692>)
-- [FrontOfficeService.run.trace](<service.cjs.md#s-556246f1cd0e8466>) — [electron/ai/llm-front-office/service.cjs:695](<../../../../../../../electron/ai/llm-front-office/service.cjs#L695>)
-- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/llm-front-office/service.cjs:697](<../../../../../../../electron/ai/llm-front-office/service.cjs#L697>)
+- [normalizeRequest](<request-intake.cjs.md#s-dce03177be57ca82>) — [electron/ai/llm-front-office/service.cjs:164](<../../../../../../../electron/ai/llm-front-office/service.cjs#L164>)
+- [createBaselineObserver](<observability.cjs.md#s-22e889ac7364e45a>) — [electron/ai/llm-front-office/service.cjs:183](<../../../../../../../electron/ai/llm-front-office/service.cjs#L183>)
+- [FrontOfficeService.config](<service.cjs.md#s-95e5d1f18e4f39b6>) — [electron/ai/llm-front-office/service.cjs:322](<../../../../../../../electron/ai/llm-front-office/service.cjs#L322>)
+- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/llm-front-office/service.cjs:329](<../../../../../../../electron/ai/llm-front-office/service.cjs#L329>)
+- [validateExperimentalConversation](<conversation-manager.cjs.md#s-3193bd9ab35b1def>) — [electron/ai/llm-front-office/service.cjs:347](<../../../../../../../electron/ai/llm-front-office/service.cjs#L347>)
+- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/llm-front-office/service.cjs:368](<../../../../../../../electron/ai/llm-front-office/service.cjs#L368>)
+- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/llm-front-office/service.cjs:373](<../../../../../../../electron/ai/llm-front-office/service.cjs#L373>)
+- [readModelRun](<../run-store.cjs.md#s-75a890877dc85513>) — [electron/ai/llm-front-office/service.cjs:382](<../../../../../../../electron/ai/llm-front-office/service.cjs#L382>)
+- [conversationMessages](<request-intake.cjs.md#s-5b3f5a0d78c3210f>) — [electron/ai/llm-front-office/service.cjs:385](<../../../../../../../electron/ai/llm-front-office/service.cjs#L385>)
+- [buildRequirements](<request-intake.cjs.md#s-f61e93055c3b336b>) — [electron/ai/llm-front-office/service.cjs:388](<../../../../../../../electron/ai/llm-front-office/service.cjs#L388>)
+- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/llm-front-office/service.cjs:401](<../../../../../../../electron/ai/llm-front-office/service.cjs#L401>)
+- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/llm-front-office/service.cjs:415](<../../../../../../../electron/ai/llm-front-office/service.cjs#L415>)
+- [FrontOfficeService.run.event](<service.cjs.md#s-1a09364e8572bb9e>) — [electron/ai/llm-front-office/service.cjs:441](<../../../../../../../electron/ai/llm-front-office/service.cjs#L441>)
+- [CapabilityRegistry.state](<model-registry.cjs.md#s-d044d93a77290e89>) — [electron/ai/llm-front-office/service.cjs:442](<../../../../../../../electron/ai/llm-front-office/service.cjs#L442>)
+- [routeModels](<model-router.cjs.md#s-221cf971a662b0c2>) — [electron/ai/llm-front-office/service.cjs:447](<../../../../../../../electron/ai/llm-front-office/service.cjs#L447>)
+- [FrontOfficeService.run.event](<service.cjs.md#s-1a09364e8572bb9e>) — [electron/ai/llm-front-office/service.cjs:470](<../../../../../../../electron/ai/llm-front-office/service.cjs#L470>)
+- [ReliabilityController.execute](<reliability.cjs.md#s-aa433ce578b4dcf5>) — [electron/ai/llm-front-office/service.cjs:481](<../../../../../../../electron/ai/llm-front-office/service.cjs#L481>)
+- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/llm-front-office/service.cjs:539](<../../../../../../../electron/ai/llm-front-office/service.cjs#L539>)
+- [processResponse](<response-processor.cjs.md#s-ebdd2b90b3896156>) — [electron/ai/llm-front-office/service.cjs:544](<../../../../../../../electron/ai/llm-front-office/service.cjs#L544>)
+- [FrontOfficeService.run.record](<service.cjs.md#s-d6e79c1583bad16f>) — [electron/ai/llm-front-office/service.cjs:554](<../../../../../../../electron/ai/llm-front-office/service.cjs#L554>)
+- [createModelRun](<../run-store.cjs.md#s-a3b34d1f7c7ffa08>) — [electron/ai/llm-front-office/service.cjs:556](<../../../../../../../electron/ai/llm-front-office/service.cjs#L556>)
+- [recordTrace](<telemetry-store.cjs.md#s-42b043391a6c38c4>) — [electron/ai/llm-front-office/service.cjs:569](<../../../../../../../electron/ai/llm-front-office/service.cjs#L569>)
+- [FrontOfficeService.run.event](<service.cjs.md#s-1a09364e8572bb9e>) — [electron/ai/llm-front-office/service.cjs:575](<../../../../../../../electron/ai/llm-front-office/service.cjs#L575>)
+- [FrontOfficeService.run.event](<service.cjs.md#s-1a09364e8572bb9e>) — [electron/ai/llm-front-office/service.cjs:581](<../../../../../../../electron/ai/llm-front-office/service.cjs#L581>)
+- [FrontOfficeService.run.event](<service.cjs.md#s-1a09364e8572bb9e>) — [electron/ai/llm-front-office/service.cjs:592](<../../../../../../../electron/ai/llm-front-office/service.cjs#L592>)
+- [FrontOfficeService.run.event](<service.cjs.md#s-1a09364e8572bb9e>) — [electron/ai/llm-front-office/service.cjs:621](<../../../../../../../electron/ai/llm-front-office/service.cjs#L621>)
+- [publicError](<errors.cjs.md#s-fa4dca55dd292233>) — [electron/ai/llm-front-office/service.cjs:628](<../../../../../../../electron/ai/llm-front-office/service.cjs#L628>)
+- [FrontOfficeService.run.record](<service.cjs.md#s-d6e79c1583bad16f>) — [electron/ai/llm-front-office/service.cjs:671](<../../../../../../../electron/ai/llm-front-office/service.cjs#L671>)
+- [createModelRun](<../run-store.cjs.md#s-a3b34d1f7c7ffa08>) — [electron/ai/llm-front-office/service.cjs:672](<../../../../../../../electron/ai/llm-front-office/service.cjs#L672>)
+- [recordTrace](<telemetry-store.cjs.md#s-42b043391a6c38c4>) — [electron/ai/llm-front-office/service.cjs:681](<../../../../../../../electron/ai/llm-front-office/service.cjs#L681>)
+- [FrontOfficeService.run.event](<service.cjs.md#s-1a09364e8572bb9e>) — [electron/ai/llm-front-office/service.cjs:690](<../../../../../../../electron/ai/llm-front-office/service.cjs#L690>)
+- [FrontOfficeService.run.trace](<service.cjs.md#s-27dba7a1f46aed4a>) — [electron/ai/llm-front-office/service.cjs:693](<../../../../../../../electron/ai/llm-front-office/service.cjs#L693>)
+- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/llm-front-office/service.cjs:695](<../../../../../../../electron/ai/llm-front-office/service.cjs#L695>)
 
 **Called by (statically resolved):**
 
@@ -788,31 +785,31 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 62.
 
-- requestLogger?.step — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:167](<../../../../../../../electron/ai/llm-front-office/service.cjs#L167>)
-- this.service.assertIdle — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:170](<../../../../../../../electron/ai/llm-front-office/service.cjs#L170>)
-- requestLogger?.step — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:171](<../../../../../../../electron/ai/llm-front-office/service.cjs#L171>)
-- randomUUID — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:172](<../../../../../../../electron/ai/llm-front-office/service.cjs#L172>)
-- requestLogger?.update — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:173](<../../../../../../../electron/ai/llm-front-office/service.cjs#L173>)
-- AbortController — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:174](<../../../../../../../electron/ai/llm-front-office/service.cjs#L174>)
-- Promise — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:180](<../../../../../../../electron/ai/llm-front-office/service.cjs#L180>)
-- observer.stage — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:194](<../../../../../../../electron/ai/llm-front-office/service.cjs#L194>)
+- requestLogger?.step — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:165](<../../../../../../../electron/ai/llm-front-office/service.cjs#L165>)
+- this.service.assertIdle — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:168](<../../../../../../../electron/ai/llm-front-office/service.cjs#L168>)
+- requestLogger?.step — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:169](<../../../../../../../electron/ai/llm-front-office/service.cjs#L169>)
+- randomUUID — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:170](<../../../../../../../electron/ai/llm-front-office/service.cjs#L170>)
+- requestLogger?.update — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:171](<../../../../../../../electron/ai/llm-front-office/service.cjs#L171>)
+- AbortController — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:172](<../../../../../../../electron/ai/llm-front-office/service.cjs#L172>)
+- Promise — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:178](<../../../../../../../electron/ai/llm-front-office/service.cjs#L178>)
+- observer.stage — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:192](<../../../../../../../electron/ai/llm-front-office/service.cjs#L192>)
 - 54 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-b460c5eea32aef9a"></a>
+<a id="s-572f2af1f1f55d52"></a>
 
-## FrontOfficeService.run.&lt;anonymous@165:41&gt;
+## FrontOfficeService.run.&lt;anonymous@163:41&gt;
 
-[electron/ai/llm-front-office/service.cjs:165](<../../../../../../../electron/ai/llm-front-office/service.cjs#L165>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:163](<../../../../../../../electron/ai/llm-front-office/service.cjs#L163>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>).
+Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -835,17 +832,17 @@ Unresolved / external call sites: 0.
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-ec924bb158244026"></a>
+<a id="s-90ee0094074e0d77"></a>
 
-## FrontOfficeService.run.&lt;anonymous@180:29&gt;
+## FrontOfficeService.run.&lt;anonymous@178:29&gt;
 
-[electron/ai/llm-front-office/service.cjs:180](<../../../../../../../electron/ai/llm-front-office/service.cjs#L180>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:178](<../../../../../../../electron/ai/llm-front-office/service.cjs#L178>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>).
+Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -868,17 +865,17 @@ Unresolved / external call sites: 0.
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-924a2fa9a75ada52"></a>
+<a id="s-1a09364e8572bb9e"></a>
 
 ## FrontOfficeService.run.event
 
-[electron/ai/llm-front-office/service.cjs:198](<../../../../../../../electron/ai/llm-front-office/service.cjs#L198>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:196](<../../../../../../../electron/ai/llm-front-office/service.cjs#L196>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>).
+Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -892,35 +889,35 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>) — [electron/ai/llm-front-office/service.cjs:443](<../../../../../../../electron/ai/llm-front-office/service.cjs#L443>)
-- [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>) — [electron/ai/llm-front-office/service.cjs:472](<../../../../../../../electron/ai/llm-front-office/service.cjs#L472>)
-- [FrontOfficeService.run.&lt;anonymous@486:9&gt;.onContent](<service.cjs.md#s-2ed91ae89be641d6>) — [electron/ai/llm-front-office/service.cjs:516](<../../../../../../../electron/ai/llm-front-office/service.cjs#L516>)
-- [FrontOfficeService.run.onAttempt](<service.cjs.md#s-00f5ed80de785e95>) — [electron/ai/llm-front-office/service.cjs:534](<../../../../../../../electron/ai/llm-front-office/service.cjs#L534>)
-- [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>) — [electron/ai/llm-front-office/service.cjs:577](<../../../../../../../electron/ai/llm-front-office/service.cjs#L577>)
-- [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>) — [electron/ai/llm-front-office/service.cjs:583](<../../../../../../../electron/ai/llm-front-office/service.cjs#L583>)
-- [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>) — [electron/ai/llm-front-office/service.cjs:594](<../../../../../../../electron/ai/llm-front-office/service.cjs#L594>)
-- [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>) — [electron/ai/llm-front-office/service.cjs:623](<../../../../../../../electron/ai/llm-front-office/service.cjs#L623>)
-- [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>) — [electron/ai/llm-front-office/service.cjs:692](<../../../../../../../electron/ai/llm-front-office/service.cjs#L692>)
+- [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>) — [electron/ai/llm-front-office/service.cjs:441](<../../../../../../../electron/ai/llm-front-office/service.cjs#L441>)
+- [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>) — [electron/ai/llm-front-office/service.cjs:470](<../../../../../../../electron/ai/llm-front-office/service.cjs#L470>)
+- [FrontOfficeService.run.&lt;anonymous@484:9&gt;.onContent](<service.cjs.md#s-de8c4f5d2cc98564>) — [electron/ai/llm-front-office/service.cjs:514](<../../../../../../../electron/ai/llm-front-office/service.cjs#L514>)
+- [FrontOfficeService.run.onAttempt](<service.cjs.md#s-568240c20875f232>) — [electron/ai/llm-front-office/service.cjs:532](<../../../../../../../electron/ai/llm-front-office/service.cjs#L532>)
+- [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>) — [electron/ai/llm-front-office/service.cjs:575](<../../../../../../../electron/ai/llm-front-office/service.cjs#L575>)
+- [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>) — [electron/ai/llm-front-office/service.cjs:581](<../../../../../../../electron/ai/llm-front-office/service.cjs#L581>)
+- [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>) — [electron/ai/llm-front-office/service.cjs:592](<../../../../../../../electron/ai/llm-front-office/service.cjs#L592>)
+- [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>) — [electron/ai/llm-front-office/service.cjs:621](<../../../../../../../electron/ai/llm-front-office/service.cjs#L621>)
+- [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>) — [electron/ai/llm-front-office/service.cjs:690](<../../../../../../../electron/ai/llm-front-office/service.cjs#L690>)
 
 Unresolved / external call sites: 1.
 
-- emit — signature-only-candidate; [electron/ai/llm-front-office/service.cjs:199](<../../../../../../../electron/ai/llm-front-office/service.cjs#L199>)
+- emit — signature-only-candidate; [electron/ai/llm-front-office/service.cjs:197](<../../../../../../../electron/ai/llm-front-office/service.cjs#L197>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-556246f1cd0e8466"></a>
+<a id="s-27dba7a1f46aed4a"></a>
 
 ## FrontOfficeService.run.trace
 
-[electron/ai/llm-front-office/service.cjs:219](<../../../../../../../electron/ai/llm-front-office/service.cjs#L219>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:217](<../../../../../../../electron/ai/llm-front-office/service.cjs#L217>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>).
+Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -930,39 +927,39 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [validateTrace](<contracts.cjs.md#s-a8858a20a10ec890>) — [electron/ai/llm-front-office/service.cjs:281](<../../../../../../../electron/ai/llm-front-office/service.cjs#L281>)
+- [validateTrace](<contracts.cjs.md#s-a8858a20a10ec890>) — [electron/ai/llm-front-office/service.cjs:279](<../../../../../../../electron/ai/llm-front-office/service.cjs#L279>)
 
 **Called by (statically resolved):**
 
-- [FrontOfficeService.run.record](<service.cjs.md#s-961115bd723b45e2>) — [electron/ai/llm-front-office/service.cjs:303](<../../../../../../../electron/ai/llm-front-office/service.cjs#L303>)
-- [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>) — [electron/ai/llm-front-office/service.cjs:695](<../../../../../../../electron/ai/llm-front-office/service.cjs#L695>)
+- [FrontOfficeService.run.record](<service.cjs.md#s-d6e79c1583bad16f>) — [electron/ai/llm-front-office/service.cjs:301](<../../../../../../../electron/ai/llm-front-office/service.cjs#L301>)
+- [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>) — [electron/ai/llm-front-office/service.cjs:693](<../../../../../../../electron/ai/llm-front-office/service.cjs#L693>)
 
 Unresolved / external call sites: 8.
 
-- observer.snapshot — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:220](<../../../../../../../electron/ai/llm-front-office/service.cjs#L220>)
-- attempts.some — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:235](<../../../../../../../electron/ai/llm-front-office/service.cjs#L235>)
-- value.calls.map — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:238](<../../../../../../../electron/ai/llm-front-office/service.cjs#L238>)
-- cost.every — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:263](<../../../../../../../electron/ai/llm-front-office/service.cjs#L263>)
-- cost.reduce — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:264](<../../../../../../../electron/ai/llm-front-office/service.cjs#L264>)
-- value.calls .map((c) =&gt; c.costSource) .filter — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:266](<../../../../../../../electron/ai/llm-front-office/service.cjs#L266>)
-- value.calls .map — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:266](<../../../../../../../electron/ai/llm-front-office/service.cjs#L266>)
-- value.costSources.some — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:271](<../../../../../../../electron/ai/llm-front-office/service.cjs#L271>)
+- observer.snapshot — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:218](<../../../../../../../electron/ai/llm-front-office/service.cjs#L218>)
+- attempts.some — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:233](<../../../../../../../electron/ai/llm-front-office/service.cjs#L233>)
+- value.calls.map — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:236](<../../../../../../../electron/ai/llm-front-office/service.cjs#L236>)
+- cost.every — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:261](<../../../../../../../electron/ai/llm-front-office/service.cjs#L261>)
+- cost.reduce — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:262](<../../../../../../../electron/ai/llm-front-office/service.cjs#L262>)
+- value.calls .map((c) =&gt; c.costSource) .filter — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:264](<../../../../../../../electron/ai/llm-front-office/service.cjs#L264>)
+- value.calls .map — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:264](<../../../../../../../electron/ai/llm-front-office/service.cjs#L264>)
+- value.costSources.some — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:269](<../../../../../../../electron/ai/llm-front-office/service.cjs#L269>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-243543779ebbcd00"></a>
+<a id="s-247cdbe01b6ca521"></a>
 
-## FrontOfficeService.run.trace.&lt;anonymous@235:39&gt;
+## FrontOfficeService.run.trace.&lt;anonymous@233:39&gt;
 
-[electron/ai/llm-front-office/service.cjs:235](<../../../../../../../electron/ai/llm-front-office/service.cjs#L235>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:233](<../../../../../../../electron/ai/llm-front-office/service.cjs#L233>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.run.trace](<service.cjs.md#s-556246f1cd0e8466>).
+Lexical owner: [FrontOfficeService.run.trace](<service.cjs.md#s-27dba7a1f46aed4a>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -985,17 +982,17 @@ Unresolved / external call sites: 0.
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-934e5eed540e35fc"></a>
+<a id="s-4d3d56b283058379"></a>
 
-## FrontOfficeService.run.trace.&lt;anonymous@238:38&gt;
+## FrontOfficeService.run.trace.&lt;anonymous@236:38&gt;
 
-[electron/ai/llm-front-office/service.cjs:238](<../../../../../../../electron/ai/llm-front-office/service.cjs#L238>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:236](<../../../../../../../electron/ai/llm-front-office/service.cjs#L236>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.run.trace](<service.cjs.md#s-556246f1cd0e8466>).
+Lexical owner: [FrontOfficeService.run.trace](<service.cjs.md#s-27dba7a1f46aed4a>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1014,25 +1011,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 3.
 
-- &#91;plan.primary, ...plan.fallback&#93;.find — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:239](<../../../../../../../electron/ai/llm-front-office/service.cjs#L239>)
-- Date.now — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:245](<../../../../../../../electron/ai/llm-front-office/service.cjs#L245>)
-- Date.parse — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:245](<../../../../../../../electron/ai/llm-front-office/service.cjs#L245>)
+- &#91;plan.primary, ...plan.fallback&#93;.find — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:237](<../../../../../../../electron/ai/llm-front-office/service.cjs#L237>)
+- Date.now — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:243](<../../../../../../../electron/ai/llm-front-office/service.cjs#L243>)
+- Date.parse — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:243](<../../../../../../../electron/ai/llm-front-office/service.cjs#L243>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-9ef4fc391731d572"></a>
+<a id="s-78ef6cfc4f35cc74"></a>
 
-## FrontOfficeService.run.trace.&lt;anonymous@238:38&gt;.&lt;anonymous@240:13&gt;
+## FrontOfficeService.run.trace.&lt;anonymous@236:38&gt;.&lt;anonymous@238:13&gt;
 
-[electron/ai/llm-front-office/service.cjs:240](<../../../../../../../electron/ai/llm-front-office/service.cjs#L240>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:238](<../../../../../../../electron/ai/llm-front-office/service.cjs#L238>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.run.trace.&lt;anonymous@238:38&gt;](<service.cjs.md#s-934e5eed540e35fc>).
+Lexical owner: [FrontOfficeService.run.trace.&lt;anonymous@236:38&gt;](<service.cjs.md#s-4d3d56b283058379>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1055,17 +1052,17 @@ Unresolved / external call sites: 0.
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-bd504a29514ea6aa"></a>
+<a id="s-eb4150fca0028677"></a>
 
-## FrontOfficeService.run.trace.&lt;anonymous@263:37&gt;
+## FrontOfficeService.run.trace.&lt;anonymous@261:37&gt;
 
-[electron/ai/llm-front-office/service.cjs:263](<../../../../../../../electron/ai/llm-front-office/service.cjs#L263>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:261](<../../../../../../../electron/ai/llm-front-office/service.cjs#L261>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.run.trace](<service.cjs.md#s-556246f1cd0e8466>).
+Lexical owner: [FrontOfficeService.run.trace](<service.cjs.md#s-27dba7a1f46aed4a>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1088,17 +1085,17 @@ Unresolved / external call sites: 0.
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-adde78a5fd34ca2b"></a>
+<a id="s-0be68d2828d032ef"></a>
 
-## FrontOfficeService.run.trace.&lt;anonymous@264:27&gt;
+## FrontOfficeService.run.trace.&lt;anonymous@262:27&gt;
 
-[electron/ai/llm-front-office/service.cjs:264](<../../../../../../../electron/ai/llm-front-office/service.cjs#L264>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:262](<../../../../../../../electron/ai/llm-front-office/service.cjs#L262>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.run.trace](<service.cjs.md#s-556246f1cd0e8466>).
+Lexical owner: [FrontOfficeService.run.trace](<service.cjs.md#s-27dba7a1f46aed4a>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1122,17 +1119,17 @@ Unresolved / external call sites: 0.
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-db5530832de9f9ab"></a>
+<a id="s-00341d7ee0efd9fe"></a>
 
-## FrontOfficeService.run.trace.&lt;anonymous@267:16&gt;
+## FrontOfficeService.run.trace.&lt;anonymous@265:16&gt;
 
-[electron/ai/llm-front-office/service.cjs:267](<../../../../../../../electron/ai/llm-front-office/service.cjs#L267>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:265](<../../../../../../../electron/ai/llm-front-office/service.cjs#L265>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.run.trace](<service.cjs.md#s-556246f1cd0e8466>).
+Lexical owner: [FrontOfficeService.run.trace](<service.cjs.md#s-27dba7a1f46aed4a>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1155,17 +1152,17 @@ Unresolved / external call sites: 0.
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-2baeed91dc5d5c40"></a>
+<a id="s-72a29875d0d19642"></a>
 
-## FrontOfficeService.run.trace.&lt;anonymous@268:19&gt;
+## FrontOfficeService.run.trace.&lt;anonymous@266:19&gt;
 
-[electron/ai/llm-front-office/service.cjs:268](<../../../../../../../electron/ai/llm-front-office/service.cjs#L268>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:266](<../../../../../../../electron/ai/llm-front-office/service.cjs#L266>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.run.trace](<service.cjs.md#s-556246f1cd0e8466>).
+Lexical owner: [FrontOfficeService.run.trace](<service.cjs.md#s-27dba7a1f46aed4a>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1188,17 +1185,17 @@ Unresolved / external call sites: 0.
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-5ae289ab75decaac"></a>
+<a id="s-f21e72da1616a395"></a>
 
-## FrontOfficeService.run.trace.&lt;anonymous@272:13&gt;
+## FrontOfficeService.run.trace.&lt;anonymous@270:13&gt;
 
-[electron/ai/llm-front-office/service.cjs:272](<../../../../../../../electron/ai/llm-front-office/service.cjs#L272>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:270](<../../../../../../../electron/ai/llm-front-office/service.cjs#L270>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.run.trace](<service.cjs.md#s-556246f1cd0e8466>).
+Lexical owner: [FrontOfficeService.run.trace](<service.cjs.md#s-27dba7a1f46aed4a>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1216,24 +1213,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- JSON.stringify — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:272](<../../../../../../../electron/ai/llm-front-office/service.cjs#L272>)
-- JSON.stringify — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:272](<../../../../../../../electron/ai/llm-front-office/service.cjs#L272>)
+- JSON.stringify — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:270](<../../../../../../../electron/ai/llm-front-office/service.cjs#L270>)
+- JSON.stringify — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:270](<../../../../../../../electron/ai/llm-front-office/service.cjs#L270>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-961115bd723b45e2"></a>
+<a id="s-d6e79c1583bad16f"></a>
 
 ## FrontOfficeService.run.record
 
-[electron/ai/llm-front-office/service.cjs:283](<../../../../../../../electron/ai/llm-front-office/service.cjs#L283>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:281](<../../../../../../../electron/ai/llm-front-office/service.cjs#L281>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>).
+Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1244,36 +1241,36 @@ Returns: { schemaVersion: number; mode: string; runId: any; conversationId: any;
 
 **Calls (statically resolved):**
 
-- [FrontOfficeService.run.trace](<service.cjs.md#s-556246f1cd0e8466>) — [electron/ai/llm-front-office/service.cjs:303](<../../../../../../../electron/ai/llm-front-office/service.cjs#L303>)
+- [FrontOfficeService.run.trace](<service.cjs.md#s-27dba7a1f46aed4a>) — [electron/ai/llm-front-office/service.cjs:301](<../../../../../../../electron/ai/llm-front-office/service.cjs#L301>)
 
 **Called by (statically resolved):**
 
-- [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>) — [electron/ai/llm-front-office/service.cjs:556](<../../../../../../../electron/ai/llm-front-office/service.cjs#L556>)
-- [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>) — [electron/ai/llm-front-office/service.cjs:673](<../../../../../../../electron/ai/llm-front-office/service.cjs#L673>)
+- [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>) — [electron/ai/llm-front-office/service.cjs:554](<../../../../../../../electron/ai/llm-front-office/service.cjs#L554>)
+- [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>) — [electron/ai/llm-front-office/service.cjs:671](<../../../../../../../electron/ai/llm-front-office/service.cjs#L671>)
 
 Unresolved / external call sites: 5.
 
-- new Date().toISOString — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:291](<../../../../../../../electron/ai/llm-front-office/service.cjs#L291>)
-- Date — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:291](<../../../../../../../electron/ai/llm-front-office/service.cjs#L291>)
-- Math.max — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:292](<../../../../../../../electron/ai/llm-front-office/service.cjs#L292>)
-- Math.round — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:292](<../../../../../../../electron/ai/llm-front-office/service.cjs#L292>)
-- performance.now — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:292](<../../../../../../../electron/ai/llm-front-office/service.cjs#L292>)
+- new Date().toISOString — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:289](<../../../../../../../electron/ai/llm-front-office/service.cjs#L289>)
+- Date — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:289](<../../../../../../../electron/ai/llm-front-office/service.cjs#L289>)
+- Math.max — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:290](<../../../../../../../electron/ai/llm-front-office/service.cjs#L290>)
+- Math.round — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:290](<../../../../../../../electron/ai/llm-front-office/service.cjs#L290>)
+- performance.now — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:290](<../../../../../../../electron/ai/llm-front-office/service.cjs#L290>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-f27cf96faf254130"></a>
+<a id="s-fa1c5e274c1ccac4"></a>
 
-## FrontOfficeService.run.&lt;anonymous@336:9&gt;
+## FrontOfficeService.run.&lt;anonymous@334:9&gt;
 
-[electron/ai/llm-front-office/service.cjs:336](<../../../../../../../electron/ai/llm-front-office/service.cjs#L336>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:334](<../../../../../../../electron/ai/llm-front-office/service.cjs#L334>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>).
+Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1283,7 +1280,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/llm-front-office/service.cjs:338](<../../../../../../../electron/ai/llm-front-office/service.cjs#L338>)
+- [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/llm-front-office/service.cjs:336](<../../../../../../../electron/ai/llm-front-office/service.cjs#L336>)
 
 **Called by (statically resolved):**
 
@@ -1291,23 +1288,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- controller.abort — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:337](<../../../../../../../electron/ai/llm-front-office/service.cjs#L337>)
+- controller.abort — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:335](<../../../../../../../electron/ai/llm-front-office/service.cjs#L335>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-2fec8ec4ff0ab632"></a>
+<a id="s-f74ce4f478796b81"></a>
 
-## FrontOfficeService.run.&lt;anonymous@362:9&gt;
+## FrontOfficeService.run.&lt;anonymous@360:9&gt;
 
-[electron/ai/llm-front-office/service.cjs:362](<../../../../../../../electron/ai/llm-front-office/service.cjs#L362>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:360](<../../../../../../../electron/ai/llm-front-office/service.cjs#L360>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>).
+Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1330,17 +1327,17 @@ Unresolved / external call sites: 0.
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-f38559f9fb5cbce3"></a>
+<a id="s-05330a2b262d4ca1"></a>
 
-## FrontOfficeService.run.&lt;anonymous@367:38&gt;
+## FrontOfficeService.run.&lt;anonymous@365:38&gt;
 
-[electron/ai/llm-front-office/service.cjs:367](<../../../../../../../electron/ai/llm-front-office/service.cjs#L367>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:365](<../../../../../../../electron/ai/llm-front-office/service.cjs#L365>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>).
+Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1363,17 +1360,17 @@ Unresolved / external call sites: 0.
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-cb521b490144c193"></a>
+<a id="s-a2a288c954a94e66"></a>
 
-## FrontOfficeService.run.&lt;anonymous@414:38&gt;
+## FrontOfficeService.run.&lt;anonymous@412:38&gt;
 
-[electron/ai/llm-front-office/service.cjs:414](<../../../../../../../electron/ai/llm-front-office/service.cjs#L414>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:412](<../../../../../../../electron/ai/llm-front-office/service.cjs#L412>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>).
+Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1396,17 +1393,17 @@ Unresolved / external call sites: 0.
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-f006e5120a1ad9ab"></a>
+<a id="s-a782a7cf506f8dfd"></a>
 
-## FrontOfficeService.run.&lt;anonymous@423:58&gt;
+## FrontOfficeService.run.&lt;anonymous@421:58&gt;
 
-[electron/ai/llm-front-office/service.cjs:423](<../../../../../../../electron/ai/llm-front-office/service.cjs#L423>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:421](<../../../../../../../electron/ai/llm-front-office/service.cjs#L421>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>).
+Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1424,26 +1421,26 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 4.
 
-- c.messages.push — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:425](<../../../../../../../electron/ai/llm-front-office/service.cjs#L425>)
-- new Date().toISOString — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:430](<../../../../../../../electron/ai/llm-front-office/service.cjs#L430>)
-- Date — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:430](<../../../../../../../electron/ai/llm-front-office/service.cjs#L430>)
-- c.attempts.push — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:432](<../../../../../../../electron/ai/llm-front-office/service.cjs#L432>)
+- c.messages.push — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:423](<../../../../../../../electron/ai/llm-front-office/service.cjs#L423>)
+- new Date().toISOString — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:428](<../../../../../../../electron/ai/llm-front-office/service.cjs#L428>)
+- Date — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:428](<../../../../../../../electron/ai/llm-front-office/service.cjs#L428>)
+- c.attempts.push — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:430](<../../../../../../../electron/ai/llm-front-office/service.cjs#L430>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-5bdc143d091089fe"></a>
+<a id="s-104ecfd72f098207"></a>
 
-## FrontOfficeService.run.&lt;anonymous@454:9&gt;
+## FrontOfficeService.run.&lt;anonymous@452:9&gt;
 
-[electron/ai/llm-front-office/service.cjs:454](<../../../../../../../electron/ai/llm-front-office/service.cjs#L454>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:452](<../../../../../../../electron/ai/llm-front-office/service.cjs#L452>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>).
+Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1453,7 +1450,7 @@ Returns: boolean (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [ReliabilityController.healthy](<reliability.cjs.md#s-3b0e3de6cd04a3a3>) — [electron/ai/llm-front-office/service.cjs:454](<../../../../../../../electron/ai/llm-front-office/service.cjs#L454>)
+- [ReliabilityController.healthy](<reliability.cjs.md#s-3b0e3de6cd04a3a3>) — [electron/ai/llm-front-office/service.cjs:452](<../../../../../../../electron/ai/llm-front-office/service.cjs#L452>)
 
 **Called by (statically resolved):**
 
@@ -1466,17 +1463,17 @@ Unresolved / external call sites: 0.
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-2fb1888590276161"></a>
+<a id="s-f159a7eb4d789ef1"></a>
 
-## FrontOfficeService.run.&lt;anonymous@486:9&gt;
+## FrontOfficeService.run.&lt;anonymous@484:9&gt;
 
-[electron/ai/llm-front-office/service.cjs:486](<../../../../../../../electron/ai/llm-front-office/service.cjs#L486>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:484](<../../../../../../../electron/ai/llm-front-office/service.cjs#L484>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>).
+Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1496,24 +1493,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- this.clientFactory — signature-only-candidate; [electron/ai/llm-front-office/service.cjs:487](<../../../../../../../electron/ai/llm-front-office/service.cjs#L487>)
-- observer.complete — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:495](<../../../../../../../electron/ai/llm-front-office/service.cjs#L495>)
+- this.clientFactory — signature-only-candidate; [electron/ai/llm-front-office/service.cjs:485](<../../../../../../../electron/ai/llm-front-office/service.cjs#L485>)
+- observer.complete — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:493](<../../../../../../../electron/ai/llm-front-office/service.cjs#L493>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-086d72ec98a912be"></a>
+<a id="s-eb4a64e994a2d60b"></a>
 
-## FrontOfficeService.run.&lt;anonymous@486:9&gt;.onStage
+## FrontOfficeService.run.&lt;anonymous@484:9&gt;.onStage
 
-[electron/ai/llm-front-office/service.cjs:498](<../../../../../../../electron/ai/llm-front-office/service.cjs#L498>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:496](<../../../../../../../electron/ai/llm-front-office/service.cjs#L496>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.run.&lt;anonymous@486:9&gt;](<service.cjs.md#s-2fb1888590276161>).
+Lexical owner: [FrontOfficeService.run.&lt;anonymous@484:9&gt;](<service.cjs.md#s-f159a7eb4d789ef1>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1533,23 +1530,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- observer.stage — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:499](<../../../../../../../electron/ai/llm-front-office/service.cjs#L499>)
+- observer.stage — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:497](<../../../../../../../electron/ai/llm-front-office/service.cjs#L497>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-2ed91ae89be641d6"></a>
+<a id="s-de8c4f5d2cc98564"></a>
 
-## FrontOfficeService.run.&lt;anonymous@486:9&gt;.onContent
+## FrontOfficeService.run.&lt;anonymous@484:9&gt;.onContent
 
-[electron/ai/llm-front-office/service.cjs:510](<../../../../../../../electron/ai/llm-front-office/service.cjs#L510>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:508](<../../../../../../../electron/ai/llm-front-office/service.cjs#L508>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.run.&lt;anonymous@486:9&gt;](<service.cjs.md#s-2fb1888590276161>).
+Lexical owner: [FrontOfficeService.run.&lt;anonymous@484:9&gt;](<service.cjs.md#s-f159a7eb4d789ef1>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1559,7 +1556,7 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [FrontOfficeService.run.event](<service.cjs.md#s-924a2fa9a75ada52>) — [electron/ai/llm-front-office/service.cjs:516](<../../../../../../../electron/ai/llm-front-office/service.cjs#L516>)
+- [FrontOfficeService.run.event](<service.cjs.md#s-1a09364e8572bb9e>) — [electron/ai/llm-front-office/service.cjs:514](<../../../../../../../electron/ai/llm-front-office/service.cjs#L514>)
 
 **Called by (statically resolved):**
 
@@ -1567,24 +1564,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- content.slice — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:512](<../../../../../../../electron/ai/llm-front-office/service.cjs#L512>)
-- markPartial — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:515](<../../../../../../../electron/ai/llm-front-office/service.cjs#L515>)
+- content.slice — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:510](<../../../../../../../electron/ai/llm-front-office/service.cjs#L510>)
+- markPartial — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:513](<../../../../../../../electron/ai/llm-front-office/service.cjs#L513>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-00f5ed80de785e95"></a>
+<a id="s-568240c20875f232"></a>
 
 ## FrontOfficeService.run.onAttempt
 
-[electron/ai/llm-front-office/service.cjs:523](<../../../../../../../electron/ai/llm-front-office/service.cjs#L523>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:521](<../../../../../../../electron/ai/llm-front-office/service.cjs#L521>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>).
+Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1594,7 +1591,7 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [FrontOfficeService.run.event](<service.cjs.md#s-924a2fa9a75ada52>) — [electron/ai/llm-front-office/service.cjs:534](<../../../../../../../electron/ai/llm-front-office/service.cjs#L534>)
+- [FrontOfficeService.run.event](<service.cjs.md#s-1a09364e8572bb9e>) — [electron/ai/llm-front-office/service.cjs:532](<../../../../../../../electron/ai/llm-front-office/service.cjs#L532>)
 
 **Called by (statically resolved):**
 
@@ -1602,28 +1599,28 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 6.
 
-- attempt.deploymentId.split — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:524](<../../../../../../../electron/ai/llm-front-office/service.cjs#L524>)
-- requestLogger?.update — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:525](<../../../../../../../electron/ai/llm-front-office/service.cjs#L525>)
-- deployment.shift — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:526](<../../../../../../../electron/ai/llm-front-office/service.cjs#L526>)
-- deployment.join — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:527](<../../../../../../../electron/ai/llm-front-office/service.cjs#L527>)
-- requestLogger?.step — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:529](<../../../../../../../electron/ai/llm-front-office/service.cjs#L529>)
-- attempts.push — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:533](<../../../../../../../electron/ai/llm-front-office/service.cjs#L533>)
+- attempt.deploymentId.split — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:522](<../../../../../../../electron/ai/llm-front-office/service.cjs#L522>)
+- requestLogger?.update — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:523](<../../../../../../../electron/ai/llm-front-office/service.cjs#L523>)
+- deployment.shift — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:524](<../../../../../../../electron/ai/llm-front-office/service.cjs#L524>)
+- deployment.join — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:525](<../../../../../../../electron/ai/llm-front-office/service.cjs#L525>)
+- requestLogger?.step — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:527](<../../../../../../../electron/ai/llm-front-office/service.cjs#L527>)
+- attempts.push — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:531](<../../../../../../../electron/ai/llm-front-office/service.cjs#L531>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-5ef942f376b88731"></a>
+<a id="s-1537363654a456dc"></a>
 
-## FrontOfficeService.run.&lt;anonymous@562:58&gt;
+## FrontOfficeService.run.&lt;anonymous@560:58&gt;
 
-[electron/ai/llm-front-office/service.cjs:562](<../../../../../../../electron/ai/llm-front-office/service.cjs#L562>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:560](<../../../../../../../electron/ai/llm-front-office/service.cjs#L560>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>).
+Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1633,7 +1630,7 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [applyRun](<../chat/conversation-store.cjs.md#s-3844eb73bb69ccca>) — [electron/ai/llm-front-office/service.cjs:563](<../../../../../../../electron/ai/llm-front-office/service.cjs#L563>)
+- [applyRun](<../chat/conversation-store.cjs.md#s-3fdf795718f9671a>) — [electron/ai/llm-front-office/service.cjs:561](<../../../../../../../electron/ai/llm-front-office/service.cjs#L561>)
 
 **Called by (statically resolved):**
 
@@ -1641,23 +1638,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- c.attempts.find — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:565](<../../../../../../../electron/ai/llm-front-office/service.cjs#L565>)
+- c.attempts.find — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:563](<../../../../../../../electron/ai/llm-front-office/service.cjs#L563>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-5ffa493580583aae"></a>
+<a id="s-9e4aec5a082b29ba"></a>
 
-## FrontOfficeService.run.&lt;anonymous@562:58&gt;.&lt;anonymous@565:27&gt;
+## FrontOfficeService.run.&lt;anonymous@560:58&gt;.&lt;anonymous@563:27&gt;
 
-[electron/ai/llm-front-office/service.cjs:565](<../../../../../../../electron/ai/llm-front-office/service.cjs#L565>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:563](<../../../../../../../electron/ai/llm-front-office/service.cjs#L563>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.run.&lt;anonymous@562:58&gt;](<service.cjs.md#s-5ef942f376b88731>).
+Lexical owner: [FrontOfficeService.run.&lt;anonymous@560:58&gt;](<service.cjs.md#s-1537363654a456dc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1680,17 +1677,17 @@ Unresolved / external call sites: 0.
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-970c96bc8219debb"></a>
+<a id="s-9e83504421bf3468"></a>
 
 ## FrontOfficeService.run.safe
 
-[electron/ai/llm-front-office/service.cjs:614](<../../../../../../../electron/ai/llm-front-office/service.cjs#L614>) · SchemaBinding · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:612](<../../../../../../../electron/ai/llm-front-office/service.cjs#L612>) · SchemaBinding · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>).
+Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>).
 
 Contract evidence: zod-syntax-candidate. [Full declaration index](<../../../../../contracts/contract-index.json>).
 
@@ -1704,29 +1701,29 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 7.
 
-- z .array( z .object({ deploymentId, reasons: z.array(z.string().max(500)) }) .strict(), ) .safeParse — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:614](<../../../../../../../electron/ai/llm-front-office/service.cjs#L614>)
-- z .array — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:614](<../../../../../../../electron/ai/llm-front-office/service.cjs#L614>)
-- z .object({ deploymentId, reasons: z.array(z.string().max(500)) }) .strict — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:616](<../../../../../../../electron/ai/llm-front-office/service.cjs#L616>)
-- z .object — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:616](<../../../../../../../electron/ai/llm-front-office/service.cjs#L616>)
-- z.array — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:617](<../../../../../../../electron/ai/llm-front-office/service.cjs#L617>)
-- z.string().max — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:617](<../../../../../../../electron/ai/llm-front-office/service.cjs#L617>)
-- z.string — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:617](<../../../../../../../electron/ai/llm-front-office/service.cjs#L617>)
+- z .array( z .object({ deploymentId, reasons: z.array(z.string().max(500)) }) .strict(), ) .safeParse — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:612](<../../../../../../../electron/ai/llm-front-office/service.cjs#L612>)
+- z .array — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:612](<../../../../../../../electron/ai/llm-front-office/service.cjs#L612>)
+- z .object({ deploymentId, reasons: z.array(z.string().max(500)) }) .strict — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:614](<../../../../../../../electron/ai/llm-front-office/service.cjs#L614>)
+- z .object — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:614](<../../../../../../../electron/ai/llm-front-office/service.cjs#L614>)
+- z.array — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:615](<../../../../../../../electron/ai/llm-front-office/service.cjs#L615>)
+- z.string().max — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:615](<../../../../../../../electron/ai/llm-front-office/service.cjs#L615>)
+- z.string — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:615](<../../../../../../../electron/ai/llm-front-office/service.cjs#L615>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-9e369b3a76e3048d"></a>
+<a id="s-d9ad0ccb0a4e2fec"></a>
 
-## FrontOfficeService.run.&lt;anonymous@644:18&gt;
+## FrontOfficeService.run.&lt;anonymous@642:18&gt;
 
-[electron/ai/llm-front-office/service.cjs:644](<../../../../../../../electron/ai/llm-front-office/service.cjs#L644>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:642](<../../../../../../../electron/ai/llm-front-office/service.cjs#L642>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>).
+Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1744,23 +1741,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- row.reasons.some — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:645](<../../../../../../../electron/ai/llm-front-office/service.cjs#L645>)
+- row.reasons.some — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:643](<../../../../../../../electron/ai/llm-front-office/service.cjs#L643>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-6728b7fe74839938"></a>
+<a id="s-636f70767bb1aa03"></a>
 
-## FrontOfficeService.run.&lt;anonymous@644:18&gt;.&lt;anonymous@645:28&gt;
+## FrontOfficeService.run.&lt;anonymous@642:18&gt;.&lt;anonymous@643:28&gt;
 
-[electron/ai/llm-front-office/service.cjs:645](<../../../../../../../electron/ai/llm-front-office/service.cjs#L645>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:643](<../../../../../../../electron/ai/llm-front-office/service.cjs#L643>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.run.&lt;anonymous@644:18&gt;](<service.cjs.md#s-9e369b3a76e3048d>).
+Lexical owner: [FrontOfficeService.run.&lt;anonymous@642:18&gt;](<service.cjs.md#s-d9ad0ccb0a4e2fec>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1778,24 +1775,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- reason.toLowerCase().includes — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:645](<../../../../../../../electron/ai/llm-front-office/service.cjs#L645>)
-- reason.toLowerCase — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:645](<../../../../../../../electron/ai/llm-front-office/service.cjs#L645>)
+- reason.toLowerCase().includes — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:643](<../../../../../../../electron/ai/llm-front-office/service.cjs#L643>)
+- reason.toLowerCase — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:643](<../../../../../../../electron/ai/llm-front-office/service.cjs#L643>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-ba7ca118db5ef7ab"></a>
+<a id="s-43308ba0f149b19c"></a>
 
-## FrontOfficeService.run.&lt;anonymous@675:67&gt;
+## FrontOfficeService.run.&lt;anonymous@673:67&gt;
 
-[electron/ai/llm-front-office/service.cjs:675](<../../../../../../../electron/ai/llm-front-office/service.cjs#L675>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:673](<../../../../../../../electron/ai/llm-front-office/service.cjs#L673>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>).
+Lexical owner: [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1805,7 +1802,7 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [applyRun](<../chat/conversation-store.cjs.md#s-3844eb73bb69ccca>) — [electron/ai/llm-front-office/service.cjs:676](<../../../../../../../electron/ai/llm-front-office/service.cjs#L676>)
+- [applyRun](<../chat/conversation-store.cjs.md#s-3fdf795718f9671a>) — [electron/ai/llm-front-office/service.cjs:674](<../../../../../../../electron/ai/llm-front-office/service.cjs#L674>)
 
 **Called by (statically resolved):**
 
@@ -1813,23 +1810,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- c.attempts.find — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:678](<../../../../../../../electron/ai/llm-front-office/service.cjs#L678>)
+- c.attempts.find — external-or-dynamic-dispatch; [electron/ai/llm-front-office/service.cjs:676](<../../../../../../../electron/ai/llm-front-office/service.cjs#L676>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/front-office-engine.test.cjs:31](<../../../../../../../electron/ai/front-office-engine.test.cjs#L31>) — file-import-only; coverage not established.
 
-<a id="s-3710fe2c881ff6ce"></a>
+<a id="s-cdea909f10565126"></a>
 
-## FrontOfficeService.run.&lt;anonymous@675:67&gt;.&lt;anonymous@678:29&gt;
+## FrontOfficeService.run.&lt;anonymous@673:67&gt;.&lt;anonymous@676:29&gt;
 
-[electron/ai/llm-front-office/service.cjs:678](<../../../../../../../electron/ai/llm-front-office/service.cjs#L678>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/service.cjs:676](<../../../../../../../electron/ai/llm-front-office/service.cjs#L676>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [FrontOfficeService.run.&lt;anonymous@675:67&gt;](<service.cjs.md#s-ba7ca118db5ef7ab>).
+Lexical owner: [FrontOfficeService.run.&lt;anonymous@673:67&gt;](<service.cjs.md#s-43308ba0f149b19c>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |

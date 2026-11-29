@@ -393,8 +393,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [createLLMClient](<../llm-front-office/provider-gateway.cjs.md#s-865c43e6ea2bf755>) — [electron/ai/llm-front-office/provider-gateway.cjs:294](<../../../../../../../electron/ai/llm-front-office/provider-gateway.cjs#L294>)
-- [gatewayHealth](<../llm-front-office/provider-gateway.cjs.md#s-9b77cb86cb8f8044>) — [electron/ai/llm-front-office/provider-gateway.cjs:409](<../../../../../../../electron/ai/llm-front-office/provider-gateway.cjs#L409>)
+No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
@@ -435,7 +434,6 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [gatewayHealth](<../llm-front-office/provider-gateway.cjs.md#s-9b77cb86cb8f8044>) — [electron/ai/llm-front-office/provider-gateway.cjs:417](<../../../../../../../electron/ai/llm-front-office/provider-gateway.cjs#L417>)
 - [&lt;anonymous@390:78&gt;](<nvidia-provider.test.cjs.md#s-449787c6a5b4d19a>) — [electron/ai/providers/nvidia-provider.test.cjs:413](<../../../../../../../electron/ai/providers/nvidia-provider.test.cjs#L413>)
 - [OpenAIChatProvider.listModels](<openai-chat-provider.cjs.md#s-bba2d1b7789a1da7>) — [electron/ai/providers/openai-chat-provider.cjs:199](<../../../../../../../electron/ai/providers/openai-chat-provider.cjs#L199>)
 - [OpenAIChatProvider.complete](<openai-chat-provider.cjs.md#s-16c9ee5446ba4e47>) — [electron/ai/providers/openai-chat-provider.cjs:374](<../../../../../../../electron/ai/providers/openai-chat-provider.cjs#L374>)
@@ -918,7 +916,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 - [parse](<../../shared/validation.cjs.md#s-f29367528a73f24d>) — [electron/ai/providers/openai-chat-provider.cjs:325](<../../../../../../../electron/ai/providers/openai-chat-provider.cjs#L325>)
 - [parse](<../../shared/validation.cjs.md#s-f29367528a73f24d>) — [electron/ai/providers/openai-chat-provider.cjs:326](<../../../../../../../electron/ai/providers/openai-chat-provider.cjs#L326>)
 - [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/providers/openai-chat-provider.cjs:346](<../../../../../../../electron/ai/providers/openai-chat-provider.cjs#L346>)
-- [isEntityProtocolFormat](<../agents/entity-agent-protocol.cjs.md#s-72db01d3c7bc580d>) — [electron/ai/providers/openai-chat-provider.cjs:354](<../../../../../../../electron/ai/providers/openai-chat-provider.cjs#L354>)
+- [isEntityProtocolFormat](<../agents/entity-agent-protocol.cjs.md#s-2fa7fd8eafff2d5a>) — [electron/ai/providers/openai-chat-provider.cjs:354](<../../../../../../../electron/ai/providers/openai-chat-provider.cjs#L354>)
 - [OpenAIChatProvider.generationParameters](<openai-chat-provider.cjs.md#s-0737f3bc99dc9a7c>) — [electron/ai/providers/openai-chat-provider.cjs:366](<../../../../../../../electron/ai/providers/openai-chat-provider.cjs#L366>)
 - [OpenAIChatProvider.request](<openai-chat-provider.cjs.md#s-b38b5e0af2267c91>) — [electron/ai/providers/openai-chat-provider.cjs:374](<../../../../../../../electron/ai/providers/openai-chat-provider.cjs#L374>)
 - [OpenAIChatProvider.generationParameters](<openai-chat-provider.cjs.md#s-0737f3bc99dc9a7c>) — [electron/ai/providers/openai-chat-provider.cjs:384](<../../../../../../../electron/ai/providers/openai-chat-provider.cjs#L384>)

@@ -95,7 +95,7 @@ Returns: { logger: { step: (stage: any, metadata?: {}, status?: string) =&gt; vo
 
 **Calls (statically resolved):**
 
-- [createRequestLogger](<request-logger.cjs.md#s-89285dde7beb1d3d>) — [electron/ai/request-logger.test.cjs:18](<../../../../../../electron/ai/request-logger.test.cjs#L18>)
+- [createRequestLogger](<request-logger.cjs.md#s-ca0d8e919fc5fc16>) — [electron/ai/request-logger.test.cjs:18](<../../../../../../electron/ai/request-logger.test.cjs#L18>)
 
 **Called by (statically resolved):**
 
@@ -269,9 +269,9 @@ Returns: void (compiler-inferred). Implementation present.
 **Calls (statically resolved):**
 
 - [capture](<request-logger.test.cjs.md#s-a46ccc4fe8a2ad20>) — [electron/ai/request-logger.test.cjs:34](<../../../../../../electron/ai/request-logger.test.cjs#L34>)
-- [createRequestLogger.update](<request-logger.cjs.md#s-41b77d43bf954fdc>) — [electron/ai/request-logger.test.cjs:42](<../../../../../../electron/ai/request-logger.test.cjs#L42>)
-- [createRequestLogger.fail](<request-logger.cjs.md#s-e2946f01c8911e73>) — [electron/ai/request-logger.test.cjs:48](<../../../../../../electron/ai/request-logger.test.cjs#L48>)
-- [createRequestLogger.finish](<request-logger.cjs.md#s-031839477c1aee68>) — [electron/ai/request-logger.test.cjs:51](<../../../../../../electron/ai/request-logger.test.cjs#L51>)
+- [createRequestLogger.update](<request-logger.cjs.md#s-03c8e366b750b3fb>) — [electron/ai/request-logger.test.cjs:42](<../../../../../../electron/ai/request-logger.test.cjs#L42>)
+- [createRequestLogger.fail](<request-logger.cjs.md#s-fbcdc5b58ef549a3>) — [electron/ai/request-logger.test.cjs:48](<../../../../../../electron/ai/request-logger.test.cjs#L48>)
+- [createRequestLogger.finish](<request-logger.cjs.md#s-9abd1551bbd1c166>) — [electron/ai/request-logger.test.cjs:51](<../../../../../../electron/ai/request-logger.test.cjs#L51>)
 - [capture.records](<request-logger.test.cjs.md#s-e0b7ad8973d1be99>) — [electron/ai/request-logger.test.cjs:54](<../../../../../../electron/ai/request-logger.test.cjs#L54>)
 
 **Called by (statically resolved):**
@@ -348,7 +348,7 @@ Returns: any (compiler-inferred). Implementation present.
 **Calls (statically resolved):**
 
 - [capture](<request-logger.test.cjs.md#s-a46ccc4fe8a2ad20>) — [electron/ai/request-logger.test.cjs:64](<../../../../../../electron/ai/request-logger.test.cjs#L64>)
-- [createRequestLogger.finish](<request-logger.cjs.md#s-031839477c1aee68>) — [electron/ai/request-logger.test.cjs:66](<../../../../../../electron/ai/request-logger.test.cjs#L66>)
+- [createRequestLogger.finish](<request-logger.cjs.md#s-9abd1551bbd1c166>) — [electron/ai/request-logger.test.cjs:66](<../../../../../../electron/ai/request-logger.test.cjs#L66>)
 - [capture](<request-logger.test.cjs.md#s-a46ccc4fe8a2ad20>) — [electron/ai/request-logger.test.cjs:68](<../../../../../../electron/ai/request-logger.test.cjs#L68>)
 - [createBaselineObserver](<llm-front-office/observability.cjs.md#s-22e889ac7364e45a>) — [electron/ai/request-logger.test.cjs:73](<../../../../../../electron/ai/request-logger.test.cjs#L73>)
 
@@ -457,8 +457,8 @@ Returns: void (compiler-inferred). Implementation present.
 **Calls (statically resolved):**
 
 - [capture](<request-logger.test.cjs.md#s-a46ccc4fe8a2ad20>) — [electron/ai/request-logger.test.cjs:93](<../../../../../../electron/ai/request-logger.test.cjs#L93>)
-- [createRequestLogger.fail](<request-logger.cjs.md#s-e2946f01c8911e73>) — [electron/ai/request-logger.test.cjs:101](<../../../../../../electron/ai/request-logger.test.cjs#L101>)
-- [createRequestLogger.finish](<request-logger.cjs.md#s-031839477c1aee68>) — [electron/ai/request-logger.test.cjs:102](<../../../../../../electron/ai/request-logger.test.cjs#L102>)
+- [createRequestLogger.fail](<request-logger.cjs.md#s-fbcdc5b58ef549a3>) — [electron/ai/request-logger.test.cjs:101](<../../../../../../electron/ai/request-logger.test.cjs#L101>)
+- [createRequestLogger.finish](<request-logger.cjs.md#s-9abd1551bbd1c166>) — [electron/ai/request-logger.test.cjs:102](<../../../../../../electron/ai/request-logger.test.cjs#L102>)
 - [capture.records](<request-logger.test.cjs.md#s-e0b7ad8973d1be99>) — [electron/ai/request-logger.test.cjs:103](<../../../../../../electron/ai/request-logger.test.cjs#L103>)
 - [capture.records](<request-logger.test.cjs.md#s-e0b7ad8973d1be99>) — [electron/ai/request-logger.test.cjs:104](<../../../../../../electron/ai/request-logger.test.cjs#L104>)
 
@@ -787,7 +787,7 @@ Returns: any (compiler-inferred). Implementation present.
 **Calls (statically resolved):**
 
 - [capture](<request-logger.test.cjs.md#s-a46ccc4fe8a2ad20>) — [electron/ai/request-logger.test.cjs:155](<../../../../../../electron/ai/request-logger.test.cjs#L155>)
-- [createRequestLogger.update](<request-logger.cjs.md#s-41b77d43bf954fdc>) — [electron/ai/request-logger.test.cjs:164](<../../../../../../electron/ai/request-logger.test.cjs#L164>)
+- [createRequestLogger.update](<request-logger.cjs.md#s-03c8e366b750b3fb>) — [electron/ai/request-logger.test.cjs:164](<../../../../../../electron/ai/request-logger.test.cjs#L164>)
 - [NvidiaProvider](<providers/nvidia-provider.cjs.md#s-72fe974a679af8ae>) — [electron/ai/request-logger.test.cjs:212](<../../../../../../electron/ai/request-logger.test.cjs#L212>)
 - [OpenRouterProvider.constructor](<providers/openrouter-provider.cjs.md#s-e3644ae28bea5ca5>) — [electron/ai/request-logger.test.cjs:214](<../../../../../../electron/ai/request-logger.test.cjs#L214>)
 - [GeminiProvider.constructor](<providers/gemini-provider.cjs.md#s-80ad168d7d744b37>) — [electron/ai/request-logger.test.cjs:216](<../../../../../../electron/ai/request-logger.test.cjs#L216>)
@@ -973,7 +973,7 @@ Returns: any (compiler-inferred). Implementation present.
 - [capture](<request-logger.test.cjs.md#s-a46ccc4fe8a2ad20>) — [electron/ai/request-logger.test.cjs:257](<../../../../../../electron/ai/request-logger.test.cjs#L257>)
 - [createBaselineObserver](<llm-front-office/observability.cjs.md#s-22e889ac7364e45a>) — [electron/ai/request-logger.test.cjs:258](<../../../../../../electron/ai/request-logger.test.cjs#L258>)
 - [NvidiaProvider](<providers/nvidia-provider.cjs.md#s-72fe974a679af8ae>) — [electron/ai/request-logger.test.cjs:264](<../../../../../../electron/ai/request-logger.test.cjs#L264>)
-- [createRequestLogger.finish](<request-logger.cjs.md#s-031839477c1aee68>) — [electron/ai/request-logger.test.cjs:279](<../../../../../../electron/ai/request-logger.test.cjs#L279>)
+- [createRequestLogger.finish](<request-logger.cjs.md#s-9abd1551bbd1c166>) — [electron/ai/request-logger.test.cjs:279](<../../../../../../electron/ai/request-logger.test.cjs#L279>)
 - [capture.records](<request-logger.test.cjs.md#s-e0b7ad8973d1be99>) — [electron/ai/request-logger.test.cjs:281](<../../../../../../electron/ai/request-logger.test.cjs#L281>)
 - [capture.records](<request-logger.test.cjs.md#s-e0b7ad8973d1be99>) — [electron/ai/request-logger.test.cjs:287](<../../../../../../electron/ai/request-logger.test.cjs#L287>)
 - [capture.records](<request-logger.test.cjs.md#s-e0b7ad8973d1be99>) — [electron/ai/request-logger.test.cjs:288](<../../../../../../electron/ai/request-logger.test.cjs#L288>)

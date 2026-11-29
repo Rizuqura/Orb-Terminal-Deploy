@@ -10,21 +10,18 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 - [main](<electron-backend-identity-smoke.cjs.md#s-05124267a5569e9e>) (FunctionDeclaration)
 - [main.&lt;anonymous@41:26&gt;](<electron-backend-identity-smoke.cjs.md#s-3dfb224ac3bf6868>) (ArrowFunction)
 - [main.&lt;anonymous@42:24&gt;](<electron-backend-identity-smoke.cjs.md#s-488c5c2c746c3a86>) (ArrowFunction)
-- [main.&lt;anonymous@42:24&gt;.&lt;anonymous@50:32&gt;](<electron-backend-identity-smoke.cjs.md#s-05f751f0b437b705>) (ArrowFunction)
-- [main.&lt;anonymous@42:24&gt;.&lt;anonymous@54:29&gt;](<electron-backend-identity-smoke.cjs.md#s-acd8aaa12fbe7e39>) (ArrowFunction)
-- [main.&lt;anonymous@64:7&gt;](<electron-backend-identity-smoke.cjs.md#s-acb4b52f465a196a>) (ArrowFunction)
-- [main.&lt;anonymous@75:7&gt;](<electron-backend-identity-smoke.cjs.md#s-9ad0fda20869e19a>) (ArrowFunction)
-- [main.&lt;anonymous@131:7&gt;](<electron-backend-identity-smoke.cjs.md#s-b69b1f6c7850a10d>) (ArrowFunction)
-- [main.&lt;anonymous@172:7&gt;](<electron-backend-identity-smoke.cjs.md#s-353fe7c6dde94b31>) (ArrowFunction)
-- [main.&lt;anonymous@199:37&gt;](<electron-backend-identity-smoke.cjs.md#s-79dae1200172c2c1>) (ArrowFunction)
-- [main.&lt;anonymous@206:39&gt;](<electron-backend-identity-smoke.cjs.md#s-75af5205cab39c22>) (ArrowFunction)
-- [main.&lt;anonymous@300:7&gt;](<electron-backend-identity-smoke.cjs.md#s-6256d8ecd11ec49c>) (ArrowFunction)
-- [main.&lt;anonymous@311:37&gt;](<electron-backend-identity-smoke.cjs.md#s-4a421695dbb5e1a1>) (ArrowFunction)
-- [main.&lt;anonymous@328:7&gt;](<electron-backend-identity-smoke.cjs.md#s-1a287588a72e09e9>) (ArrowFunction)
-- [main.&lt;anonymous@353:24&gt;](<electron-backend-identity-smoke.cjs.md#s-3b956d2fdb9625b0>) (ArrowFunction)
-- [main.&lt;anonymous@358:32&gt;](<electron-backend-identity-smoke.cjs.md#s-6546390d41cd49e2>) (ArrowFunction)
-- [main.&lt;anonymous@381:16&gt;](<electron-backend-identity-smoke.cjs.md#s-68f83b0f94f2e7cf>) (ArrowFunction)
-- [failed](<electron-backend-identity-smoke.cjs.md#s-16e356a65de8738c>) (FunctionExpression)
+- [main.&lt;anonymous@42:24&gt;.&lt;anonymous@47:29&gt;](<electron-backend-identity-smoke.cjs.md#s-e7393043454a4b07>) (ArrowFunction)
+- [main.&lt;anonymous@57:7&gt;](<electron-backend-identity-smoke.cjs.md#s-b7253c8a998066ee>) (ArrowFunction)
+- [main.&lt;anonymous@68:7&gt;](<electron-backend-identity-smoke.cjs.md#s-2e5264f3155128a1>) (ArrowFunction)
+- [main.&lt;anonymous@124:7&gt;](<electron-backend-identity-smoke.cjs.md#s-43a573c43cd94dd2>) (ArrowFunction)
+- [main.&lt;anonymous@165:7&gt;](<electron-backend-identity-smoke.cjs.md#s-e03f002dd35842af>) (ArrowFunction)
+- [main.&lt;anonymous@199:39&gt;](<electron-backend-identity-smoke.cjs.md#s-61704e24b8044883>) (ArrowFunction)
+- [main.&lt;anonymous@293:7&gt;](<electron-backend-identity-smoke.cjs.md#s-48fe56632ed0f2ce>) (ArrowFunction)
+- [main.&lt;anonymous@321:7&gt;](<electron-backend-identity-smoke.cjs.md#s-61fc71be5e4074c8>) (ArrowFunction)
+- [main.&lt;anonymous@346:24&gt;](<electron-backend-identity-smoke.cjs.md#s-5f7cc81d75a3d6a0>) (ArrowFunction)
+- [main.&lt;anonymous@351:32&gt;](<electron-backend-identity-smoke.cjs.md#s-ef613a5fb9d8af69>) (ArrowFunction)
+- [main.&lt;anonymous@374:16&gt;](<electron-backend-identity-smoke.cjs.md#s-33e16ce0d100d27c>) (ArrowFunction)
+- [failed](<electron-backend-identity-smoke.cjs.md#s-eb028ad43621839d>) (FunctionExpression)
 
 <a id="s-20b6624bdc56ccac"></a>
 
@@ -38,7 +35,7 @@ Purpose evidence: structural.
 
 **Calls (statically resolved):**
 
-- [main](<electron-backend-identity-smoke.cjs.md#s-05124267a5569e9e>) — [scripts/acceptance/electron-backend-identity-smoke.cjs:391](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L391>)
+- [main](<electron-backend-identity-smoke.cjs.md#s-05124267a5569e9e>) — [scripts/acceptance/electron-backend-identity-smoke.cjs:384](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L384>)
 
 **Called by (statically resolved):**
 
@@ -52,7 +49,7 @@ Unresolved / external call sites: 7.
 - require — module-loader; [scripts/acceptance/electron-backend-identity-smoke.cjs:4](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L4>)
 - require — module-loader; [scripts/acceptance/electron-backend-identity-smoke.cjs:5](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L5>)
 - require — module-loader; [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>)
-- main().catch — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:391](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L391>)
+- main().catch — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:384](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L384>)
 
 **Related tests / acceptance harnesses:**
 
@@ -78,14 +75,14 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [createChip](<electron-worldview-smoke.cjs.md#s-a98134da941ff00c>) — [scripts/acceptance/electron-backend-identity-smoke.cjs:62](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L62>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-backend-identity-smoke.cjs:69](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L69>)
+- [createChip](<electron-worldview-smoke.cjs.md#s-b5a3dcd15adcf63d>) — [scripts/acceptance/electron-backend-identity-smoke.cjs:55](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L55>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-backend-identity-smoke.cjs:62](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L62>)
 
 **Called by (statically resolved):**
 
-- [scripts/acceptance/electron-backend-identity-smoke.cjs](<electron-backend-identity-smoke.cjs.md#s-20b6624bdc56ccac>) — [scripts/acceptance/electron-backend-identity-smoke.cjs:391](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L391>)
+- [scripts/acceptance/electron-backend-identity-smoke.cjs](<electron-backend-identity-smoke.cjs.md#s-20b6624bdc56ccac>) — [scripts/acceptance/electron-backend-identity-smoke.cjs:384](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L384>)
 
-Unresolved / external call sites: 185.
+Unresolved / external call sites: 183.
 
 - fs.mkdtemp — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L10>)
 - path.join — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:11](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L11>)
@@ -95,11 +92,11 @@ Unresolved / external call sites: 185.
 - path.resolve — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:15](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L15>)
 - fs.mkdir — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:18](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L18>)
 - fs.mkdir — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:19](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L19>)
-- 177 additional sites in [symbol-index.json](<../../../symbol-index.json>).
+- 175 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
-- [scripts/acceptance/electron-backend-identity-smoke.cjs:391](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L391>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-backend-identity-smoke.cjs:384](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L384>) — static-call-site; coverage not established.
 
 <a id="s-3dfb224ac3bf6868"></a>
 
@@ -162,57 +159,22 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 5.
+Unresolved / external call sites: 4.
 
 - BrowserWindow.getAllWindows()&#91;0&#93;.showInactive — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:43](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L43>)
 - BrowserWindow.getAllWindows — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:43](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L43>)
 - process .getBuiltinModule("node:module") .createRequire — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:44](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L44>)
 - process .getBuiltinModule — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:44](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L44>)
-- require — module-loader; [scripts/acceptance/electron-backend-identity-smoke.cjs:48](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L48>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-05f751f0b437b705"></a>
+<a id="s-e7393043454a4b07"></a>
 
-## main.&lt;anonymous@42:24&gt;.&lt;anonymous@50:32&gt;
+## main.&lt;anonymous@42:24&gt;.&lt;anonymous@47:29&gt;
 
-[scripts/acceptance/electron-backend-identity-smoke.cjs:50](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L50>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [main.&lt;anonymous@42:24&gt;](<electron-backend-identity-smoke.cjs.md#s-488c5c2c746c3a86>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 1.
-
-- Error — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:52](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L52>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-acd8aaa12fbe7e39"></a>
-
-## main.&lt;anonymous@42:24&gt;.&lt;anonymous@54:29&gt;
-
-[scripts/acceptance/electron-backend-identity-smoke.cjs:54](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L54>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-identity-smoke.cjs:47](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L47>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -241,11 +203,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-acb4b52f465a196a"></a>
+<a id="s-b7253c8a998066ee"></a>
 
-## main.&lt;anonymous@64:7&gt;
+## main.&lt;anonymous@57:7&gt;
 
-[scripts/acceptance/electron-backend-identity-smoke.cjs:64](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L64>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-identity-smoke.cjs:57](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L57>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -269,18 +231,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- /Saving&#124;Loading/.test — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:65](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L65>)
-- document.querySelector — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:66](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L66>)
+- /Saving&#124;Loading/.test — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:58](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L58>)
+- document.querySelector — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:59](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L59>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-9ad0fda20869e19a"></a>
+<a id="s-2e5264f3155128a1"></a>
 
-## main.&lt;anonymous@75:7&gt;
+## main.&lt;anonymous@68:7&gt;
 
-[scripts/acceptance/electron-backend-identity-smoke.cjs:75](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L75>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-identity-smoke.cjs:68](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L68>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -305,25 +267,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 11.
 
-- process .getBuiltinModule("node:module") .createRequire — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:76](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L76>)
-- process .getBuiltinModule — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:76](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L76>)
-- require( repository + "/electron/domains/entity/worldview-store.cjs", ).assignWorldViewFiles — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:79](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L79>)
-- require — module-loader; [scripts/acceptance/electron-backend-identity-smoke.cjs:79](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L79>)
-- require( repository + "/electron/domains/knowledge/knowledge-store.cjs", ).saveKnowledgeIndex — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:82](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L82>)
-- require — module-loader; [scripts/acceptance/electron-backend-identity-smoke.cjs:82](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L82>)
-- require( repository + "/electron/domains/entity/worldview-store.cjs", ).saveWorldViewChip — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:91](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L91>)
-- require — module-loader; [scripts/acceptance/electron-backend-identity-smoke.cjs:91](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L91>)
+- process .getBuiltinModule("node:module") .createRequire — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:69](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L69>)
+- process .getBuiltinModule — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:69](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L69>)
+- require( repository + "/electron/domains/entity/worldview-store.cjs", ).assignWorldViewFiles — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:72](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L72>)
+- require — module-loader; [scripts/acceptance/electron-backend-identity-smoke.cjs:72](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L72>)
+- require( repository + "/electron/domains/knowledge/knowledge-store.cjs", ).saveKnowledgeIndex — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:75](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L75>)
+- require — module-loader; [scripts/acceptance/electron-backend-identity-smoke.cjs:75](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L75>)
+- require( repository + "/electron/domains/entity/worldview-store.cjs", ).saveWorldViewChip — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:84](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L84>)
+- require — module-loader; [scripts/acceptance/electron-backend-identity-smoke.cjs:84](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L84>)
 - 3 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-b69b1f6c7850a10d"></a>
+<a id="s-43a573c43cd94dd2"></a>
 
-## main.&lt;anonymous@131:7&gt;
+## main.&lt;anonymous@124:7&gt;
 
-[scripts/acceptance/electron-backend-identity-smoke.cjs:131](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L131>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-identity-smoke.cjs:124](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L124>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -347,18 +309,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- /Saving&#124;Loading/.test — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:132](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L132>)
-- document.querySelector — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:133](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L133>)
+- /Saving&#124;Loading/.test — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:125](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L125>)
+- document.querySelector — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:126](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L126>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-353fe7c6dde94b31"></a>
+<a id="s-e03f002dd35842af"></a>
 
-## main.&lt;anonymous@172:7&gt;
+## main.&lt;anonymous@165:7&gt;
 
-[scripts/acceptance/electron-backend-identity-smoke.cjs:172](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L172>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-identity-smoke.cjs:165](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L165>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -382,15 +344,15 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- window.orbistryDesktop.worldview.request — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:173](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L173>)
+- window.orbistryDesktop.worldview.request — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:166](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L166>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-79dae1200172c2c1"></a>
+<a id="s-61704e24b8044883"></a>
 
-## main.&lt;anonymous@199:37&gt;
+## main.&lt;anonymous@199:39&gt;
 
 [scripts/acceptance/electron-backend-identity-smoke.cjs:199](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L199>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
@@ -421,44 +383,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-75af5205cab39c22"></a>
+<a id="s-48fe56632ed0f2ce"></a>
 
-## main.&lt;anonymous@206:39&gt;
+## main.&lt;anonymous@293:7&gt;
 
-[scripts/acceptance/electron-backend-identity-smoke.cjs:206](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L206>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [main](<electron-backend-identity-smoke.cjs.md#s-05124267a5569e9e>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-6256d8ecd11ec49c"></a>
-
-## main.&lt;anonymous@300:7&gt;
-
-[scripts/acceptance/electron-backend-identity-smoke.cjs:300](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L300>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-identity-smoke.cjs:293](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L293>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -482,50 +411,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- window.orbistryDesktop.worldview.request — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:301](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L301>)
+- window.orbistryDesktop.worldview.request — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:294](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L294>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-4a421695dbb5e1a1"></a>
+<a id="s-61fc71be5e4074c8"></a>
 
-## main.&lt;anonymous@311:37&gt;
+## main.&lt;anonymous@321:7&gt;
 
-[scripts/acceptance/electron-backend-identity-smoke.cjs:311](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L311>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [main](<electron-backend-identity-smoke.cjs.md#s-05124267a5569e9e>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-1a287588a72e09e9"></a>
-
-## main.&lt;anonymous@328:7&gt;
-
-[scripts/acceptance/electron-backend-identity-smoke.cjs:328](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L328>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-identity-smoke.cjs:321](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L321>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -549,17 +445,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- window.orbistryDesktop.worldview.request — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:329](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L329>)
+- window.orbistryDesktop.worldview.request — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:322](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L322>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-3b956d2fdb9625b0"></a>
+<a id="s-5f7cc81d75a3d6a0"></a>
 
-## main.&lt;anonymous@353:24&gt;
+## main.&lt;anonymous@346:24&gt;
 
-[scripts/acceptance/electron-backend-identity-smoke.cjs:353](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L353>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-identity-smoke.cjs:346](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L346>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -583,19 +479,19 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 3.
 
-- BrowserWindow.getAllWindows — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:354](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L354>)
-- window.getBounds — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:355](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L355>)
-- window.setSize — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:356](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L356>)
+- BrowserWindow.getAllWindows — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:347](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L347>)
+- window.getBounds — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:348](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L348>)
+- window.setSize — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:349](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L349>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-6546390d41cd49e2"></a>
+<a id="s-ef613a5fb9d8af69"></a>
 
-## main.&lt;anonymous@358:32&gt;
+## main.&lt;anonymous@351:32&gt;
 
-[scripts/acceptance/electron-backend-identity-smoke.cjs:358](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L358>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-identity-smoke.cjs:351](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L351>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -619,18 +515,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- document .querySelector(".backend-identity-window") .getBoundingClientRect — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:359](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L359>)
-- document .querySelector — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:359](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L359>)
+- document .querySelector(".backend-identity-window") .getBoundingClientRect — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:352](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L352>)
+- document .querySelector — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:352](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L352>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-68f83b0f94f2e7cf"></a>
+<a id="s-33e16ce0d100d27c"></a>
 
-## main.&lt;anonymous@381:16&gt;
+## main.&lt;anonymous@374:16&gt;
 
-[scripts/acceptance/electron-backend-identity-smoke.cjs:381](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L381>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-identity-smoke.cjs:374](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L374>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -659,11 +555,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-16e356a65de8738c"></a>
+<a id="s-eb028ad43621839d"></a>
 
 ## failed
 
-[scripts/acceptance/electron-backend-identity-smoke.cjs:391](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L391>) · FunctionExpression · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-backend-identity-smoke.cjs:384](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L384>) · FunctionExpression · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -687,7 +583,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- console.error — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:392](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L392>)
+- console.error — external-or-dynamic-dispatch; [scripts/acceptance/electron-backend-identity-smoke.cjs:385](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L385>)
 
 **Related tests / acceptance harnesses:**
 

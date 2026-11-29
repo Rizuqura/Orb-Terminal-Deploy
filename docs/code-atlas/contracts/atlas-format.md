@@ -18,12 +18,12 @@ The indexes use schemaVersion: 1. Repository paths use forward slashes. Lines an
 | calls | Potential statically bound caller/callee pair, call/construct kind, source location and optional-call flag. Neither runtime reachability nor execution is established. |
 | unresolvedCalls | Call site plus reason and optional candidateId. A signature-only candidate is an inference and is deliberately excluded from verified call edges. |
 | ipc | Channel or dynamic pattern, handler/invoke/event kind, source, lexical owner, handler/operation symbol references where resolved and expansion evidence. |
-| contract-index.json | TypeScript/Zod declarations, parsed Engine JSON format artifacts and IPC records. |
+| contract-index.json | TypeScript/Zod declarations and IPC records. |
 | module-edges.json | Module catalog and aggregated production runtime import sites with original file/line evidence. |
 | call-edges.json | Complete resolved call-site edges; symbol metadata and unresolved sites are referenced through symbolIndex to avoid a duplicate store. svgExcerpt records the exact displayed subset. |
 | generated-files.json | Generator-owned artifact list used to identify obsolete output and preserve unexpected manual files. |
 
-Test associations carry coverageProven: false. A direct file import does not prove that a particular symbol was tested. A completed analyzer run cannot attest to a provider, an authorization decision or a completed Engine execution.
+Test associations carry coverageProven: false. A direct file import does not prove that a particular symbol was tested. A completed analyzer run cannot attest to a provider, an authorization decision or an operation result.
 
 ## Generator components
 

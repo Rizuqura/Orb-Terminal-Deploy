@@ -1,6 +1,6 @@
 # features/model-settings/provider-key-form.tsx: symbols
 
-[Atlas](<../../../../README.md>) / [Settings and Engine list](<../../../../modules/portal-settings.md>) / [features/model-settings/provider-key-form.tsx:1](<../../../../../../features/model-settings/provider-key-form.tsx#L1>)
+[Atlas](<../../../../README.md>) / [Model settings](<../../../../modules/portal-settings.md>) / [features/model-settings/provider-key-form.tsx:1](<../../../../../../features/model-settings/provider-key-form.tsx#L1>)
 
 Compiler-inferred contracts exclude external/global types. No static relationship establishes execution, authorization or coverage.
 
@@ -18,7 +18,7 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 
 ## features/model-settings/provider-key-form.tsx
 
-[features/model-settings/provider-key-form.tsx:1](<../../../../../../features/model-settings/provider-key-form.tsx#L1>) · Module · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/provider-key-form.tsx:1](<../../../../../../features/model-settings/provider-key-form.tsx#L1>) · Module · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 Source-file initialization scope; call edges here describe top-level expressions.
 
@@ -43,7 +43,7 @@ No direct static call/import association found; coverage unknown.
 
 ## RemoteProvider
 
-[features/model-settings/provider-key-form.tsx:6](<../../../../../../features/model-settings/provider-key-form.tsx#L6>) · TypeAliasDeclaration · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/provider-key-form.tsx:6](<../../../../../../features/model-settings/provider-key-form.tsx#L6>) · TypeAliasDeclaration · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -72,7 +72,7 @@ No direct static call/import association found; coverage unknown.
 
 ## ProviderKeyForm
 
-[features/model-settings/provider-key-form.tsx:9](<../../../../../../features/model-settings/provider-key-form.tsx#L9>) · FunctionDeclaration · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/provider-key-form.tsx:9](<../../../../../../features/model-settings/provider-key-form.tsx#L9>) · FunctionDeclaration · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 Keep the secret in the masked input, outside persisted UI or agent state.
 
@@ -112,7 +112,7 @@ No direct static call/import association found; coverage unknown.
 
 ## ProviderKeyForm.&lt;anonymous@15:12&gt;
 
-[features/model-settings/provider-key-form.tsx:15](<../../../../../../features/model-settings/provider-key-form.tsx#L15>) · FunctionType · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/provider-key-form.tsx:15](<../../../../../../features/model-settings/provider-key-form.tsx#L15>) · FunctionType · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -145,7 +145,7 @@ No direct static call/import association found; coverage unknown.
 
 ## ProviderKeyForm.&lt;anonymous@18:16&gt;
 
-[features/model-settings/provider-key-form.tsx:18](<../../../../../../features/model-settings/provider-key-form.tsx#L18>) · FunctionType · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/provider-key-form.tsx:18](<../../../../../../features/model-settings/provider-key-form.tsx#L18>) · FunctionType · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -178,7 +178,7 @@ No direct static call/import association found; coverage unknown.
 
 ## ProviderKeyForm.&lt;anonymous@39:19&gt;
 
-[features/model-settings/provider-key-form.tsx:39](<../../../../../../features/model-settings/provider-key-form.tsx#L39>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/provider-key-form.tsx:39](<../../../../../../features/model-settings/provider-key-form.tsx#L39>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -220,7 +220,7 @@ No direct static call/import association found; coverage unknown.
 
 ## ProviderKeyForm.&lt;anonymous@80:23&gt;
 
-[features/model-settings/provider-key-form.tsx:80](<../../../../../../features/model-settings/provider-key-form.tsx#L80>) · ArrowFunction · production · [Settings and Engine list](<../../../../modules/portal-settings.md>)
+[features/model-settings/provider-key-form.tsx:80](<../../../../../../features/model-settings/provider-key-form.tsx#L80>) · ArrowFunction · production · [Model settings](<../../../../modules/portal-settings.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 

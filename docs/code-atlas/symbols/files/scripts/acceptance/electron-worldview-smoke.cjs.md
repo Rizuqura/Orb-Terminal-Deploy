@@ -7,87 +7,87 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 ## Declarations
 
 - [scripts/acceptance/electron-worldview-smoke.cjs](<electron-worldview-smoke.cjs.md#s-2417f5fc5c6c66d4>) (Module)
-- [digest](<electron-worldview-smoke.cjs.md#s-aa42c1f784358105>) (ArrowFunction)
-- [gridImage](<electron-worldview-smoke.cjs.md#s-f9ef131cfebfa5fd>) (FunctionDeclaration)
-- [gridImage.&lt;anonymous@19:53&gt;](<electron-worldview-smoke.cjs.md#s-c8af44ea25d7d960>) (ArrowFunction)
-- [gridImage.&lt;anonymous@19:53&gt;.&lt;anonymous@21:19&gt;](<electron-worldview-smoke.cjs.md#s-186e7524e053f795>) (ArrowFunction)
-- [gridImage.&lt;anonymous@19:53&gt;.&lt;anonymous@21:19&gt;.&lt;anonymous@22:31&gt;](<electron-worldview-smoke.cjs.md#s-4232cfbd8151c904>) (ArrowFunction)
-- [gridImage.&lt;anonymous@19:53&gt;.&lt;anonymous@24:19&gt;](<electron-worldview-smoke.cjs.md#s-24352e14f39fbcf1>) (ArrowFunction)
-- [gridImage.&lt;anonymous@19:53&gt;.&lt;anonymous@24:19&gt;.&lt;anonymous@26:11&gt;](<electron-worldview-smoke.cjs.md#s-2f1e0b95d6b6906d>) (ArrowFunction)
-- [assertGridMatches](<electron-worldview-smoke.cjs.md#s-3d526cf9ca8f6e85>) (FunctionDeclaration)
-- [gridPeakAlpha](<electron-worldview-smoke.cjs.md#s-8c5d87c8a2d2b9ce>) (FunctionDeclaration)
-- [gridPeakAlpha.&lt;anonymous@58:53&gt;](<electron-worldview-smoke.cjs.md#s-3b9c162d93927f2f>) (ArrowFunction)
-- [verifyGrid](<electron-worldview-smoke.cjs.md#s-5b807687d350dc85>) (FunctionDeclaration)
-- [verifyGrid.&lt;anonymous@73:22&gt;](<electron-worldview-smoke.cjs.md#s-9296f278f9dc4eff>) (ArrowFunction)
-- [verifyGrid.&lt;anonymous@110:29&gt;](<electron-worldview-smoke.cjs.md#s-3ba639224087dabc>) (ArrowFunction)
-- [verifyGrid.&lt;anonymous@122:42&gt;](<electron-worldview-smoke.cjs.md#s-d793c7b882bafa41>) (ArrowFunction)
-- [verifyGrid.&lt;anonymous@195:35&gt;](<electron-worldview-smoke.cjs.md#s-35fb56f7ecde2ba0>) (ArrowFunction)
-- [verifyGrid.&lt;anonymous@198:22&gt;](<electron-worldview-smoke.cjs.md#s-f02e50d10cbcab98>) (ArrowFunction)
-- [verifyGrid.&lt;anonymous@201:30&gt;](<electron-worldview-smoke.cjs.md#s-80365ccaf4afc65e>) (ArrowFunction)
-- [verifyGrid.&lt;anonymous@214:5&gt;](<electron-worldview-smoke.cjs.md#s-411d6de61f618e91>) (ArrowFunction)
-- [verifyGrid.&lt;anonymous@219:5&gt;](<electron-worldview-smoke.cjs.md#s-cb428544dcfb8e23>) (ArrowFunction)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) (FunctionDeclaration)
-- [readChips.&lt;anonymous@237:18&gt;](<electron-worldview-smoke.cjs.md#s-d653c08d303ab52e>) (ArrowFunction)
-- [readChips.&lt;anonymous@237:18&gt;.&lt;anonymous@238:19&gt;](<electron-worldview-smoke.cjs.md#s-a12f8650e98ed3ed>) (ArrowFunction)
-- [createChip](<electron-worldview-smoke.cjs.md#s-a98134da941ff00c>) (FunctionDeclaration)
-- [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>) (FunctionDeclaration)
-- [verifyChips.&lt;anonymous@292:24&gt;](<electron-worldview-smoke.cjs.md#s-fcc15e237206d5f5>) (ArrowFunction)
-- [verifyChips.&lt;anonymous@362:44&gt;](<electron-worldview-smoke.cjs.md#s-2c7819e89b792f10>) (ArrowFunction)
-- [verifyChips.&lt;anonymous@380:7&gt;](<electron-worldview-smoke.cjs.md#s-524587f2d4e157bb>) (ArrowFunction)
-- [verifyChips.&lt;anonymous@439:34&gt;](<electron-worldview-smoke.cjs.md#s-d8de54235e2d8aae>) (ArrowFunction)
-- [verifyChips.&lt;anonymous@496:58&gt;](<electron-worldview-smoke.cjs.md#s-5baf56635a940146>) (ArrowFunction)
-- [verifyChips.&lt;anonymous@506:33&gt;](<electron-worldview-smoke.cjs.md#s-ceb4c6a2e001e887>) (ArrowFunction)
-- [verifyChips.&lt;anonymous@549:18&gt;](<electron-worldview-smoke.cjs.md#s-ea1aede2532c37c7>) (ArrowFunction)
-- [verifyChips.&lt;anonymous@550:15&gt;](<electron-worldview-smoke.cjs.md#s-987f2f638c13d941>) (ArrowFunction)
-- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-8b7879ec529ee4d6>) (FunctionDeclaration)
-- [verifyChipCustomization.&lt;anonymous@579:54&gt;](<electron-worldview-smoke.cjs.md#s-43ddafbb06d0c01c>) (ArrowFunction)
-- [verifyChipCustomization.&lt;anonymous@586:9&gt;](<electron-worldview-smoke.cjs.md#s-b2aaf8f54cce3523>) (ArrowFunction)
-- [verifyChipCustomization.&lt;anonymous@601:7&gt;](<electron-worldview-smoke.cjs.md#s-349d1532416fcdc1>) (ArrowFunction)
-- [verifyChipCustomization.click](<electron-worldview-smoke.cjs.md#s-5bbb615334acc7b6>) (MethodDeclaration)
-- [verifyChipCustomization.&lt;anonymous@762:27&gt;](<electron-worldview-smoke.cjs.md#s-50da219d37436e23>) (ArrowFunction)
-- [verifyChipCustomization.&lt;anonymous@786:55&gt;](<electron-worldview-smoke.cjs.md#s-002ba5e17e01f07d>) (ArrowFunction)
-- [verifyChipCustomization.&lt;anonymous@794:30&gt;](<electron-worldview-smoke.cjs.md#s-3ed33bae9c22e5c2>) (ArrowFunction)
-- [verifyGeneratedEntityMetadata](<electron-worldview-smoke.cjs.md#s-e4155c95091b0a33>) (FunctionDeclaration)
-- [verifyGeneratedEntityMetadata.readEntity](<electron-worldview-smoke.cjs.md#s-7569df639d0044ab>) (FunctionDeclaration)
-- [verifyGeneratedEntityMetadata.readEntity.&lt;anonymous@858:7&gt;](<electron-worldview-smoke.cjs.md#s-2e8f86f6b522e6b2>) (ArrowFunction)
-- [verifyGeneratedEntityMetadata.edit](<electron-worldview-smoke.cjs.md#s-56321c95ce2a3ab3>) (FunctionDeclaration)
-- [verifyGeneratedEntityMetadata.edit.&lt;anonymous@869:17&gt;](<electron-worldview-smoke.cjs.md#s-8e80cad24917a457>) (ArrowFunction)
-- [verifyGeneratedEntityMetadata.&lt;anonymous@922:5&gt;](<electron-worldview-smoke.cjs.md#s-0dfba46b1773af74>) (ArrowFunction)
-- [verifyGeneratedEntityMetadata.&lt;anonymous@929:30&gt;](<electron-worldview-smoke.cjs.md#s-0ed19fa0f633f125>) (ArrowFunction)
-- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>) (FunctionDeclaration)
-- [verifyChipDeletion.count](<electron-worldview-smoke.cjs.md#s-d9030d1604609137>) (ArrowFunction)
-- [verifyChipDeletion.evaluate](<electron-worldview-smoke.cjs.md#s-ed8307c1c36a435d>) (ArrowFunction)
-- [verifyChipDeletion.click](<electron-worldview-smoke.cjs.md#s-f8d06f9ab2246908>) (MethodDeclaration)
-- [verifyChipDeletion.&lt;anonymous@997:17&gt;](<electron-worldview-smoke.cjs.md#s-4c2db02c5a00b45f>) (ArrowFunction)
-- [verifyChipDeletion.&lt;anonymous@1002:40&gt;](<electron-worldview-smoke.cjs.md#s-a3201bcef1715deb>) (ArrowFunction)
-- [verifyChipDeletion.&lt;anonymous@1025:27&gt;](<electron-worldview-smoke.cjs.md#s-edee7bc4a1509287>) (ArrowFunction)
-- [verifyChipDeletion.&lt;anonymous@1055:27&gt;](<electron-worldview-smoke.cjs.md#s-934b86a92bace3e3>) (ArrowFunction)
-- [verifyChipDeletion.&lt;anonymous@1073:5&gt;](<electron-worldview-smoke.cjs.md#s-061e47dfdd9d5ed9>) (ArrowFunction)
-- [verifyChipDeletion.&lt;anonymous@1090:5&gt;](<electron-worldview-smoke.cjs.md#s-6266b3e262394a06>) (ArrowFunction)
-- [verifyChipDeletion.&lt;anonymous@1098:36&gt;](<electron-worldview-smoke.cjs.md#s-f91193e9d9589dcf>) (ArrowFunction)
-- [main](<electron-worldview-smoke.cjs.md#s-d74fd257ed7793d3>) (FunctionDeclaration)
-- [main.&lt;anonymous@1161:30&gt;](<electron-worldview-smoke.cjs.md#s-9a5445f499501b43>) (ArrowFunction)
-- [main.&lt;anonymous@1161:30&gt;.&lt;anonymous@1164:48&gt;](<electron-worldview-smoke.cjs.md#s-74da091645dab381>) (FunctionExpression)
-- [main.&lt;anonymous@1173:26&gt;](<electron-worldview-smoke.cjs.md#s-f97b910be3ecaf22>) (ArrowFunction)
-- [main.&lt;anonymous@1178:25&gt;](<electron-worldview-smoke.cjs.md#s-f63270d6d2a550f7>) (ArrowFunction)
-- [main.&lt;anonymous@1178:25&gt;.&lt;anonymous@1180:39&gt;](<electron-worldview-smoke.cjs.md#s-e548ad66c84effdb>) (ArrowFunction)
-- [main.&lt;anonymous@1188:21&gt;](<electron-worldview-smoke.cjs.md#s-f226e9097fe37215>) (ArrowFunction)
-- [main.&lt;anonymous@1195:21&gt;](<electron-worldview-smoke.cjs.md#s-feb35fd5fd5d2d15>) (ArrowFunction)
-- [main.&lt;anonymous@1263:25&gt;](<electron-worldview-smoke.cjs.md#s-1bd2b635fb730a23>) (ArrowFunction)
-- [main.&lt;anonymous@1298:25&gt;](<electron-worldview-smoke.cjs.md#s-11130c051ca2bf09>) (ArrowFunction)
-- [main.&lt;anonymous@1330:42&gt;](<electron-worldview-smoke.cjs.md#s-6384c529be2abcaa>) (ArrowFunction)
-- [main.count](<electron-worldview-smoke.cjs.md#s-8719b72886b30b47>) (ArrowFunction)
-- [main.count.&lt;anonymous@1335:11&gt;](<electron-worldview-smoke.cjs.md#s-34ba75f7fa568369>) (ArrowFunction)
-- [main.&lt;anonymous@1343:11&gt;](<electron-worldview-smoke.cjs.md#s-5fd9c79e665fb8ed>) (ArrowFunction)
-- [main.&lt;anonymous@1353:29&gt;](<electron-worldview-smoke.cjs.md#s-b3466c79b413f3b0>) (ArrowFunction)
-- [main.&lt;anonymous@1365:40&gt;](<electron-worldview-smoke.cjs.md#s-523f82a5fcaf986c>) (ArrowFunction)
-- [main.&lt;anonymous@1369:28&gt;](<electron-worldview-smoke.cjs.md#s-191b27af99550b47>) (ArrowFunction)
-- [main.&lt;anonymous@1385:41&gt;](<electron-worldview-smoke.cjs.md#s-8ee36b9a6b5f6fdd>) (ArrowFunction)
-- [main.&lt;anonymous@1389:29&gt;](<electron-worldview-smoke.cjs.md#s-9a39e3988ec9038a>) (ArrowFunction)
-- [main.&lt;anonymous@1392:42&gt;](<electron-worldview-smoke.cjs.md#s-3f472a9bfa270828>) (ArrowFunction)
-- [main.&lt;anonymous@1395:47&gt;](<electron-worldview-smoke.cjs.md#s-d07cb1a6b11564f2>) (ArrowFunction)
-- [main.&lt;anonymous@1459:16&gt;](<electron-worldview-smoke.cjs.md#s-3df0796d0ba7780d>) (ArrowFunction)
-- [&lt;anonymous@1478:16&gt;](<electron-worldview-smoke.cjs.md#s-20bbc5c14b610a65>) (ArrowFunction)
+- [digest](<electron-worldview-smoke.cjs.md#s-f7d8f638c2161fec>) (ArrowFunction)
+- [gridImage](<electron-worldview-smoke.cjs.md#s-4dba805f078716ec>) (FunctionDeclaration)
+- [gridImage.&lt;anonymous@18:53&gt;](<electron-worldview-smoke.cjs.md#s-511cf41b9a703599>) (ArrowFunction)
+- [gridImage.&lt;anonymous@18:53&gt;.&lt;anonymous@20:19&gt;](<electron-worldview-smoke.cjs.md#s-93cc032b854aeed2>) (ArrowFunction)
+- [gridImage.&lt;anonymous@18:53&gt;.&lt;anonymous@20:19&gt;.&lt;anonymous@21:31&gt;](<electron-worldview-smoke.cjs.md#s-f4957fa8b99589d3>) (ArrowFunction)
+- [gridImage.&lt;anonymous@18:53&gt;.&lt;anonymous@23:19&gt;](<electron-worldview-smoke.cjs.md#s-83078fcb3f5ff9e9>) (ArrowFunction)
+- [gridImage.&lt;anonymous@18:53&gt;.&lt;anonymous@23:19&gt;.&lt;anonymous@25:11&gt;](<electron-worldview-smoke.cjs.md#s-940a01303543af8a>) (ArrowFunction)
+- [assertGridMatches](<electron-worldview-smoke.cjs.md#s-0f6ff36a6b21e502>) (FunctionDeclaration)
+- [gridPeakAlpha](<electron-worldview-smoke.cjs.md#s-a478d87e3c4e16b0>) (FunctionDeclaration)
+- [gridPeakAlpha.&lt;anonymous@57:53&gt;](<electron-worldview-smoke.cjs.md#s-06b4fa2bdbc7c287>) (ArrowFunction)
+- [verifyGrid](<electron-worldview-smoke.cjs.md#s-1c43f49b2fd831e3>) (FunctionDeclaration)
+- [verifyGrid.&lt;anonymous@72:22&gt;](<electron-worldview-smoke.cjs.md#s-f30ce80d4c50873c>) (ArrowFunction)
+- [verifyGrid.&lt;anonymous@109:29&gt;](<electron-worldview-smoke.cjs.md#s-686d530b56305f2f>) (ArrowFunction)
+- [verifyGrid.&lt;anonymous@121:42&gt;](<electron-worldview-smoke.cjs.md#s-319abaf67911f0ad>) (ArrowFunction)
+- [verifyGrid.&lt;anonymous@194:35&gt;](<electron-worldview-smoke.cjs.md#s-ec659614deb9ee97>) (ArrowFunction)
+- [verifyGrid.&lt;anonymous@197:22&gt;](<electron-worldview-smoke.cjs.md#s-ffb13c127aec6dda>) (ArrowFunction)
+- [verifyGrid.&lt;anonymous@200:30&gt;](<electron-worldview-smoke.cjs.md#s-973450940cf21a76>) (ArrowFunction)
+- [verifyGrid.&lt;anonymous@213:5&gt;](<electron-worldview-smoke.cjs.md#s-1b2de9b96a20dcbd>) (ArrowFunction)
+- [verifyGrid.&lt;anonymous@218:5&gt;](<electron-worldview-smoke.cjs.md#s-97539c6c4c1fe810>) (ArrowFunction)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) (FunctionDeclaration)
+- [readChips.&lt;anonymous@236:18&gt;](<electron-worldview-smoke.cjs.md#s-3785e56a596be216>) (ArrowFunction)
+- [readChips.&lt;anonymous@236:18&gt;.&lt;anonymous@237:19&gt;](<electron-worldview-smoke.cjs.md#s-b9853418f2871f56>) (ArrowFunction)
+- [createChip](<electron-worldview-smoke.cjs.md#s-b5a3dcd15adcf63d>) (FunctionDeclaration)
+- [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>) (FunctionDeclaration)
+- [verifyChips.&lt;anonymous@291:24&gt;](<electron-worldview-smoke.cjs.md#s-c0c0d2a9c7ba51b4>) (ArrowFunction)
+- [verifyChips.&lt;anonymous@361:44&gt;](<electron-worldview-smoke.cjs.md#s-4ddfe698234e0205>) (ArrowFunction)
+- [verifyChips.&lt;anonymous@379:7&gt;](<electron-worldview-smoke.cjs.md#s-299ea2d21fa9d502>) (ArrowFunction)
+- [verifyChips.&lt;anonymous@438:34&gt;](<electron-worldview-smoke.cjs.md#s-ab5f7346cbed3301>) (ArrowFunction)
+- [verifyChips.&lt;anonymous@495:58&gt;](<electron-worldview-smoke.cjs.md#s-52f21090aedff724>) (ArrowFunction)
+- [verifyChips.&lt;anonymous@505:33&gt;](<electron-worldview-smoke.cjs.md#s-edc72189bd3c5b17>) (ArrowFunction)
+- [verifyChips.&lt;anonymous@548:18&gt;](<electron-worldview-smoke.cjs.md#s-37bdd8a87eaa1ac1>) (ArrowFunction)
+- [verifyChips.&lt;anonymous@549:15&gt;](<electron-worldview-smoke.cjs.md#s-c7b278d2bee1cf96>) (ArrowFunction)
+- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-42fd07bee03d8c51>) (FunctionDeclaration)
+- [verifyChipCustomization.&lt;anonymous@578:54&gt;](<electron-worldview-smoke.cjs.md#s-bff5ef4b472f6e01>) (ArrowFunction)
+- [verifyChipCustomization.&lt;anonymous@585:9&gt;](<electron-worldview-smoke.cjs.md#s-f06319ae3d97edf5>) (ArrowFunction)
+- [verifyChipCustomization.&lt;anonymous@600:7&gt;](<electron-worldview-smoke.cjs.md#s-6cb27eb32f03cba6>) (ArrowFunction)
+- [verifyChipCustomization.click](<electron-worldview-smoke.cjs.md#s-9ac52ea5b17142e5>) (MethodDeclaration)
+- [verifyChipCustomization.&lt;anonymous@761:27&gt;](<electron-worldview-smoke.cjs.md#s-29e28d4b1fc2ff9e>) (ArrowFunction)
+- [verifyChipCustomization.&lt;anonymous@785:55&gt;](<electron-worldview-smoke.cjs.md#s-4225ba526fd96914>) (ArrowFunction)
+- [verifyChipCustomization.&lt;anonymous@793:30&gt;](<electron-worldview-smoke.cjs.md#s-1f9d27a1a0243e9a>) (ArrowFunction)
+- [verifyGeneratedEntityMetadata](<electron-worldview-smoke.cjs.md#s-07530e8b9532f9ec>) (FunctionDeclaration)
+- [verifyGeneratedEntityMetadata.readEntity](<electron-worldview-smoke.cjs.md#s-11bc955fe7928a54>) (FunctionDeclaration)
+- [verifyGeneratedEntityMetadata.readEntity.&lt;anonymous@857:7&gt;](<electron-worldview-smoke.cjs.md#s-5eac7acc4b01fa68>) (ArrowFunction)
+- [verifyGeneratedEntityMetadata.edit](<electron-worldview-smoke.cjs.md#s-f619f56e9e8f339f>) (FunctionDeclaration)
+- [verifyGeneratedEntityMetadata.edit.&lt;anonymous@868:17&gt;](<electron-worldview-smoke.cjs.md#s-2326b929e58f04ac>) (ArrowFunction)
+- [verifyGeneratedEntityMetadata.&lt;anonymous@921:5&gt;](<electron-worldview-smoke.cjs.md#s-0467cfec34aeb7e8>) (ArrowFunction)
+- [verifyGeneratedEntityMetadata.&lt;anonymous@928:30&gt;](<electron-worldview-smoke.cjs.md#s-7a998d36134416ae>) (ArrowFunction)
+- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>) (FunctionDeclaration)
+- [verifyChipDeletion.count](<electron-worldview-smoke.cjs.md#s-929057a5cab4c02a>) (ArrowFunction)
+- [verifyChipDeletion.evaluate](<electron-worldview-smoke.cjs.md#s-dc4b21319cece84b>) (ArrowFunction)
+- [verifyChipDeletion.click](<electron-worldview-smoke.cjs.md#s-ff4f78f6489def38>) (MethodDeclaration)
+- [verifyChipDeletion.&lt;anonymous@996:17&gt;](<electron-worldview-smoke.cjs.md#s-52fd15a59543441e>) (ArrowFunction)
+- [verifyChipDeletion.&lt;anonymous@1001:40&gt;](<electron-worldview-smoke.cjs.md#s-1f3cd76bf2d2e94b>) (ArrowFunction)
+- [verifyChipDeletion.&lt;anonymous@1024:27&gt;](<electron-worldview-smoke.cjs.md#s-3ff0831a27f349eb>) (ArrowFunction)
+- [verifyChipDeletion.&lt;anonymous@1054:27&gt;](<electron-worldview-smoke.cjs.md#s-5f798d6a76416704>) (ArrowFunction)
+- [verifyChipDeletion.&lt;anonymous@1072:5&gt;](<electron-worldview-smoke.cjs.md#s-db0317cb567378ee>) (ArrowFunction)
+- [verifyChipDeletion.&lt;anonymous@1089:5&gt;](<electron-worldview-smoke.cjs.md#s-64dd221724ddcdbd>) (ArrowFunction)
+- [verifyChipDeletion.&lt;anonymous@1097:36&gt;](<electron-worldview-smoke.cjs.md#s-a4e7f1fb1821939c>) (ArrowFunction)
+- [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>) (FunctionDeclaration)
+- [main.&lt;anonymous@1160:30&gt;](<electron-worldview-smoke.cjs.md#s-343ad1903d296559>) (ArrowFunction)
+- [main.&lt;anonymous@1160:30&gt;.&lt;anonymous@1163:48&gt;](<electron-worldview-smoke.cjs.md#s-d682889c08978db8>) (FunctionExpression)
+- [main.&lt;anonymous@1172:26&gt;](<electron-worldview-smoke.cjs.md#s-97dfaea38a4ce5e6>) (ArrowFunction)
+- [main.&lt;anonymous@1177:25&gt;](<electron-worldview-smoke.cjs.md#s-07d582801017cbce>) (ArrowFunction)
+- [main.&lt;anonymous@1177:25&gt;.&lt;anonymous@1179:39&gt;](<electron-worldview-smoke.cjs.md#s-c05ff0c1651d009e>) (ArrowFunction)
+- [main.&lt;anonymous@1187:21&gt;](<electron-worldview-smoke.cjs.md#s-87b9b2ae4035bde8>) (ArrowFunction)
+- [main.&lt;anonymous@1194:21&gt;](<electron-worldview-smoke.cjs.md#s-8795347163c39738>) (ArrowFunction)
+- [main.&lt;anonymous@1250:25&gt;](<electron-worldview-smoke.cjs.md#s-bac0d43a4b923b5f>) (ArrowFunction)
+- [main.&lt;anonymous@1285:25&gt;](<electron-worldview-smoke.cjs.md#s-983775981b28e304>) (ArrowFunction)
+- [main.&lt;anonymous@1317:42&gt;](<electron-worldview-smoke.cjs.md#s-c5ebf872731ee2c4>) (ArrowFunction)
+- [main.count](<electron-worldview-smoke.cjs.md#s-f17855ee24d9669b>) (ArrowFunction)
+- [main.count.&lt;anonymous@1322:11&gt;](<electron-worldview-smoke.cjs.md#s-fe5963c79a44a2c2>) (ArrowFunction)
+- [main.&lt;anonymous@1330:11&gt;](<electron-worldview-smoke.cjs.md#s-50ce873e13192f43>) (ArrowFunction)
+- [main.&lt;anonymous@1340:29&gt;](<electron-worldview-smoke.cjs.md#s-77592d8899a053b1>) (ArrowFunction)
+- [main.&lt;anonymous@1352:40&gt;](<electron-worldview-smoke.cjs.md#s-62ee884b53d3dd2a>) (ArrowFunction)
+- [main.&lt;anonymous@1356:28&gt;](<electron-worldview-smoke.cjs.md#s-3bd2833665c9efe6>) (ArrowFunction)
+- [main.&lt;anonymous@1372:41&gt;](<electron-worldview-smoke.cjs.md#s-a8866c7d94d14a19>) (ArrowFunction)
+- [main.&lt;anonymous@1376:29&gt;](<electron-worldview-smoke.cjs.md#s-6f4acd07fc4a8fce>) (ArrowFunction)
+- [main.&lt;anonymous@1379:42&gt;](<electron-worldview-smoke.cjs.md#s-3ea79ecbd3beeace>) (ArrowFunction)
+- [main.&lt;anonymous@1382:47&gt;](<electron-worldview-smoke.cjs.md#s-f7c0035edb877bef>) (ArrowFunction)
+- [main.&lt;anonymous@1445:16&gt;](<electron-worldview-smoke.cjs.md#s-32296dd3c138315a>) (ArrowFunction)
+- [&lt;anonymous@1464:16&gt;](<electron-worldview-smoke.cjs.md#s-4b6b7ad89ae9eb3a>) (ArrowFunction)
 
 <a id="s-2417f5fc5c6c66d4"></a>
 
@@ -101,13 +101,13 @@ Purpose evidence: structural.
 
 **Calls (statically resolved):**
 
-- [main](<electron-worldview-smoke.cjs.md#s-d74fd257ed7793d3>) — [scripts/acceptance/electron-worldview-smoke.cjs:1478](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1478>)
+- [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>) — [scripts/acceptance/electron-worldview-smoke.cjs:1464](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1464>)
 
 **Called by (statically resolved):**
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 15.
+Unresolved / external call sites: 14.
 
 - require — module-loader; [scripts/acceptance/electron-worldview-smoke.cjs:1](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1>)
 - require — module-loader; [scripts/acceptance/electron-worldview-smoke.cjs:2](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L2>)
@@ -117,21 +117,18 @@ Unresolved / external call sites: 15.
 - require — module-loader; [scripts/acceptance/electron-worldview-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L6>)
 - require — module-loader; [scripts/acceptance/electron-worldview-smoke.cjs:7](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L7>)
 - require — module-loader; [scripts/acceptance/electron-worldview-smoke.cjs:8](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L8>)
-- 7 additional sites in [symbol-index.json](<../../../symbol-index.json>).
+- 6 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-aa42c1f784358105"></a>
+<a id="s-f7d8f638c2161fec"></a>
 
 ## digest
 
-[scripts/acceptance/electron-worldview-smoke.cjs:15](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L15>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:14](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L14>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -151,38 +148,35 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [assertGridMatches](<electron-worldview-smoke.cjs.md#s-3d526cf9ca8f6e85>) — [scripts/acceptance/electron-worldview-smoke.cjs:42](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L42>)
-- [assertGridMatches](<electron-worldview-smoke.cjs.md#s-3d526cf9ca8f6e85>) — [scripts/acceptance/electron-worldview-smoke.cjs:42](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L42>)
-- [assertGridMatches](<electron-worldview-smoke.cjs.md#s-3d526cf9ca8f6e85>) — [scripts/acceptance/electron-worldview-smoke.cjs:53](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L53>)
-- [assertGridMatches](<electron-worldview-smoke.cjs.md#s-3d526cf9ca8f6e85>) — [scripts/acceptance/electron-worldview-smoke.cjs:53](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L53>)
-- [main](<electron-worldview-smoke.cjs.md#s-d74fd257ed7793d3>) — [scripts/acceptance/electron-worldview-smoke.cjs:1413](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1413>)
-- [main](<electron-worldview-smoke.cjs.md#s-d74fd257ed7793d3>) — [scripts/acceptance/electron-worldview-smoke.cjs:1414](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1414>)
-- [main](<electron-worldview-smoke.cjs.md#s-d74fd257ed7793d3>) — [scripts/acceptance/electron-worldview-smoke.cjs:1440](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1440>)
+- [assertGridMatches](<electron-worldview-smoke.cjs.md#s-0f6ff36a6b21e502>) — [scripts/acceptance/electron-worldview-smoke.cjs:41](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L41>)
+- [assertGridMatches](<electron-worldview-smoke.cjs.md#s-0f6ff36a6b21e502>) — [scripts/acceptance/electron-worldview-smoke.cjs:41](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L41>)
+- [assertGridMatches](<electron-worldview-smoke.cjs.md#s-0f6ff36a6b21e502>) — [scripts/acceptance/electron-worldview-smoke.cjs:52](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L52>)
+- [assertGridMatches](<electron-worldview-smoke.cjs.md#s-0f6ff36a6b21e502>) — [scripts/acceptance/electron-worldview-smoke.cjs:52](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L52>)
+- [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>) — [scripts/acceptance/electron-worldview-smoke.cjs:1400](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1400>)
+- [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>) — [scripts/acceptance/electron-worldview-smoke.cjs:1401](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1401>)
+- [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>) — [scripts/acceptance/electron-worldview-smoke.cjs:1426](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1426>)
 
 Unresolved / external call sites: 3.
 
-- createHash("sha256").update(value).digest — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:15](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L15>)
-- createHash("sha256").update — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:15](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L15>)
-- createHash — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:15](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L15>)
+- createHash("sha256").update(value).digest — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:14](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L14>)
+- createHash("sha256").update — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:14](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L14>)
+- createHash — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:14](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L14>)
 
 **Related tests / acceptance harnesses:**
 
-- [scripts/acceptance/electron-worldview-smoke.cjs:42](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L42>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:53](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L53>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:1413](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1413>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:1414](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1414>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:1440](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1440>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:41](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L41>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:52](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L52>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1400](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1400>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1401](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1401>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1426](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1426>) — static-call-site; coverage not established.
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-f9ef131cfebfa5fd"></a>
+<a id="s-4dba805f078716ec"></a>
 
 ## gridImage
 
-[scripts/acceptance/electron-worldview-smoke.cjs:18](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L18>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:17](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L17>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 Waits for camera events to paint and returns canvas pixels for geometry comparisons.
 
@@ -202,69 +196,66 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [verifyGrid](<electron-worldview-smoke.cjs.md#s-5b807687d350dc85>) — [scripts/acceptance/electron-worldview-smoke.cjs:81](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L81>)
-- [verifyGrid](<electron-worldview-smoke.cjs.md#s-5b807687d350dc85>) — [scripts/acceptance/electron-worldview-smoke.cjs:101](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L101>)
-- [verifyGrid](<electron-worldview-smoke.cjs.md#s-5b807687d350dc85>) — [scripts/acceptance/electron-worldview-smoke.cjs:105](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L105>)
-- [verifyGrid](<electron-worldview-smoke.cjs.md#s-5b807687d350dc85>) — [scripts/acceptance/electron-worldview-smoke.cjs:120](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L120>)
-- [verifyGrid](<electron-worldview-smoke.cjs.md#s-5b807687d350dc85>) — [scripts/acceptance/electron-worldview-smoke.cjs:144](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L144>)
-- [verifyGrid](<electron-worldview-smoke.cjs.md#s-5b807687d350dc85>) — [scripts/acceptance/electron-worldview-smoke.cjs:158](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L158>)
-- [verifyGrid](<electron-worldview-smoke.cjs.md#s-5b807687d350dc85>) — [scripts/acceptance/electron-worldview-smoke.cjs:173](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L173>)
-- [verifyGrid](<electron-worldview-smoke.cjs.md#s-5b807687d350dc85>) — [scripts/acceptance/electron-worldview-smoke.cjs:181](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L181>)
-- [verifyGrid](<electron-worldview-smoke.cjs.md#s-5b807687d350dc85>) — [scripts/acceptance/electron-worldview-smoke.cjs:190](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L190>)
-- [verifyGrid](<electron-worldview-smoke.cjs.md#s-5b807687d350dc85>) — [scripts/acceptance/electron-worldview-smoke.cjs:208](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L208>)
-- [verifyGrid](<electron-worldview-smoke.cjs.md#s-5b807687d350dc85>) — [scripts/acceptance/electron-worldview-smoke.cjs:224](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L224>)
-- [createChip](<electron-worldview-smoke.cjs.md#s-a98134da941ff00c>) — [scripts/acceptance/electron-worldview-smoke.cjs:264](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L264>)
-- [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>) — [scripts/acceptance/electron-worldview-smoke.cjs:511](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L511>)
-- [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>) — [scripts/acceptance/electron-worldview-smoke.cjs:542](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L542>)
-- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-8b7879ec529ee4d6>) — [scripts/acceptance/electron-worldview-smoke.cjs:830](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L830>)
-- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1037](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1037>)
-- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1050](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1050>)
-- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1112](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1112>)
-- [main](<electron-worldview-smoke.cjs.md#s-d74fd257ed7793d3>) — [scripts/acceptance/electron-worldview-smoke.cjs:1199](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1199>)
+- [verifyGrid](<electron-worldview-smoke.cjs.md#s-1c43f49b2fd831e3>) — [scripts/acceptance/electron-worldview-smoke.cjs:80](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L80>)
+- [verifyGrid](<electron-worldview-smoke.cjs.md#s-1c43f49b2fd831e3>) — [scripts/acceptance/electron-worldview-smoke.cjs:100](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L100>)
+- [verifyGrid](<electron-worldview-smoke.cjs.md#s-1c43f49b2fd831e3>) — [scripts/acceptance/electron-worldview-smoke.cjs:104](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L104>)
+- [verifyGrid](<electron-worldview-smoke.cjs.md#s-1c43f49b2fd831e3>) — [scripts/acceptance/electron-worldview-smoke.cjs:119](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L119>)
+- [verifyGrid](<electron-worldview-smoke.cjs.md#s-1c43f49b2fd831e3>) — [scripts/acceptance/electron-worldview-smoke.cjs:143](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L143>)
+- [verifyGrid](<electron-worldview-smoke.cjs.md#s-1c43f49b2fd831e3>) — [scripts/acceptance/electron-worldview-smoke.cjs:157](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L157>)
+- [verifyGrid](<electron-worldview-smoke.cjs.md#s-1c43f49b2fd831e3>) — [scripts/acceptance/electron-worldview-smoke.cjs:172](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L172>)
+- [verifyGrid](<electron-worldview-smoke.cjs.md#s-1c43f49b2fd831e3>) — [scripts/acceptance/electron-worldview-smoke.cjs:180](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L180>)
+- [verifyGrid](<electron-worldview-smoke.cjs.md#s-1c43f49b2fd831e3>) — [scripts/acceptance/electron-worldview-smoke.cjs:189](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L189>)
+- [verifyGrid](<electron-worldview-smoke.cjs.md#s-1c43f49b2fd831e3>) — [scripts/acceptance/electron-worldview-smoke.cjs:207](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L207>)
+- [verifyGrid](<electron-worldview-smoke.cjs.md#s-1c43f49b2fd831e3>) — [scripts/acceptance/electron-worldview-smoke.cjs:223](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L223>)
+- [createChip](<electron-worldview-smoke.cjs.md#s-b5a3dcd15adcf63d>) — [scripts/acceptance/electron-worldview-smoke.cjs:263](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L263>)
+- [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>) — [scripts/acceptance/electron-worldview-smoke.cjs:510](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L510>)
+- [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>) — [scripts/acceptance/electron-worldview-smoke.cjs:541](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L541>)
+- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-42fd07bee03d8c51>) — [scripts/acceptance/electron-worldview-smoke.cjs:829](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L829>)
+- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1036](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1036>)
+- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1049](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1049>)
+- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1111](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1111>)
+- [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>) — [scripts/acceptance/electron-worldview-smoke.cjs:1198](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1198>)
 
 Unresolved / external call sites: 2.
 
-- page.locator(".worldview-canvas").evaluate — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:19](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L19>)
-- page.locator — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:19](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L19>)
+- page.locator(".worldview-canvas").evaluate — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:18](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L18>)
+- page.locator — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:18](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L18>)
 
 **Related tests / acceptance harnesses:**
 
-- [scripts/acceptance/electron-worldview-smoke.cjs:81](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L81>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:101](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L101>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:105](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L105>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:120](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L120>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:144](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L144>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:158](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L158>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:173](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L173>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:181](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L181>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:190](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L190>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:208](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L208>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:224](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L224>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:264](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L264>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:511](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L511>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:542](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L542>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:830](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L830>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:1037](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1037>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:1050](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1050>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:1112](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1112>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:1199](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1199>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:80](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L80>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:100](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L100>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:104](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L104>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:119](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L119>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:143](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L143>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:157](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L157>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:172](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L172>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:180](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L180>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:189](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L189>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:207](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L207>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:223](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L223>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:263](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L263>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:510](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L510>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:541](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L541>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:829](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L829>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1036](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1036>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1049](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1049>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1111](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1111>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1198](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1198>) — static-call-site; coverage not established.
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-c8af44ea25d7d960"></a>
+<a id="s-511cf41b9a703599"></a>
 
-## gridImage.&lt;anonymous@19:53&gt;
+## gridImage.&lt;anonymous@18:53&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:19](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L19>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:18](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L18>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [gridImage](<electron-worldview-smoke.cjs.md#s-f9ef131cfebfa5fd>).
+Lexical owner: [gridImage](<electron-worldview-smoke.cjs.md#s-4dba805f078716ec>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -282,30 +273,27 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 4.
 
-- Promise.race — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:20](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L20>)
-- Promise — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:21](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L21>)
-- Promise — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:24](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L24>)
-- canvas.toDataURL — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:36](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L36>)
+- Promise.race — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:19](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L19>)
+- Promise — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:20](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L20>)
+- Promise — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:23](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L23>)
+- canvas.toDataURL — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:35](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L35>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-186e7524e053f795"></a>
+<a id="s-93cc032b854aeed2"></a>
 
-## gridImage.&lt;anonymous@19:53&gt;.&lt;anonymous@21:19&gt;
+## gridImage.&lt;anonymous@18:53&gt;.&lt;anonymous@20:19&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:21](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L21>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:20](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L20>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [gridImage.&lt;anonymous@19:53&gt;](<electron-worldview-smoke.cjs.md#s-c8af44ea25d7d960>).
+Lexical owner: [gridImage.&lt;anonymous@18:53&gt;](<electron-worldview-smoke.cjs.md#s-511cf41b9a703599>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -323,27 +311,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- requestAnimationFrame — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:22](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L22>)
+- requestAnimationFrame — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:21](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L21>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-4232cfbd8151c904"></a>
+<a id="s-f4957fa8b99589d3"></a>
 
-## gridImage.&lt;anonymous@19:53&gt;.&lt;anonymous@21:19&gt;.&lt;anonymous@22:31&gt;
+## gridImage.&lt;anonymous@18:53&gt;.&lt;anonymous@20:19&gt;.&lt;anonymous@21:31&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:22](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L22>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:21](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L21>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [gridImage.&lt;anonymous@19:53&gt;.&lt;anonymous@21:19&gt;](<electron-worldview-smoke.cjs.md#s-186e7524e053f795>).
+Lexical owner: [gridImage.&lt;anonymous@18:53&gt;.&lt;anonymous@20:19&gt;](<electron-worldview-smoke.cjs.md#s-93cc032b854aeed2>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -361,27 +346,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- requestAnimationFrame — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:22](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L22>)
+- requestAnimationFrame — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:21](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L21>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-24352e14f39fbcf1"></a>
+<a id="s-83078fcb3f5ff9e9"></a>
 
-## gridImage.&lt;anonymous@19:53&gt;.&lt;anonymous@24:19&gt;
+## gridImage.&lt;anonymous@18:53&gt;.&lt;anonymous@23:19&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:24](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L24>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:23](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L23>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [gridImage.&lt;anonymous@19:53&gt;](<electron-worldview-smoke.cjs.md#s-c8af44ea25d7d960>).
+Lexical owner: [gridImage.&lt;anonymous@18:53&gt;](<electron-worldview-smoke.cjs.md#s-511cf41b9a703599>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -400,27 +382,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setTimeout — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:25](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L25>)
+- setTimeout — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:24](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L24>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-2f1e0b95d6b6906d"></a>
+<a id="s-940a01303543af8a"></a>
 
-## gridImage.&lt;anonymous@19:53&gt;.&lt;anonymous@24:19&gt;.&lt;anonymous@26:11&gt;
+## gridImage.&lt;anonymous@18:53&gt;.&lt;anonymous@23:19&gt;.&lt;anonymous@25:11&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:26](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L26>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:25](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L25>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [gridImage.&lt;anonymous@19:53&gt;.&lt;anonymous@24:19&gt;](<electron-worldview-smoke.cjs.md#s-24352e14f39fbcf1>).
+Lexical owner: [gridImage.&lt;anonymous@18:53&gt;.&lt;anonymous@23:19&gt;](<electron-worldview-smoke.cjs.md#s-83078fcb3f5ff9e9>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -438,22 +417,19 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- reject — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:27](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L27>)
-- Error — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:28](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L28>)
+- reject — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:26](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L26>)
+- Error — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:27](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L27>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-3d526cf9ca8f6e85"></a>
+<a id="s-0f6ff36a6b21e502"></a>
 
 ## assertGridMatches
 
-[scripts/acceptance/electron-worldview-smoke.cjs:41](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L41>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:40](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L40>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 Compares image digests without logging payloads; retains isolated canvas pixels on failure so raster changes can be distinguished from geometry drift.
 
@@ -471,45 +447,42 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [digest](<electron-worldview-smoke.cjs.md#s-aa42c1f784358105>) — [scripts/acceptance/electron-worldview-smoke.cjs:42](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L42>)
-- [digest](<electron-worldview-smoke.cjs.md#s-aa42c1f784358105>) — [scripts/acceptance/electron-worldview-smoke.cjs:42](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L42>)
-- [digest](<electron-worldview-smoke.cjs.md#s-aa42c1f784358105>) — [scripts/acceptance/electron-worldview-smoke.cjs:53](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L53>)
-- [digest](<electron-worldview-smoke.cjs.md#s-aa42c1f784358105>) — [scripts/acceptance/electron-worldview-smoke.cjs:53](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L53>)
+- [digest](<electron-worldview-smoke.cjs.md#s-f7d8f638c2161fec>) — [scripts/acceptance/electron-worldview-smoke.cjs:41](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L41>)
+- [digest](<electron-worldview-smoke.cjs.md#s-f7d8f638c2161fec>) — [scripts/acceptance/electron-worldview-smoke.cjs:41](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L41>)
+- [digest](<electron-worldview-smoke.cjs.md#s-f7d8f638c2161fec>) — [scripts/acceptance/electron-worldview-smoke.cjs:52](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L52>)
+- [digest](<electron-worldview-smoke.cjs.md#s-f7d8f638c2161fec>) — [scripts/acceptance/electron-worldview-smoke.cjs:52](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L52>)
 
 **Called by (statically resolved):**
 
-- [verifyGrid](<electron-worldview-smoke.cjs.md#s-5b807687d350dc85>) — [scripts/acceptance/electron-worldview-smoke.cjs:104](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L104>)
-- [verifyGrid](<electron-worldview-smoke.cjs.md#s-5b807687d350dc85>) — [scripts/acceptance/electron-worldview-smoke.cjs:180](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L180>)
-- [verifyGrid](<electron-worldview-smoke.cjs.md#s-5b807687d350dc85>) — [scripts/acceptance/electron-worldview-smoke.cjs:189](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L189>)
-- [verifyGrid](<electron-worldview-smoke.cjs.md#s-5b807687d350dc85>) — [scripts/acceptance/electron-worldview-smoke.cjs:223](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L223>)
-- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1111](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1111>)
+- [verifyGrid](<electron-worldview-smoke.cjs.md#s-1c43f49b2fd831e3>) — [scripts/acceptance/electron-worldview-smoke.cjs:103](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L103>)
+- [verifyGrid](<electron-worldview-smoke.cjs.md#s-1c43f49b2fd831e3>) — [scripts/acceptance/electron-worldview-smoke.cjs:179](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L179>)
+- [verifyGrid](<electron-worldview-smoke.cjs.md#s-1c43f49b2fd831e3>) — [scripts/acceptance/electron-worldview-smoke.cjs:188](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L188>)
+- [verifyGrid](<electron-worldview-smoke.cjs.md#s-1c43f49b2fd831e3>) — [scripts/acceptance/electron-worldview-smoke.cjs:222](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L222>)
+- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1110](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1110>)
 
 Unresolved / external call sites: 5.
 
-- fs.mkdir — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:43](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L43>)
-- fs.writeFile — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:48](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L48>)
-- Buffer.from — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:50](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L50>)
-- pixels.split — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:50](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L50>)
-- assert.equal — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:53](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L53>)
+- fs.mkdir — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:42](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L42>)
+- fs.writeFile — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:47](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L47>)
+- Buffer.from — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:49](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L49>)
+- pixels.split — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:49](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L49>)
+- assert.equal — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:52](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L52>)
 
 **Related tests / acceptance harnesses:**
 
-- [scripts/acceptance/electron-worldview-smoke.cjs:104](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L104>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:180](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L180>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:189](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L189>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:223](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L223>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:1111](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1111>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:103](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L103>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:179](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L179>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:188](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L188>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:222](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L222>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1110](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1110>) — static-call-site; coverage not established.
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-8c5d87c8a2d2b9ce"></a>
+<a id="s-a478d87e3c4e16b0"></a>
 
 ## gridPeakAlpha
 
-[scripts/acceptance/electron-worldview-smoke.cjs:57](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L57>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:56](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L56>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 Reads the rendered grid's peak alpha to verify fade endpoints and the 10% opacity cap.
 
@@ -529,37 +502,34 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [verifyGrid](<electron-worldview-smoke.cjs.md#s-5b807687d350dc85>) — [scripts/acceptance/electron-worldview-smoke.cjs:146](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L146>)
-- [verifyGrid](<electron-worldview-smoke.cjs.md#s-5b807687d350dc85>) — [scripts/acceptance/electron-worldview-smoke.cjs:161](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L161>)
-- [verifyGrid](<electron-worldview-smoke.cjs.md#s-5b807687d350dc85>) — [scripts/acceptance/electron-worldview-smoke.cjs:174](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L174>)
+- [verifyGrid](<electron-worldview-smoke.cjs.md#s-1c43f49b2fd831e3>) — [scripts/acceptance/electron-worldview-smoke.cjs:145](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L145>)
+- [verifyGrid](<electron-worldview-smoke.cjs.md#s-1c43f49b2fd831e3>) — [scripts/acceptance/electron-worldview-smoke.cjs:160](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L160>)
+- [verifyGrid](<electron-worldview-smoke.cjs.md#s-1c43f49b2fd831e3>) — [scripts/acceptance/electron-worldview-smoke.cjs:173](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L173>)
 
 Unresolved / external call sites: 2.
 
-- page.locator(".worldview-canvas").evaluate — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:58](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L58>)
-- page.locator — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:58](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L58>)
+- page.locator(".worldview-canvas").evaluate — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:57](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L57>)
+- page.locator — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:57](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L57>)
 
 **Related tests / acceptance harnesses:**
 
-- [scripts/acceptance/electron-worldview-smoke.cjs:146](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L146>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:161](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L161>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:174](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L174>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:145](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L145>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:160](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L160>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:173](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L173>) — static-call-site; coverage not established.
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-3b9c162d93927f2f"></a>
+<a id="s-06b4fa2bdbc7c287"></a>
 
-## gridPeakAlpha.&lt;anonymous@58:53&gt;
+## gridPeakAlpha.&lt;anonymous@57:53&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:58](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L58>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:57](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L57>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [gridPeakAlpha](<electron-worldview-smoke.cjs.md#s-8c5d87c8a2d2b9ce>).
+Lexical owner: [gridPeakAlpha](<electron-worldview-smoke.cjs.md#s-a478d87e3c4e16b0>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -577,23 +547,20 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 3.
 
-- canvas .getContext("2d") .getImageData — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:59](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L59>)
-- canvas .getContext — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:59](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L59>)
-- Math.max — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:64](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L64>)
+- canvas .getContext("2d") .getImageData — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:58](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L58>)
+- canvas .getContext — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:58](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L58>)
+- Math.max — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:63](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L63>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-5b807687d350dc85"></a>
+<a id="s-1c43f49b2fd831e3"></a>
 
 ## verifyGrid
 
-[scripts/acceptance/electron-worldview-smoke.cjs:70](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L70>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:69](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L69>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 Exercises pointer input, cursor anchoring, grid fading, zoom limits, reset, and resize.
 
@@ -610,61 +577,58 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [gridImage](<electron-worldview-smoke.cjs.md#s-f9ef131cfebfa5fd>) — [scripts/acceptance/electron-worldview-smoke.cjs:81](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L81>)
-- [gridImage](<electron-worldview-smoke.cjs.md#s-f9ef131cfebfa5fd>) — [scripts/acceptance/electron-worldview-smoke.cjs:101](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L101>)
-- [assertGridMatches](<electron-worldview-smoke.cjs.md#s-3d526cf9ca8f6e85>) — [scripts/acceptance/electron-worldview-smoke.cjs:104](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L104>)
-- [gridImage](<electron-worldview-smoke.cjs.md#s-f9ef131cfebfa5fd>) — [scripts/acceptance/electron-worldview-smoke.cjs:105](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L105>)
-- [gridImage](<electron-worldview-smoke.cjs.md#s-f9ef131cfebfa5fd>) — [scripts/acceptance/electron-worldview-smoke.cjs:120](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L120>)
-- [gridImage](<electron-worldview-smoke.cjs.md#s-f9ef131cfebfa5fd>) — [scripts/acceptance/electron-worldview-smoke.cjs:144](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L144>)
-- [gridPeakAlpha](<electron-worldview-smoke.cjs.md#s-8c5d87c8a2d2b9ce>) — [scripts/acceptance/electron-worldview-smoke.cjs:146](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L146>)
-- [gridImage](<electron-worldview-smoke.cjs.md#s-f9ef131cfebfa5fd>) — [scripts/acceptance/electron-worldview-smoke.cjs:158](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L158>)
-- [gridPeakAlpha](<electron-worldview-smoke.cjs.md#s-8c5d87c8a2d2b9ce>) — [scripts/acceptance/electron-worldview-smoke.cjs:161](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L161>)
-- [gridImage](<electron-worldview-smoke.cjs.md#s-f9ef131cfebfa5fd>) — [scripts/acceptance/electron-worldview-smoke.cjs:173](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L173>)
-- [gridPeakAlpha](<electron-worldview-smoke.cjs.md#s-8c5d87c8a2d2b9ce>) — [scripts/acceptance/electron-worldview-smoke.cjs:174](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L174>)
-- [assertGridMatches](<electron-worldview-smoke.cjs.md#s-3d526cf9ca8f6e85>) — [scripts/acceptance/electron-worldview-smoke.cjs:180](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L180>)
-- [gridImage](<electron-worldview-smoke.cjs.md#s-f9ef131cfebfa5fd>) — [scripts/acceptance/electron-worldview-smoke.cjs:181](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L181>)
-- [assertGridMatches](<electron-worldview-smoke.cjs.md#s-3d526cf9ca8f6e85>) — [scripts/acceptance/electron-worldview-smoke.cjs:189](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L189>)
-- [gridImage](<electron-worldview-smoke.cjs.md#s-f9ef131cfebfa5fd>) — [scripts/acceptance/electron-worldview-smoke.cjs:190](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L190>)
-- [gridImage](<electron-worldview-smoke.cjs.md#s-f9ef131cfebfa5fd>) — [scripts/acceptance/electron-worldview-smoke.cjs:208](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L208>)
-- [assertGridMatches](<electron-worldview-smoke.cjs.md#s-3d526cf9ca8f6e85>) — [scripts/acceptance/electron-worldview-smoke.cjs:223](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L223>)
-- [gridImage](<electron-worldview-smoke.cjs.md#s-f9ef131cfebfa5fd>) — [scripts/acceptance/electron-worldview-smoke.cjs:224](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L224>)
+- [gridImage](<electron-worldview-smoke.cjs.md#s-4dba805f078716ec>) — [scripts/acceptance/electron-worldview-smoke.cjs:80](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L80>)
+- [gridImage](<electron-worldview-smoke.cjs.md#s-4dba805f078716ec>) — [scripts/acceptance/electron-worldview-smoke.cjs:100](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L100>)
+- [assertGridMatches](<electron-worldview-smoke.cjs.md#s-0f6ff36a6b21e502>) — [scripts/acceptance/electron-worldview-smoke.cjs:103](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L103>)
+- [gridImage](<electron-worldview-smoke.cjs.md#s-4dba805f078716ec>) — [scripts/acceptance/electron-worldview-smoke.cjs:104](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L104>)
+- [gridImage](<electron-worldview-smoke.cjs.md#s-4dba805f078716ec>) — [scripts/acceptance/electron-worldview-smoke.cjs:119](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L119>)
+- [gridImage](<electron-worldview-smoke.cjs.md#s-4dba805f078716ec>) — [scripts/acceptance/electron-worldview-smoke.cjs:143](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L143>)
+- [gridPeakAlpha](<electron-worldview-smoke.cjs.md#s-a478d87e3c4e16b0>) — [scripts/acceptance/electron-worldview-smoke.cjs:145](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L145>)
+- [gridImage](<electron-worldview-smoke.cjs.md#s-4dba805f078716ec>) — [scripts/acceptance/electron-worldview-smoke.cjs:157](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L157>)
+- [gridPeakAlpha](<electron-worldview-smoke.cjs.md#s-a478d87e3c4e16b0>) — [scripts/acceptance/electron-worldview-smoke.cjs:160](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L160>)
+- [gridImage](<electron-worldview-smoke.cjs.md#s-4dba805f078716ec>) — [scripts/acceptance/electron-worldview-smoke.cjs:172](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L172>)
+- [gridPeakAlpha](<electron-worldview-smoke.cjs.md#s-a478d87e3c4e16b0>) — [scripts/acceptance/electron-worldview-smoke.cjs:173](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L173>)
+- [assertGridMatches](<electron-worldview-smoke.cjs.md#s-0f6ff36a6b21e502>) — [scripts/acceptance/electron-worldview-smoke.cjs:179](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L179>)
+- [gridImage](<electron-worldview-smoke.cjs.md#s-4dba805f078716ec>) — [scripts/acceptance/electron-worldview-smoke.cjs:180](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L180>)
+- [assertGridMatches](<electron-worldview-smoke.cjs.md#s-0f6ff36a6b21e502>) — [scripts/acceptance/electron-worldview-smoke.cjs:188](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L188>)
+- [gridImage](<electron-worldview-smoke.cjs.md#s-4dba805f078716ec>) — [scripts/acceptance/electron-worldview-smoke.cjs:189](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L189>)
+- [gridImage](<electron-worldview-smoke.cjs.md#s-4dba805f078716ec>) — [scripts/acceptance/electron-worldview-smoke.cjs:207](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L207>)
+- [assertGridMatches](<electron-worldview-smoke.cjs.md#s-0f6ff36a6b21e502>) — [scripts/acceptance/electron-worldview-smoke.cjs:222](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L222>)
+- [gridImage](<electron-worldview-smoke.cjs.md#s-4dba805f078716ec>) — [scripts/acceptance/electron-worldview-smoke.cjs:223](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L223>)
 
 **Called by (statically resolved):**
 
-- [main](<electron-worldview-smoke.cjs.md#s-d74fd257ed7793d3>) — [scripts/acceptance/electron-worldview-smoke.cjs:1198](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1198>)
+- [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>) — [scripts/acceptance/electron-worldview-smoke.cjs:1197](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1197>)
 
 Unresolved / external call sites: 63.
 
-- console.log — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:71](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L71>)
-- app.evaluate — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:73](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L73>)
-- page.locator — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:76](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L76>)
-- page.getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:77](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L77>)
-- page.getByLabel — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:78](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L78>)
-- canvas.waitFor — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:79](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L79>)
-- reset.click — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:80](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L80>)
-- canvas.boundingBox — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:82](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L82>)
+- console.log — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:70](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L70>)
+- app.evaluate — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:72](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L72>)
+- page.locator — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:75](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L75>)
+- page.getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:76](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L76>)
+- page.getByLabel — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:77](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L77>)
+- canvas.waitFor — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:78](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L78>)
+- reset.click — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:79](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L79>)
+- canvas.boundingBox — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:81](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L81>)
 - 55 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
-- [scripts/acceptance/electron-worldview-smoke.cjs:1198](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1198>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1197](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1197>) — static-call-site; coverage not established.
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-9296f278f9dc4eff"></a>
+<a id="s-f30ce80d4c50873c"></a>
 
-## verifyGrid.&lt;anonymous@73:22&gt;
+## verifyGrid.&lt;anonymous@72:22&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:73](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L73>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:72](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L72>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyGrid](<electron-worldview-smoke.cjs.md#s-5b807687d350dc85>).
+Lexical owner: [verifyGrid](<electron-worldview-smoke.cjs.md#s-1c43f49b2fd831e3>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -682,28 +646,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- BrowserWindow.getAllWindows()&#91;0&#93;.showInactive — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:74](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L74>)
-- BrowserWindow.getAllWindows — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:74](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L74>)
+- BrowserWindow.getAllWindows()&#91;0&#93;.showInactive — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:73](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L73>)
+- BrowserWindow.getAllWindows — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:73](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L73>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-3ba639224087dabc"></a>
+<a id="s-686d530b56305f2f"></a>
 
-## verifyGrid.&lt;anonymous@110:29&gt;
+## verifyGrid.&lt;anonymous@109:29&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:110](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L110>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:109](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L109>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyGrid](<electron-worldview-smoke.cjs.md#s-5b807687d350dc85>).
+Lexical owner: [verifyGrid](<electron-worldview-smoke.cjs.md#s-1c43f49b2fd831e3>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -721,27 +682,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- node.classList.contains — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:110](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L110>)
+- node.classList.contains — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:109](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L109>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-d793c7b882bafa41"></a>
+<a id="s-319abaf67911f0ad"></a>
 
-## verifyGrid.&lt;anonymous@122:42&gt;
+## verifyGrid.&lt;anonymous@121:42&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:122](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L122>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:121](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L121>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyGrid](<electron-worldview-smoke.cjs.md#s-5b807687d350dc85>).
+Lexical owner: [verifyGrid](<electron-worldview-smoke.cjs.md#s-1c43f49b2fd831e3>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -760,34 +718,31 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 8.
 
-- node.getBoundingClientRect — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:123](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L123>)
-- node.getContext — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:124](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L124>)
-- ctx.getImageData — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:125](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L125>)
+- node.getBoundingClientRect — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:122](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L122>)
+- node.getContext — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:123](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L123>)
+- ctx.getImageData — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:124](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L124>)
+- Math.round — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:125](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L125>)
 - Math.round — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:126](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L126>)
-- Math.round — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:127](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L127>)
-- ctx.getImageData — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:131](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L131>)
+- ctx.getImageData — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:130](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L130>)
+- Math.round — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:131](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L131>)
 - Math.round — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:132](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L132>)
-- Math.round — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:133](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L133>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-35fb56f7ecde2ba0"></a>
+<a id="s-ec659614deb9ee97"></a>
 
-## verifyGrid.&lt;anonymous@195:35&gt;
+## verifyGrid.&lt;anonymous@194:35&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:195](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L195>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:194](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L194>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyGrid](<electron-worldview-smoke.cjs.md#s-5b807687d350dc85>).
+Lexical owner: [verifyGrid](<electron-worldview-smoke.cjs.md#s-1c43f49b2fd831e3>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -805,28 +760,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- BrowserWindow.getAllWindows()&#91;0&#93;.getSize — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:196](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L196>)
-- BrowserWindow.getAllWindows — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:196](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L196>)
+- BrowserWindow.getAllWindows()&#91;0&#93;.getSize — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:195](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L195>)
+- BrowserWindow.getAllWindows — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:195](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L195>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-f02e50d10cbcab98"></a>
+<a id="s-ffb13c127aec6dda"></a>
 
-## verifyGrid.&lt;anonymous@198:22&gt;
+## verifyGrid.&lt;anonymous@197:22&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:198](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L198>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:197](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L197>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyGrid](<electron-worldview-smoke.cjs.md#s-5b807687d350dc85>).
+Lexical owner: [verifyGrid](<electron-worldview-smoke.cjs.md#s-1c43f49b2fd831e3>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -844,28 +796,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- BrowserWindow.getAllWindows()&#91;0&#93;.setSize — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:199](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L199>)
-- BrowserWindow.getAllWindows — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:199](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L199>)
+- BrowserWindow.getAllWindows()&#91;0&#93;.setSize — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:198](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L198>)
+- BrowserWindow.getAllWindows — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:198](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L198>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-80365ccaf4afc65e"></a>
+<a id="s-973450940cf21a76"></a>
 
-## verifyGrid.&lt;anonymous@201:30&gt;
+## verifyGrid.&lt;anonymous@200:30&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:201](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L201>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:200](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L200>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyGrid](<electron-worldview-smoke.cjs.md#s-5b807687d350dc85>).
+Lexical owner: [verifyGrid](<electron-worldview-smoke.cjs.md#s-1c43f49b2fd831e3>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -883,29 +832,26 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 3.
 
-- document.querySelector — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:202](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L202>)
+- document.querySelector — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:201](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L201>)
+- Math.round — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:203](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L203>)
 - Math.round — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:204](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L204>)
-- Math.round — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:205](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L205>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-411d6de61f618e91"></a>
+<a id="s-1b2de9b96a20dcbd"></a>
 
-## verifyGrid.&lt;anonymous@214:5&gt;
+## verifyGrid.&lt;anonymous@213:5&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:214](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L214>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:213](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L213>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyGrid](<electron-worldview-smoke.cjs.md#s-5b807687d350dc85>).
+Lexical owner: [verifyGrid](<electron-worldview-smoke.cjs.md#s-1c43f49b2fd831e3>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -924,28 +870,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- BrowserWindow.getAllWindows()&#91;0&#93;.setSize — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:215](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L215>)
-- BrowserWindow.getAllWindows — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:215](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L215>)
+- BrowserWindow.getAllWindows()&#91;0&#93;.setSize — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:214](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L214>)
+- BrowserWindow.getAllWindows — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:214](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L214>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-cb428544dcfb8e23"></a>
+<a id="s-97539c6c4c1fe810"></a>
 
-## verifyGrid.&lt;anonymous@219:5&gt;
+## verifyGrid.&lt;anonymous@218:5&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:219](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L219>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:218](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L218>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyGrid](<electron-worldview-smoke.cjs.md#s-5b807687d350dc85>).
+Lexical owner: [verifyGrid](<electron-worldview-smoke.cjs.md#s-1c43f49b2fd831e3>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -963,21 +906,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- document.querySelector — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:220](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L220>)
+- document.querySelector — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:219](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L219>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-ad27b3f857382c88"></a>
+<a id="s-422285efe4868031"></a>
 
 ## readChips
 
-[scripts/acceptance/electron-worldview-smoke.cjs:234](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L234>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:233](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L233>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 Reads the accessible mirror of real canvas entities without reaching into application internals.
 
@@ -999,137 +939,128 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [main](<electron-backend-identity-smoke.cjs.md#s-05124267a5569e9e>) — [scripts/acceptance/electron-backend-identity-smoke.cjs:69](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L69>)
-- [main](<electron-entity-agents-smoke.cjs.md#s-2c78af71e5677987>) — [scripts/acceptance/electron-entity-agents-smoke.cjs:92](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L92>)
-- [main](<electron-entity-agents-smoke.cjs.md#s-2c78af71e5677987>) — [scripts/acceptance/electron-entity-agents-smoke.cjs:126](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L126>)
-- [main](<electron-entity-agents-smoke.cjs.md#s-2c78af71e5677987>) — [scripts/acceptance/electron-entity-agents-smoke.cjs:207](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L207>)
-- [main](<electron-entity-runtime-live.cjs.md#s-7c16308cb86cc2d4>) — [scripts/acceptance/electron-entity-runtime-live.cjs:119](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L119>)
-- [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>) — [scripts/acceptance/electron-worldview-smoke.cjs:273](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L273>)
-- [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>) — [scripts/acceptance/electron-worldview-smoke.cjs:286](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L286>)
-- [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>) — [scripts/acceptance/electron-worldview-smoke.cjs:290](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L290>)
-- [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>) — [scripts/acceptance/electron-worldview-smoke.cjs:302](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L302>)
-- [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>) — [scripts/acceptance/electron-worldview-smoke.cjs:402](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L402>)
-- [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>) — [scripts/acceptance/electron-worldview-smoke.cjs:409](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L409>)
-- [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>) — [scripts/acceptance/electron-worldview-smoke.cjs:424](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L424>)
-- [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>) — [scripts/acceptance/electron-worldview-smoke.cjs:439](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L439>)
-- [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>) — [scripts/acceptance/electron-worldview-smoke.cjs:444](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L444>)
-- [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>) — [scripts/acceptance/electron-worldview-smoke.cjs:453](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L453>)
-- [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>) — [scripts/acceptance/electron-worldview-smoke.cjs:464](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L464>)
-- [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>) — [scripts/acceptance/electron-worldview-smoke.cjs:475](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L475>)
-- [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>) — [scripts/acceptance/electron-worldview-smoke.cjs:475](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L475>)
-- [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>) — [scripts/acceptance/electron-worldview-smoke.cjs:482](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L482>)
-- [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>) — [scripts/acceptance/electron-worldview-smoke.cjs:496](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L496>)
-- [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>) — [scripts/acceptance/electron-worldview-smoke.cjs:506](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L506>)
-- [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>) — [scripts/acceptance/electron-worldview-smoke.cjs:519](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L519>)
-- [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>) — [scripts/acceptance/electron-worldview-smoke.cjs:530](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L530>)
-- [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>) — [scripts/acceptance/electron-worldview-smoke.cjs:530](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L530>)
-- [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>) — [scripts/acceptance/electron-worldview-smoke.cjs:535](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L535>)
-- [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>) — [scripts/acceptance/electron-worldview-smoke.cjs:544](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L544>)
-- [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>) — [scripts/acceptance/electron-worldview-smoke.cjs:547](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L547>)
-- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-8b7879ec529ee4d6>) — [scripts/acceptance/electron-worldview-smoke.cjs:568](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L568>)
-- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-8b7879ec529ee4d6>) — [scripts/acceptance/electron-worldview-smoke.cjs:575](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L575>)
-- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-8b7879ec529ee4d6>) — [scripts/acceptance/electron-worldview-smoke.cjs:610](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L610>)
-- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-8b7879ec529ee4d6>) — [scripts/acceptance/electron-worldview-smoke.cjs:641](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L641>)
-- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-8b7879ec529ee4d6>) — [scripts/acceptance/electron-worldview-smoke.cjs:647](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L647>)
-- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-8b7879ec529ee4d6>) — [scripts/acceptance/electron-worldview-smoke.cjs:699](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L699>)
-- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-8b7879ec529ee4d6>) — [scripts/acceptance/electron-worldview-smoke.cjs:705](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L705>)
-- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-8b7879ec529ee4d6>) — [scripts/acceptance/electron-worldview-smoke.cjs:713](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L713>)
-- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-8b7879ec529ee4d6>) — [scripts/acceptance/electron-worldview-smoke.cjs:749](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L749>)
-- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-8b7879ec529ee4d6>) — [scripts/acceptance/electron-worldview-smoke.cjs:784](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L784>)
-- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-8b7879ec529ee4d6>) — [scripts/acceptance/electron-worldview-smoke.cjs:785](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L785>)
-- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-8b7879ec529ee4d6>) — [scripts/acceptance/electron-worldview-smoke.cjs:808](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L808>)
-- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-8b7879ec529ee4d6>) — [scripts/acceptance/electron-worldview-smoke.cjs:825](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L825>)
-- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-8b7879ec529ee4d6>) — [scripts/acceptance/electron-worldview-smoke.cjs:829](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L829>)
-- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-8b7879ec529ee4d6>) — [scripts/acceptance/electron-worldview-smoke.cjs:834](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L834>)
-- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>) — [scripts/acceptance/electron-worldview-smoke.cjs:976](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L976>)
-- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>) — [scripts/acceptance/electron-worldview-smoke.cjs:982](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L982>)
-- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>) — [scripts/acceptance/electron-worldview-smoke.cjs:990](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L990>)
-- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1020](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1020>)
-- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1033](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1033>)
-- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1043](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1043>)
-- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1070](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1070>)
-- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1082](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1082>)
-- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1089](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1089>)
-- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1098](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1098>)
-- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1109](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1109>)
-- [main](<electron-worldview-smoke.cjs.md#s-d74fd257ed7793d3>) — [scripts/acceptance/electron-worldview-smoke.cjs:1273](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1273>)
+- [main](<electron-backend-identity-smoke.cjs.md#s-05124267a5569e9e>) — [scripts/acceptance/electron-backend-identity-smoke.cjs:62](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L62>)
+- [main](<electron-entity-agents-smoke.cjs.md#s-2c78af71e5677987>) — [scripts/acceptance/electron-entity-agents-smoke.cjs:35](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L35>)
+- [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>) — [scripts/acceptance/electron-worldview-smoke.cjs:272](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L272>)
+- [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>) — [scripts/acceptance/electron-worldview-smoke.cjs:285](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L285>)
+- [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>) — [scripts/acceptance/electron-worldview-smoke.cjs:289](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L289>)
+- [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>) — [scripts/acceptance/electron-worldview-smoke.cjs:301](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L301>)
+- [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>) — [scripts/acceptance/electron-worldview-smoke.cjs:401](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L401>)
+- [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>) — [scripts/acceptance/electron-worldview-smoke.cjs:408](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L408>)
+- [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>) — [scripts/acceptance/electron-worldview-smoke.cjs:423](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L423>)
+- [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>) — [scripts/acceptance/electron-worldview-smoke.cjs:438](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L438>)
+- [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>) — [scripts/acceptance/electron-worldview-smoke.cjs:443](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L443>)
+- [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>) — [scripts/acceptance/electron-worldview-smoke.cjs:452](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L452>)
+- [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>) — [scripts/acceptance/electron-worldview-smoke.cjs:463](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L463>)
+- [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>) — [scripts/acceptance/electron-worldview-smoke.cjs:474](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L474>)
+- [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>) — [scripts/acceptance/electron-worldview-smoke.cjs:474](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L474>)
+- [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>) — [scripts/acceptance/electron-worldview-smoke.cjs:481](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L481>)
+- [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>) — [scripts/acceptance/electron-worldview-smoke.cjs:495](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L495>)
+- [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>) — [scripts/acceptance/electron-worldview-smoke.cjs:505](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L505>)
+- [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>) — [scripts/acceptance/electron-worldview-smoke.cjs:518](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L518>)
+- [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>) — [scripts/acceptance/electron-worldview-smoke.cjs:529](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L529>)
+- [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>) — [scripts/acceptance/electron-worldview-smoke.cjs:529](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L529>)
+- [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>) — [scripts/acceptance/electron-worldview-smoke.cjs:534](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L534>)
+- [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>) — [scripts/acceptance/electron-worldview-smoke.cjs:543](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L543>)
+- [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>) — [scripts/acceptance/electron-worldview-smoke.cjs:546](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L546>)
+- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-42fd07bee03d8c51>) — [scripts/acceptance/electron-worldview-smoke.cjs:567](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L567>)
+- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-42fd07bee03d8c51>) — [scripts/acceptance/electron-worldview-smoke.cjs:574](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L574>)
+- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-42fd07bee03d8c51>) — [scripts/acceptance/electron-worldview-smoke.cjs:609](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L609>)
+- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-42fd07bee03d8c51>) — [scripts/acceptance/electron-worldview-smoke.cjs:640](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L640>)
+- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-42fd07bee03d8c51>) — [scripts/acceptance/electron-worldview-smoke.cjs:646](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L646>)
+- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-42fd07bee03d8c51>) — [scripts/acceptance/electron-worldview-smoke.cjs:698](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L698>)
+- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-42fd07bee03d8c51>) — [scripts/acceptance/electron-worldview-smoke.cjs:704](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L704>)
+- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-42fd07bee03d8c51>) — [scripts/acceptance/electron-worldview-smoke.cjs:712](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L712>)
+- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-42fd07bee03d8c51>) — [scripts/acceptance/electron-worldview-smoke.cjs:748](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L748>)
+- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-42fd07bee03d8c51>) — [scripts/acceptance/electron-worldview-smoke.cjs:783](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L783>)
+- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-42fd07bee03d8c51>) — [scripts/acceptance/electron-worldview-smoke.cjs:784](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L784>)
+- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-42fd07bee03d8c51>) — [scripts/acceptance/electron-worldview-smoke.cjs:807](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L807>)
+- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-42fd07bee03d8c51>) — [scripts/acceptance/electron-worldview-smoke.cjs:824](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L824>)
+- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-42fd07bee03d8c51>) — [scripts/acceptance/electron-worldview-smoke.cjs:828](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L828>)
+- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-42fd07bee03d8c51>) — [scripts/acceptance/electron-worldview-smoke.cjs:833](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L833>)
+- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>) — [scripts/acceptance/electron-worldview-smoke.cjs:975](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L975>)
+- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>) — [scripts/acceptance/electron-worldview-smoke.cjs:981](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L981>)
+- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>) — [scripts/acceptance/electron-worldview-smoke.cjs:989](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L989>)
+- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1019](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1019>)
+- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1032](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1032>)
+- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1042](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1042>)
+- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1069](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1069>)
+- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1081](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1081>)
+- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1088](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1088>)
+- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1097](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1097>)
+- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1108](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1108>)
+- [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>) — [scripts/acceptance/electron-worldview-smoke.cjs:1260](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1260>)
 
 Unresolved / external call sites: 2.
 
-- page .locator('.worldview-sr-only&#91;aria-label="WorldView chips"&#93; button') .evaluateAll — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:235](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L235>)
-- page .locator — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:235](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L235>)
+- page .locator('.worldview-sr-only&#91;aria-label="WorldView chips"&#93; button') .evaluateAll — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:234](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L234>)
+- page .locator — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:234](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L234>)
 
 **Related tests / acceptance harnesses:**
 
-- [scripts/acceptance/electron-backend-identity-smoke.cjs:69](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L69>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-entity-agents-smoke.cjs:92](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L92>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-entity-agents-smoke.cjs:126](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L126>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-entity-agents-smoke.cjs:207](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L207>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:119](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L119>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:273](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L273>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:286](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L286>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:290](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L290>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:302](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L302>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:402](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L402>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:409](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L409>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:424](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L424>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:439](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L439>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:444](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L444>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:453](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L453>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:464](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L464>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:475](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L475>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:482](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L482>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:496](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L496>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:506](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L506>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:519](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L519>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:530](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L530>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:535](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L535>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:544](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L544>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:547](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L547>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:568](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L568>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:575](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L575>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:610](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L610>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:641](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L641>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:647](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L647>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:699](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L699>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:705](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L705>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:713](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L713>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:749](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L749>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-backend-identity-smoke.cjs:62](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L62>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-entity-agents-smoke.cjs:35](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L35>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:272](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L272>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:285](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L285>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:289](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L289>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:301](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L301>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:401](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L401>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:408](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L408>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:423](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L423>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:438](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L438>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:443](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L443>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:452](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L452>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:463](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L463>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:474](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L474>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:481](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L481>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:495](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L495>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:505](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L505>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:518](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L518>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:529](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L529>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:534](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L534>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:543](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L543>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:546](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L546>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:567](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L567>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:574](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L574>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:609](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L609>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:640](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L640>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:646](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L646>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:698](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L698>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:704](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L704>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:712](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L712>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:748](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L748>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:783](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L783>) — static-call-site; coverage not established.
 - [scripts/acceptance/electron-worldview-smoke.cjs:784](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L784>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:785](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L785>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:808](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L808>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:825](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L825>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:829](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L829>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:834](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L834>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:976](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L976>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:982](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L982>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:990](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L990>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:1020](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1020>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:1033](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1033>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:1043](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1043>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:1070](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1070>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:1082](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1082>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:1089](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1089>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:1098](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1098>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:1109](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1109>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:1273](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1273>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:807](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L807>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:824](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L824>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:828](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L828>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:833](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L833>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:975](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L975>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:981](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L981>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:989](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L989>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1019](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1019>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1032](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1032>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1042](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1042>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1069](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1069>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1081](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1081>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1088](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1088>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1097](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1097>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1108](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1108>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1260](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1260>) — static-call-site; coverage not established.
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-d653c08d303ab52e"></a>
+<a id="s-3785e56a596be216"></a>
 
-## readChips.&lt;anonymous@237:18&gt;
+## readChips.&lt;anonymous@236:18&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:237](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L237>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:236](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L236>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>).
+Lexical owner: [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1147,27 +1078,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- buttons.map — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:238](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L238>)
+- buttons.map — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:237](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L237>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-a12f8650e98ed3ed"></a>
+<a id="s-b9853418f2871f56"></a>
 
-## readChips.&lt;anonymous@237:18&gt;.&lt;anonymous@238:19&gt;
+## readChips.&lt;anonymous@236:18&gt;.&lt;anonymous@237:19&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:238](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L238>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:237](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L237>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [readChips.&lt;anonymous@237:18&gt;](<electron-worldview-smoke.cjs.md#s-d653c08d303ab52e>).
+Lexical owner: [readChips.&lt;anonymous@236:18&gt;](<electron-worldview-smoke.cjs.md#s-3785e56a596be216>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1185,24 +1113,21 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 4.
 
-- JSON.parse — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:245](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L245>)
+- JSON.parse — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:244](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L244>)
+- Number — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:245](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L245>)
 - Number — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:246](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L246>)
-- Number — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:247](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L247>)
-- button.getAttribute — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:248](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L248>)
+- button.getAttribute — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:247](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L247>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-a98134da941ff00c"></a>
+<a id="s-b5a3dcd15adcf63d"></a>
 
 ## createChip
 
-[scripts/acceptance/electron-worldview-smoke.cjs:254](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L254>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:253](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L253>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 Confirms metadata through the same native creation form used by the user.
 
@@ -1221,49 +1146,44 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [gridImage](<electron-worldview-smoke.cjs.md#s-f9ef131cfebfa5fd>) — [scripts/acceptance/electron-worldview-smoke.cjs:264](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L264>)
+- [gridImage](<electron-worldview-smoke.cjs.md#s-4dba805f078716ec>) — [scripts/acceptance/electron-worldview-smoke.cjs:263](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L263>)
 
 **Called by (statically resolved):**
 
-- [main](<electron-backend-identity-smoke.cjs.md#s-05124267a5569e9e>) — [scripts/acceptance/electron-backend-identity-smoke.cjs:62](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L62>)
-- [main](<electron-entity-agents-smoke.cjs.md#s-2c78af71e5677987>) — [scripts/acceptance/electron-entity-agents-smoke.cjs:91](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L91>)
-- [main](<electron-entity-agents-smoke.cjs.md#s-2c78af71e5677987>) — [scripts/acceptance/electron-entity-agents-smoke.cjs:270](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L270>)
-- [main](<electron-entity-runtime-live.cjs.md#s-7c16308cb86cc2d4>) — [scripts/acceptance/electron-entity-runtime-live.cjs:118](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L118>)
-- [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>) — [scripts/acceptance/electron-worldview-smoke.cjs:423](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L423>)
-- [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>) — [scripts/acceptance/electron-worldview-smoke.cjs:534](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L534>)
-- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1069](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1069>)
+- [main](<electron-backend-identity-smoke.cjs.md#s-05124267a5569e9e>) — [scripts/acceptance/electron-backend-identity-smoke.cjs:55](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L55>)
+- [main](<electron-entity-agents-smoke.cjs.md#s-2c78af71e5677987>) — [scripts/acceptance/electron-entity-agents-smoke.cjs:34](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L34>)
+- [main](<electron-entity-agents-smoke.cjs.md#s-2c78af71e5677987>) — [scripts/acceptance/electron-entity-agents-smoke.cjs:78](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L78>)
+- [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>) — [scripts/acceptance/electron-worldview-smoke.cjs:422](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L422>)
+- [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>) — [scripts/acceptance/electron-worldview-smoke.cjs:533](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L533>)
+- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1068](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1068>)
 
 Unresolved / external call sites: 8.
 
-- page.getByRole("button", { name: "+ Add Chip", exact: true }).click — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:255](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L255>)
+- page.getByRole("button", { name: "+ Add Chip", exact: true }).click — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:254](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L254>)
+- page.getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:254](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L254>)
 - page.getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:255](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L255>)
-- page.getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:256](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L256>)
-- dialog .getByRole("textbox", { name: "Chip name", exact: true }) .fill — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:257](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L257>)
-- dialog .getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:257](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L257>)
-- dialog .getByRole("button", { name: "Create Chip", exact: true }) .click — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:260](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L260>)
-- dialog .getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:260](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L260>)
-- dialog.waitFor — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:263](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L263>)
+- dialog .getByRole("textbox", { name: "Chip name", exact: true }) .fill — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:256](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L256>)
+- dialog .getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:256](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L256>)
+- dialog .getByRole("button", { name: "Create Chip", exact: true }) .click — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:259](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L259>)
+- dialog .getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:259](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L259>)
+- dialog.waitFor — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:262](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L262>)
 
 **Related tests / acceptance harnesses:**
 
-- [scripts/acceptance/electron-backend-identity-smoke.cjs:62](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L62>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-entity-agents-smoke.cjs:91](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L91>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-entity-agents-smoke.cjs:270](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L270>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:118](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L118>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:423](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L423>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:534](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L534>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:1069](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1069>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-backend-identity-smoke.cjs:55](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L55>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-entity-agents-smoke.cjs:34](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L34>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-entity-agents-smoke.cjs:78](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L78>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:422](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L422>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:533](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L533>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1068](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1068>) — static-call-site; coverage not established.
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-940685a781c663db"></a>
+<a id="s-64f3002394962d3a"></a>
 
 ## verifyChips
 
-[scripts/acceptance/electron-worldview-smoke.cjs:268](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L268>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:267](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L267>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 Verifies Phase 02 creation, selection, collision-aware snapping, camera isolation, and session lifetime.
 
@@ -1279,69 +1199,66 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:273](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L273>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:286](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L286>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:290](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L290>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:302](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L302>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:402](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L402>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:409](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L409>)
-- [createChip](<electron-worldview-smoke.cjs.md#s-a98134da941ff00c>) — [scripts/acceptance/electron-worldview-smoke.cjs:423](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L423>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:424](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L424>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:439](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L439>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:444](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L444>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:453](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L453>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:464](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L464>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:475](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L475>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:475](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L475>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:482](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L482>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:496](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L496>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:506](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L506>)
-- [gridImage](<electron-worldview-smoke.cjs.md#s-f9ef131cfebfa5fd>) — [scripts/acceptance/electron-worldview-smoke.cjs:511](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L511>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:519](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L519>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:530](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L530>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:530](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L530>)
-- [createChip](<electron-worldview-smoke.cjs.md#s-a98134da941ff00c>) — [scripts/acceptance/electron-worldview-smoke.cjs:534](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L534>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:535](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L535>)
-- [gridImage](<electron-worldview-smoke.cjs.md#s-f9ef131cfebfa5fd>) — [scripts/acceptance/electron-worldview-smoke.cjs:542](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L542>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:544](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L544>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:547](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L547>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:272](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L272>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:285](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L285>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:289](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L289>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:301](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L301>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:401](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L401>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:408](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L408>)
+- [createChip](<electron-worldview-smoke.cjs.md#s-b5a3dcd15adcf63d>) — [scripts/acceptance/electron-worldview-smoke.cjs:422](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L422>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:423](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L423>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:438](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L438>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:443](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L443>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:452](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L452>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:463](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L463>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:474](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L474>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:474](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L474>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:481](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L481>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:495](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L495>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:505](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L505>)
+- [gridImage](<electron-worldview-smoke.cjs.md#s-4dba805f078716ec>) — [scripts/acceptance/electron-worldview-smoke.cjs:510](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L510>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:518](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L518>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:529](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L529>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:529](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L529>)
+- [createChip](<electron-worldview-smoke.cjs.md#s-b5a3dcd15adcf63d>) — [scripts/acceptance/electron-worldview-smoke.cjs:533](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L533>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:534](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L534>)
+- [gridImage](<electron-worldview-smoke.cjs.md#s-4dba805f078716ec>) — [scripts/acceptance/electron-worldview-smoke.cjs:541](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L541>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:543](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L543>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:546](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L546>)
 
 **Called by (statically resolved):**
 
-- [main](<electron-worldview-smoke.cjs.md#s-d74fd257ed7793d3>) — [scripts/acceptance/electron-worldview-smoke.cjs:1213](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1213>)
+- [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>) — [scripts/acceptance/electron-worldview-smoke.cjs:1212](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1212>)
 
 Unresolved / external call sites: 150.
 
-- console.log — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:269](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L269>)
-- page.locator — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:270](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L270>)
+- console.log — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:268](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L268>)
+- page.locator — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:269](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L269>)
+- page.getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:270](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L270>)
 - page.getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:271](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L271>)
-- page.getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:272](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L272>)
-- assert.deepEqual — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:273](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L273>)
-- assert.equal — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:274](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L274>)
-- page .getByRole("button", { name: "Delete Chip", exact: true }) .count — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:275](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L275>)
-- page .getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:275](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L275>)
+- assert.deepEqual — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:272](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L272>)
+- assert.equal — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:273](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L273>)
+- page .getByRole("button", { name: "Delete Chip", exact: true }) .count — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:274](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L274>)
+- page .getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:274](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L274>)
 - 142 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
-- [scripts/acceptance/electron-worldview-smoke.cjs:1213](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1213>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1212](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1212>) — static-call-site; coverage not established.
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-fcc15e237206d5f5"></a>
+<a id="s-c0c0d2a9c7ba51b4"></a>
 
-## verifyChips.&lt;anonymous@292:24&gt;
+## verifyChips.&lt;anonymous@291:24&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:292](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L292>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:291](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L291>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>).
+Lexical owner: [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1363,22 +1280,19 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-2c7819e89b792f10"></a>
+<a id="s-4ddfe698234e0205"></a>
 
-## verifyChips.&lt;anonymous@362:44&gt;
+## verifyChips.&lt;anonymous@361:44&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:362](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L362>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:361](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L361>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>).
+Lexical owner: [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1400,22 +1314,19 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-524587f2d4e157bb"></a>
+<a id="s-299ea2d21fa9d502"></a>
 
-## verifyChips.&lt;anonymous@380:7&gt;
+## verifyChips.&lt;anonymous@379:7&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:380](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L380>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:379](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L379>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>).
+Lexical owner: [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1433,27 +1344,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- getComputedStyle — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:381](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L381>)
+- getComputedStyle — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:380](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L380>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-d8de54235e2d8aae"></a>
+<a id="s-ab5f7346cbed3301"></a>
 
-## verifyChips.&lt;anonymous@439:34&gt;
+## verifyChips.&lt;anonymous@438:34&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:439](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L439>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:438](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L438>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>).
+Lexical owner: [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1475,22 +1383,19 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-5baf56635a940146"></a>
+<a id="s-52f21090aedff724"></a>
 
-## verifyChips.&lt;anonymous@496:58&gt;
+## verifyChips.&lt;anonymous@495:58&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:496](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L496>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:495](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L495>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>).
+Lexical owner: [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1512,22 +1417,19 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-ceb4c6a2e001e887"></a>
+<a id="s-edc72189bd3c5b17"></a>
 
-## verifyChips.&lt;anonymous@506:33&gt;
+## verifyChips.&lt;anonymous@505:33&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:506](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L506>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:505](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L505>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>).
+Lexical owner: [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1549,14 +1451,45 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-ea1aede2532c37c7"></a>
+<a id="s-37bdd8a87eaa1ac1"></a>
 
-## verifyChips.&lt;anonymous@549:18&gt;
+## verifyChips.&lt;anonymous@548:18&gt;
+
+[scripts/acceptance/electron-worldview-smoke.cjs:548](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L548>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| { selected, ...chip } | { &#91;x: string&#93;: any; selected: any; } | compiler-inferred | required |
+
+Returns: { &#91;x: string&#93;: any; } (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+- [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
+
+<a id="s-c7b278d2bee1cf96"></a>
+
+## verifyChips.&lt;anonymous@549:15&gt;
 
 [scripts/acceptance/electron-worldview-smoke.cjs:549](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L549>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
@@ -1564,7 +1497,7 @@ No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>).
+Lexical owner: [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1586,53 +1519,13 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-987f2f638c13d941"></a>
-
-## verifyChips.&lt;anonymous@550:15&gt;
-
-[scripts/acceptance/electron-worldview-smoke.cjs:550](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L550>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| { selected, ...chip } | { &#91;x: string&#93;: any; selected: any; } | compiler-inferred | required |
-
-Returns: { &#91;x: string&#93;: any; } (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-- [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
-
-<a id="s-8b7879ec529ee4d6"></a>
+<a id="s-42fd07bee03d8c51"></a>
 
 ## verifyChipCustomization
 
-[scripts/acceptance/electron-worldview-smoke.cjs:564](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L564>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:563](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L563>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 Exercises staged colors, the orange native file chooser, image re-selection, and rendered image pixels.
 
@@ -1648,63 +1541,60 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:568](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L568>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:575](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L575>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:610](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L610>)
-- [verifyChipCustomization.click](<electron-worldview-smoke.cjs.md#s-5bbb615334acc7b6>) — [scripts/acceptance/electron-worldview-smoke.cjs:629](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L629>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:641](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L641>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:647](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L647>)
-- [verifyChipCustomization.click](<electron-worldview-smoke.cjs.md#s-5bbb615334acc7b6>) — [scripts/acceptance/electron-worldview-smoke.cjs:652](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L652>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:699](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L699>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:705](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L705>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:713](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L713>)
-- [verifyChipCustomization.click](<electron-worldview-smoke.cjs.md#s-5bbb615334acc7b6>) — [scripts/acceptance/electron-worldview-smoke.cjs:715](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L715>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:749](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L749>)
-- [verifyChipCustomization.click](<electron-worldview-smoke.cjs.md#s-5bbb615334acc7b6>) — [scripts/acceptance/electron-worldview-smoke.cjs:753](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L753>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:784](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L784>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:785](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L785>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:808](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L808>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:825](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L825>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:829](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L829>)
-- [gridImage](<electron-worldview-smoke.cjs.md#s-f9ef131cfebfa5fd>) — [scripts/acceptance/electron-worldview-smoke.cjs:830](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L830>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:834](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L834>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:567](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L567>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:574](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L574>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:609](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L609>)
+- [verifyChipCustomization.click](<electron-worldview-smoke.cjs.md#s-9ac52ea5b17142e5>) — [scripts/acceptance/electron-worldview-smoke.cjs:628](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L628>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:640](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L640>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:646](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L646>)
+- [verifyChipCustomization.click](<electron-worldview-smoke.cjs.md#s-9ac52ea5b17142e5>) — [scripts/acceptance/electron-worldview-smoke.cjs:651](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L651>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:698](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L698>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:704](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L704>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:712](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L712>)
+- [verifyChipCustomization.click](<electron-worldview-smoke.cjs.md#s-9ac52ea5b17142e5>) — [scripts/acceptance/electron-worldview-smoke.cjs:714](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L714>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:748](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L748>)
+- [verifyChipCustomization.click](<electron-worldview-smoke.cjs.md#s-9ac52ea5b17142e5>) — [scripts/acceptance/electron-worldview-smoke.cjs:752](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L752>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:783](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L783>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:784](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L784>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:807](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L807>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:824](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L824>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:828](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L828>)
+- [gridImage](<electron-worldview-smoke.cjs.md#s-4dba805f078716ec>) — [scripts/acceptance/electron-worldview-smoke.cjs:829](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L829>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:833](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L833>)
 
 **Called by (statically resolved):**
 
-- [main](<electron-worldview-smoke.cjs.md#s-d74fd257ed7793d3>) — [scripts/acceptance/electron-worldview-smoke.cjs:1214](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1214>)
+- [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>) — [scripts/acceptance/electron-worldview-smoke.cjs:1213](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1213>)
 
 Unresolved / external call sites: 140.
 
-- console.log — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:565](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L565>)
-- page.locator — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:566](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L566>)
-- canvas.boundingBox — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:567](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L567>)
-- page.mouse.click — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:574](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L574>)
-- page.locator — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:576](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L576>)
-- entityTitle.evaluate — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:579](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L579>)
-- assert.ok — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:583](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L583>)
-- ( await entityTitle.evaluate( (element) =&gt; getComputedStyle(element).fontFamily, ) ).includes — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:584](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L584>)
+- console.log — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:564](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L564>)
+- page.locator — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:565](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L565>)
+- canvas.boundingBox — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:566](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L566>)
+- page.mouse.click — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:573](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L573>)
+- page.locator — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:575](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L575>)
+- entityTitle.evaluate — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:578](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L578>)
+- assert.ok — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:582](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L582>)
+- ( await entityTitle.evaluate( (element) =&gt; getComputedStyle(element).fontFamily, ) ).includes — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:583](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L583>)
 - 132 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
-- [scripts/acceptance/electron-worldview-smoke.cjs:1214](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1214>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1213](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1213>) — static-call-site; coverage not established.
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-43ddafbb06d0c01c"></a>
+<a id="s-bff5ef4b472f6e01"></a>
 
-## verifyChipCustomization.&lt;anonymous@579:54&gt;
+## verifyChipCustomization.&lt;anonymous@578:54&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:579](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L579>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:578](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L578>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-8b7879ec529ee4d6>).
+Lexical owner: [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-42fd07bee03d8c51>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1722,28 +1612,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
+- getComputedStyle — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:579](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L579>)
 - getComputedStyle — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:580](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L580>)
-- getComputedStyle — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:581](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L581>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-b2aaf8f54cce3523"></a>
+<a id="s-f06319ae3d97edf5"></a>
 
-## verifyChipCustomization.&lt;anonymous@586:9&gt;
+## verifyChipCustomization.&lt;anonymous@585:9&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:586](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L586>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:585](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L585>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-8b7879ec529ee4d6>).
+Lexical owner: [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-42fd07bee03d8c51>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1761,27 +1648,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- getComputedStyle — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:586](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L586>)
+- getComputedStyle — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:585](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L585>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-349d1532416fcdc1"></a>
+<a id="s-6cb27eb32f03cba6"></a>
 
-## verifyChipCustomization.&lt;anonymous@601:7&gt;
+## verifyChipCustomization.&lt;anonymous@600:7&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:601](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L601>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:600](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L600>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-8b7879ec529ee4d6>).
+Lexical owner: [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-42fd07bee03d8c51>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1799,27 +1683,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- getComputedStyle — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:601](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L601>)
+- getComputedStyle — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:600](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L600>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-5bbb615334acc7b6"></a>
+<a id="s-9ac52ea5b17142e5"></a>
 
 ## verifyChipCustomization.click
 
-[scripts/acceptance/electron-worldview-smoke.cjs:616](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L616>) · MethodDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:615](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L615>) · MethodDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-8b7879ec529ee4d6>).
+Lexical owner: [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-42fd07bee03d8c51>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1833,42 +1714,39 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-8b7879ec529ee4d6>) — [scripts/acceptance/electron-worldview-smoke.cjs:629](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L629>)
-- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-8b7879ec529ee4d6>) — [scripts/acceptance/electron-worldview-smoke.cjs:652](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L652>)
-- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-8b7879ec529ee4d6>) — [scripts/acceptance/electron-worldview-smoke.cjs:715](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L715>)
-- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-8b7879ec529ee4d6>) — [scripts/acceptance/electron-worldview-smoke.cjs:753](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L753>)
+- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-42fd07bee03d8c51>) — [scripts/acceptance/electron-worldview-smoke.cjs:628](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L628>)
+- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-42fd07bee03d8c51>) — [scripts/acceptance/electron-worldview-smoke.cjs:651](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L651>)
+- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-42fd07bee03d8c51>) — [scripts/acceptance/electron-worldview-smoke.cjs:714](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L714>)
+- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-42fd07bee03d8c51>) — [scripts/acceptance/electron-worldview-smoke.cjs:752](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L752>)
 
 Unresolved / external call sites: 5.
 
-- page.getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:617](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L617>)
-- more.getAttribute — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:621](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L621>)
-- more.click — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:622](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L622>)
-- page .getByRole("button", { name: "Edit Entity", exact: true }) .click — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:623](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L623>)
-- page .getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:623](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L623>)
+- page.getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:616](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L616>)
+- more.getAttribute — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:620](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L620>)
+- more.click — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:621](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L621>)
+- page .getByRole("button", { name: "Edit Entity", exact: true }) .click — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:622](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L622>)
+- page .getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:622](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L622>)
 
 **Related tests / acceptance harnesses:**
 
-- [scripts/acceptance/electron-worldview-smoke.cjs:629](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L629>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:652](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L652>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:715](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L715>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:753](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L753>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:628](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L628>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:651](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L651>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:714](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L714>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:752](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L752>) — static-call-site; coverage not established.
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-50da219d37436e23"></a>
+<a id="s-29e28d4b1fc2ff9e"></a>
 
-## verifyChipCustomization.&lt;anonymous@762:27&gt;
+## verifyChipCustomization.&lt;anonymous@761:27&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:762](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L762>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:761](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L761>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-8b7879ec529ee4d6>).
+Lexical owner: [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-42fd07bee03d8c51>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1890,22 +1768,19 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-002ba5e17e01f07d"></a>
+<a id="s-4225ba526fd96914"></a>
 
-## verifyChipCustomization.&lt;anonymous@786:55&gt;
+## verifyChipCustomization.&lt;anonymous@785:55&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:786](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L786>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:785](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L785>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-8b7879ec529ee4d6>).
+Lexical owner: [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-42fd07bee03d8c51>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1923,28 +1798,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
+- getComputedStyle — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:786](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L786>)
 - getComputedStyle — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:787](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L787>)
-- getComputedStyle — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:788](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L788>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-3ed33bae9c22e5c2"></a>
+<a id="s-1f9d27a1a0243e9a"></a>
 
-## verifyChipCustomization.&lt;anonymous@794:30&gt;
+## verifyChipCustomization.&lt;anonymous@793:30&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:794](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L794>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:793](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L793>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-8b7879ec529ee4d6>).
+Lexical owner: [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-42fd07bee03d8c51>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1962,26 +1834,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 6.
 
-- document.querySelector — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:795](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L795>)
-- node.getBoundingClientRect — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:796](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L796>)
-- node .getContext("2d") .getImageData — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:797](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L797>)
-- node .getContext — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:797](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L797>)
+- document.querySelector — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:794](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L794>)
+- node.getBoundingClientRect — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:795](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L795>)
+- node .getContext("2d") .getImageData — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:796](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L796>)
+- node .getContext — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:796](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L796>)
+- Math.round — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:799](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L799>)
 - Math.round — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:800](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L800>)
-- Math.round — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:801](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L801>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-e4155c95091b0a33"></a>
+<a id="s-07530e8b9532f9ec"></a>
 
 ## verifyGeneratedEntityMetadata
 
-[scripts/acceptance/electron-worldview-smoke.cjs:853](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L853>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:852](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L852>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 Verifies generated tags include assigned filename metadata, remain editable/staged, and persist under the same stable key.
 
@@ -1998,49 +1867,46 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [verifyGeneratedEntityMetadata.readEntity](<electron-worldview-smoke.cjs.md#s-7569df639d0044ab>) — [scripts/acceptance/electron-worldview-smoke.cjs:864](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L864>)
-- [verifyGeneratedEntityMetadata.edit](<electron-worldview-smoke.cjs.md#s-56321c95ce2a3ab3>) — [scripts/acceptance/electron-worldview-smoke.cjs:881](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L881>)
-- [verifyGeneratedEntityMetadata.readEntity](<electron-worldview-smoke.cjs.md#s-7569df639d0044ab>) — [scripts/acceptance/electron-worldview-smoke.cjs:901](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L901>)
-- [verifyGeneratedEntityMetadata.readEntity](<electron-worldview-smoke.cjs.md#s-7569df639d0044ab>) — [scripts/acceptance/electron-worldview-smoke.cjs:906](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L906>)
-- [verifyGeneratedEntityMetadata.edit](<electron-worldview-smoke.cjs.md#s-56321c95ce2a3ab3>) — [scripts/acceptance/electron-worldview-smoke.cjs:907](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L907>)
-- [verifyGeneratedEntityMetadata.readEntity](<electron-worldview-smoke.cjs.md#s-7569df639d0044ab>) — [scripts/acceptance/electron-worldview-smoke.cjs:932](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L932>)
+- [verifyGeneratedEntityMetadata.readEntity](<electron-worldview-smoke.cjs.md#s-11bc955fe7928a54>) — [scripts/acceptance/electron-worldview-smoke.cjs:863](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L863>)
+- [verifyGeneratedEntityMetadata.edit](<electron-worldview-smoke.cjs.md#s-f619f56e9e8f339f>) — [scripts/acceptance/electron-worldview-smoke.cjs:880](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L880>)
+- [verifyGeneratedEntityMetadata.readEntity](<electron-worldview-smoke.cjs.md#s-11bc955fe7928a54>) — [scripts/acceptance/electron-worldview-smoke.cjs:900](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L900>)
+- [verifyGeneratedEntityMetadata.readEntity](<electron-worldview-smoke.cjs.md#s-11bc955fe7928a54>) — [scripts/acceptance/electron-worldview-smoke.cjs:905](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L905>)
+- [verifyGeneratedEntityMetadata.edit](<electron-worldview-smoke.cjs.md#s-f619f56e9e8f339f>) — [scripts/acceptance/electron-worldview-smoke.cjs:906](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L906>)
+- [verifyGeneratedEntityMetadata.readEntity](<electron-worldview-smoke.cjs.md#s-11bc955fe7928a54>) — [scripts/acceptance/electron-worldview-smoke.cjs:931](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L931>)
 
 **Called by (statically resolved):**
 
-- [main](<electron-worldview-smoke.cjs.md#s-d74fd257ed7793d3>) — [scripts/acceptance/electron-worldview-smoke.cjs:1222](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1222>)
+- [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>) — [scripts/acceptance/electron-worldview-smoke.cjs:1221](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1221>)
 
 Unresolved / external call sites: 33.
 
-- console.log — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:854](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L854>)
-- assert.equal — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:882](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L882>)
-- dialog .getByRole("textbox", { name: "Entity key", exact: true }) .inputValue — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:883](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L883>)
-- dialog .getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:883](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L883>)
-- dialog .getByRole("button", { name: "Generate tags", exact: true }) .click — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:888](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L888>)
-- dialog .getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:888](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L888>)
-- dialog .getByRole("textbox", { name: "Tags (optional)", exact: true }) .inputValue — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:891](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L891>)
-- dialog .getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:891](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L891>)
+- console.log — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:853](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L853>)
+- assert.equal — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:881](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L881>)
+- dialog .getByRole("textbox", { name: "Entity key", exact: true }) .inputValue — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:882](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L882>)
+- dialog .getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:882](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L882>)
+- dialog .getByRole("button", { name: "Generate tags", exact: true }) .click — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:887](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L887>)
+- dialog .getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:887](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L887>)
+- dialog .getByRole("textbox", { name: "Tags (optional)", exact: true }) .inputValue — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:890](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L890>)
+- dialog .getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:890](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L890>)
 - 25 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
-- [scripts/acceptance/electron-worldview-smoke.cjs:1222](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1222>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1221](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1221>) — static-call-site; coverage not established.
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-7569df639d0044ab"></a>
+<a id="s-11bc955fe7928a54"></a>
 
 ## verifyGeneratedEntityMetadata.readEntity
 
-[scripts/acceptance/electron-worldview-smoke.cjs:856](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L856>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:855](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L855>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 Reads the actual metadata snapshot through the guarded desktop API.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [verifyGeneratedEntityMetadata](<electron-worldview-smoke.cjs.md#s-e4155c95091b0a33>).
+Lexical owner: [verifyGeneratedEntityMetadata](<electron-worldview-smoke.cjs.md#s-07530e8b9532f9ec>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2054,38 +1920,35 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [verifyGeneratedEntityMetadata](<electron-worldview-smoke.cjs.md#s-e4155c95091b0a33>) — [scripts/acceptance/electron-worldview-smoke.cjs:864](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L864>)
-- [verifyGeneratedEntityMetadata](<electron-worldview-smoke.cjs.md#s-e4155c95091b0a33>) — [scripts/acceptance/electron-worldview-smoke.cjs:901](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L901>)
-- [verifyGeneratedEntityMetadata](<electron-worldview-smoke.cjs.md#s-e4155c95091b0a33>) — [scripts/acceptance/electron-worldview-smoke.cjs:906](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L906>)
-- [verifyGeneratedEntityMetadata](<electron-worldview-smoke.cjs.md#s-e4155c95091b0a33>) — [scripts/acceptance/electron-worldview-smoke.cjs:932](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L932>)
+- [verifyGeneratedEntityMetadata](<electron-worldview-smoke.cjs.md#s-07530e8b9532f9ec>) — [scripts/acceptance/electron-worldview-smoke.cjs:863](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L863>)
+- [verifyGeneratedEntityMetadata](<electron-worldview-smoke.cjs.md#s-07530e8b9532f9ec>) — [scripts/acceptance/electron-worldview-smoke.cjs:900](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L900>)
+- [verifyGeneratedEntityMetadata](<electron-worldview-smoke.cjs.md#s-07530e8b9532f9ec>) — [scripts/acceptance/electron-worldview-smoke.cjs:905](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L905>)
+- [verifyGeneratedEntityMetadata](<electron-worldview-smoke.cjs.md#s-07530e8b9532f9ec>) — [scripts/acceptance/electron-worldview-smoke.cjs:931](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L931>)
 
 Unresolved / external call sites: 1.
 
-- page.evaluate — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:857](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L857>)
+- page.evaluate — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:856](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L856>)
 
 **Related tests / acceptance harnesses:**
 
-- [scripts/acceptance/electron-worldview-smoke.cjs:864](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L864>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:901](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L901>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:906](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L906>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:932](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L932>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:863](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L863>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:900](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L900>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:905](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L905>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:931](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L931>) — static-call-site; coverage not established.
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-2e8f86f6b522e6b2"></a>
+<a id="s-5eac7acc4b01fa68"></a>
 
-## verifyGeneratedEntityMetadata.readEntity.&lt;anonymous@858:7&gt;
+## verifyGeneratedEntityMetadata.readEntity.&lt;anonymous@857:7&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:858](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L858>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:857](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L857>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyGeneratedEntityMetadata.readEntity](<electron-worldview-smoke.cjs.md#s-7569df639d0044ab>).
+Lexical owner: [verifyGeneratedEntityMetadata.readEntity](<electron-worldview-smoke.cjs.md#s-11bc955fe7928a54>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2103,27 +1966,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- window.orbistryDesktop.worldview.request — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:859](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L859>)
+- window.orbistryDesktop.worldview.request — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:858](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L858>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-56321c95ce2a3ab3"></a>
+<a id="s-f619f56e9e8f339f"></a>
 
 ## verifyGeneratedEntityMetadata.edit
 
-[scripts/acceptance/electron-worldview-smoke.cjs:866](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L866>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:865](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L865>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 Opens the selected entity's existing staged metadata editor.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [verifyGeneratedEntityMetadata](<electron-worldview-smoke.cjs.md#s-e4155c95091b0a33>).
+Lexical owner: [verifyGeneratedEntityMetadata](<electron-worldview-smoke.cjs.md#s-07530e8b9532f9ec>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2137,41 +1997,38 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [verifyGeneratedEntityMetadata](<electron-worldview-smoke.cjs.md#s-e4155c95091b0a33>) — [scripts/acceptance/electron-worldview-smoke.cjs:881](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L881>)
-- [verifyGeneratedEntityMetadata](<electron-worldview-smoke.cjs.md#s-e4155c95091b0a33>) — [scripts/acceptance/electron-worldview-smoke.cjs:907](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L907>)
+- [verifyGeneratedEntityMetadata](<electron-worldview-smoke.cjs.md#s-07530e8b9532f9ec>) — [scripts/acceptance/electron-worldview-smoke.cjs:880](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L880>)
+- [verifyGeneratedEntityMetadata](<electron-worldview-smoke.cjs.md#s-07530e8b9532f9ec>) — [scripts/acceptance/electron-worldview-smoke.cjs:906](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L906>)
 
 Unresolved / external call sites: 8.
 
-- page .locator(&#96;&#91;aria-label="WorldView chips"&#93; &#91;data-chip-id="${before.id}"&#93;&#96;) .evaluate — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:867](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L867>)
-- page .locator — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:867](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L867>)
-- page.getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:870](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L870>)
-- more.getAttribute — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:874](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L874>)
-- more.click — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:875](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L875>)
-- page .getByRole("button", { name: "Edit Entity", exact: true }) .click — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:876](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L876>)
-- page .getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:876](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L876>)
-- page.getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:879](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L879>)
+- page .locator(&#96;&#91;aria-label="WorldView chips"&#93; &#91;data-chip-id="${before.id}"&#93;&#96;) .evaluate — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:866](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L866>)
+- page .locator — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:866](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L866>)
+- page.getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:869](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L869>)
+- more.getAttribute — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:873](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L873>)
+- more.click — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:874](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L874>)
+- page .getByRole("button", { name: "Edit Entity", exact: true }) .click — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:875](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L875>)
+- page .getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:875](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L875>)
+- page.getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:878](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L878>)
 
 **Related tests / acceptance harnesses:**
 
-- [scripts/acceptance/electron-worldview-smoke.cjs:881](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L881>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:907](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L907>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:880](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L880>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:906](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L906>) — static-call-site; coverage not established.
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-8e80cad24917a457"></a>
+<a id="s-2326b929e58f04ac"></a>
 
-## verifyGeneratedEntityMetadata.edit.&lt;anonymous@869:17&gt;
+## verifyGeneratedEntityMetadata.edit.&lt;anonymous@868:17&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:869](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L869>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:868](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L868>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyGeneratedEntityMetadata.edit](<electron-worldview-smoke.cjs.md#s-56321c95ce2a3ab3>).
+Lexical owner: [verifyGeneratedEntityMetadata.edit](<electron-worldview-smoke.cjs.md#s-f619f56e9e8f339f>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2189,27 +2046,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- button.click — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:869](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L869>)
+- button.click — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:868](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L868>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-0dfba46b1773af74"></a>
+<a id="s-0467cfec34aeb7e8"></a>
 
-## verifyGeneratedEntityMetadata.&lt;anonymous@922:5&gt;
+## verifyGeneratedEntityMetadata.&lt;anonymous@921:5&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:922](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L922>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:921](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L921>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyGeneratedEntityMetadata](<electron-worldview-smoke.cjs.md#s-e4155c95091b0a33>).
+Lexical owner: [verifyGeneratedEntityMetadata](<electron-worldview-smoke.cjs.md#s-07530e8b9532f9ec>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2227,28 +2081,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- /Saving&#124;Loading/.test — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:923](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L923>)
-- document.querySelector — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:924](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L924>)
+- /Saving&#124;Loading/.test — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:922](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L922>)
+- document.querySelector — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:923](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L923>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-0ed19fa0f633f125"></a>
+<a id="s-7a998d36134416ae"></a>
 
-## verifyGeneratedEntityMetadata.&lt;anonymous@929:30&gt;
+## verifyGeneratedEntityMetadata.&lt;anonymous@928:30&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:929](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L929>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:928](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L928>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyGeneratedEntityMetadata](<electron-worldview-smoke.cjs.md#s-e4155c95091b0a33>).
+Lexical owner: [verifyGeneratedEntityMetadata](<electron-worldview-smoke.cjs.md#s-07530e8b9532f9ec>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2266,21 +2117,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- document.querySelector — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:930](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L930>)
+- document.querySelector — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:929](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L929>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-6fee10455eb9b92b"></a>
+<a id="s-0324407b98f1e43b"></a>
 
 ## verifyChipDeletion
 
-[scripts/acceptance/electron-worldview-smoke.cjs:944](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L944>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:943](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L943>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 Verifies named confirmation, Cancel/Escape, exact-ID deletion, redraw, and deleting the final chip.
 
@@ -2297,67 +2145,64 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:976](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L976>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:982](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L982>)
-- [verifyChipDeletion.click](<electron-worldview-smoke.cjs.md#s-f8d06f9ab2246908>) — [scripts/acceptance/electron-worldview-smoke.cjs:983](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L983>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:990](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L990>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:1020](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1020>)
-- [verifyChipDeletion.evaluate](<electron-worldview-smoke.cjs.md#s-ed8307c1c36a435d>) — [scripts/acceptance/electron-worldview-smoke.cjs:1025](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1025>)
-- [verifyChipDeletion.click](<electron-worldview-smoke.cjs.md#s-f8d06f9ab2246908>) — [scripts/acceptance/electron-worldview-smoke.cjs:1029](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1029>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:1033](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1033>)
-- [gridImage](<electron-worldview-smoke.cjs.md#s-f9ef131cfebfa5fd>) — [scripts/acceptance/electron-worldview-smoke.cjs:1037](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1037>)
-- [verifyChipDeletion.click](<electron-worldview-smoke.cjs.md#s-f8d06f9ab2246908>) — [scripts/acceptance/electron-worldview-smoke.cjs:1038](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1038>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:1043](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1043>)
-- [gridImage](<electron-worldview-smoke.cjs.md#s-f9ef131cfebfa5fd>) — [scripts/acceptance/electron-worldview-smoke.cjs:1050](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1050>)
-- [verifyChipDeletion.count](<electron-worldview-smoke.cjs.md#s-d9030d1604609137>) — [scripts/acceptance/electron-worldview-smoke.cjs:1064](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1064>)
-- [createChip](<electron-worldview-smoke.cjs.md#s-a98134da941ff00c>) — [scripts/acceptance/electron-worldview-smoke.cjs:1069](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1069>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:1070](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1070>)
-- [verifyChipDeletion.click](<electron-worldview-smoke.cjs.md#s-f8d06f9ab2246908>) — [scripts/acceptance/electron-worldview-smoke.cjs:1076](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1076>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:1082](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1082>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:1089](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1089>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:1098](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1098>)
-- [verifyChipDeletion.click](<electron-worldview-smoke.cjs.md#s-f8d06f9ab2246908>) — [scripts/acceptance/electron-worldview-smoke.cjs:1102](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1102>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:1109](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1109>)
-- [verifyChipDeletion.count](<electron-worldview-smoke.cjs.md#s-d9030d1604609137>) — [scripts/acceptance/electron-worldview-smoke.cjs:1110](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1110>)
-- [assertGridMatches](<electron-worldview-smoke.cjs.md#s-3d526cf9ca8f6e85>) — [scripts/acceptance/electron-worldview-smoke.cjs:1111](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1111>)
-- [gridImage](<electron-worldview-smoke.cjs.md#s-f9ef131cfebfa5fd>) — [scripts/acceptance/electron-worldview-smoke.cjs:1112](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1112>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:975](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L975>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:981](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L981>)
+- [verifyChipDeletion.click](<electron-worldview-smoke.cjs.md#s-ff4f78f6489def38>) — [scripts/acceptance/electron-worldview-smoke.cjs:982](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L982>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:989](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L989>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:1019](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1019>)
+- [verifyChipDeletion.evaluate](<electron-worldview-smoke.cjs.md#s-dc4b21319cece84b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1024](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1024>)
+- [verifyChipDeletion.click](<electron-worldview-smoke.cjs.md#s-ff4f78f6489def38>) — [scripts/acceptance/electron-worldview-smoke.cjs:1028](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1028>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:1032](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1032>)
+- [gridImage](<electron-worldview-smoke.cjs.md#s-4dba805f078716ec>) — [scripts/acceptance/electron-worldview-smoke.cjs:1036](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1036>)
+- [verifyChipDeletion.click](<electron-worldview-smoke.cjs.md#s-ff4f78f6489def38>) — [scripts/acceptance/electron-worldview-smoke.cjs:1037](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1037>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:1042](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1042>)
+- [gridImage](<electron-worldview-smoke.cjs.md#s-4dba805f078716ec>) — [scripts/acceptance/electron-worldview-smoke.cjs:1049](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1049>)
+- [verifyChipDeletion.count](<electron-worldview-smoke.cjs.md#s-929057a5cab4c02a>) — [scripts/acceptance/electron-worldview-smoke.cjs:1063](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1063>)
+- [createChip](<electron-worldview-smoke.cjs.md#s-b5a3dcd15adcf63d>) — [scripts/acceptance/electron-worldview-smoke.cjs:1068](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1068>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:1069](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1069>)
+- [verifyChipDeletion.click](<electron-worldview-smoke.cjs.md#s-ff4f78f6489def38>) — [scripts/acceptance/electron-worldview-smoke.cjs:1075](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1075>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:1081](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1081>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:1088](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1088>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:1097](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1097>)
+- [verifyChipDeletion.click](<electron-worldview-smoke.cjs.md#s-ff4f78f6489def38>) — [scripts/acceptance/electron-worldview-smoke.cjs:1101](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1101>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:1108](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1108>)
+- [verifyChipDeletion.count](<electron-worldview-smoke.cjs.md#s-929057a5cab4c02a>) — [scripts/acceptance/electron-worldview-smoke.cjs:1109](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1109>)
+- [assertGridMatches](<electron-worldview-smoke.cjs.md#s-0f6ff36a6b21e502>) — [scripts/acceptance/electron-worldview-smoke.cjs:1110](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1110>)
+- [gridImage](<electron-worldview-smoke.cjs.md#s-4dba805f078716ec>) — [scripts/acceptance/electron-worldview-smoke.cjs:1111](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1111>)
 
 **Called by (statically resolved):**
 
-- [main](<electron-worldview-smoke.cjs.md#s-d74fd257ed7793d3>) — [scripts/acceptance/electron-worldview-smoke.cjs:1256](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1256>)
+- [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>) — [scripts/acceptance/electron-worldview-smoke.cjs:1243](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1243>)
 
 Unresolved / external call sites: 56.
 
-- console.log — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:945](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L945>)
-- page.locator — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:946](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L946>)
-- canvas.boundingBox — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:947](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L947>)
-- page.getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:972](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L972>)
-- page.mouse.click — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:978](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L978>)
-- confirmation.waitFor — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:984](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L984>)
-- assert.ok — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:985](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L985>)
-- (await confirmation.innerText()).includes — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:986](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L986>)
+- console.log — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:944](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L944>)
+- page.locator — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:945](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L945>)
+- canvas.boundingBox — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:946](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L946>)
+- page.getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:971](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L971>)
+- page.mouse.click — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:977](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L977>)
+- confirmation.waitFor — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:983](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L983>)
+- assert.ok — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:984](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L984>)
+- (await confirmation.innerText()).includes — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:985](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L985>)
 - 48 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
-- [scripts/acceptance/electron-worldview-smoke.cjs:1256](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1256>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1243](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1243>) — static-call-site; coverage not established.
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-d9030d1604609137"></a>
+<a id="s-929057a5cab4c02a"></a>
 
 ## verifyChipDeletion.count
 
-[scripts/acceptance/electron-worldview-smoke.cjs:954](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L954>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:953](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L953>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>).
+Lexical owner: [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2371,35 +2216,32 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1064](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1064>)
-- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1110](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1110>)
+- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1063](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1063>)
+- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1109](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1109>)
 
 Unresolved / external call sites: 2.
 
-- page.getByRole("button", { name: "Delete Chip", exact: true }).count — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:955](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L955>)
-- page.getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:955](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L955>)
+- page.getByRole("button", { name: "Delete Chip", exact: true }).count — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:954](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L954>)
+- page.getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:954](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L954>)
 
 **Related tests / acceptance harnesses:**
 
-- [scripts/acceptance/electron-worldview-smoke.cjs:1064](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1064>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:1110](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1110>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1063](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1063>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1109](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1109>) — static-call-site; coverage not established.
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-ed8307c1c36a435d"></a>
+<a id="s-dc4b21319cece84b"></a>
 
 ## verifyChipDeletion.evaluate
 
-[scripts/acceptance/electron-worldview-smoke.cjs:956](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L956>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:955](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L955>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>).
+Lexical owner: [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2413,33 +2255,30 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1025](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1025>)
+- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1024](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1024>)
 
 Unresolved / external call sites: 2.
 
-- page .getByRole("button", { name: "Delete Chip", exact: true }) .evaluate — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:957](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L957>)
-- page .getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:957](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L957>)
+- page .getByRole("button", { name: "Delete Chip", exact: true }) .evaluate — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:956](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L956>)
+- page .getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:956](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L956>)
 
 **Related tests / acceptance harnesses:**
 
-- [scripts/acceptance/electron-worldview-smoke.cjs:1025](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1025>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1024](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1024>) — static-call-site; coverage not established.
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-f8d06f9ab2246908"></a>
+<a id="s-ff4f78f6489def38"></a>
 
 ## verifyChipDeletion.click
 
-[scripts/acceptance/electron-worldview-smoke.cjs:960](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L960>) · MethodDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:959](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L959>) · MethodDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>).
+Lexical owner: [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2453,44 +2292,41 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>) — [scripts/acceptance/electron-worldview-smoke.cjs:983](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L983>)
-- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1029](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1029>)
-- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1038](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1038>)
-- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1076](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1076>)
-- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1102](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1102>)
+- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>) — [scripts/acceptance/electron-worldview-smoke.cjs:982](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L982>)
+- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1028](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1028>)
+- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1037](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1037>)
+- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1075](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1075>)
+- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1101](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1101>)
 
 Unresolved / external call sites: 5.
 
-- page.getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:961](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L961>)
-- more.getAttribute — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:965](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L965>)
-- more.click — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:966](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L966>)
-- page .getByRole("button", { name: "Delete Chip", exact: true }) .click — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:967](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L967>)
-- page .getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:967](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L967>)
+- page.getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:960](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L960>)
+- more.getAttribute — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:964](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L964>)
+- more.click — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:965](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L965>)
+- page .getByRole("button", { name: "Delete Chip", exact: true }) .click — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:966](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L966>)
+- page .getByRole — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:966](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L966>)
 
 **Related tests / acceptance harnesses:**
 
-- [scripts/acceptance/electron-worldview-smoke.cjs:983](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L983>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:1029](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1029>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:1038](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1038>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:1076](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1076>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:1102](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1102>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:982](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L982>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1028](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1028>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1037](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1037>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1075](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1075>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1101](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1101>) — static-call-site; coverage not established.
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-4c2db02c5a00b45f"></a>
+<a id="s-52fd15a59543441e"></a>
 
-## verifyChipDeletion.&lt;anonymous@997:17&gt;
+## verifyChipDeletion.&lt;anonymous@996:17&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:997](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L997>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:996](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L996>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>).
+Lexical owner: [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2512,22 +2348,19 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-a3201bcef1715deb"></a>
+<a id="s-1f3cd76bf2d2e94b"></a>
 
-## verifyChipDeletion.&lt;anonymous@1002:40&gt;
+## verifyChipDeletion.&lt;anonymous@1001:40&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:1002](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1002>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:1001](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1001>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>).
+Lexical owner: [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2549,22 +2382,19 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-edee7bc4a1509287"></a>
+<a id="s-3ff0831a27f349eb"></a>
 
-## verifyChipDeletion.&lt;anonymous@1025:27&gt;
+## verifyChipDeletion.&lt;anonymous@1024:27&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:1025](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1025>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:1024](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1024>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>).
+Lexical owner: [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2586,22 +2416,19 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-934b86a92bace3e3"></a>
+<a id="s-5f798d6a76416704"></a>
 
-## verifyChipDeletion.&lt;anonymous@1055:27&gt;
+## verifyChipDeletion.&lt;anonymous@1054:27&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:1055](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1055>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:1054](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1054>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>).
+Lexical owner: [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2623,22 +2450,19 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-061e47dfdd9d5ed9"></a>
+<a id="s-db0317cb567378ee"></a>
 
-## verifyChipDeletion.&lt;anonymous@1073:5&gt;
+## verifyChipDeletion.&lt;anonymous@1072:5&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:1073](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1073>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:1072](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1072>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>).
+Lexical owner: [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2660,22 +2484,19 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-6266b3e262394a06"></a>
+<a id="s-64dd221724ddcdbd"></a>
 
-## verifyChipDeletion.&lt;anonymous@1090:5&gt;
+## verifyChipDeletion.&lt;anonymous@1089:5&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:1090](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1090>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:1089](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1089>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>).
+Lexical owner: [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2698,22 +2519,19 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-f91193e9d9589dcf"></a>
+<a id="s-a4e7f1fb1821939c"></a>
 
-## verifyChipDeletion.&lt;anonymous@1098:36&gt;
+## verifyChipDeletion.&lt;anonymous@1097:36&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:1098](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1098>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:1097](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1097>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>).
+Lexical owner: [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2735,16 +2553,13 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-d74fd257ed7793d3"></a>
+<a id="s-7e5acd9c14250a68"></a>
 
 ## main
 
-[scripts/acceptance/electron-worldview-smoke.cjs:1128](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1128>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:1127](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1127>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 Runs grid and chip acceptance with isolated data, retaining existing agent and Vault navigation checks.
 
@@ -2760,63 +2575,59 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [verifyGrid](<electron-worldview-smoke.cjs.md#s-5b807687d350dc85>) — [scripts/acceptance/electron-worldview-smoke.cjs:1198](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1198>)
-- [gridImage](<electron-worldview-smoke.cjs.md#s-f9ef131cfebfa5fd>) — [scripts/acceptance/electron-worldview-smoke.cjs:1199](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1199>)
-- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/electron-worldview-smoke.cjs:1200](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1200>)
-- [verifyWorldTagSearch](<worldview-phase07-check.cjs.md#s-0e57f6b27fe7cda5>) — [scripts/acceptance/electron-worldview-smoke.cjs:1207](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1207>)
-- [verifyChips](<electron-worldview-smoke.cjs.md#s-940685a781c663db>) — [scripts/acceptance/electron-worldview-smoke.cjs:1213](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1213>)
-- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-8b7879ec529ee4d6>) — [scripts/acceptance/electron-worldview-smoke.cjs:1214](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1214>)
-- [verifyUniverseAssignments](<worldview-phase03-check.cjs.md#s-e41c3ee908e93807>) — [scripts/acceptance/electron-worldview-smoke.cjs:1215](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1215>)
-- [verifyGeneratedEntityMetadata](<electron-worldview-smoke.cjs.md#s-e4155c95091b0a33>) — [scripts/acceptance/electron-worldview-smoke.cjs:1222](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1222>)
-- [verifyKnowledgeCards](<worldview-phase04-check.cjs.md#s-735eeedac3d937b3>) — [scripts/acceptance/electron-worldview-smoke.cjs:1223](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1223>)
-- [verifyManualIndex](<worldview-phase05-check.cjs.md#s-bb1cef23f8fb8b75>) — [scripts/acceptance/electron-worldview-smoke.cjs:1229](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1229>)
-- [verifyImageCarousels](<worldview-phase08-check.cjs.md#s-068f9f179c8b9d27>) — [scripts/acceptance/electron-worldview-smoke.cjs:1236](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1236>)
-- [verifyExcelPreview](<worldview-excel-check.cjs.md#s-22b1dc9a75539a2e>) — [scripts/acceptance/electron-worldview-smoke.cjs:1243](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1243>)
-- [verifyDailyPrices](<worldview-price-check.cjs.md#s-983372c47379ea5c>) — [scripts/acceptance/electron-worldview-smoke.cjs:1250](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1250>)
-- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-6fee10455eb9b92b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1256](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1256>)
-- [readChips](<electron-worldview-smoke.cjs.md#s-ad27b3f857382c88>) — [scripts/acceptance/electron-worldview-smoke.cjs:1273](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1273>)
-- [main.count](<electron-worldview-smoke.cjs.md#s-8719b72886b30b47>) — [scripts/acceptance/electron-worldview-smoke.cjs:1339](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1339>)
-- [main.count](<electron-worldview-smoke.cjs.md#s-8719b72886b30b47>) — [scripts/acceptance/electron-worldview-smoke.cjs:1358](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1358>)
-- [digest](<electron-worldview-smoke.cjs.md#s-aa42c1f784358105>) — [scripts/acceptance/electron-worldview-smoke.cjs:1413](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1413>)
-- [digest](<electron-worldview-smoke.cjs.md#s-aa42c1f784358105>) — [scripts/acceptance/electron-worldview-smoke.cjs:1414](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1414>)
-- [digest](<electron-worldview-smoke.cjs.md#s-aa42c1f784358105>) — [scripts/acceptance/electron-worldview-smoke.cjs:1440](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1440>)
+- [verifyGrid](<electron-worldview-smoke.cjs.md#s-1c43f49b2fd831e3>) — [scripts/acceptance/electron-worldview-smoke.cjs:1197](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1197>)
+- [gridImage](<electron-worldview-smoke.cjs.md#s-4dba805f078716ec>) — [scripts/acceptance/electron-worldview-smoke.cjs:1198](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1198>)
+- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/electron-worldview-smoke.cjs:1199](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1199>)
+- [verifyWorldTagSearch](<worldview-phase07-check.cjs.md#s-0e57f6b27fe7cda5>) — [scripts/acceptance/electron-worldview-smoke.cjs:1206](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1206>)
+- [verifyChips](<electron-worldview-smoke.cjs.md#s-64f3002394962d3a>) — [scripts/acceptance/electron-worldview-smoke.cjs:1212](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1212>)
+- [verifyChipCustomization](<electron-worldview-smoke.cjs.md#s-42fd07bee03d8c51>) — [scripts/acceptance/electron-worldview-smoke.cjs:1213](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1213>)
+- [verifyUniverseAssignments](<worldview-phase03-check.cjs.md#s-e41c3ee908e93807>) — [scripts/acceptance/electron-worldview-smoke.cjs:1214](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1214>)
+- [verifyGeneratedEntityMetadata](<electron-worldview-smoke.cjs.md#s-07530e8b9532f9ec>) — [scripts/acceptance/electron-worldview-smoke.cjs:1221](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1221>)
+- [verifyKnowledgeCards](<worldview-phase04-check.cjs.md#s-735eeedac3d937b3>) — [scripts/acceptance/electron-worldview-smoke.cjs:1222](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1222>)
+- [verifyManualIndex](<worldview-phase05-check.cjs.md#s-bb1cef23f8fb8b75>) — [scripts/acceptance/electron-worldview-smoke.cjs:1228](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1228>)
+- [verifyImageCarousels](<worldview-phase08-check.cjs.md#s-068f9f179c8b9d27>) — [scripts/acceptance/electron-worldview-smoke.cjs:1235](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1235>)
+- [verifyDailyPrices](<worldview-price-check.cjs.md#s-d7ac309422afe186>) — [scripts/acceptance/electron-worldview-smoke.cjs:1242](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1242>)
+- [verifyChipDeletion](<electron-worldview-smoke.cjs.md#s-0324407b98f1e43b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1243](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1243>)
+- [readChips](<electron-worldview-smoke.cjs.md#s-422285efe4868031>) — [scripts/acceptance/electron-worldview-smoke.cjs:1260](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1260>)
+- [main.count](<electron-worldview-smoke.cjs.md#s-f17855ee24d9669b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1326](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1326>)
+- [main.count](<electron-worldview-smoke.cjs.md#s-f17855ee24d9669b>) — [scripts/acceptance/electron-worldview-smoke.cjs:1345](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1345>)
+- [digest](<electron-worldview-smoke.cjs.md#s-f7d8f638c2161fec>) — [scripts/acceptance/electron-worldview-smoke.cjs:1400](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1400>)
+- [digest](<electron-worldview-smoke.cjs.md#s-f7d8f638c2161fec>) — [scripts/acceptance/electron-worldview-smoke.cjs:1401](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1401>)
+- [digest](<electron-worldview-smoke.cjs.md#s-f7d8f638c2161fec>) — [scripts/acceptance/electron-worldview-smoke.cjs:1426](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1426>)
 
 **Called by (statically resolved):**
 
-- [scripts/acceptance/electron-worldview-smoke.cjs](<electron-worldview-smoke.cjs.md#s-2417f5fc5c6c66d4>) — [scripts/acceptance/electron-worldview-smoke.cjs:1478](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1478>)
+- [scripts/acceptance/electron-worldview-smoke.cjs](<electron-worldview-smoke.cjs.md#s-2417f5fc5c6c66d4>) — [scripts/acceptance/electron-worldview-smoke.cjs:1464](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1464>)
 
 Unresolved / external call sites: 136.
 
-- fs.mkdtemp — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1129](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1129>)
+- fs.mkdtemp — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1128](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1128>)
+- path.join — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1128](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1128>)
+- os.tmpdir — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1128](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1128>)
 - path.join — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1129](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1129>)
-- os.tmpdir — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1129](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1129>)
 - path.join — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1130](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1130>)
-- path.join — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1131](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1131>)
+- fs.mkdir — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1135](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1135>)
 - fs.mkdir — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1136](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1136>)
-- fs.mkdir — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1137](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1137>)
-- fs.writeFile — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1138](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1138>)
+- fs.writeFile — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1137](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1137>)
 - 128 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
-- [scripts/acceptance/electron-worldview-smoke.cjs:1478](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1478>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1464](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1464>) — static-call-site; coverage not established.
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-9a5445f499501b43"></a>
+<a id="s-343ad1903d296559"></a>
 
-## main.&lt;anonymous@1161:30&gt;
+## main.&lt;anonymous@1160:30&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:1161](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1161>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:1160](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1160>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-d74fd257ed7793d3>).
+Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2838,22 +2649,19 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-74da091645dab381"></a>
+<a id="s-d682889c08978db8"></a>
 
-## main.&lt;anonymous@1161:30&gt;.&lt;anonymous@1164:48&gt;
+## main.&lt;anonymous@1160:30&gt;.&lt;anonymous@1163:48&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:1164](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1164>) · FunctionExpression · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:1163](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1163>) · FunctionExpression · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main.&lt;anonymous@1161:30&gt;](<electron-worldview-smoke.cjs.md#s-9a5445f499501b43>).
+Lexical owner: [main.&lt;anonymous@1160:30&gt;](<electron-worldview-smoke.cjs.md#s-343ad1903d296559>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2872,27 +2680,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- getContext.call — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1165](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1165>)
+- getContext.call — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1164](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1164>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-f97b910be3ecaf22"></a>
+<a id="s-97dfaea38a4ce5e6"></a>
 
-## main.&lt;anonymous@1173:26&gt;
+## main.&lt;anonymous@1172:26&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:1173](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1173>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:1172](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1172>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-d74fd257ed7793d3>).
+Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2910,27 +2715,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- errors.push — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1173](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1173>)
+- errors.push — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1172](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1172>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-f63270d6d2a550f7"></a>
+<a id="s-07d582801017cbce"></a>
 
-## main.&lt;anonymous@1178:25&gt;
+## main.&lt;anonymous@1177:25&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:1178](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1178>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:1177](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1177>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-d74fd257ed7793d3>).
+Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2948,29 +2750,26 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 3.
 
-- document.fonts.load — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1179](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1179>)
-- faces.some — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1180](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1180>)
-- Error — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1181](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1181>)
+- document.fonts.load — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1178](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1178>)
+- faces.some — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1179](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1179>)
+- Error — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1180](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1180>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-e548ad66c84effdb"></a>
+<a id="s-c05ff0c1651d009e"></a>
 
-## main.&lt;anonymous@1178:25&gt;.&lt;anonymous@1180:39&gt;
+## main.&lt;anonymous@1177:25&gt;.&lt;anonymous@1179:39&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:1180](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1180>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:1179](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1179>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main.&lt;anonymous@1178:25&gt;](<electron-worldview-smoke.cjs.md#s-f63270d6d2a550f7>).
+Lexical owner: [main.&lt;anonymous@1177:25&gt;](<electron-worldview-smoke.cjs.md#s-07d582801017cbce>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2992,22 +2791,19 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-f226e9097fe37215"></a>
+<a id="s-87b9b2ae4035bde8"></a>
 
-## main.&lt;anonymous@1188:21&gt;
+## main.&lt;anonymous@1187:21&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:1188](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1188>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:1187](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1187>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-d74fd257ed7793d3>).
+Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3025,27 +2821,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- getComputedStyle — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1188](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1188>)
+- getComputedStyle — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1187](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1187>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-feb35fd5fd5d2d15"></a>
+<a id="s-8795347163c39738"></a>
 
-## main.&lt;anonymous@1195:21&gt;
+## main.&lt;anonymous@1194:21&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:1195](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1195>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:1194](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1194>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-d74fd257ed7793d3>).
+Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3063,27 +2856,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- getComputedStyle — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1195](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1195>)
+- getComputedStyle — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1194](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1194>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-1bd2b635fb730a23"></a>
+<a id="s-bac0d43a4b923b5f"></a>
 
-## main.&lt;anonymous@1263:25&gt;
+## main.&lt;anonymous@1250:25&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:1263](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1263>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:1250](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1250>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-d74fd257ed7793d3>).
+Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3101,27 +2891,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- localStorage.setItem — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1264](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1264>)
+- localStorage.setItem — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1251](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1251>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-11130c051ca2bf09"></a>
+<a id="s-983775981b28e304"></a>
 
-## main.&lt;anonymous@1298:25&gt;
+## main.&lt;anonymous@1285:25&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:1298](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1298>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:1285](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1285>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-d74fd257ed7793d3>).
+Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3139,28 +2926,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- window.orbistryDesktop.ai.saveCredential — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1299](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1299>)
-- window.orbistryDesktop.ai.settings — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1303](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1303>)
+- window.orbistryDesktop.ai.saveCredential — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1286](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1286>)
+- window.orbistryDesktop.ai.settings — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1290](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1290>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-6384c529be2abcaa"></a>
+<a id="s-c5ebf872731ee2c4"></a>
 
-## main.&lt;anonymous@1330:42&gt;
+## main.&lt;anonymous@1317:42&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:1330](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1330>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:1317](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1317>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-d74fd257ed7793d3>).
+Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3178,27 +2962,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- window.orbistryDesktop.ai.listConversations — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1331](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1331>)
+- window.orbistryDesktop.ai.listConversations — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1318](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1318>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-8719b72886b30b47"></a>
+<a id="s-f17855ee24d9669b"></a>
 
 ## main.count
 
-[scripts/acceptance/electron-worldview-smoke.cjs:1333](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1333>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:1320](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1320>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-d74fd257ed7793d3>).
+Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3212,34 +2993,31 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [main](<electron-worldview-smoke.cjs.md#s-d74fd257ed7793d3>) — [scripts/acceptance/electron-worldview-smoke.cjs:1339](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1339>)
-- [main](<electron-worldview-smoke.cjs.md#s-d74fd257ed7793d3>) — [scripts/acceptance/electron-worldview-smoke.cjs:1358](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1358>)
+- [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>) — [scripts/acceptance/electron-worldview-smoke.cjs:1326](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1326>)
+- [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>) — [scripts/acceptance/electron-worldview-smoke.cjs:1345](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1345>)
 
 Unresolved / external call sites: 1.
 
-- app.evaluate — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1334](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1334>)
+- app.evaluate — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1321](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1321>)
 
 **Related tests / acceptance harnesses:**
 
-- [scripts/acceptance/electron-worldview-smoke.cjs:1339](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1339>) — static-call-site; coverage not established.
-- [scripts/acceptance/electron-worldview-smoke.cjs:1358](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1358>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1326](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1326>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1345](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1345>) — static-call-site; coverage not established.
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-34ba75f7fa568369"></a>
+<a id="s-fe5963c79a44a2c2"></a>
 
-## main.count.&lt;anonymous@1335:11&gt;
+## main.count.&lt;anonymous@1322:11&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:1335](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1335>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:1322](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1322>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main.count](<electron-worldview-smoke.cjs.md#s-8719b72886b30b47>).
+Lexical owner: [main.count](<electron-worldview-smoke.cjs.md#s-f17855ee24d9669b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3261,22 +3039,19 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-5fd9c79e665fb8ed"></a>
+<a id="s-50ce873e13192f43"></a>
 
-## main.&lt;anonymous@1343:11&gt;
+## main.&lt;anonymous@1330:11&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:1343](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1343>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:1330](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1330>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-d74fd257ed7793d3>).
+Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3294,27 +3069,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- window.orbistryDesktop.ai.chat — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1344](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1344>)
+- window.orbistryDesktop.ai.chat — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1331](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1331>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-b3466c79b413f3b0"></a>
+<a id="s-77592d8899a053b1"></a>
 
-## main.&lt;anonymous@1353:29&gt;
+## main.&lt;anonymous@1340:29&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:1353](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1353>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:1340](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1340>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-d74fd257ed7793d3>).
+Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3332,27 +3104,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- window.orbistryDesktop.ai.listConversations — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1354](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1354>)
+- window.orbistryDesktop.ai.listConversations — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1341](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1341>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-523f82a5fcaf986c"></a>
+<a id="s-62ee884b53d3dd2a"></a>
 
-## main.&lt;anonymous@1365:40&gt;
+## main.&lt;anonymous@1352:40&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:1365](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1365>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:1352](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1352>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-d74fd257ed7793d3>).
+Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3370,27 +3139,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- globalThis.onlineSmoke.requests.at — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1366](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1366>)
+- globalThis.onlineSmoke.requests.at — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1353](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1353>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-191b27af99550b47"></a>
+<a id="s-3bd2833665c9efe6"></a>
 
-## main.&lt;anonymous@1369:28&gt;
+## main.&lt;anonymous@1356:28&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:1369](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1369>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:1356](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1356>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-d74fd257ed7793d3>).
+Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3412,22 +3178,19 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-8ee36b9a6b5f6fdd"></a>
+<a id="s-a8866c7d94d14a19"></a>
 
-## main.&lt;anonymous@1385:41&gt;
+## main.&lt;anonymous@1372:41&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:1385](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1385>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:1372](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1372>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-d74fd257ed7793d3>).
+Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3445,27 +3208,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- globalThis.onlineSmoke.requests.at — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1386](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1386>)
+- globalThis.onlineSmoke.requests.at — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1373](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1373>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-9a39e3988ec9038a"></a>
+<a id="s-6f4acd07fc4a8fce"></a>
 
-## main.&lt;anonymous@1389:29&gt;
+## main.&lt;anonymous@1376:29&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:1389](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1389>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:1376](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1376>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-d74fd257ed7793d3>).
+Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3487,22 +3247,19 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-3f472a9bfa270828"></a>
+<a id="s-3ea79ecbd3beeace"></a>
 
-## main.&lt;anonymous@1392:42&gt;
+## main.&lt;anonymous@1379:42&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:1392](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1392>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:1379](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1379>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-d74fd257ed7793d3>).
+Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3524,22 +3281,19 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-d07cb1a6b11564f2"></a>
+<a id="s-f7c0035edb877bef"></a>
 
-## main.&lt;anonymous@1395:47&gt;
+## main.&lt;anonymous@1382:47&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:1395](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1395>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:1382](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1382>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-d74fd257ed7793d3>).
+Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3557,27 +3311,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- window.orbistryDesktop.ai.listConversations — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1396](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1396>)
+- window.orbistryDesktop.ai.listConversations — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1383](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1383>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-3df0796d0ba7780d"></a>
+<a id="s-32296dd3c138315a"></a>
 
-## main.&lt;anonymous@1459:16&gt;
+## main.&lt;anonymous@1445:16&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:1459](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1459>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:1445](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1445>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-d74fd257ed7793d3>).
+Lexical owner: [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3595,21 +3346,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- console.error — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1460](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1460>)
+- console.error — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1446](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1446>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-20bbc5c14b610a65"></a>
+<a id="s-4b6b7ad89ae9eb3a"></a>
 
-## &lt;anonymous@1478:16&gt;
+## &lt;anonymous@1464:16&gt;
 
-[scripts/acceptance/electron-worldview-smoke.cjs:1478](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1478>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/electron-worldview-smoke.cjs:1464](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1464>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -3633,12 +3381,9 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- console.error — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1479](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1479>)
+- console.error — external-or-dynamic-dispatch; [scripts/acceptance/electron-worldview-smoke.cjs:1465](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1465>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-backend-identity-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-backend-identity-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-daily-price-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-daily-price-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-agents-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-entity-agents-smoke.cjs#L6>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-entity-runtime-live.cjs:7](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L7>) — file-import-only; coverage not established.
-- [scripts/acceptance/electron-financials-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-financials-smoke.cjs#L6>) — file-import-only; coverage not established.

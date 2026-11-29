@@ -3,7 +3,6 @@
 import { useEffect, useState } from "react";
 import { ProviderKeyForm } from "./provider-key-form";
 import { ProvidedModels } from "./provided-models";
-import { EngineSettings } from "./engine-settings";
 import { contextLimit } from "../../electron/shared/context-limits.cjs";
 import type { ChatController } from "../chat/use-chat-runtime";
 import type {
@@ -18,7 +17,7 @@ const providers = [
   { id: "nvidia", name: "NVIDIA NIM" },
 ] as const;
 
-/** Manages shared provider/model preferences and read-only Engine discovery. Settings navigation never changes agent routing or grants execution authority. */
+/** Manages shared provider/model preferences. */
 export function ModelSettings({
   chat,
   onClose,
@@ -33,7 +32,6 @@ export function ModelSettings({
   onChangeVault: () => void;
 }) {
   const [query, setQuery] = useState("");
-  const [section, setSection] = useState<"general" | "engines">("general");
   const [downloadName, setDownloadName] = useState("qwen3:4b");
   const [draft, setDraft] = useState<Settings | null>(
     chat.registry?.settings ?? null,
@@ -157,30 +155,13 @@ export function ModelSettings({
           <div>
             <span className="ai-eyebrow">YOUR WORKSPACE</span>
             <h1>Settings</h1>
-            <p>Manage your Universe, models, engines and preferences.</p>
+            <p>Manage your Universe, models and preferences.</p>
           </div>
           <button className="ai-back" onClick={onClose}>
             Back to workspace <span aria-hidden="true">↗</span>
           </button>
         </header>
-        <nav className="ai-catalog-tabs" aria-label="Settings sections">
-          <button
-            aria-pressed={section === "general"}
-            onClick={() => setSection("general")}
-          >
-            General
-          </button>
-          <button
-            aria-pressed={section === "engines"}
-            onClick={() => setSection("engines")}
-          >
-            Engines
-          </button>
-        </nav>
-        {section === "engines" ? (
-          <EngineSettings vaultPath={changingVault ? null : vaultPath} />
-        ) : (
-          <>
+        <>
             {chat.agent?.runtimeModel.modelId && (
               <p className="ai-privacy">
                 {chat.agent.displayName} uses{" "}
@@ -762,8 +743,7 @@ export function ModelSettings({
                 </pre>
               </details>
             </footer>
-          </>
-        )}
+        </>
       </div>
     </section>
   );

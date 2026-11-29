@@ -19,8 +19,6 @@ const state = {
 globalThis.frontOfficeSmoke = state;
 globalThis.fetch = async (url, init = {}) => {
   const endpoint = new URL(url);
-  const isGateway =
-    endpoint.hostname === "127.0.0.1" && endpoint.port === "4000";
   if (
     endpoint.hostname === "openrouter.ai" &&
     endpoint.pathname === "/api/v1/models"
@@ -61,17 +59,14 @@ globalThis.fetch = async (url, init = {}) => {
       ],
     });
   }
-  if (init.body && (endpoint.hostname === "openrouter.ai" || isGateway)) {
+  if (init.body && endpoint.hostname === "openrouter.ai") {
     const body = JSON.parse(init.body);
     if (body.messages?.every((m) => m.role !== "system")) {
-      const expected = isGateway
-        ? "Bearer synthetic-local-gateway-key"
-        : "Bearer synthetic-front-office-key";
-      if (init.headers?.Authorization !== expected)
+      if (init.headers?.Authorization !== "Bearer synthetic-front-office-key")
         return new Response("Unauthorized", { status: 401 });
       state.requests.push({
         body,
-        transport: isGateway ? "litellm-fixture" : "direct-fixture",
+        transport: "direct-fixture",
       });
       if (state.mode === "auth")
         return new Response("PRIVATE_ERROR_BODY", { status: 401 });

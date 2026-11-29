@@ -733,29 +733,19 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [AgentWorkspace.&lt;anonymous@193:13&gt;.&lt;anonymous@199:30&gt;](<../agents/agent-workspace.tsx.md#s-1bee5bbb125f21ee>) — [features/agents/agent-workspace.tsx:200](<../../../../../../features/agents/agent-workspace.tsx#L200>)
-- [AgentWorkspace.&lt;anonymous@221:13&gt;](<../agents/agent-workspace.tsx.md#s-c7ee1704cb22e842>) — [features/agents/agent-workspace.tsx:233](<../../../../../../features/agents/agent-workspace.tsx#L233>)
+- [AgentWorkspace.&lt;anonymous@204:13&gt;](<../agents/agent-workspace.tsx.md#s-adf6ce3223e204b0>) — [features/agents/agent-workspace.tsx:216](<../../../../../../features/agents/agent-workspace.tsx#L216>)
 - [AssignFilesDialog.loadDirectory.listFiles](<../entities/assign-files-dialog.tsx.md#s-ffadbf9590b8d852>) — [features/entities/assign-files-dialog.tsx:65](<../../../../../../features/entities/assign-files-dialog.tsx#L65>)
 - [AssignFilesDialog.confirmAssignment](<../entities/assign-files-dialog.tsx.md#s-a01e254655f4acbc>) — [features/entities/assign-files-dialog.tsx:115](<../../../../../../features/entities/assign-files-dialog.tsx#L115>)
 - [useCarouselSource.loadOriginal](<../knowledge/carousel-source.tsx.md#s-98c473b6638d1c84>) — [features/knowledge/carousel-source.tsx:19](<../../../../../../features/knowledge/carousel-source.tsx#L19>)
-- [DailyPrice.loadExtendedHistory](<../knowledge/daily-price.tsx.md#s-6e9ab92bdf60231d>) — [features/knowledge/daily-price.tsx:225](<../../../../../../features/knowledge/daily-price.tsx#L225>)
-- [DailyPrice.loadPrices.fetchPrices](<../knowledge/daily-price.tsx.md#s-178f7f303a4695ce>) — [features/knowledge/daily-price.tsx:285](<../../../../../../features/knowledge/daily-price.tsx#L285>)
-- [DailyPrice.saveTicker](<../knowledge/daily-price.tsx.md#s-74156e965031e0d2>) — [features/knowledge/daily-price.tsx:336](<../../../../../../features/knowledge/daily-price.tsx#L336>)
-- [ExcelPreview.navigate](<../knowledge/excel-preview.tsx.md#s-3b9c4df3469cd19e>) — [features/knowledge/excel-preview.tsx:47](<../../../../../../features/knowledge/excel-preview.tsx#L47>)
-- [ExcelPreview.copyMarkdown](<../knowledge/excel-preview.tsx.md#s-e4c569b0998f1cf1>) — [features/knowledge/excel-preview.tsx:79](<../../../../../../features/knowledge/excel-preview.tsx#L79>)
-- [ExcelPreview.download](<../knowledge/excel-preview.tsx.md#s-3c66b0a01fdc8755>) — [features/knowledge/excel-preview.tsx:107](<../../../../../../features/knowledge/excel-preview.tsx#L107>)
 - [FileInspector.revealSource](<../knowledge/file-inspector.tsx.md#s-16a1cf6c2c2f9829>) — [features/knowledge/file-inspector.tsx:43](<../../../../../../features/knowledge/file-inspector.tsx#L43>)
 - [FileInspector.unassignSource](<../knowledge/file-inspector.tsx.md#s-c1814e4103505ec0>) — [features/knowledge/file-inspector.tsx:68](<../../../../../../features/knowledge/file-inspector.tsx#L68>)
-- [FinancialViewer.load](<../knowledge/financial-viewer.tsx.md#s-d12838ae3f9b06d6>) — [features/knowledge/financial-viewer.tsx:44](<../../../../../../features/knowledge/financial-viewer.tsx#L44>)
 - [ImageCarousel.locate](<../knowledge/image-carousel.tsx.md#s-c997c42ded29e071>) — [features/knowledge/image-carousel.tsx:194](<../../../../../../features/knowledge/image-carousel.tsx#L194>)
 - [ImageCarousel.saveNotes](<../knowledge/image-carousel.tsx.md#s-8d1e3e27807cc102>) — [features/knowledge/image-carousel.tsx:213](<../../../../../../features/knowledge/image-carousel.tsx#L213>)
-- [KnowledgeWorkspace.loadIndex.readIndex](<../knowledge/knowledge-workspace.tsx.md#s-32f3d6687ac94b28>) — [features/knowledge/knowledge-workspace.tsx:77](<../../../../../../features/knowledge/knowledge-workspace.tsx#L77>)
-- [KnowledgeWorkspace.runIndexAction](<../knowledge/knowledge-workspace.tsx.md#s-ee0eba4471a17a6c>) — [features/knowledge/knowledge-workspace.tsx:128](<../../../../../../features/knowledge/knowledge-workspace.tsx#L128>)
-- [KnowledgeWorkspace.runIndexAction](<../knowledge/knowledge-workspace.tsx.md#s-ee0eba4471a17a6c>) — [features/knowledge/knowledge-workspace.tsx:136](<../../../../../../features/knowledge/knowledge-workspace.tsx#L136>)
-- [PackageSource.&lt;anonymous@20:13&gt;](<../knowledge/package-source.tsx.md#s-f523d34e84afaeb0>) — [features/knowledge/package-source.tsx:22](<../../../../../../features/knowledge/package-source.tsx#L22>)
-- [PackageSource.request](<../knowledge/package-source.tsx.md#s-79a3c5c06726917d>) — [features/knowledge/package-source.tsx:45](<../../../../../../features/knowledge/package-source.tsx#L45>)
-- [SourcePreview.loadPreview](<../knowledge/source-preview.tsx.md#s-94839dee0bfd0dd8>) — [features/knowledge/source-preview.tsx:37](<../../../../../../features/knowledge/source-preview.tsx#L37>)
-- [SourcePreview.locateOriginal](<../knowledge/source-preview.tsx.md#s-1f3c37bba8a58dfb>) — [features/knowledge/source-preview.tsx:76](<../../../../../../features/knowledge/source-preview.tsx#L76>)
+- [KnowledgeWorkspace.loadIndex.readIndex](<../knowledge/knowledge-workspace.tsx.md#s-d707ce1d53ad851f>) — [features/knowledge/knowledge-workspace.tsx:73](<../../../../../../features/knowledge/knowledge-workspace.tsx#L73>)
+- [KnowledgeWorkspace.runIndexAction](<../knowledge/knowledge-workspace.tsx.md#s-27bc323038879f19>) — [features/knowledge/knowledge-workspace.tsx:124](<../../../../../../features/knowledge/knowledge-workspace.tsx#L124>)
+- [KnowledgeWorkspace.runIndexAction](<../knowledge/knowledge-workspace.tsx.md#s-27bc323038879f19>) — [features/knowledge/knowledge-workspace.tsx:132](<../../../../../../features/knowledge/knowledge-workspace.tsx#L132>)
+- [SourcePreview.loadPreview](<../knowledge/source-preview.tsx.md#s-299ec1552e114374>) — [features/knowledge/source-preview.tsx:36](<../../../../../../features/knowledge/source-preview.tsx#L36>)
+- [SourcePreview.locateOriginal](<../knowledge/source-preview.tsx.md#s-bfeb218a6cfd2986>) — [features/knowledge/source-preview.tsx:75](<../../../../../../features/knowledge/source-preview.tsx#L75>)
 - [BackendIdentityWindow.lifecycle.readIdentity](<backend-identity-window.tsx.md#s-7b28884f11e3ddbe>) — [features/worldview/backend-identity-window.tsx:128](<../../../../../../features/worldview/backend-identity-window.tsx#L128>)
 - [BackendIdentityWindow.loadSection](<backend-identity-window.tsx.md#s-c7f0533ac6baeabb>) — [features/worldview/backend-identity-window.tsx:165](<../../../../../../features/worldview/backend-identity-window.tsx#L165>)
 - [BackendIdentityWindow.run](<backend-identity-window.tsx.md#s-a5a0b225615eb1eb>) — [features/worldview/backend-identity-window.tsx:212](<../../../../../../features/worldview/backend-identity-window.tsx#L212>)
@@ -767,8 +757,6 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 - [persistChip](<chip-session.ts.md#s-04a124d1c5950ab3>) — [features/worldview/chip-session.ts:203](<../../../../../../features/worldview/chip-session.ts#L203>)
 - [loadWorldViewSession.readWorld](<chip-session.ts.md#s-c7169a7fa9a66511>) — [features/worldview/chip-session.ts:239](<../../../../../../features/worldview/chip-session.ts#L239>)
 - [removeSessionChip](<chip-session.ts.md#s-6d3b3ae95e4a805a>) — [features/worldview/chip-session.ts:378](<../../../../../../features/worldview/chip-session.ts#L378>)
-- [WorldSearch.searchPersistedMetadata.requestSearch](<world-search.tsx.md#s-fcacac8ba3cdd291>) — [features/worldview/world-search.tsx:95](<../../../../../../features/worldview/world-search.tsx#L95>)
-- [WorldSearch.rebuildCache](<world-search.tsx.md#s-7246c3c99790de9a>) — [features/worldview/world-search.tsx:212](<../../../../../../features/worldview/world-search.tsx#L212>)
 
 Unresolved / external call sites: 1.
 
@@ -1035,8 +1023,8 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 - [AssignFilesDialog.confirmAssignment](<../entities/assign-files-dialog.tsx.md#s-a01e254655f4acbc>) — [features/entities/assign-files-dialog.tsx:114](<../../../../../../features/entities/assign-files-dialog.tsx#L114>)
 - [FileInspector.unassignSource](<../knowledge/file-inspector.tsx.md#s-c1814e4103505ec0>) — [features/knowledge/file-inspector.tsx:67](<../../../../../../features/knowledge/file-inspector.tsx#L67>)
-- [KnowledgeWorkspace.loadIndex.readIndex](<../knowledge/knowledge-workspace.tsx.md#s-32f3d6687ac94b28>) — [features/knowledge/knowledge-workspace.tsx:75](<../../../../../../features/knowledge/knowledge-workspace.tsx#L75>)
-- [KnowledgeWorkspace.runIndexAction](<../knowledge/knowledge-workspace.tsx.md#s-ee0eba4471a17a6c>) — [features/knowledge/knowledge-workspace.tsx:120](<../../../../../../features/knowledge/knowledge-workspace.tsx#L120>)
+- [KnowledgeWorkspace.loadIndex.readIndex](<../knowledge/knowledge-workspace.tsx.md#s-d707ce1d53ad851f>) — [features/knowledge/knowledge-workspace.tsx:71](<../../../../../../features/knowledge/knowledge-workspace.tsx#L71>)
+- [KnowledgeWorkspace.runIndexAction](<../knowledge/knowledge-workspace.tsx.md#s-27bc323038879f19>) — [features/knowledge/knowledge-workspace.tsx:116](<../../../../../../features/knowledge/knowledge-workspace.tsx#L116>)
 - [BackendIdentityWindow.lifecycle.readIdentity](<backend-identity-window.tsx.md#s-7b28884f11e3ddbe>) — [features/worldview/backend-identity-window.tsx:126](<../../../../../../features/worldview/backend-identity-window.tsx#L126>)
 - [BackendIdentityWindow.run](<backend-identity-window.tsx.md#s-a5a0b225615eb1eb>) — [features/worldview/backend-identity-window.tsx:210](<../../../../../../features/worldview/backend-identity-window.tsx#L210>)
 - [&lt;anonymous@16:90&gt;](<chip-persistence.test.cjs.md#s-c6dda4078cc18edc>) — [features/worldview/chip-persistence.test.cjs:62](<../../../../../../features/worldview/chip-persistence.test.cjs#L62>)
@@ -1045,8 +1033,6 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 - [updateSessionConnector](<chip-session.ts.md#s-ba7a43e417a8d197>) — [features/worldview/chip-session.ts:56](<../../../../../../features/worldview/chip-session.ts#L56>)
 - [loadWorldViewSession.readWorld](<chip-session.ts.md#s-c7169a7fa9a66511>) — [features/worldview/chip-session.ts:238](<../../../../../../features/worldview/chip-session.ts#L238>)
 - [retryWorldViewWrites](<chip-session.ts.md#s-20897c315f6c802a>) — [features/worldview/chip-session.ts:281](<../../../../../../features/worldview/chip-session.ts#L281>)
-- [WorldSearch.searchPersistedMetadata.requestSearch](<world-search.tsx.md#s-fcacac8ba3cdd291>) — [features/worldview/world-search.tsx:93](<../../../../../../features/worldview/world-search.tsx#L93>)
-- [WorldSearch.rebuildCache](<world-search.tsx.md#s-7246c3c99790de9a>) — [features/worldview/world-search.tsx:211](<../../../../../../features/worldview/world-search.tsx#L211>)
 
 Unresolved / external call sites: 2.
 

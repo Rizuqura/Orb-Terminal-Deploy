@@ -61,8 +61,8 @@ Returns: void (compiler-inferred). Implementation present.
 **Calls (statically resolved):**
 
 - [buildAtlas](<code-atlas/generate.cjs.md#s-5686d6c95fadcfb1>) — [scripts/code-atlas.cjs:13](<../../../../../scripts/code-atlas.cjs#L13>)
-- [checkAtlas](<code-atlas/generate.cjs.md#s-c248b316de4d682d>) — [scripts/code-atlas.cjs:15](<../../../../../scripts/code-atlas.cjs#L15>)
-- [writeAtlas](<code-atlas/generate.cjs.md#s-b25f0ed450603f96>) — [scripts/code-atlas.cjs:21](<../../../../../scripts/code-atlas.cjs#L21>)
+- [checkAtlas](<code-atlas/generate.cjs.md#s-a5c4f7067cb92d0b>) — [scripts/code-atlas.cjs:15](<../../../../../scripts/code-atlas.cjs#L15>)
+- [writeAtlas](<code-atlas/generate.cjs.md#s-c248b316de4d682d>) — [scripts/code-atlas.cjs:21](<../../../../../scripts/code-atlas.cjs#L21>)
 
 **Called by (statically resolved):**
 

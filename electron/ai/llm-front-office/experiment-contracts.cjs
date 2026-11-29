@@ -76,22 +76,6 @@ const configSchema = z
         circuitThreshold: z.number().int().min(1).max(10),
       })
       .strict(),
-    gateway: z
-      .object({
-        enabled: z.boolean(),
-        baseUrl: z
-          .string()
-          .regex(/^http:\/\/127\.0\.0\.1:[1-9][0-9]{0,4}\/v1$/)
-          .refine((v) => {
-            try {
-              return Number(new URL(v).port) <= 65535;
-            } catch {
-              return false;
-            }
-          }),
-        version: z.literal("1.106.6"),
-      })
-      .strict(),
     telemetry: z
       .object({
         retentionDays: z.number().int().min(1).max(90),
@@ -144,7 +128,7 @@ const evidenceSchema = z
     contextMeasurement: z
       .enum(["estimated", "provider-reported"])
       .default("estimated"),
-    transport: z.enum(["direct", "litellm"]).default("direct"),
+    transport: z.literal("direct").default("direct"),
     score: finite.max(1),
     successRate: finite.max(1),
     repetitions: z.number().int().min(2).max(100000),
@@ -208,7 +192,7 @@ const requestSchema = z
     conversationId: id,
     requestId: id,
     userMessage: z.string().trim().min(1).max(200000),
-    transport: z.enum(["direct", "litellm"]).default("direct"),
+    transport: z.literal("direct").default("direct"),
     task: z
       .enum(["general", "finance", "format", "retrieval", "conversation"])
       .default("general"),

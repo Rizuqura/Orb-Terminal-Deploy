@@ -367,7 +367,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [main](<electron-worldview-smoke.cjs.md#s-d74fd257ed7793d3>) — [scripts/acceptance/electron-worldview-smoke.cjs:1200](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1200>)
+- [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>) — [scripts/acceptance/electron-worldview-smoke.cjs:1199](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1199>)
 
 Unresolved / external call sites: 259.
 
@@ -383,7 +383,7 @@ Unresolved / external call sites: 259.
 
 **Related tests / acceptance harnesses:**
 
-- [scripts/acceptance/electron-worldview-smoke.cjs:1200](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1200>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-worldview-smoke.cjs:1199](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1199>) — static-call-site; coverage not established.
 - [scripts/acceptance/electron-worldview-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L10>) — file-import-only; coverage not established.
 
 <a id="s-075238e6797e7df6"></a>

@@ -15,10 +15,7 @@ const {
 const {
   defaultConfig,
 } = require("../electron/ai/llm-front-office/experiment-contracts.cjs");
-const {
-  createLLMClient,
-  gatewayHealth,
-} = require("../electron/ai/llm-front-office/provider-gateway.cjs");
+const { createLLMClient } = require("../electron/ai/llm-front-office/provider-gateway.cjs");
 const {
   OpenRouterProvider,
 } = require("../electron/ai/providers/openrouter-provider.cjs");
@@ -121,8 +118,7 @@ async function main() {
       }
       const credentials = {
         get: async (id) => {
-          const key =
-            process.env[id === "litellm" ? "LITELLM_MASTER_KEY" : envName];
+          const key = process.env[envName];
           if (!key)
             throw new ModelRuntimeError(
               "AUTH_REQUIRED",
@@ -132,7 +128,7 @@ async function main() {
         },
         status: async (id) => ({
           configured: Boolean(
-            process.env[id === "litellm" ? "LITELLM_MASTER_KEY" : envName],
+            process.env[envName],
           ),
         }),
       };
@@ -223,20 +219,6 @@ async function main() {
         };
       clients.A = runClient("direct");
       clients.C = runClient("direct", true);
-      if (process.env.LITELLM_MASTER_KEY) {
-        config.gateway.enabled = true;
-        try {
-          await gatewayHealth(config, credentials);
-          clients.B = runClient("litellm");
-        } catch {
-          skips.push(
-            "B skipped: authenticated local LiteLLM gateway is unavailable.",
-          );
-        }
-      } else
-        skips.push(
-          "B skipped: LITELLM_MASTER_KEY is absent; no real gateway result was fabricated.",
-        );
       if (
         config.budget.maxEstimatedUsd !== null &&
         (unknownCost ||

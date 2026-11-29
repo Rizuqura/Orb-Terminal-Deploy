@@ -15,10 +15,8 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 - [contextIdentity.&lt;anonymous@36:11&gt;](<context-identity.cjs.md#s-7055ce6ba53c5ea6>) (ArrowFunction)
 - [validateContextIdentity](<context-identity.cjs.md#s-074b8d05ecfc17f5>) (FunctionDeclaration)
 - [validateContextIdentity.&lt;anonymous@51:27&gt;](<context-identity.cjs.md#s-a03bdc177abaf322>) (ArrowFunction)
-- [engineIdentity](<context-identity.cjs.md#s-aff379835792e773>) (FunctionDeclaration)
-- [validateEngineIdentity](<context-identity.cjs.md#s-711136150fa5d9a3>) (FunctionDeclaration)
-- [standaloneIdentity](<context-identity.cjs.md#s-7720b034271dec17>) (FunctionDeclaration)
-- [validateStandaloneIdentity](<context-identity.cjs.md#s-8a60b537748757f1>) (FunctionDeclaration)
+- [standaloneIdentity](<context-identity.cjs.md#s-d2582c2a265917a0>) (FunctionDeclaration)
+- [validateStandaloneIdentity](<context-identity.cjs.md#s-44cfdee56f13e54c>) (FunctionDeclaration)
 
 <a id="s-a5e3c396a74cd797"></a>
 
@@ -291,16 +289,16 @@ Returns: { id: any; mode: any; sources: any; } (compiler-inferred). Implementati
 
 **Called by (statically resolved):**
 
-- [validateConstruction](<agents/agent-construction.cjs.md#s-818f4b1aaf6e1b48>) — [electron/ai/agents/agent-construction.cjs:323](<../../../../../../electron/ai/agents/agent-construction.cjs#L323>)
-- [validateConstruction](<agents/agent-construction.cjs.md#s-818f4b1aaf6e1b48>) — [electron/ai/agents/agent-construction.cjs:329](<../../../../../../electron/ai/agents/agent-construction.cjs#L329>)
+- [validateConstruction](<agents/agent-construction.cjs.md#s-a6b2ba9ba7118c48>) — [electron/ai/agents/agent-construction.cjs:249](<../../../../../../electron/ai/agents/agent-construction.cjs#L249>)
+- [validateConstruction](<agents/agent-construction.cjs.md#s-a6b2ba9ba7118c48>) — [electron/ai/agents/agent-construction.cjs:255](<../../../../../../electron/ai/agents/agent-construction.cjs#L255>)
 - [loadBox](<agents/construction-context.cjs.md#s-4f4ef58489b1d9b8>) — [electron/ai/agents/construction-context.cjs:51](<../../../../../../electron/ai/agents/construction-context.cjs#L51>)
 - [readFile](<agents/construction-context.cjs.md#s-92e0b43be6c8bdfa>) — [electron/ai/agents/construction-context.cjs:99](<../../../../../../electron/ai/agents/construction-context.cjs#L99>)
 - [validateConversation](<chat/conversation-store.cjs.md#s-8fcc95a0b5a57e3e>) — [electron/ai/chat/conversation-store.cjs:36](<../../../../../../electron/ai/chat/conversation-store.cjs#L36>)
-- [validateConversation](<chat/conversation-store.cjs.md#s-8fcc95a0b5a57e3e>) — [electron/ai/chat/conversation-store.cjs:99](<../../../../../../electron/ai/chat/conversation-store.cjs#L99>)
+- [validateConversation](<chat/conversation-store.cjs.md#s-8fcc95a0b5a57e3e>) — [electron/ai/chat/conversation-store.cjs:82](<../../../../../../electron/ai/chat/conversation-store.cjs#L82>)
 - [validate](<context-box-store.cjs.md#s-6076c42dec9c7758>) — [electron/ai/context-box-store.cjs:33](<../../../../../../electron/ai/context-box-store.cjs#L33>)
 - [ContextBoxStore.create.&lt;anonymous@106:23&gt;](<context-box-store.cjs.md#s-3fba822d3d33c19c>) — [electron/ai/context-box-store.cjs:107](<../../../../../../electron/ai/context-box-store.cjs#L107>)
-- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:134](<../../../../../../electron/ai/run-store.cjs#L134>)
-- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:155](<../../../../../../electron/ai/run-store.cjs#L155>)
+- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:116](<../../../../../../electron/ai/run-store.cjs#L116>)
+- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:122](<../../../../../../electron/ai/run-store.cjs#L122>)
 
 Unresolved / external call sites: 2.
 
@@ -347,92 +345,11 @@ Unresolved / external call sites: 3.
 
 - [electron/ai/dataset.test.cjs:454](<../../../../../../electron/ai/dataset.test.cjs#L454>) — file-import-only; coverage not established.
 
-<a id="s-aff379835792e773"></a>
-
-## engineIdentity
-
-[electron/ai/context-identity.cjs:67](<../../../../../../electron/ai/context-identity.cjs#L67>) · FunctionDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Exported as: engineIdentity ([electron/ai/context-identity.cjs:1](<../../../../../../electron/ai/context-identity.cjs#L1>)).
-
-Lexical owner: [electron/ai/context-identity.cjs](<context-identity.cjs.md#s-a5e3c396a74cd797>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| agentId | any | compiler-inferred | required |
-
-Returns: { id: any; mode: string; sources: {}; } (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-- [validateEngineIdentity](<context-identity.cjs.md#s-711136150fa5d9a3>) — [electron/ai/context-identity.cjs:77](<../../../../../../electron/ai/context-identity.cjs#L77>)
-- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:137](<../../../../../../electron/ai/run-store.cjs#L137>)
-
-Unresolved / external call sites: 4.
-
-- createHash("sha256") .update(JSON.stringify({ mode: "engine-only", agentId })) .digest — external-or-dynamic-dispatch; [electron/ai/context-identity.cjs:69](<../../../../../../electron/ai/context-identity.cjs#L69>)
-- createHash("sha256") .update — external-or-dynamic-dispatch; [electron/ai/context-identity.cjs:69](<../../../../../../electron/ai/context-identity.cjs#L69>)
-- createHash — external-or-dynamic-dispatch; [electron/ai/context-identity.cjs:69](<../../../../../../electron/ai/context-identity.cjs#L69>)
-- JSON.stringify — external-or-dynamic-dispatch; [electron/ai/context-identity.cjs:70](<../../../../../../electron/ai/context-identity.cjs#L70>)
-
-**Related tests / acceptance harnesses:**
-
-- [electron/ai/dataset.test.cjs:454](<../../../../../../electron/ai/dataset.test.cjs#L454>) — file-import-only; coverage not established.
-
-<a id="s-711136150fa5d9a3"></a>
-
-## validateEngineIdentity
-
-[electron/ai/context-identity.cjs:76](<../../../../../../electron/ai/context-identity.cjs#L76>) · FunctionDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Exported as: validateEngineIdentity ([electron/ai/context-identity.cjs:1](<../../../../../../electron/ai/context-identity.cjs#L1>)).
-
-Lexical owner: [electron/ai/context-identity.cjs](<context-identity.cjs.md#s-a5e3c396a74cd797>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| value | any | compiler-inferred | required |
-| agentId | any | compiler-inferred | required |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [engineIdentity](<context-identity.cjs.md#s-aff379835792e773>) — [electron/ai/context-identity.cjs:77](<../../../../../../electron/ai/context-identity.cjs#L77>)
-- [ModelRuntimeError.constructor](<../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/context-identity.cjs:78](<../../../../../../electron/ai/context-identity.cjs#L78>)
-
-**Called by (statically resolved):**
-
-- [validateConversation.&lt;anonymous@61:11&gt;](<chat/conversation-store.cjs.md#s-f23f0b174b12ef85>) — [electron/ai/chat/conversation-store.cjs:62](<../../../../../../electron/ai/chat/conversation-store.cjs#L62>)
-- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:141](<../../../../../../electron/ai/run-store.cjs#L141>)
-- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:151](<../../../../../../electron/ai/run-store.cjs#L151>)
-
-Unresolved / external call sites: 2.
-
-- JSON.stringify — external-or-dynamic-dispatch; [electron/ai/context-identity.cjs:77](<../../../../../../electron/ai/context-identity.cjs#L77>)
-- JSON.stringify — external-or-dynamic-dispatch; [electron/ai/context-identity.cjs:77](<../../../../../../electron/ai/context-identity.cjs#L77>)
-
-**Related tests / acceptance harnesses:**
-
-- [electron/ai/dataset.test.cjs:454](<../../../../../../electron/ai/dataset.test.cjs#L454>) — file-import-only; coverage not established.
-
-<a id="s-7720b034271dec17"></a>
+<a id="s-d2582c2a265917a0"></a>
 
 ## standaloneIdentity
 
-[electron/ai/context-identity.cjs:84](<../../../../../../electron/ai/context-identity.cjs#L84>) · FunctionDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/context-identity.cjs:66](<../../../../../../electron/ai/context-identity.cjs#L66>) · FunctionDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -454,25 +371,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [ChatService.create.&lt;anonymous@296:27&gt;](<chat/chat-service.cjs.md#s-f9fdaa7c9353ecf7>) — [electron/ai/chat/chat-service.cjs:330](<../../../../../../electron/ai/chat/chat-service.cjs#L330>)
-- [validateStandaloneIdentity](<context-identity.cjs.md#s-8a60b537748757f1>) — [electron/ai/context-identity.cjs:94](<../../../../../../electron/ai/context-identity.cjs#L94>)
+- [ChatService.create.&lt;anonymous@296:27&gt;](<chat/chat-service.cjs.md#s-f9fdaa7c9353ecf7>) — [electron/ai/chat/chat-service.cjs:329](<../../../../../../electron/ai/chat/chat-service.cjs#L329>)
+- [validateStandaloneIdentity](<context-identity.cjs.md#s-44cfdee56f13e54c>) — [electron/ai/context-identity.cjs:76](<../../../../../../electron/ai/context-identity.cjs#L76>)
 
 Unresolved / external call sites: 4.
 
-- createHash("sha256") .update(JSON.stringify({ mode: "standalone-chat", agentId })) .digest — external-or-dynamic-dispatch; [electron/ai/context-identity.cjs:86](<../../../../../../electron/ai/context-identity.cjs#L86>)
-- createHash("sha256") .update — external-or-dynamic-dispatch; [electron/ai/context-identity.cjs:86](<../../../../../../electron/ai/context-identity.cjs#L86>)
-- createHash — external-or-dynamic-dispatch; [electron/ai/context-identity.cjs:86](<../../../../../../electron/ai/context-identity.cjs#L86>)
-- JSON.stringify — external-or-dynamic-dispatch; [electron/ai/context-identity.cjs:87](<../../../../../../electron/ai/context-identity.cjs#L87>)
+- createHash("sha256") .update(JSON.stringify({ mode: "standalone-chat", agentId })) .digest — external-or-dynamic-dispatch; [electron/ai/context-identity.cjs:68](<../../../../../../electron/ai/context-identity.cjs#L68>)
+- createHash("sha256") .update — external-or-dynamic-dispatch; [electron/ai/context-identity.cjs:68](<../../../../../../electron/ai/context-identity.cjs#L68>)
+- createHash — external-or-dynamic-dispatch; [electron/ai/context-identity.cjs:68](<../../../../../../electron/ai/context-identity.cjs#L68>)
+- JSON.stringify — external-or-dynamic-dispatch; [electron/ai/context-identity.cjs:69](<../../../../../../electron/ai/context-identity.cjs#L69>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/dataset.test.cjs:454](<../../../../../../electron/ai/dataset.test.cjs#L454>) — file-import-only; coverage not established.
 
-<a id="s-8a60b537748757f1"></a>
+<a id="s-44cfdee56f13e54c"></a>
 
 ## validateStandaloneIdentity
 
-[electron/ai/context-identity.cjs:93](<../../../../../../electron/ai/context-identity.cjs#L93>) · FunctionDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/context-identity.cjs:75](<../../../../../../electron/ai/context-identity.cjs#L75>) · FunctionDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -491,18 +408,18 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [standaloneIdentity](<context-identity.cjs.md#s-7720b034271dec17>) — [electron/ai/context-identity.cjs:94](<../../../../../../electron/ai/context-identity.cjs#L94>)
-- [ModelRuntimeError.constructor](<../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/context-identity.cjs:95](<../../../../../../electron/ai/context-identity.cjs#L95>)
+- [standaloneIdentity](<context-identity.cjs.md#s-d2582c2a265917a0>) — [electron/ai/context-identity.cjs:76](<../../../../../../electron/ai/context-identity.cjs#L76>)
+- [ModelRuntimeError.constructor](<../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/context-identity.cjs:77](<../../../../../../electron/ai/context-identity.cjs#L77>)
 
 **Called by (statically resolved):**
 
 - [validateConversation.&lt;anonymous@55:9&gt;](<chat/conversation-store.cjs.md#s-98125a64da617cea>) — [electron/ai/chat/conversation-store.cjs:56](<../../../../../../electron/ai/chat/conversation-store.cjs#L56>)
-- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:146](<../../../../../../electron/ai/run-store.cjs#L146>)
+- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:118](<../../../../../../electron/ai/run-store.cjs#L118>)
 
 Unresolved / external call sites: 2.
 
-- JSON.stringify — external-or-dynamic-dispatch; [electron/ai/context-identity.cjs:94](<../../../../../../electron/ai/context-identity.cjs#L94>)
-- JSON.stringify — external-or-dynamic-dispatch; [electron/ai/context-identity.cjs:94](<../../../../../../electron/ai/context-identity.cjs#L94>)
+- JSON.stringify — external-or-dynamic-dispatch; [electron/ai/context-identity.cjs:76](<../../../../../../electron/ai/context-identity.cjs#L76>)
+- JSON.stringify — external-or-dynamic-dispatch; [electron/ai/context-identity.cjs:76](<../../../../../../electron/ai/context-identity.cjs#L76>)
 
 **Related tests / acceptance harnesses:**
 

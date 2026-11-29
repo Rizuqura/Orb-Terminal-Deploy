@@ -1,6 +1,6 @@
 # electron/engines/backend-identity/markdown-chunker.cjs: symbols
 
-[Atlas](<../../../../../README.md>) / [Backend Identity Engine](<../../../../../modules/identity.md>) / [electron/engines/backend-identity/markdown-chunker.cjs:1](<../../../../../../../electron/engines/backend-identity/markdown-chunker.cjs#L1>)
+[Atlas](<../../../../../README.md>) / [Backend Identity](<../../../../../modules/identity.md>) / [electron/engines/backend-identity/markdown-chunker.cjs:1](<../../../../../../../electron/engines/backend-identity/markdown-chunker.cjs#L1>)
 
 Compiler-inferred contracts exclude external/global types. No static relationship establishes execution, authorization or coverage.
 
@@ -15,7 +15,7 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 
 ## electron/engines/backend-identity/markdown-chunker.cjs
 
-[electron/engines/backend-identity/markdown-chunker.cjs:1](<../../../../../../../electron/engines/backend-identity/markdown-chunker.cjs#L1>) · Module · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/markdown-chunker.cjs:1](<../../../../../../../electron/engines/backend-identity/markdown-chunker.cjs#L1>) · Module · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Source-file initialization scope; call edges here describe top-level expressions.
 
@@ -42,7 +42,7 @@ Unresolved / external call sites: 2.
 
 ## chunkMarkdown
 
-[electron/engines/backend-identity/markdown-chunker.cjs:5](<../../../../../../../electron/engines/backend-identity/markdown-chunker.cjs#L5>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/markdown-chunker.cjs:5](<../../../../../../../electron/engines/backend-identity/markdown-chunker.cjs#L5>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Streams deterministic, non-overlapping source slices by ATX heading and paragraph; fenced headings stay literal data. Offsets are original UTF-16 offsets and line numbers are one-based.
 
@@ -66,10 +66,10 @@ Returns: {} (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@270:118&gt;](<../../backend-identity.test.cjs.md#s-06d03ee2d489e037>) — [electron/backend-identity.test.cjs:281](<../../../../../../../electron/backend-identity.test.cjs#L281>)
-- [&lt;anonymous@270:118&gt;](<../../backend-identity.test.cjs.md#s-06d03ee2d489e037>) — [electron/backend-identity.test.cjs:307](<../../../../../../../electron/backend-identity.test.cjs#L307>)
-- [&lt;anonymous@270:118&gt;](<../../backend-identity.test.cjs.md#s-06d03ee2d489e037>) — [electron/backend-identity.test.cjs:308](<../../../../../../../electron/backend-identity.test.cjs#L308>)
-- [&lt;anonymous@311:107&gt;](<../../backend-identity.test.cjs.md#s-d1130f1134dcd1ff>) — [electron/backend-identity.test.cjs:316](<../../../../../../../electron/backend-identity.test.cjs#L316>)
+- [&lt;anonymous@267:118&gt;](<../../backend-identity.test.cjs.md#s-e449f7a518006417>) — [electron/backend-identity.test.cjs:278](<../../../../../../../electron/backend-identity.test.cjs#L278>)
+- [&lt;anonymous@267:118&gt;](<../../backend-identity.test.cjs.md#s-e449f7a518006417>) — [electron/backend-identity.test.cjs:304](<../../../../../../../electron/backend-identity.test.cjs#L304>)
+- [&lt;anonymous@267:118&gt;](<../../backend-identity.test.cjs.md#s-e449f7a518006417>) — [electron/backend-identity.test.cjs:305](<../../../../../../../electron/backend-identity.test.cjs#L305>)
+- [&lt;anonymous@308:107&gt;](<../../backend-identity.test.cjs.md#s-6d7e45f93a84d2ec>) — [electron/backend-identity.test.cjs:313](<../../../../../../../electron/backend-identity.test.cjs#L313>)
 - [generate.compileIdentity.encodeSource](<identity-compiler.cjs.md#s-80e161a08d14a00f>) — [electron/engines/backend-identity/identity-compiler.cjs:294](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L294>)
 
 Unresolved / external call sites: 13.
@@ -86,17 +86,17 @@ Unresolved / external call sites: 13.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/backend-identity.test.cjs:281](<../../../../../../../electron/backend-identity.test.cjs#L281>) — static-call-site; coverage not established.
-- [electron/backend-identity.test.cjs:307](<../../../../../../../electron/backend-identity.test.cjs#L307>) — static-call-site; coverage not established.
-- [electron/backend-identity.test.cjs:308](<../../../../../../../electron/backend-identity.test.cjs#L308>) — static-call-site; coverage not established.
-- [electron/backend-identity.test.cjs:316](<../../../../../../../electron/backend-identity.test.cjs#L316>) — static-call-site; coverage not established.
+- [electron/backend-identity.test.cjs:278](<../../../../../../../electron/backend-identity.test.cjs#L278>) — static-call-site; coverage not established.
+- [electron/backend-identity.test.cjs:304](<../../../../../../../electron/backend-identity.test.cjs#L304>) — static-call-site; coverage not established.
+- [electron/backend-identity.test.cjs:305](<../../../../../../../electron/backend-identity.test.cjs#L305>) — static-call-site; coverage not established.
+- [electron/backend-identity.test.cjs:313](<../../../../../../../electron/backend-identity.test.cjs#L313>) — static-call-site; coverage not established.
 - [electron/backend-identity.test.cjs:18](<../../../../../../../electron/backend-identity.test.cjs#L18>) — file-import-only; coverage not established.
 
 <a id="s-ee891e9bc8ebaa48"></a>
 
 ## chunkMarkdown.section
 
-[electron/engines/backend-identity/markdown-chunker.cjs:31](<../../../../../../../electron/engines/backend-identity/markdown-chunker.cjs#L31>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/markdown-chunker.cjs:31](<../../../../../../../electron/engines/backend-identity/markdown-chunker.cjs#L31>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Subdivides one section at paragraphs/lines when possible, preserving every original character and Unicode code point.
 
@@ -139,7 +139,7 @@ Unresolved / external call sites: 14.
 
 ## chunkMarkdown.&lt;anonymous@116:31&gt;
 
-[electron/engines/backend-identity/markdown-chunker.cjs:116](<../../../../../../../electron/engines/backend-identity/markdown-chunker.cjs#L116>) · ArrowFunction · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/markdown-chunker.cjs:116](<../../../../../../../electron/engines/backend-identity/markdown-chunker.cjs#L116>) · ArrowFunction · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 

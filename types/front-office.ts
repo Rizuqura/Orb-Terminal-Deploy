@@ -115,7 +115,6 @@ export type ExperimentConfig = {
     cooldownMs: number;
     circuitThreshold: number;
   };
-  gateway: { enabled: boolean; baseUrl: string; version: "1.106.6" };
   telemetry: {
     retentionDays: number;
     rawPromptLogging: boolean;
@@ -186,7 +185,6 @@ export type FrontOfficeState = {
   }[];
   evidence: unknown[];
   favorites: string[];
-  gatewayCredentialConfigured: boolean;
 };
 export type ExperimentEvent = {
   requestId: string;
@@ -229,13 +227,11 @@ export type NormalizedChatRequest = {
   conversationId: string;
   requestId: string;
   userMessage: string;
-  transport: "direct" | "litellm";
   task: ExperimentTask;
   retryOf?: string;
 };
 export type TaskRequirements = {
   taskType: ExperimentTask;
-  transport: "direct" | "litellm";
   requiredModalities: ["text"];
   needsTools: false;
   requiresJsonSchema: boolean;

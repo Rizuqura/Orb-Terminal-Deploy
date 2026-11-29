@@ -15,15 +15,15 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 - [dependencySvg.&lt;anonymous@34:19&gt;.&lt;anonymous@39:21&gt;.&lt;anonymous@41:9&gt;](<graphs.cjs.md#s-5ad6eb5cfea13449>) (ArrowFunction)
 - [selectCallEdges](<graphs.cjs.md#s-b19bd635a203dc1c>) (FunctionDeclaration)
 - [selectCallEdges.&lt;anonymous@61:41&gt;](<graphs.cjs.md#s-d24baad77824a83b>) (ArrowFunction)
-- [selectCallEdges.&lt;anonymous@85:7&gt;](<graphs.cjs.md#s-1f4dd091d8fcd5c7>) (ArrowFunction)
-- [selectCallEdges.&lt;anonymous@89:7&gt;](<graphs.cjs.md#s-8309e26858db373a>) (ArrowFunction)
-- [selectCallEdges.&lt;anonymous@91:16&gt;](<graphs.cjs.md#s-9f25dbbe1882d802>) (ArrowFunction)
-- [selectCallEdges.&lt;anonymous@135:15&gt;](<graphs.cjs.md#s-70a5c3e8e545db84>) (ArrowFunction)
-- [selectCallEdges.&lt;anonymous@147:13&gt;](<graphs.cjs.md#s-8931a93ae852db29>) (ArrowFunction)
-- [callSvg](<graphs.cjs.md#s-93adb049c008bf52>) (FunctionDeclaration)
-- [callSvg.&lt;anonymous@170:41&gt;](<graphs.cjs.md#s-cadbf1e4e18562e9>) (ArrowFunction)
-- [callSvg.&lt;anonymous@182:17&gt;](<graphs.cjs.md#s-3a1b1a1b8f49abf4>) (ArrowFunction)
-- [callSvg.&lt;anonymous@182:17&gt;.&lt;anonymous@184:54&gt;](<graphs.cjs.md#s-342e1b069689b4f1>) (ArrowFunction)
+- [selectCallEdges.&lt;anonymous@78:7&gt;](<graphs.cjs.md#s-e0a9eaae964ee440>) (ArrowFunction)
+- [selectCallEdges.&lt;anonymous@82:7&gt;](<graphs.cjs.md#s-7d749013f6dbf5e5>) (ArrowFunction)
+- [selectCallEdges.&lt;anonymous@84:16&gt;](<graphs.cjs.md#s-975cfa855bb388b9>) (ArrowFunction)
+- [selectCallEdges.&lt;anonymous@126:15&gt;](<graphs.cjs.md#s-8f1cf0e19d4b0ea8>) (ArrowFunction)
+- [selectCallEdges.&lt;anonymous@138:13&gt;](<graphs.cjs.md#s-ba6c150a07457035>) (ArrowFunction)
+- [callSvg](<graphs.cjs.md#s-3a0a7b8834ba1aa4>) (FunctionDeclaration)
+- [callSvg.&lt;anonymous@161:41&gt;](<graphs.cjs.md#s-8ee19e3a091543b3>) (ArrowFunction)
+- [callSvg.&lt;anonymous@173:17&gt;](<graphs.cjs.md#s-7f414df956a95ab4>) (ArrowFunction)
+- [callSvg.&lt;anonymous@173:17&gt;.&lt;anonymous@175:54&gt;](<graphs.cjs.md#s-bd4adf07f479cd0a>) (ArrowFunction)
 
 <a id="s-f16f4902001a59e6"></a>
 
@@ -79,9 +79,9 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 - [dependencySvg.&lt;anonymous@34:19&gt;](<graphs.cjs.md#s-c8650026870548ac>) — [scripts/code-atlas/graphs.cjs:37](<../../../../../../scripts/code-atlas/graphs.cjs#L37>)
 - [dependencySvg.&lt;anonymous@34:19&gt;.&lt;anonymous@39:21&gt;](<graphs.cjs.md#s-591837bbcd65ee2f>) — [scripts/code-atlas/graphs.cjs:45](<../../../../../../scripts/code-atlas/graphs.cjs#L45>)
 - [dependencySvg.&lt;anonymous@34:19&gt;.&lt;anonymous@39:21&gt;](<graphs.cjs.md#s-591837bbcd65ee2f>) — [scripts/code-atlas/graphs.cjs:45](<../../../../../../scripts/code-atlas/graphs.cjs#L45>)
-- [callSvg.&lt;anonymous@182:17&gt;.&lt;anonymous@184:54&gt;](<graphs.cjs.md#s-342e1b069689b4f1>) — [scripts/code-atlas/graphs.cjs:187](<../../../../../../scripts/code-atlas/graphs.cjs#L187>)
-- [callSvg.&lt;anonymous@182:17&gt;.&lt;anonymous@184:54&gt;](<graphs.cjs.md#s-342e1b069689b4f1>) — [scripts/code-atlas/graphs.cjs:187](<../../../../../../scripts/code-atlas/graphs.cjs#L187>)
-- [callSvg.&lt;anonymous@182:17&gt;.&lt;anonymous@184:54&gt;](<graphs.cjs.md#s-342e1b069689b4f1>) — [scripts/code-atlas/graphs.cjs:187](<../../../../../../scripts/code-atlas/graphs.cjs#L187>)
+- [callSvg.&lt;anonymous@173:17&gt;.&lt;anonymous@175:54&gt;](<graphs.cjs.md#s-bd4adf07f479cd0a>) — [scripts/code-atlas/graphs.cjs:178](<../../../../../../scripts/code-atlas/graphs.cjs#L178>)
+- [callSvg.&lt;anonymous@173:17&gt;.&lt;anonymous@175:54&gt;](<graphs.cjs.md#s-bd4adf07f479cd0a>) — [scripts/code-atlas/graphs.cjs:178](<../../../../../../scripts/code-atlas/graphs.cjs#L178>)
+- [callSvg.&lt;anonymous@173:17&gt;.&lt;anonymous@175:54&gt;](<graphs.cjs.md#s-bd4adf07f479cd0a>) — [scripts/code-atlas/graphs.cjs:178](<../../../../../../scripts/code-atlas/graphs.cjs#L178>)
 
 Unresolved / external call sites: 2.
 
@@ -152,7 +152,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:623](<../../../../../../scripts/code-atlas/render.cjs#L623>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:609](<../../../../../../scripts/code-atlas/render.cjs#L609>)
 
 Unresolved / external call sites: 3.
 
@@ -298,18 +298,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:603](<../../../../../../scripts/code-atlas/render.cjs#L603>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:589](<../../../../../../scripts/code-atlas/render.cjs#L589>)
 
 Unresolved / external call sites: 15.
 
 - Map — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:61](<../../../../../../scripts/code-atlas/graphs.cjs#L61>)
 - data.symbols.map — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:61](<../../../../../../scripts/code-atlas/graphs.cjs#L61>)
 - Map — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:62](<../../../../../../scripts/code-atlas/graphs.cjs#L62>)
-- data.symbols.find — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:84](<../../../../../../scripts/code-atlas/graphs.cjs#L84>)
-- data.calls.filter — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:88](<../../../../../../scripts/code-atlas/graphs.cjs#L88>)
-- edges.sort — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:91](<../../../../../../scripts/code-atlas/graphs.cjs#L91>)
-- selected.has — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:107](<../../../../../../scripts/code-atlas/graphs.cjs#L107>)
-- selected.set — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:108](<../../../../../../scripts/code-atlas/graphs.cjs#L108>)
+- data.symbols.find — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:77](<../../../../../../scripts/code-atlas/graphs.cjs#L77>)
+- data.calls.filter — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:81](<../../../../../../scripts/code-atlas/graphs.cjs#L81>)
+- edges.sort — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:84](<../../../../../../scripts/code-atlas/graphs.cjs#L84>)
+- selected.has — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:100](<../../../../../../scripts/code-atlas/graphs.cjs#L100>)
+- selected.set — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:101](<../../../../../../scripts/code-atlas/graphs.cjs#L101>)
 - 7 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
@@ -349,11 +349,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-1f4dd091d8fcd5c7"></a>
+<a id="s-e0a9eaae964ee440"></a>
 
-## selectCallEdges.&lt;anonymous@85:7&gt;
+## selectCallEdges.&lt;anonymous@78:7&gt;
 
-[scripts/code-atlas/graphs.cjs:85](<../../../../../../scripts/code-atlas/graphs.cjs#L85>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/code-atlas/graphs.cjs:78](<../../../../../../scripts/code-atlas/graphs.cjs#L78>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -382,11 +382,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-8309e26858db373a"></a>
+<a id="s-7d749013f6dbf5e5"></a>
 
-## selectCallEdges.&lt;anonymous@89:7&gt;
+## selectCallEdges.&lt;anonymous@82:7&gt;
 
-[scripts/code-atlas/graphs.cjs:89](<../../../../../../scripts/code-atlas/graphs.cjs#L89>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/code-atlas/graphs.cjs:82](<../../../../../../scripts/code-atlas/graphs.cjs#L82>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -410,17 +410,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- byId.get — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:89](<../../../../../../scripts/code-atlas/graphs.cjs#L89>)
+- byId.get — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:82](<../../../../../../scripts/code-atlas/graphs.cjs#L82>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-9f25dbbe1882d802"></a>
+<a id="s-975cfa855bb388b9"></a>
 
-## selectCallEdges.&lt;anonymous@91:16&gt;
+## selectCallEdges.&lt;anonymous@84:16&gt;
 
-[scripts/code-atlas/graphs.cjs:91](<../../../../../../scripts/code-atlas/graphs.cjs#L91>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/code-atlas/graphs.cjs:84](<../../../../../../scripts/code-atlas/graphs.cjs#L84>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -437,7 +437,7 @@ Returns: number (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [compare](<analyze.cjs.md#s-0f547bdcda50a0a0>) — [scripts/code-atlas/graphs.cjs:98](<../../../../../../scripts/code-atlas/graphs.cjs#L98>)
+- [compare](<analyze.cjs.md#s-0f547bdcda50a0a0>) — [scripts/code-atlas/graphs.cjs:91](<../../../../../../scripts/code-atlas/graphs.cjs#L91>)
 
 **Called by (statically resolved):**
 
@@ -445,20 +445,20 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 4.
 
-- byId.get — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:92](<../../../../../../scripts/code-atlas/graphs.cjs#L92>)
-- byId.get — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:93](<../../../../../../scripts/code-atlas/graphs.cjs#L93>)
-- Number — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:97](<../../../../../../scripts/code-atlas/graphs.cjs#L97>)
-- Number — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:97](<../../../../../../scripts/code-atlas/graphs.cjs#L97>)
+- byId.get — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:85](<../../../../../../scripts/code-atlas/graphs.cjs#L85>)
+- byId.get — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:86](<../../../../../../scripts/code-atlas/graphs.cjs#L86>)
+- Number — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:90](<../../../../../../scripts/code-atlas/graphs.cjs#L90>)
+- Number — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:90](<../../../../../../scripts/code-atlas/graphs.cjs#L90>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-70a5c3e8e545db84"></a>
+<a id="s-8f1cf0e19d4b0ea8"></a>
 
-## selectCallEdges.&lt;anonymous@135:15&gt;
+## selectCallEdges.&lt;anonymous@126:15&gt;
 
-[scripts/code-atlas/graphs.cjs:135](<../../../../../../scripts/code-atlas/graphs.cjs#L135>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/code-atlas/graphs.cjs:126](<../../../../../../scripts/code-atlas/graphs.cjs#L126>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -482,18 +482,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- byId.get — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:136](<../../../../../../scripts/code-atlas/graphs.cjs#L136>)
-- byId.get — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:137](<../../../../../../scripts/code-atlas/graphs.cjs#L137>)
+- byId.get — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:127](<../../../../../../scripts/code-atlas/graphs.cjs#L127>)
+- byId.get — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:128](<../../../../../../scripts/code-atlas/graphs.cjs#L128>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-8931a93ae852db29"></a>
+<a id="s-ba6c150a07457035"></a>
 
-## selectCallEdges.&lt;anonymous@147:13&gt;
+## selectCallEdges.&lt;anonymous@138:13&gt;
 
-[scripts/code-atlas/graphs.cjs:147](<../../../../../../scripts/code-atlas/graphs.cjs#L147>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/code-atlas/graphs.cjs:138](<../../../../../../scripts/code-atlas/graphs.cjs#L138>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -510,7 +510,7 @@ Returns: 0 &#124; 1 &#124; -1 (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [compare](<analyze.cjs.md#s-0f547bdcda50a0a0>) — [scripts/code-atlas/graphs.cjs:148](<../../../../../../scripts/code-atlas/graphs.cjs#L148>)
+- [compare](<analyze.cjs.md#s-0f547bdcda50a0a0>) — [scripts/code-atlas/graphs.cjs:139](<../../../../../../scripts/code-atlas/graphs.cjs#L139>)
 
 **Called by (statically resolved):**
 
@@ -518,20 +518,20 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 4.
 
-- byId.get — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:149](<../../../../../../scripts/code-atlas/graphs.cjs#L149>)
-- byId.get — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:149](<../../../../../../scripts/code-atlas/graphs.cjs#L149>)
-- byId.get — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:150](<../../../../../../scripts/code-atlas/graphs.cjs#L150>)
-- byId.get — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:150](<../../../../../../scripts/code-atlas/graphs.cjs#L150>)
+- byId.get — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:140](<../../../../../../scripts/code-atlas/graphs.cjs#L140>)
+- byId.get — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:140](<../../../../../../scripts/code-atlas/graphs.cjs#L140>)
+- byId.get — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:141](<../../../../../../scripts/code-atlas/graphs.cjs#L141>)
+- byId.get — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:141](<../../../../../../scripts/code-atlas/graphs.cjs#L141>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-93adb049c008bf52"></a>
+<a id="s-3a0a7b8834ba1aa4"></a>
 
 ## callSvg
 
-[scripts/code-atlas/graphs.cjs:169](<../../../../../../scripts/code-atlas/graphs.cjs#L169>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/code-atlas/graphs.cjs:160](<../../../../../../scripts/code-atlas/graphs.cjs#L160>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 Renders actual symbol pairs as a readable call graph excerpt, linking every node to its complete caller/callee page.
 
@@ -554,32 +554,32 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [render](<render.cjs.md#s-795102933500a447>) — [scripts/code-atlas/render.cjs:625](<../../../../../../scripts/code-atlas/render.cjs#L625>)
+- [render](<render.cjs.md#s-3ce6b06b955629ed>) — [scripts/code-atlas/render.cjs:611](<../../../../../../scripts/code-atlas/render.cjs#L611>)
 
 Unresolved / external call sites: 6.
 
-- Map — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:170](<../../../../../../scripts/code-atlas/graphs.cjs#L170>)
-- data.symbols.map — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:170](<../../../../../../scripts/code-atlas/graphs.cjs#L170>)
-- Math.max — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:171](<../../../../../../scripts/code-atlas/graphs.cjs#L171>)
-- edges.forEach — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:182](<../../../../../../scripts/code-atlas/graphs.cjs#L182>)
-- parts.push — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:194](<../../../../../../scripts/code-atlas/graphs.cjs#L194>)
-- parts.join — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:195](<../../../../../../scripts/code-atlas/graphs.cjs#L195>)
+- Map — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:161](<../../../../../../scripts/code-atlas/graphs.cjs#L161>)
+- data.symbols.map — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:161](<../../../../../../scripts/code-atlas/graphs.cjs#L161>)
+- Math.max — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:162](<../../../../../../scripts/code-atlas/graphs.cjs#L162>)
+- edges.forEach — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:173](<../../../../../../scripts/code-atlas/graphs.cjs#L173>)
+- parts.push — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:185](<../../../../../../scripts/code-atlas/graphs.cjs#L185>)
+- parts.join — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:186](<../../../../../../scripts/code-atlas/graphs.cjs#L186>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-cadbf1e4e18562e9"></a>
+<a id="s-8ee19e3a091543b3"></a>
 
-## callSvg.&lt;anonymous@170:41&gt;
+## callSvg.&lt;anonymous@161:41&gt;
 
-[scripts/code-atlas/graphs.cjs:170](<../../../../../../scripts/code-atlas/graphs.cjs#L170>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/code-atlas/graphs.cjs:161](<../../../../../../scripts/code-atlas/graphs.cjs#L161>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [callSvg](<graphs.cjs.md#s-93adb049c008bf52>).
+Lexical owner: [callSvg](<graphs.cjs.md#s-3a0a7b8834ba1aa4>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -602,17 +602,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-3a1b1a1b8f49abf4"></a>
+<a id="s-7f414df956a95ab4"></a>
 
-## callSvg.&lt;anonymous@182:17&gt;
+## callSvg.&lt;anonymous@173:17&gt;
 
-[scripts/code-atlas/graphs.cjs:182](<../../../../../../scripts/code-atlas/graphs.cjs#L182>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/code-atlas/graphs.cjs:173](<../../../../../../scripts/code-atlas/graphs.cjs#L173>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [callSvg](<graphs.cjs.md#s-93adb049c008bf52>).
+Lexical owner: [callSvg](<graphs.cjs.md#s-3a0a7b8834ba1aa4>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -631,26 +631,26 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 4.
 
-- &#91;byId.get(edge.from), byId.get(edge.to)&#93;.forEach — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:184](<../../../../../../scripts/code-atlas/graphs.cjs#L184>)
-- byId.get — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:184](<../../../../../../scripts/code-atlas/graphs.cjs#L184>)
-- byId.get — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:184](<../../../../../../scripts/code-atlas/graphs.cjs#L184>)
-- parts.push — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:190](<../../../../../../scripts/code-atlas/graphs.cjs#L190>)
+- &#91;byId.get(edge.from), byId.get(edge.to)&#93;.forEach — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:175](<../../../../../../scripts/code-atlas/graphs.cjs#L175>)
+- byId.get — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:175](<../../../../../../scripts/code-atlas/graphs.cjs#L175>)
+- byId.get — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:175](<../../../../../../scripts/code-atlas/graphs.cjs#L175>)
+- parts.push — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:181](<../../../../../../scripts/code-atlas/graphs.cjs#L181>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-342e1b069689b4f1"></a>
+<a id="s-bd4adf07f479cd0a"></a>
 
-## callSvg.&lt;anonymous@182:17&gt;.&lt;anonymous@184:54&gt;
+## callSvg.&lt;anonymous@173:17&gt;.&lt;anonymous@175:54&gt;
 
-[scripts/code-atlas/graphs.cjs:184](<../../../../../../scripts/code-atlas/graphs.cjs#L184>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/code-atlas/graphs.cjs:175](<../../../../../../scripts/code-atlas/graphs.cjs#L175>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [callSvg.&lt;anonymous@182:17&gt;](<graphs.cjs.md#s-3a1b1a1b8f49abf4>).
+Lexical owner: [callSvg.&lt;anonymous@173:17&gt;](<graphs.cjs.md#s-7f414df956a95ab4>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -661,9 +661,9 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [xml](<graphs.cjs.md#s-e5d20f92d62851ad>) — [scripts/code-atlas/graphs.cjs:187](<../../../../../../scripts/code-atlas/graphs.cjs#L187>)
-- [xml](<graphs.cjs.md#s-e5d20f92d62851ad>) — [scripts/code-atlas/graphs.cjs:187](<../../../../../../scripts/code-atlas/graphs.cjs#L187>)
-- [xml](<graphs.cjs.md#s-e5d20f92d62851ad>) — [scripts/code-atlas/graphs.cjs:187](<../../../../../../scripts/code-atlas/graphs.cjs#L187>)
+- [xml](<graphs.cjs.md#s-e5d20f92d62851ad>) — [scripts/code-atlas/graphs.cjs:178](<../../../../../../scripts/code-atlas/graphs.cjs#L178>)
+- [xml](<graphs.cjs.md#s-e5d20f92d62851ad>) — [scripts/code-atlas/graphs.cjs:178](<../../../../../../scripts/code-atlas/graphs.cjs#L178>)
+- [xml](<graphs.cjs.md#s-e5d20f92d62851ad>) — [scripts/code-atlas/graphs.cjs:178](<../../../../../../scripts/code-atlas/graphs.cjs#L178>)
 
 **Called by (statically resolved):**
 
@@ -671,8 +671,8 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- parts.push — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:186](<../../../../../../scripts/code-atlas/graphs.cjs#L186>)
-- symbol.qualifiedName.slice — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:187](<../../../../../../scripts/code-atlas/graphs.cjs#L187>)
+- parts.push — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:177](<../../../../../../scripts/code-atlas/graphs.cjs#L177>)
+- symbol.qualifiedName.slice — external-or-dynamic-dispatch; [scripts/code-atlas/graphs.cjs:178](<../../../../../../scripts/code-atlas/graphs.cjs#L178>)
 
 **Related tests / acceptance harnesses:**
 

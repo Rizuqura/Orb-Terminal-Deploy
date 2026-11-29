@@ -44,13 +44,6 @@ async function main() {
       const require = process
         .getBuiltinModule("node:module")
         .createRequire(repository + "/package.json");
-      globalThis.identityExecutions = 0;
-      require(
-        repository + "/electron/financial-service.cjs",
-      ).financialService.get = async () => {
-        globalThis.identityExecutions++;
-        throw Error("Provider execution is forbidden in inspector acceptance.");
-      };
       clipboard.writeText = (value) => {
         globalThis.identityCopiedText = value;
       };
@@ -84,7 +77,7 @@ async function main() {
         ).saveKnowledgeIndex(
           root,
           id,
-          '# About\nsource: identity-profile.md\n# Financials\nsource: yahooFinancials("2330.TW")',
+          "# About\nsource: identity-profile.md",
           null,
           true,
         );
@@ -164,7 +157,7 @@ async function main() {
       .getByRole("button", { name: "Generate Backend Identity", exact: true })
       .click();
     await inspector
-      .getByText("Backend identity generated. No capability was executed.", {
+      .getByText("Backend Identity generated. No operations were executed.", {
         exact: true,
       })
       .waitFor();
@@ -196,7 +189,7 @@ async function main() {
       await inspector.locator(".identity-json").innerText(),
       /"type": "output"/,
     );
-    assert.equal(await app.evaluate(() => globalThis.identityExecutions), 0);
+    assert.deepEqual(first.manifest.capabilities, []);
     await inspector
       .getByRole("button", { name: "Copy identity", exact: true })
       .click();
@@ -232,7 +225,7 @@ async function main() {
       .click();
     await inspector
       .locator(".identity-json")
-      .filter({ hasText: "provider:yahoo-finance:read" })
+      .filter({ hasText: "[]" })
       .waitFor();
     assert.equal(
       await inspector.getByRole("button", { name: /Execute/ }).count(),
@@ -292,7 +285,7 @@ async function main() {
       .getByRole("button", { name: "Regenerate Backend Identity", exact: true })
       .click();
     await inspector
-      .getByText("Backend identity generated. No capability was executed.", {
+      .getByText("Backend Identity generated. No operations were executed.", {
         exact: true,
       })
       .waitFor();
@@ -308,7 +301,7 @@ async function main() {
       current.manifest.identityVersion,
       first.manifest.identityVersion,
     );
-    assert.equal(await app.evaluate(() => globalThis.identityExecutions), 0);
+    assert.deepEqual(current.manifest.capabilities, []);
     await fs.writeFile(file, original + "\n# " + "x".repeat(513) + "\n");
     await inspector
       .getByRole("button", { name: "Regenerate Backend Identity", exact: true })
@@ -342,7 +335,7 @@ async function main() {
       .getByRole("button", { name: "Regenerate Backend Identity", exact: true })
       .click();
     await inspector
-      .getByText("Backend identity generated. No capability was executed.", {
+      .getByText("Backend Identity generated. No operations were executed.", {
         exact: true,
       })
       .waitFor();

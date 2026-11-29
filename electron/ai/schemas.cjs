@@ -17,7 +17,7 @@ const providerId = z.enum([
 ]);
 const credentialInput = z
   .object({
-    providerId: z.enum(["gemini", "nvidia", "openrouter", "litellm"]),
+    providerId: z.enum(["gemini", "nvidia", "openrouter"]),
     apiKey: z
       .string()
       .trim()
@@ -29,7 +29,7 @@ const credentialInput = z
   .strict();
 const credentialProvider = z
   .object({
-    providerId: z.enum(["gemini", "nvidia", "openrouter", "litellm"]),
+    providerId: z.enum(["gemini", "nvidia", "openrouter"]),
   })
   .strict();
 /** Validates supported credential operations with content-free errors; retired infrastructure credentials cannot be configured. */
@@ -38,9 +38,7 @@ function parseCredential(input) {
     credentialInput,
     input,
     "MODEL_INVALID_REQUEST",
-    input?.providerId === "litellm"
-      ? "Enter the complete local LiteLLM gateway key without quotes or spaces."
-      : input?.providerId === "openrouter"
+    input?.providerId === "openrouter"
         ? "Enter the complete OpenRouter API key without quotes or spaces."
         : input?.providerId === "nvidia"
           ? "Enter the complete NVIDIA API key without quotes or spaces."

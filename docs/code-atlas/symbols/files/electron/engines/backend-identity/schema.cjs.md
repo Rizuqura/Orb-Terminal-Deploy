@@ -1,6 +1,6 @@
 # electron/engines/backend-identity/schema.cjs: symbols
 
-[Atlas](<../../../../../README.md>) / [Backend Identity Engine](<../../../../../modules/identity.md>) / [electron/engines/backend-identity/schema.cjs:1](<../../../../../../../electron/engines/backend-identity/schema.cjs#L1>)
+[Atlas](<../../../../../README.md>) / [Backend Identity](<../../../../../modules/identity.md>) / [electron/engines/backend-identity/schema.cjs:1](<../../../../../../../electron/engines/backend-identity/schema.cjs#L1>)
 
 Compiler-inferred contracts exclude external/global types. No static relationship establishes execution, authorization or coverage.
 
@@ -24,7 +24,7 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 
 ## electron/engines/backend-identity/schema.cjs
 
-[electron/engines/backend-identity/schema.cjs:1](<../../../../../../../electron/engines/backend-identity/schema.cjs#L1>) · Module · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/schema.cjs:1](<../../../../../../../electron/engines/backend-identity/schema.cjs#L1>) · Module · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Source-file initialization scope; call edges here describe top-level expressions.
 
@@ -48,13 +48,13 @@ Unresolved / external call sites: 4.
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:22](<../../../../../../../electron/backend-identity.test.cjs#L22>) — file-import-only; coverage not established.
-- [electron/backend-identity.test.cjs:35](<../../../../../../../electron/backend-identity.test.cjs#L35>) — file-import-only; coverage not established.
+- [electron/backend-identity.test.cjs:34](<../../../../../../../electron/backend-identity.test.cjs#L34>) — file-import-only; coverage not established.
 
 <a id="s-1bfe98485f0c4d72"></a>
 
 ## id
 
-[electron/engines/backend-identity/schema.cjs:13](<../../../../../../../electron/engines/backend-identity/schema.cjs#L13>) · SchemaBinding · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/schema.cjs:13](<../../../../../../../electron/engines/backend-identity/schema.cjs#L13>) · SchemaBinding · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -80,13 +80,13 @@ Unresolved / external call sites: 2.
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:22](<../../../../../../../electron/backend-identity.test.cjs#L22>) — file-import-only; coverage not established.
-- [electron/backend-identity.test.cjs:35](<../../../../../../../electron/backend-identity.test.cjs#L35>) — file-import-only; coverage not established.
+- [electron/backend-identity.test.cjs:34](<../../../../../../../electron/backend-identity.test.cjs#L34>) — file-import-only; coverage not established.
 
 <a id="s-d1d72cee1bd5a7d9"></a>
 
 ## hash
 
-[electron/engines/backend-identity/schema.cjs:14](<../../../../../../../electron/engines/backend-identity/schema.cjs#L14>) · SchemaBinding · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/schema.cjs:14](<../../../../../../../electron/engines/backend-identity/schema.cjs#L14>) · SchemaBinding · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -112,13 +112,13 @@ Unresolved / external call sites: 2.
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:22](<../../../../../../../electron/backend-identity.test.cjs#L22>) — file-import-only; coverage not established.
-- [electron/backend-identity.test.cjs:35](<../../../../../../../electron/backend-identity.test.cjs#L35>) — file-import-only; coverage not established.
+- [electron/backend-identity.test.cjs:34](<../../../../../../../electron/backend-identity.test.cjs#L34>) — file-import-only; coverage not established.
 
 <a id="s-deebf62f18607b91"></a>
 
 ## sourceId
 
-[electron/engines/backend-identity/schema.cjs:15](<../../../../../../../electron/engines/backend-identity/schema.cjs#L15>) · SchemaBinding · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/schema.cjs:15](<../../../../../../../electron/engines/backend-identity/schema.cjs#L15>) · SchemaBinding · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -145,13 +145,13 @@ Unresolved / external call sites: 3.
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:22](<../../../../../../../electron/backend-identity.test.cjs#L22>) — file-import-only; coverage not established.
-- [electron/backend-identity.test.cjs:35](<../../../../../../../electron/backend-identity.test.cjs#L35>) — file-import-only; coverage not established.
+- [electron/backend-identity.test.cjs:34](<../../../../../../../electron/backend-identity.test.cjs#L34>) — file-import-only; coverage not established.
 
 <a id="s-1fd2e5bacacc138b"></a>
 
 ## connectionSchema
 
-[electron/engines/backend-identity/schema.cjs:16](<../../../../../../../electron/engines/backend-identity/schema.cjs#L16>) · SchemaBinding · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/schema.cjs:16](<../../../../../../../electron/engines/backend-identity/schema.cjs#L16>) · SchemaBinding · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -184,13 +184,13 @@ Unresolved / external call sites: 12.
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:22](<../../../../../../../electron/backend-identity.test.cjs#L22>) — file-import-only; coverage not established.
-- [electron/backend-identity.test.cjs:35](<../../../../../../../electron/backend-identity.test.cjs#L35>) — file-import-only; coverage not established.
+- [electron/backend-identity.test.cjs:34](<../../../../../../../electron/backend-identity.test.cjs#L34>) — file-import-only; coverage not established.
 
 <a id="s-d9f24fb24a86fa17"></a>
 
 ## chunkReference
 
-[electron/engines/backend-identity/schema.cjs:30](<../../../../../../../electron/engines/backend-identity/schema.cjs#L30>) · SchemaBinding · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/schema.cjs:30](<../../../../../../../electron/engines/backend-identity/schema.cjs#L30>) · SchemaBinding · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -223,13 +223,13 @@ Unresolved / external call sites: 23.
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:22](<../../../../../../../electron/backend-identity.test.cjs#L22>) — file-import-only; coverage not established.
-- [electron/backend-identity.test.cjs:35](<../../../../../../../electron/backend-identity.test.cjs#L35>) — file-import-only; coverage not established.
+- [electron/backend-identity.test.cjs:34](<../../../../../../../electron/backend-identity.test.cjs#L34>) — file-import-only; coverage not established.
 
 <a id="s-48c4773c98dcb0b6"></a>
 
 ## chunkSchema
 
-[electron/engines/backend-identity/schema.cjs:46](<../../../../../../../electron/engines/backend-identity/schema.cjs#L46>) · SchemaBinding · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/schema.cjs:46](<../../../../../../../electron/engines/backend-identity/schema.cjs#L46>) · SchemaBinding · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -258,13 +258,13 @@ Unresolved / external call sites: 5.
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:22](<../../../../../../../electron/backend-identity.test.cjs#L22>) — file-import-only; coverage not established.
-- [electron/backend-identity.test.cjs:35](<../../../../../../../electron/backend-identity.test.cjs#L35>) — file-import-only; coverage not established.
+- [electron/backend-identity.test.cjs:34](<../../../../../../../electron/backend-identity.test.cjs#L34>) — file-import-only; coverage not established.
 
 <a id="s-a34443dcbf098579"></a>
 
 ## sourceSchema
 
-[electron/engines/backend-identity/schema.cjs:52](<../../../../../../../electron/engines/backend-identity/schema.cjs#L52>) · SchemaBinding · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/schema.cjs:52](<../../../../../../../electron/engines/backend-identity/schema.cjs#L52>) · SchemaBinding · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -297,13 +297,13 @@ Unresolved / external call sites: 17.
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:22](<../../../../../../../electron/backend-identity.test.cjs#L22>) — file-import-only; coverage not established.
-- [electron/backend-identity.test.cjs:35](<../../../../../../../electron/backend-identity.test.cjs#L35>) — file-import-only; coverage not established.
+- [electron/backend-identity.test.cjs:34](<../../../../../../../electron/backend-identity.test.cjs#L34>) — file-import-only; coverage not established.
 
 <a id="s-536b8e5354ed62f7"></a>
 
 ## capabilitySchema
 
-[electron/engines/backend-identity/schema.cjs:74](<../../../../../../../electron/engines/backend-identity/schema.cjs#L74>) · SchemaBinding · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/schema.cjs:74](<../../../../../../../electron/engines/backend-identity/schema.cjs#L74>) · SchemaBinding · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -336,13 +336,13 @@ Unresolved / external call sites: 20.
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:22](<../../../../../../../electron/backend-identity.test.cjs#L22>) — file-import-only; coverage not established.
-- [electron/backend-identity.test.cjs:35](<../../../../../../../electron/backend-identity.test.cjs#L35>) — file-import-only; coverage not established.
+- [electron/backend-identity.test.cjs:34](<../../../../../../../electron/backend-identity.test.cjs#L34>) — file-import-only; coverage not established.
 
 <a id="s-fe81b4b135922b2c"></a>
 
 ## logSchema
 
-[electron/engines/backend-identity/schema.cjs:94](<../../../../../../../electron/engines/backend-identity/schema.cjs#L94>) · SchemaBinding · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/schema.cjs:94](<../../../../../../../electron/engines/backend-identity/schema.cjs#L94>) · SchemaBinding · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -374,13 +374,13 @@ Unresolved / external call sites: 8.
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:22](<../../../../../../../electron/backend-identity.test.cjs#L22>) — file-import-only; coverage not established.
-- [electron/backend-identity.test.cjs:35](<../../../../../../../electron/backend-identity.test.cjs#L35>) — file-import-only; coverage not established.
+- [electron/backend-identity.test.cjs:34](<../../../../../../../electron/backend-identity.test.cjs#L34>) — file-import-only; coverage not established.
 
 <a id="s-19a6d9f8e49548b2"></a>
 
 ## manifestSchema
 
-[electron/engines/backend-identity/schema.cjs:106](<../../../../../../../electron/engines/backend-identity/schema.cjs#L106>) · SchemaBinding · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/schema.cjs:106](<../../../../../../../electron/engines/backend-identity/schema.cjs#L106>) · SchemaBinding · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -413,13 +413,13 @@ Unresolved / external call sites: 65.
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:22](<../../../../../../../electron/backend-identity.test.cjs#L22>) — file-import-only; coverage not established.
-- [electron/backend-identity.test.cjs:35](<../../../../../../../electron/backend-identity.test.cjs#L35>) — file-import-only; coverage not established.
+- [electron/backend-identity.test.cjs:34](<../../../../../../../electron/backend-identity.test.cjs#L34>) — file-import-only; coverage not established.
 
 <a id="s-84a403b736f4ea23"></a>
 
 ## manifestSchema.&lt;anonymous@198:16&gt;
 
-[electron/engines/backend-identity/schema.cjs:198](<../../../../../../../electron/engines/backend-identity/schema.cjs#L198>) · ArrowFunction · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/schema.cjs:198](<../../../../../../../electron/engines/backend-identity/schema.cjs#L198>) · ArrowFunction · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -453,13 +453,13 @@ Unresolved / external call sites: 5.
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:22](<../../../../../../../electron/backend-identity.test.cjs#L22>) — file-import-only; coverage not established.
-- [electron/backend-identity.test.cjs:35](<../../../../../../../electron/backend-identity.test.cjs#L35>) — file-import-only; coverage not established.
+- [electron/backend-identity.test.cjs:34](<../../../../../../../electron/backend-identity.test.cjs#L34>) — file-import-only; coverage not established.
 
 <a id="s-8316a9ba320bcd76"></a>
 
 ## digest
 
-[electron/engines/backend-identity/schema.cjs:240](<../../../../../../../electron/engines/backend-identity/schema.cjs#L240>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/schema.cjs:240](<../../../../../../../electron/engines/backend-identity/schema.cjs#L240>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Hashes bytes or canonical caller-ordered structured data without retaining source text in manifests.
 
@@ -492,4 +492,4 @@ Unresolved / external call sites: 5.
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:22](<../../../../../../../electron/backend-identity.test.cjs#L22>) — file-import-only; coverage not established.
-- [electron/backend-identity.test.cjs:35](<../../../../../../../electron/backend-identity.test.cjs#L35>) — file-import-only; coverage not established.
+- [electron/backend-identity.test.cjs:34](<../../../../../../../electron/backend-identity.test.cjs#L34>) — file-import-only; coverage not established.

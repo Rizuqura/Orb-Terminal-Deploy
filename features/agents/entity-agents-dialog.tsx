@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import { useEffect, useRef, useState } from "react";
 import type { AgentConfig } from "../../types/ai";
 import type {
@@ -29,7 +29,6 @@ export function EntityAgentsDialog({
   const lock = useRef(false);
   const creationAttempt = useRef<{ name: string; id: string } | null>(null);
   const sendAttempt = useRef<{ message: string; id: string } | null>(null);
-  const manualRequests = useRef(new Map<string, string>());
   const [agents, setAgents] = useState<AgentConfig[]>([]);
   const [assignments, setAssignments] = useState<AgentAssignment[]>([]);
   const [selectedAgent, setSelectedAgent] = useState("");
@@ -38,8 +37,6 @@ export function EntityAgentsDialog({
   const [error, setError] = useState("");
   const [state, setState] = useState<EntityAgentState | null>(null);
   const [draft, setDraft] = useState("");
-  const [toolStatus, setToolStatus] = useState("");
-  const [toolResult, setToolResult] = useState<unknown>();
   const api = window.orbistryDesktop!.ai;
   useEffect(() => {
     const element = dialog.current!;
@@ -130,7 +127,7 @@ export function EntityAgentsDialog({
         </button>
       </header>
       {error && <p role="alert">{error}</p>}
-      {busy && <p role="status">Processing agent request…</p>}
+      {busy && <p role="status">Processing agent requestâ€¦</p>}
       {state ? (
         <section aria-label="Direct agent chat">
           <header>
@@ -143,20 +140,18 @@ export function EntityAgentsDialog({
               onClick={() => {
                 setState(null);
                 setDraft("");
-                setToolResult(undefined);
-                setToolStatus("");
               }}
             >
               Manage Assigned Agents
             </button>
           </header>
           <p data-chat-entity={state.context.entity.id}>
-            Assigned entity {state.context.entity.name} ·{" "}
+            Assigned entity {state.context.entity.name} Â·{" "}
             {state.context.entity.id}
           </p>
           <p>
-            Backend Identity {state.context.identityStatus} ·{" "}
-            {state.context.knowledge?.chunkCount ?? 0} indexed chunks ·{" "}
+            Backend Identity {state.context.identityStatus} Â·{" "}
+            {state.context.knowledge?.chunkCount ?? 0} indexed chunks Â·{" "}
             {state.context.referenceOnlyCount} reference-only sources
           </p>
           <p>
@@ -172,59 +167,6 @@ export function EntityAgentsDialog({
           >
             Open Workbench
           </button>
-          {state.session.requests
-            .filter((request) => request.status === "awaiting-approval")
-            .map((request) => (
-              <section
-                className="entity-agent-request"
-                key={request.id}
-                data-request-id={request.id}
-                aria-label="Engine approval request"
-              >
-                <strong>
-                  Approval required for {request.engineId} / {request.operation}{" "}
-                  · {request.symbol ?? "entity source"}
-                </strong>
-                <p>
-                  Parameters {JSON.stringify(request.parameters)} · expires{" "}
-                  {request.expiresAt}
-                </p>
-                <button
-                  disabled={busy || Date.parse(request.expiresAt) <= Date.now()}
-                  onClick={() =>
-                    void perform(async () => {
-                      const next = await api.decideEntityAgentRequest({
-                        vaultPath,
-                        assignmentId: state.assignment.id,
-                        requestId: request.id,
-                        approved: true,
-                      });
-                      setState(next);
-                      setToolResult(next.toolResult);
-                    })
-                  }
-                >
-                  Approve request
-                </button>
-                <button
-                  disabled={busy}
-                  onClick={() =>
-                    void perform(async () => {
-                      setState(
-                        await api.decideEntityAgentRequest({
-                          vaultPath,
-                          assignmentId: state.assignment.id,
-                          requestId: request.id,
-                          approved: false,
-                        }),
-                      );
-                    })
-                  }
-                >
-                  Cancel request
-                </button>
-              </section>
-            ))}
           {!state.providerConfigured && !state.session.error && (
             <p role="status">
               LLM provider is not configured. Select an available model in
@@ -270,14 +212,14 @@ export function EntityAgentsDialog({
                     <summary>Retrieved evidence</summary>
                     {message.references.map((reference) => (
                       <p key={reference.chunkId}>
-                        {reference.sourceId} · lines {reference.startLine}–
-                        {reference.endLine} ·{" "}
+                        {reference.sourceId} Â· lines {reference.startLine}â€“
+                        {reference.endLine} Â·{" "}
                         {reference.headingPath.join(" / ")}
                         <br />
                         <small>
-                          Chunk {reference.chunkId} · source version{" "}
-                          {reference.sourceVersion} · hash{" "}
-                          {reference.contentHash} · {reference.trust}
+                          Chunk {reference.chunkId} Â· source version{" "}
+                          {reference.sourceVersion} Â· hash{" "}
+                          {reference.contentHash} Â· {reference.trust}
                         </small>
                       </p>
                     ))}
@@ -302,7 +244,6 @@ export function EntityAgentsDialog({
                     requestId: sendAttempt.current.id,
                   });
                   setState(next);
-                  setToolResult(next.toolResult);
                   setDraft("");
                   sendAttempt.current = null;
                 });
@@ -320,170 +261,7 @@ export function EntityAgentsDialog({
             </label>
             <button disabled={busy || !draft.trim()}>Send message</button>
           </form>
-          <section aria-label="Assignment engine availability">
-            <h3>Available engines</h3>
-            {!!state.context.engines.length && (
-              <p>
-                Capabilities reflect the applied entity index. Provider
-                availability is checked during approved execution.
-              </p>
-            )}
-            {!state.context.engines.length && (
-              <p>
-                Connect Engine nodes in the Workbench and Save & apply to expose
-                capabilities.
-              </p>
-            )}
-            {state.context.engines.map((engine) => (
-              <div
-                className="entity-agent-engine"
-                key={engine.nodeId}
-                data-engine-node={engine.nodeId}
-              >
-                <strong>
-                  {engine.engineId} / {engine.operation}
-                </strong>
-                <small>{engine.nodeId}</small>
-                <p>
-                  {engine.registered ? "Registered" : "Unregistered"} ·{" "}
-                  {engine.configured ? "Configured" : "Unconfigured"} ·{" "}
-                  {engine.enabled ? "Enabled" : "Disabled"} ·{" "}
-                  {engine.authorization}
-                </p>
-                <p>{engine.reason}</p>
-                <small>
-                  Provider check {engine.health.status}
-                  {engine.health.checkedAt
-                    ? ` · ${engine.health.checkedAt}`
-                    : ""}
-                </small>
-                <small>
-                  Last execution{" "}
-                  {state.session.executions.findLast(
-                    (execution) => execution.nodeId === engine.nodeId,
-                  )?.status ?? "none"}
-                </small>
-                {engine.capabilities.map((capability) => (
-                  <button
-                    key={capability.capabilityId}
-                    disabled={
-                      busy ||
-                      capability.availability !== "configured" ||
-                      !engine.enabled
-                    }
-                    onClick={() =>
-                      void perform(async () => {
-                        setToolResult(undefined);
-                        setToolStatus(
-                          `Running ${engine.engineId} / ${engine.operation}`,
-                        );
-                        try {
-                          const key = `${engine.nodeId}:${capability.capabilityId}`;
-                          const requestId =
-                            manualRequests.current.get(key) ??
-                            crypto.randomUUID();
-                          manualRequests.current.set(key, requestId);
-                          const proposal = await api.proposeEntityAgent({
-                            vaultPath,
-                            assignmentId: state.assignment.id,
-                            nodeId: engine.nodeId,
-                            capabilityId: capability.capabilityId,
-                            requestId,
-                          });
-                          const next = await api.decideEntityAgentRequest({
-                            vaultPath,
-                            assignmentId: state.assignment.id,
-                            requestId: proposal.id,
-                            approved: true,
-                          });
-                          setState(next);
-                          setToolResult(next.toolResult);
-                          const receipt = next.session.requests.find(
-                            (request) => request.id === proposal.id,
-                          );
-                          setToolStatus(
-                            `${receipt?.status ?? "unknown"} · execution ${receipt?.executionId ?? "unavailable"}`,
-                          );
-                          manualRequests.current.delete(key);
-                        } catch (error) {
-                          setToolStatus("Execution failed");
-                          throw error;
-                        }
-                      })
-                    }
-                  >
-                    {engine.permissionPolicy === "read-only-auto"
-                      ? "Run"
-                      : "Approve & run"}{" "}
-                    {capability.operation} ·{" "}
-                    {capability.symbol ?? "unconfigured"} ·{" "}
-                    {capability.sourceId}
-                  </button>
-                ))}
-              </div>
-            ))}
-            {toolStatus && <p role="status">{toolStatus}</p>}
-            {!!state.session.executions.length && (
-              <details>
-                <summary>Execution history</summary>
-                {state.session.executions.map((execution) => (
-                  <div key={execution.id}>
-                    {execution.engineId} / {execution.operation} ·{" "}
-                    {execution.status} · {execution.timestamp}
-                    <br />
-                    <small>
-                      {execution.id} · {execution.nodeId}
-                    </small>
-                    {execution.priceQuote && (
-                      <dl
-                        className="entity-agent-price"
-                        data-execution-id={execution.id}
-                      >
-                        <dt>
-                          {execution.priceQuote.symbol} · regular-session quote
-                        </dt>
-                        <dd>
-                          {execution.priceQuote.price}{" "}
-                          {execution.priceQuote.currency}
-                        </dd>
-                        <dt>Market timestamp</dt>
-                        <dd>{execution.priceQuote.marketTimestamp}</dd>
-                        <dt>Retrieved at</dt>
-                        <dd>{execution.priceQuote.retrievedAt}</dd>
-                        <dt>Source</dt>
-                        <dd>{execution.priceQuote.source}</dd>
-                        <dt>Reported delay</dt>
-                        <dd>
-                          {execution.priceQuote.delayMinutes === null
-                            ? "Unknown"
-                            : `${execution.priceQuote.delayMinutes} minutes`}
-                        </dd>
-                        <dt>Cache</dt>
-                        <dd>
-                          {execution.priceQuote.stale
-                            ? "Stale saved observation"
-                            : execution.priceQuote.cached
-                              ? "Cached observation"
-                              : "Fetched from provider"}
-                        </dd>
-                        {execution.priceQuote.warning && (
-                          <>
-                            <dt>Provider warning</dt>
-                            <dd>{execution.priceQuote.warning}</dd>
-                          </>
-                        )}
-                      </dl>
-                    )}
-                  </div>
-                ))}
-              </details>
-            )}
-            {toolResult !== undefined && (
-              <pre className="entity-agent-result">
-                {JSON.stringify(toolResult, null, 2)}
-              </pre>
-            )}
-          </section>
+
         </section>
       ) : (
         <>

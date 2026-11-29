@@ -1,8 +1,7 @@
 /** Purpose: provider-neutral experiment transport, no agent prompt translation or retries.
  * Inputs: text messages/generation settings/AbortSignal; outputs: normalized content/usage/finish.
- * Dependencies: existing secure HTTP request adapter; SSE parser below. Knobs: direct or loopback LiteLLM.
+ * Dependencies: registered provider adapters and the SSE parser below.
  * Failures: safe transport/schema errors, no raw provider body. Owner: backend. */
-const { OpenAIChatProvider } = require("../providers/openai-chat-provider.cjs");
 const { ModelRuntimeError } = require("../model-errors.cjs");
 const {
   z,
@@ -282,28 +281,9 @@ async function consumeCompletion(
 }
 
 /** Create an LLMClient for the explicitly permitted endpoint; provider keys stay in the main process. */
-function createLLMClient({ model, transport, config, registry, credentials }) {
+function createLLMClient({ model, config, registry }) {
   config = validateConfig(config);
-  if (transport === "litellm" && !config.gateway.enabled)
-    throw new ModelRuntimeError(
-      "MODEL_INVALID_REQUEST",
-      "Enable the authenticated local LiteLLM gateway first.",
-    );
-  const adapter =
-    transport === "litellm"
-      ? new OpenAIChatProvider(
-          { credentials },
-          {
-            providerId: "litellm",
-            label: "LiteLLM",
-            baseUrl: config.gateway.baseUrl,
-          },
-        )
-      : registry.providerFor(model.providerId);
-  const wireModel =
-    transport === "litellm"
-      ? `${model.providerId === "nvidia" ? "nvidia_nim" : "openrouter"}/${model.modelId}`
-      : model.modelId;
+  const adapter = registry.providerFor(model.providerId);
   return {
     /** Perform exactly one inference call with identical A/B messages and generation options. */
     async complete(request) {
@@ -316,14 +296,12 @@ function createLLMClient({ model, transport, config, registry, credentials }) {
           ? "max_completion_tokens"
           : "max_tokens";
       const body = {
-        model: wireModel,
+        model: model.modelId,
         messages: request.messages,
         temperature: g.temperature,
         [outputParameter]: g.maxOutputTokens,
         stream: g.streaming,
-        ...(transport === "direct"
-          ? adapter.generationParameters?.(model.modelId)
-          : {}),
+        ...(adapter.generationParameters?.(model.modelId) ?? {}),
         ...(g.format === "json"
           ? {
               response_format: g.jsonSchema
@@ -340,7 +318,7 @@ function createLLMClient({ model, transport, config, registry, credentials }) {
           : {}),
       };
       request.onStage?.("GATEWAY_REQUEST_STARTED", "ok");
-      request.onDiagnostic?.("GATEWAY_REQUEST_STARTED", { transport });
+      request.onDiagnostic?.("GATEWAY_REQUEST_STARTED", { transport: "direct" });
       request.onDiagnostic?.("GENERATION_SETTINGS_APPLIED", {
         wireStreaming: g.streaming,
         outputTokenCap: g.maxOutputTokens,
@@ -397,35 +375,8 @@ function createLLMClient({ model, transport, config, registry, credentials }) {
     },
   };
 }
-/** Authenticated, loopback-only liveness check; no provider inference or process startup. */
-async function gatewayHealth(config, credentials) {
-  validateConfig(config);
-  if (!config.gateway.enabled)
-    return {
-      status: "disabled",
-      pinnedVersion: config.gateway.version,
-      versionVerified: false,
-    };
-  const adapter = new OpenAIChatProvider(
-    { credentials },
-    {
-      providerId: "litellm",
-      label: "LiteLLM",
-      baseUrl: config.gateway.baseUrl.replace(/\/v1$/, ""),
-    },
-  );
-  await adapter.request("health/liveliness", {}, async () => true, {
-    timeoutMs: 3000,
-  });
-  return {
-    status: "reachable",
-    pinnedVersion: config.gateway.version,
-    versionVerified: false,
-  };
-}
 module.exports = {
   createLLMClient,
   consumeStream,
   consumeCompletion,
-  gatewayHealth,
 };

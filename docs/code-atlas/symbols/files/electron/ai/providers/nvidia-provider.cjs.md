@@ -36,7 +36,7 @@ Unresolved / external call sites: 2.
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/front-office-engine.test.cjs:206](<../../../../../../../electron/ai/front-office-engine.test.cjs#L206>) — file-import-only; coverage not established.
-- [electron/ai/front-office-evaluation.test.cjs:241](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L241>) — file-import-only; coverage not established.
+- [electron/ai/front-office-evaluation.test.cjs:200](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L200>) — file-import-only; coverage not established.
 - [electron/ai/providers/nvidia-provider.test.cjs:3](<../../../../../../../electron/ai/providers/nvidia-provider.test.cjs#L3>) — file-import-only; coverage not established.
 - [electron/ai/request-logger.test.cjs:11](<../../../../../../../electron/ai/request-logger.test.cjs#L11>) — file-import-only; coverage not established.
 
@@ -61,7 +61,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 **Called by (statically resolved):**
 
 - [&lt;anonymous@205:84&gt;](<../front-office-engine.test.cjs.md#s-6c9756f354f6eb43>) — [electron/ai/front-office-engine.test.cjs:216](<../../../../../../../electron/ai/front-office-engine.test.cjs#L216>)
-- [&lt;anonymous@237:5&gt;](<../front-office-evaluation.test.cjs.md#s-ef8fa49271a8596e>) — [electron/ai/front-office-evaluation.test.cjs:246](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L246>)
+- [&lt;anonymous@196:5&gt;](<../front-office-evaluation.test.cjs.md#s-af53a2d3ea01a8d7>) — [electron/ai/front-office-evaluation.test.cjs:205](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L205>)
 - [&lt;anonymous@12:90&gt;](<nvidia-provider.test.cjs.md#s-bea0482c481325a5>) — [electron/ai/providers/nvidia-provider.test.cjs:15](<../../../../../../../electron/ai/providers/nvidia-provider.test.cjs#L15>)
 - [&lt;anonymous@33:78&gt;](<nvidia-provider.test.cjs.md#s-9781ed750e46b4f4>) — [electron/ai/providers/nvidia-provider.test.cjs:35](<../../../../../../../electron/ai/providers/nvidia-provider.test.cjs#L35>)
 - [&lt;anonymous@53:79&gt;](<nvidia-provider.test.cjs.md#s-47435b23b8ee7bf0>) — [electron/ai/providers/nvidia-provider.test.cjs:63](<../../../../../../../electron/ai/providers/nvidia-provider.test.cjs#L63>)
@@ -82,9 +82,9 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 - [&lt;anonymous@154:111&gt;](<../request-logger.test.cjs.md#s-af56a97d64a0db63>) — [electron/ai/request-logger.test.cjs:212](<../../../../../../../electron/ai/request-logger.test.cjs#L212>)
 - [&lt;anonymous@256:103&gt;](<../request-logger.test.cjs.md#s-e5478e9c2abf934c>) — [electron/ai/request-logger.test.cjs:264](<../../../../../../../electron/ai/request-logger.test.cjs#L264>)
 - [&lt;anonymous@163:22&gt;](<../../main.cjs.md#s-2232a6bfcb723f81>) — [electron/main.cjs:226](<../../../../../../../electron/main.cjs#L226>)
-- [main](<../../../scripts/front-office-benchmark.cjs.md#s-8f8223991922089c>) — [scripts/front-office-benchmark.cjs:142](<../../../../../../../scripts/front-office-benchmark.cjs#L142>)
+- [main](<../../../scripts/front-office-benchmark.cjs.md#s-d442b73ca4bde2b7>) — [scripts/front-office-benchmark.cjs:138](<../../../../../../../scripts/front-office-benchmark.cjs#L138>)
 - [scripts/nvidia-thinking-probe-main.cjs](<../../../scripts/nvidia-thinking-probe-main.cjs.md#s-5c41525186c69ba8>) — [scripts/nvidia-thinking-probe-main.cjs:50](<../../../../../../../scripts/nvidia-thinking-probe-main.cjs#L50>)
-- [scripts/provider-rca-main.cjs](<../../../scripts/provider-rca-main.cjs.md#s-b21a107abae20886>) — [scripts/provider-rca-main.cjs:54](<../../../../../../../scripts/provider-rca-main.cjs#L54>)
+- [scripts/provider-rca-main.cjs](<../../../scripts/provider-rca-main.cjs.md#s-b21a107abae20886>) — [scripts/provider-rca-main.cjs:53](<../../../../../../../scripts/provider-rca-main.cjs#L53>)
 
 Unresolved / external call sites: 0.
 
@@ -92,7 +92,7 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/front-office-engine.test.cjs:216](<../../../../../../../electron/ai/front-office-engine.test.cjs#L216>) — static-call-site; coverage not established.
-- [electron/ai/front-office-evaluation.test.cjs:246](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L246>) — static-call-site; coverage not established.
+- [electron/ai/front-office-evaluation.test.cjs:205](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L205>) — static-call-site; coverage not established.
 - [electron/ai/providers/nvidia-provider.test.cjs:15](<../../../../../../../electron/ai/providers/nvidia-provider.test.cjs#L15>) — static-call-site; coverage not established.
 - [electron/ai/providers/nvidia-provider.test.cjs:35](<../../../../../../../electron/ai/providers/nvidia-provider.test.cjs#L35>) — static-call-site; coverage not established.
 - [electron/ai/providers/nvidia-provider.test.cjs:63](<../../../../../../../electron/ai/providers/nvidia-provider.test.cjs#L63>) — static-call-site; coverage not established.
@@ -113,7 +113,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/request-logger.test.cjs:212](<../../../../../../../electron/ai/request-logger.test.cjs#L212>) — static-call-site; coverage not established.
 - [electron/ai/request-logger.test.cjs:264](<../../../../../../../electron/ai/request-logger.test.cjs#L264>) — static-call-site; coverage not established.
 - [electron/ai/front-office-engine.test.cjs:206](<../../../../../../../electron/ai/front-office-engine.test.cjs#L206>) — file-import-only; coverage not established.
-- [electron/ai/front-office-evaluation.test.cjs:241](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L241>) — file-import-only; coverage not established.
+- [electron/ai/front-office-evaluation.test.cjs:200](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L200>) — file-import-only; coverage not established.
 - [electron/ai/providers/nvidia-provider.test.cjs:3](<../../../../../../../electron/ai/providers/nvidia-provider.test.cjs#L3>) — file-import-only; coverage not established.
 - [electron/ai/request-logger.test.cjs:11](<../../../../../../../electron/ai/request-logger.test.cjs#L11>) — file-import-only; coverage not established.
 
@@ -150,6 +150,6 @@ Unresolved / external call sites: 1.
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/front-office-engine.test.cjs:206](<../../../../../../../electron/ai/front-office-engine.test.cjs#L206>) — file-import-only; coverage not established.
-- [electron/ai/front-office-evaluation.test.cjs:241](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L241>) — file-import-only; coverage not established.
+- [electron/ai/front-office-evaluation.test.cjs:200](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L200>) — file-import-only; coverage not established.
 - [electron/ai/providers/nvidia-provider.test.cjs:3](<../../../../../../../electron/ai/providers/nvidia-provider.test.cjs#L3>) — file-import-only; coverage not established.
 - [electron/ai/request-logger.test.cjs:11](<../../../../../../../electron/ai/request-logger.test.cjs#L11>) — file-import-only; coverage not established.

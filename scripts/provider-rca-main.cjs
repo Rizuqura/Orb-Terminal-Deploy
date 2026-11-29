@@ -44,7 +44,6 @@ if (fs.existsSync(sourceFile)) {
       gemini: null,
       openrouter: encrypted.openrouter ?? null,
       nvidia: encrypted.nvidia ?? null,
-      litellm: encrypted.litellm ?? null,
     }),
   );
 }

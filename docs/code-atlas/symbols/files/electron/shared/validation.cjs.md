@@ -33,7 +33,7 @@ Unresolved / external call sites: 1.
 
 **Related tests / acceptance harnesses:**
 
-- [tests/integration/architecture-contract.test.cjs:229](<../../../../../../tests/integration/architecture-contract.test.cjs#L229>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:244](<../../../../../../tests/integration/architecture-contract.test.cjs#L244>) — file-import-only; coverage not established.
 
 <a id="s-f29367528a73f24d"></a>
 
@@ -64,7 +64,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [validateConstruction](<../ai/agents/agent-construction.cjs.md#s-818f4b1aaf6e1b48>) — [electron/ai/agents/agent-construction.cjs:225](<../../../../../../electron/ai/agents/agent-construction.cjs#L225>)
+- [validateConstruction](<../ai/agents/agent-construction.cjs.md#s-a6b2ba9ba7118c48>) — [electron/ai/agents/agent-construction.cjs:209](<../../../../../../electron/ai/agents/agent-construction.cjs#L209>)
 - [AgentStore.read.&lt;anonymous@151:7&gt;](<../ai/agents/agent-store.cjs.md#s-dd35e8ef3ae2c787>) — [electron/ai/agents/agent-store.cjs:152](<../../../../../../electron/ai/agents/agent-store.cjs#L152>)
 - [AgentStore.archive.&lt;anonymous@180:23&gt;.{ id }](<../ai/agents/agent-store.cjs.md#s-1224270a7b5fb39d>) — [electron/ai/agents/agent-store.cjs:181](<../../../../../../electron/ai/agents/agent-store.cjs#L181>)
 - [AgentStore.create.&lt;anonymous@194:23&gt;.patch](<../ai/agents/agent-store.cjs.md#s-462acc67e49dc642>) — [electron/ai/agents/agent-store.cjs:195](<../../../../../../electron/ai/agents/agent-store.cjs#L195>)
@@ -75,34 +75,23 @@ Returns: any (compiler-inferred). Implementation present.
 - [readFile](<../ai/agents/construction-context.cjs.md#s-92e0b43be6c8bdfa>) — [electron/ai/agents/construction-context.cjs:98](<../../../../../../electron/ai/agents/construction-context.cjs#L98>)
 - [readBinding](<../ai/agents/construction-context.cjs.md#s-54e70a99495cef66>) — [electron/ai/agents/construction-context.cjs:144](<../../../../../../electron/ai/agents/construction-context.cjs#L144>)
 - [validateConversation](<../ai/chat/conversation-store.cjs.md#s-8fcc95a0b5a57e3e>) — [electron/ai/chat/conversation-store.cjs:31](<../../../../../../electron/ai/chat/conversation-store.cjs#L31>)
-- [validateConversation](<../ai/chat/conversation-store.cjs.md#s-8fcc95a0b5a57e3e>) — [electron/ai/chat/conversation-store.cjs:94](<../../../../../../electron/ai/chat/conversation-store.cjs#L94>)
-- [validateConversation](<../ai/chat/conversation-store.cjs.md#s-8fcc95a0b5a57e3e>) — [electron/ai/chat/conversation-store.cjs:142](<../../../../../../electron/ai/chat/conversation-store.cjs#L142>)
-- [runTrigger](<../ai/chronoz-adapter.cjs.md#s-9a8362270da4fd67>) — [electron/ai/chronoz-adapter.cjs:158](<../../../../../../electron/ai/chronoz-adapter.cjs#L158>)
-- [runTrigger.&lt;anonymous@165:22&gt;.&lt;anonymous@243:25&gt;](<../ai/chronoz-adapter.cjs.md#s-52f2f0f3b3b3c5dd>) — [electron/ai/chronoz-adapter.cjs:246](<../../../../../../electron/ai/chronoz-adapter.cjs#L246>)
-- [verifyReport](<../ai/chronoz-adapter.cjs.md#s-99b6ea0d2b1d6595>) — [electron/ai/chronoz-adapter.cjs:299](<../../../../../../electron/ai/chronoz-adapter.cjs#L299>)
-- [CredentialStore.status](<../ai/credential-store.cjs.md#s-2729a6958f70a533>) — [electron/ai/credential-store.cjs:87](<../../../../../../electron/ai/credential-store.cjs#L87>)
-- [CredentialStore.remove](<../ai/credential-store.cjs.md#s-1a9435f7bfed95f1>) — [electron/ai/credential-store.cjs:118](<../../../../../../electron/ai/credential-store.cjs#L118>)
-- [CredentialStore.get](<../ai/credential-store.cjs.md#s-0c057213a95118a0>) — [electron/ai/credential-store.cjs:129](<../../../../../../electron/ai/credential-store.cjs#L129>)
-- [CredentialStore.get](<../ai/credential-store.cjs.md#s-0c057213a95118a0>) — [electron/ai/credential-store.cjs:142](<../../../../../../electron/ai/credential-store.cjs#L142>)
-- [selectTool](<../ai/engine-chat.cjs.md#s-14e66eaa8df6d33c>) — [electron/ai/engine-chat.cjs:79](<../../../../../../electron/ai/engine-chat.cjs#L79>)
-- [selectTool](<../ai/engine-chat.cjs.md#s-14e66eaa8df6d33c>) — [electron/ai/engine-chat.cjs:86](<../../../../../../electron/ai/engine-chat.cjs#L86>)
-- [selectTool](<../ai/engine-chat.cjs.md#s-14e66eaa8df6d33c>) — [electron/ai/engine-chat.cjs:295](<../../../../../../electron/ai/engine-chat.cjs#L295>)
-- [EngineRegistry.registration.&lt;anonymous@63:32&gt;](<../ai/engine-registry.cjs.md#s-922e149d116af8e6>) — [electron/ai/engine-registry.cjs:63](<../../../../../../electron/ai/engine-registry.cjs#L63>)
-- [EngineRegistry.execute](<../ai/engine-registry.cjs.md#s-119128e3bab0ee5c>) — [electron/ai/engine-registry.cjs:246](<../../../../../../electron/ai/engine-registry.cjs#L246>)
-- [EngineRegistry.open.input](<../ai/engine-registry.cjs.md#s-82e59078a13c16b3>) — [electron/ai/engine-registry.cjs:352](<../../../../../../electron/ai/engine-registry.cjs#L352>)
-- [registerAiIpc.&lt;anonymous@198:31&gt;](<../ai/ipc.cjs.md#s-3ec504f7edb86112>) — [electron/ai/ipc.cjs:199](<../../../../../../electron/ai/ipc.cjs#L199>)
-- [registerAiIpc.&lt;anonymous@227:29&gt;.options](<../ai/ipc.cjs.md#s-f40fd67736fda4dc>) — [electron/ai/ipc.cjs:228](<../../../../../../electron/ai/ipc.cjs#L228>)
-- [registerAiIpc.&lt;anonymous@234:27&gt;.options](<../ai/ipc.cjs.md#s-8d235ebcfa7d799d>) — [electron/ai/ipc.cjs:235](<../../../../../../electron/ai/ipc.cjs#L235>)
-- [registerAiIpc.&lt;anonymous@259:34&gt;.selection](<../ai/ipc.cjs.md#s-ec503438e2f120de>) — [electron/ai/ipc.cjs:260](<../../../../../../electron/ai/ipc.cjs#L260>)
-- [registerAiIpc.&lt;anonymous@359:33&gt;](<../ai/ipc.cjs.md#s-ba26c5f9af811090>) — [electron/ai/ipc.cjs:360](<../../../../../../electron/ai/ipc.cjs#L360>)
-- [registerAiIpc.&lt;anonymous@362:30&gt;.{ providerId, model }](<../ai/ipc.cjs.md#s-b5423766ac5cc61d>) — [electron/ai/ipc.cjs:363](<../../../../../../electron/ai/ipc.cjs#L363>)
-- [registerAiIpc.&lt;anonymous@415:30&gt;.&lt;anonymous@416:23&gt;](<../ai/ipc.cjs.md#s-d4e3b18ed9532963>) — [electron/ai/ipc.cjs:417](<../../../../../../electron/ai/ipc.cjs#L417>)
+- [validateConversation](<../ai/chat/conversation-store.cjs.md#s-8fcc95a0b5a57e3e>) — [electron/ai/chat/conversation-store.cjs:77](<../../../../../../electron/ai/chat/conversation-store.cjs#L77>)
+- [CredentialStore.status](<../ai/credential-store.cjs.md#s-6deac3cdad9379fd>) — [electron/ai/credential-store.cjs:81](<../../../../../../electron/ai/credential-store.cjs#L81>)
+- [CredentialStore.remove](<../ai/credential-store.cjs.md#s-0d88914ec492727c>) — [electron/ai/credential-store.cjs:112](<../../../../../../electron/ai/credential-store.cjs#L112>)
+- [CredentialStore.get](<../ai/credential-store.cjs.md#s-99efcd0ee33c1552>) — [electron/ai/credential-store.cjs:123](<../../../../../../electron/ai/credential-store.cjs#L123>)
+- [CredentialStore.get](<../ai/credential-store.cjs.md#s-99efcd0ee33c1552>) — [electron/ai/credential-store.cjs:136](<../../../../../../electron/ai/credential-store.cjs#L136>)
+- [registerAiIpc.&lt;anonymous@196:31&gt;](<../ai/ipc.cjs.md#s-f0721b7a7621cf72>) — [electron/ai/ipc.cjs:197](<../../../../../../electron/ai/ipc.cjs#L197>)
+- [registerAiIpc.&lt;anonymous@225:29&gt;.options](<../ai/ipc.cjs.md#s-33cd534e78fc8f23>) — [electron/ai/ipc.cjs:226](<../../../../../../electron/ai/ipc.cjs#L226>)
+- [registerAiIpc.&lt;anonymous@232:27&gt;.options](<../ai/ipc.cjs.md#s-40aa0dc4e52c727c>) — [electron/ai/ipc.cjs:233](<../../../../../../electron/ai/ipc.cjs#L233>)
+- [registerAiIpc.&lt;anonymous@299:33&gt;](<../ai/ipc.cjs.md#s-2f12550a9581ef10>) — [electron/ai/ipc.cjs:300](<../../../../../../electron/ai/ipc.cjs#L300>)
+- [registerAiIpc.&lt;anonymous@302:30&gt;.{ providerId, model }](<../ai/ipc.cjs.md#s-876e137c13ff54c2>) — [electron/ai/ipc.cjs:303](<../../../../../../electron/ai/ipc.cjs#L303>)
+- [registerAiIpc.&lt;anonymous@355:30&gt;.&lt;anonymous@356:23&gt;](<../ai/ipc.cjs.md#s-e22b8cb514ffe8cd>) — [electron/ai/ipc.cjs:357](<../../../../../../electron/ai/ipc.cjs#L357>)
 - [KnowledgeStore.propose](<../ai/knowledge-store.cjs.md#s-386177095f62c5f2>) — [electron/ai/knowledge-store.cjs:288](<../../../../../../electron/ai/knowledge-store.cjs#L288>)
 - [KnowledgeStore.approve](<../ai/knowledge-store.cjs.md#s-b191e90e59bb2198>) — [electron/ai/knowledge-store.cjs:395](<../../../../../../electron/ai/knowledge-store.cjs#L395>)
 - [KnowledgeStore.retrieve](<../ai/knowledge-store.cjs.md#s-3704d9e2e744e8a8>) — [electron/ai/knowledge-store.cjs:523](<../../../../../../electron/ai/knowledge-store.cjs#L523>)
 - [validateExperimentalConversation](<../ai/llm-front-office/conversation-manager.cjs.md#s-3193bd9ab35b1def>) — [electron/ai/llm-front-office/conversation-manager.cjs:19](<../../../../../../electron/ai/llm-front-office/conversation-manager.cjs#L19>)
 - [validateExperimentalRun](<../ai/llm-front-office/conversation-manager.cjs.md#s-ffc7705100d0fefb>) — [electron/ai/llm-front-office/conversation-manager.cjs:121](<../../../../../../electron/ai/llm-front-office/conversation-manager.cjs#L121>)
-- [validateConfig](<../ai/llm-front-office/experiment-contracts.cjs.md#s-3012ca16a371ad08>) — [electron/ai/llm-front-office/experiment-contracts.cjs:221](<../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L221>)
+- [validateConfig](<../ai/llm-front-office/experiment-contracts.cjs.md#s-ba8deea41288e5d6>) — [electron/ai/llm-front-office/experiment-contracts.cjs:205](<../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L205>)
 - [CapabilityRegistry.read.&lt;anonymous@73:40&gt;](<../ai/llm-front-office/model-registry.cjs.md#s-a7787a82d48ee75e>) — [electron/ai/llm-front-office/model-registry.cjs:73](<../../../../../../electron/ai/llm-front-office/model-registry.cjs#L73>)
 - [CapabilityRegistry.refresh.&lt;anonymous@83:23&gt;.&lt;anonymous@88:33&gt;](<../ai/llm-front-office/model-registry.cjs.md#s-a059f73a42692736>) — [electron/ai/llm-front-office/model-registry.cjs:90](<../../../../../../electron/ai/llm-front-office/model-registry.cjs#L90>)
 - [CapabilityRegistry.override.value](<../ai/llm-front-office/model-registry.cjs.md#s-a176faa919942436>) — [electron/ai/llm-front-office/model-registry.cjs:124](<../../../../../../electron/ai/llm-front-office/model-registry.cjs#L124>)
@@ -110,11 +99,11 @@ Returns: any (compiler-inferred). Implementation present.
 - [CapabilityRegistry.addEvidence.&lt;anonymous@146:23&gt;](<../ai/llm-front-office/model-registry.cjs.md#s-420776679b486be4>) — [electron/ai/llm-front-office/model-registry.cjs:160](<../../../../../../electron/ai/llm-front-office/model-registry.cjs#L160>)
 - [CapabilityRegistry.favorite.v](<../ai/llm-front-office/model-registry.cjs.md#s-3a96026b496471be>) — [electron/ai/llm-front-office/model-registry.cjs:165](<../../../../../../electron/ai/llm-front-office/model-registry.cjs#L165>)
 - [CapabilityRegistry.favorite.&lt;anonymous@169:23&gt;](<../ai/llm-front-office/model-registry.cjs.md#s-6688ff0825b4ddae>) — [electron/ai/llm-front-office/model-registry.cjs:173](<../../../../../../electron/ai/llm-front-office/model-registry.cjs#L173>)
-- [consumeStream.event](<../ai/llm-front-office/provider-gateway.cjs.md#s-cca6c94ad44421e6>) — [electron/ai/llm-front-office/provider-gateway.cjs:92](<../../../../../../electron/ai/llm-front-office/provider-gateway.cjs#L92>)
-- [consumeCompletion](<../ai/llm-front-office/provider-gateway.cjs.md#s-343584dde39b1f93>) — [electron/ai/llm-front-office/provider-gateway.cjs:231](<../../../../../../electron/ai/llm-front-office/provider-gateway.cjs#L231>)
+- [consumeStream.event](<../ai/llm-front-office/provider-gateway.cjs.md#s-5945c16febc2f181>) — [electron/ai/llm-front-office/provider-gateway.cjs:91](<../../../../../../electron/ai/llm-front-office/provider-gateway.cjs#L91>)
+- [consumeCompletion](<../ai/llm-front-office/provider-gateway.cjs.md#s-02f355a58ddd7be1>) — [electron/ai/llm-front-office/provider-gateway.cjs:230](<../../../../../../electron/ai/llm-front-office/provider-gateway.cjs#L230>)
 - [normalizeRequest](<../ai/llm-front-office/request-intake.cjs.md#s-dce03177be57ca82>) — [electron/ai/llm-front-office/request-intake.cjs:9](<../../../../../../electron/ai/llm-front-office/request-intake.cjs#L9>)
 - [FrontOfficeService.state](<../ai/llm-front-office/service.cjs.md#s-a7a702002917ed3c>) — [electron/ai/llm-front-office/service.cjs:75](<../../../../../../electron/ai/llm-front-office/service.cjs#L75>)
-- [FrontOfficeService.refresh](<../ai/llm-front-office/service.cjs.md#s-71ba26240e913d00>) — [electron/ai/llm-front-office/service.cjs:109](<../../../../../../electron/ai/llm-front-office/service.cjs#L109>)
+- [FrontOfficeService.refresh](<../ai/llm-front-office/service.cjs.md#s-cd953d425b4456e6>) — [electron/ai/llm-front-office/service.cjs:107](<../../../../../../electron/ai/llm-front-office/service.cjs#L107>)
 - [ModelAccess.connect](<../ai/model-access.cjs.md#s-288ebd01a07b9da9>) — [electron/ai/model-access.cjs:58](<../../../../../../electron/ai/model-access.cjs#L58>)
 - [validateSettings](<../ai/model-registry.cjs.md#s-f1f9d1092d51054a>) — [electron/ai/model-registry.cjs:29](<../../../../../../electron/ai/model-registry.cjs#L29>)
 - [GeminiProvider.listModels.&lt;anonymous@180:9&gt;](<../ai/providers/gemini-provider.cjs.md#s-ffe0cfe158e12373>) — [electron/ai/providers/gemini-provider.cjs:197](<../../../../../../electron/ai/providers/gemini-provider.cjs#L197>)
@@ -131,7 +120,6 @@ Returns: any (compiler-inferred). Implementation present.
 - [OpenAIChatProvider.complete.&lt;anonymous@387:7&gt;.event](<../ai/providers/openai-chat-provider.cjs.md#s-0f9da28207e4c2e2>) — [electron/ai/providers/openai-chat-provider.cjs:480](<../../../../../../electron/ai/providers/openai-chat-provider.cjs#L480>)
 - [OpenRouterProvider.listModels.&lt;anonymous@55:7&gt;](<../ai/providers/openrouter-provider.cjs.md#s-909f5b1f0d8612d2>) — [electron/ai/providers/openrouter-provider.cjs:66](<../../../../../../electron/ai/providers/openrouter-provider.cjs#L66>)
 - [ResearchKnowledge.retrieve](<../ai/research-knowledge.cjs.md#s-51f1bda5a3a72d66>) — [electron/ai/research-knowledge.cjs:84](<../../../../../../electron/ai/research-knowledge.cjs#L84>)
-- [validateRunRecord](<../ai/run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:115](<../../../../../../electron/ai/run-store.cjs#L115>)
 - [parseCredential](<../ai/schemas.cjs.md#s-b69a42e30e64ae53>) — [electron/ai/schemas.cjs:37](<../../../../../../electron/ai/schemas.cjs#L37>)
 - [initializeVault.&lt;anonymous@21:5&gt;](<../domains/universe/vault-settings.cjs.md#s-0b5f326b217193eb>) — [electron/domains/universe/vault-settings.cjs:21](<../../../../../../electron/domains/universe/vault-settings.cjs#L21>)
 - [saveVault](<../domains/universe/vault-settings.cjs.md#s-52abb0192c9554e9>) — [electron/domains/universe/vault-settings.cjs:34](<../../../../../../electron/domains/universe/vault-settings.cjs#L34>)
@@ -142,4 +130,4 @@ Unresolved / external call sites: 1.
 
 **Related tests / acceptance harnesses:**
 
-- [tests/integration/architecture-contract.test.cjs:229](<../../../../../../tests/integration/architecture-contract.test.cjs#L229>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:244](<../../../../../../tests/integration/architecture-contract.test.cjs#L244>) — file-import-only; coverage not established.

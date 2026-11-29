@@ -6,7 +6,7 @@ Presents Entities, relationships, applied indexes, Knowledge Cards and data prev
 
 Owns: features/worldview/ and features/worldview/worldview.tsx. This ownership is editorial; source locations and import edges below are generated facts.
 
-23 source files; 358 callable declarations; 24 contract declarations.
+23 source files; 347 callable declarations; 24 contract declarations.
 
 ## Entry points and exported symbols
 
@@ -114,7 +114,7 @@ Candidates from compiler export tables and methods on exported classes. Registra
 | [zoomCameraAt](<../symbols/files/features/worldview/coordinates.ts.md#s-25dbc565c0e7d818>) | [features/worldview/coordinates.ts:71](<../../../features/worldview/coordinates.ts#L71>) | FunctionDeclaration |
 | [visibleWorldBounds](<../symbols/files/features/worldview/coordinates.ts.md#s-7136899dfe740341>) | [features/worldview/coordinates.ts:93](<../../../features/worldview/coordinates.ts#L93>) | FunctionDeclaration |
 | [drawWorldGrid](<../symbols/files/features/worldview/grid.ts.md#s-a64710dd27741096>) | [features/worldview/grid.ts:28](<../../../features/worldview/grid.ts#L28>) | FunctionDeclaration |
-| [WorldSearch](<../symbols/files/features/worldview/world-search.tsx.md#s-bafbdad2161989ce>) | [features/worldview/world-search.tsx:41](<../../../features/worldview/world-search.tsx#L41>) | FunctionDeclaration |
+| [WorldSearch](<../symbols/files/features/worldview/world-search.tsx.md#s-180b85110d84f723>) | [features/worldview/world-search.tsx:11](<../../../features/worldview/world-search.tsx#L11>) | FunctionDeclaration |
 | [WorldView](<../symbols/files/features/worldview/worldview.tsx.md#s-892af518b4cf6aae>) | [features/worldview/worldview.tsx:123](<../../../features/worldview/worldview.tsx#L123>) | FunctionDeclaration |
 
 ## Depends on
@@ -133,7 +133,7 @@ Literal runtime production-file imports only; lazy imports are included. Type, t
 
 - [Agent workspace and construction (Portal)](<portal-agents.md>): 1 import sites; example [features/agents/agent-workspace.tsx:17](<../../../features/agents/agent-workspace.tsx#L17>).
 - [Entity UI](<portal-entities.md>): 5 import sites; example [features/entities/assign-files-dialog.tsx:11](<../../../features/entities/assign-files-dialog.tsx#L11>).
-- [Knowledge Cards and readers](<portal-knowledge.md>): 11 import sites; example [features/knowledge/carousel-source.tsx:4](<../../../features/knowledge/carousel-source.tsx#L4>).
+- [Knowledge Cards and readers](<portal-knowledge.md>): 7 import sites; example [features/knowledge/carousel-source.tsx:4](<../../../features/knowledge/carousel-source.tsx#L4>).
 - [Portal shell](<portal-shell.md>): 1 import sites; example [components/app-shell.tsx:9](<../../../components/app-shell.tsx#L9>).
 
 ## Contracts
@@ -188,5 +188,5 @@ Literal runtime production-file imports only; lazy imports are included. Type, t
 | [features/worldview/coordinates.test.cjs:1](<../../../features/worldview/coordinates.test.cjs#L1>) | test | 5 |
 | [features/worldview/coordinates.ts:1](<../../../features/worldview/coordinates.ts#L1>) | production | 19 |
 | [features/worldview/grid.ts:1](<../../../features/worldview/grid.ts#L1>) | production | 2 |
-| [features/worldview/world-search.tsx:1](<../../../features/worldview/world-search.tsx#L1>) | production | 23 |
+| [features/worldview/world-search.tsx:1](<../../../features/worldview/world-search.tsx#L1>) | production | 12 |
 | [features/worldview/worldview.tsx:1](<../../../features/worldview/worldview.tsx#L1>) | production | 111 |

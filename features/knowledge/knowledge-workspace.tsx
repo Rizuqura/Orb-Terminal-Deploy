@@ -18,9 +18,6 @@ import {
 } from "../worldview/chip-session";
 import { SourcePreview } from "./source-preview";
 import { ImageCarousel } from "./image-carousel";
-import { FinancialViewer } from "./financial-viewer";
-import { PackageSource, SourceCatalog } from "./package-source";
-import { DailyPrice } from "./daily-price";
 import { useConfirmation } from "../dialogs/use-confirmation";
 
 /** Presents entity identity, section navigation and source/carousel content in the floating Knowledge Card workspace. */
@@ -40,7 +37,6 @@ export function KnowledgeWorkspace({
   const [index, setIndex] = useState<KnowledgeIndexState | null>(null);
   const [draft, setDraft] = useState("");
   const [editing, setEditing] = useState(false);
-  const [showPrices, setShowPrices] = useState(false);
   const [selected, setSelected] = useState("overview");
   const [sourceId, setSourceId] = useState<string | null>(null);
   const [validation, setValidation] = useState<IndexValidation | null>(null);
@@ -148,7 +144,6 @@ export function KnowledgeWorkspace({
         if (operation === "knowledge-apply") {
           setValidation(null);
           setEditing(false);
-          setShowPrices(false);
           setSelected((previous) =>
             result.menus.some((menu) => menu.id === previous)
               ? previous
@@ -206,22 +201,6 @@ export function KnowledgeWorkspace({
           Write Index
         </button>
         <nav aria-label="Indexed menus">
-          {index?.priceSymbol &&
-            !generated.some((menu) => menu.prices?.length) && (
-              <button
-                type="button"
-                className="knowledge-menu-title"
-                aria-current={showPrices && !editing ? "page" : undefined}
-                disabled={unavailable}
-                onClick={() => {
-                  setShowPrices(true);
-                  setEditing(false);
-                }}
-              >
-                <span aria-hidden="true">↗</span>
-                <span>Prices</span>
-              </button>
-            )}
           <ol>
             {generated.map((menu) => (
               <li key={menu.id} data-menu-id={menu.id}>
@@ -229,13 +208,12 @@ export function KnowledgeWorkspace({
                   type="button"
                   className="knowledge-menu-title knowledge-indexed-menu"
                   aria-current={
-                    !editing && !showPrices && active?.id === menu.id
+                    !editing && active?.id === menu.id
                       ? "page"
                       : undefined
                   }
                   onClick={() => {
                     setSelected(menu.id);
-                    setShowPrices(false);
                     setSourceId(null);
                     setEditing(false);
                   }}
@@ -259,13 +237,12 @@ export function KnowledgeWorkspace({
                     type="button"
                     className="knowledge-menu-title"
                     aria-current={
-                      !editing && !showPrices && active?.id === menu.id
+                      !editing && active?.id === menu.id
                         ? "page"
                         : undefined
                     }
                     onClick={() => {
                       setSelected(menu.id);
-                      setShowPrices(false);
                       setSourceId(null);
                       setEditing(false);
                     }}
@@ -333,15 +310,9 @@ export function KnowledgeWorkspace({
               aria-label="Manual index editor"
             >
               <h2>Write Index</h2>
-              {vaultPath && (
-                <SourceCatalog vaultPath={vaultPath} entityId={chip.id} />
-              )}
               <p>
                 Use # Menu title and source: followed by an assigned source ID.
-                Use source: yahooPrice(&quot;BBCA.JK&quot;) for a price chart in
-                any section. Use source: yahooFinancials(&quot;TSM&quot;) for
-                statements or source: yahooEarnings(&quot;TSM&quot;) for
-                earnings. Group images with Carousel = [ source lines ] followed
+                Group images with Carousel = [ source lines ] followed
                 by .view(carousel) or .view(timeline), using a separate line for
                 each source.
               </p>
@@ -431,14 +402,6 @@ export function KnowledgeWorkspace({
                 )}
               </details>
             </section>
-          ) : showPrices && vaultPath && index ? (
-            <DailyPrice
-              key={`${chip.id}:${vaultPath}`}
-              entityId={chip.id}
-              vaultPath={vaultPath}
-              index={index}
-              onIndexChange={setIndex}
-            />
           ) : (
             <>
               {active && <h2>{active.title}</h2>}
@@ -449,46 +412,11 @@ export function KnowledgeWorkspace({
               )}
               {activeGenerated &&
                 activeGenerated.sourceIds.length === 0 &&
-                !activeGenerated.packageSources?.length &&
-                !activeGenerated.prices?.length &&
-                !activeGenerated.finance?.length &&
                 !activeGenerated.carousels?.length && (
                   <p className="knowledge-card-empty">
                     No sources declared for this menu.
                   </p>
                 )}
-              {vaultPath &&
-                activeGenerated?.packageSources?.map((source) => (
-                  <PackageSource
-                    key={JSON.stringify([vaultPath, chip.id, source.id])}
-                    vaultPath={vaultPath}
-                    id={chip.id}
-                    declarationId={source.id}
-                    label={source.engineId + " / " + source.sourceId}
-                  />
-                ))}
-              {vaultPath &&
-                index &&
-                activeGenerated?.prices?.map((source) => (
-                  <DailyPrice
-                    key={`${activeGenerated.id}:${source.id}`}
-                    entityId={chip.id}
-                    vaultPath={vaultPath}
-                    index={index}
-                    onIndexChange={setIndex}
-                    source={{ ...source, menuId: activeGenerated.id }}
-                  />
-                ))}
-              {vaultPath &&
-                activeGenerated?.finance?.map((source) => (
-                  <FinancialViewer
-                    key={activeGenerated.id + ":" + source.id}
-                    entityId={chip.id}
-                    vaultPath={vaultPath}
-                    menuId={activeGenerated.id}
-                    source={source}
-                  />
-                ))}
               {vaultPath &&
                 activeGenerated?.carousels?.map(
                   /** Renders only explicitly grouped images, independently of legacy source tabs. */ (

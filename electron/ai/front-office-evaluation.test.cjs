@@ -180,47 +180,6 @@ test("failed evaluation calls retain unknown billing and redact raw errors", asy
   assert.doesNotMatch(JSON.stringify(result), /PRIVATE_SENTINEL/);
 });
 
-test("LiteLLM HTTP adapter authenticates loopback and preserves A/B payload options without leaking the key", async (t) => {
-  const calls = [];
-  const config = defaultConfig();
-  config.gateway.enabled = true;
-  config.generation.maxOutputTokens = 128;
-  const raw =
-    'data: {"model":"example/model","choices":[{"delta":{"content":"OK"},"finish_reason":null}]}\n\ndata: {"choices":[{"delta":{},"finish_reason":"stop"}],"usage":{"prompt_tokens":2,"completion_tokens":1}}\n\ndata: [DONE]\n\n';
-  t.mock.method(globalThis, "fetch", async (url, init) => {
-    calls.push({
-      url,
-      body: JSON.parse(init.body),
-      auth: init.headers.Authorization,
-    });
-    return new Response(raw, {
-      headers: { "Content-Type": "text/event-stream" },
-    });
-  });
-  const aliases = [];
-  const client = createLLMClient({
-    model: { providerId: "nvidia", modelId: "example/model" },
-    transport: "litellm",
-    config,
-    credentials: {
-      get: async (alias) => {
-        aliases.push(alias);
-        return "synthetic-gateway-secret";
-      },
-    },
-  });
-  const messages = [{ role: "user", content: "Only this question" }];
-  const result = await client.complete({ messages });
-  assert.equal(calls[0].url, "http://127.0.0.1:4000/v1/chat/completions");
-  assert.equal(calls[0].body.model, "nvidia_nim/example/model");
-  assert.deepEqual(calls[0].body.messages, messages);
-  assert.equal(calls[0].body.temperature, config.generation.temperature);
-  assert.equal(calls[0].body.max_tokens, 128);
-  assert.deepEqual(aliases, ["litellm"]);
-  assert.equal(calls[0].auth, "Bearer synthetic-gateway-secret");
-  assert.doesNotMatch(JSON.stringify(result), /synthetic-gateway-secret/);
-});
-
 for (const provider of ["openrouter", "nvidia"]) {
   const prefix = provider === "openrouter" ? "OPENROUTER" : "NVIDIA";
   const enabled =

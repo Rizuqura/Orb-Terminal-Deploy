@@ -220,7 +220,7 @@ export function BackendIdentityWindow({
         setNotice(
           result.reused
             ? "Unchanged inputs. Existing identity version reused."
-            : "Backend identity generated. No capability was executed.",
+            : "Backend Identity generated. No operations were executed.",
         );
     } catch (cause) {
       if (generation.current === ticket) {
@@ -453,7 +453,7 @@ export function BackendIdentityWindow({
         {state?.status === "stale" && (
           <p className="identity-warning">
             Source data or entity metadata changed. Regenerate before retrieving
-            chunks or requesting capabilities.
+            chunks.
           </p>
         )}
         {tab === "identity" && manifest && (
@@ -531,9 +531,8 @@ export function BackendIdentityWindow({
           ) : (
             <>
               <p>
-                Discovery only. Configured availability does not guarantee
-                provider access. Execution requires separate backend
-                permissions.
+                Backend Identity currently provides no executable operation
+                capabilities.
               </p>
               <StructuredContent value={capabilities} />
               {Boolean(manifest?.packageSources?.length) && (

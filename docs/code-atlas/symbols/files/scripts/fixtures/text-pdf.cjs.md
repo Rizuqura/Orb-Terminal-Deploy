@@ -35,7 +35,7 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/domains/universe/vault-service.test.cjs:421](<../../../../../../electron/domains/universe/vault-service.test.cjs#L421>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:424](<../../../../../../electron/domains/universe/vault-service.test.cjs#L424>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-pdf-image-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-pdf-image-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/worldview-phase05-check.cjs:6](<../../../../../../scripts/acceptance/worldview-phase05-check.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:6](<../../../../../../scripts/statistics-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
@@ -66,8 +66,8 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@420:101&gt;.&lt;anonymous@423:19&gt;](<../../electron/domains/universe/vault-service.test.cjs.md#s-42d090a3d8a42efb>) — [electron/domains/universe/vault-service.test.cjs:426](<../../../../../../electron/domains/universe/vault-service.test.cjs#L426>)
-- [&lt;anonymous@420:101&gt;.&lt;anonymous@423:19&gt;](<../../electron/domains/universe/vault-service.test.cjs.md#s-42d090a3d8a42efb>) — [electron/domains/universe/vault-service.test.cjs:440](<../../../../../../electron/domains/universe/vault-service.test.cjs#L440>)
+- [&lt;anonymous@423:101&gt;.&lt;anonymous@426:19&gt;](<../../electron/domains/universe/vault-service.test.cjs.md#s-c556725fab4a6a91>) — [electron/domains/universe/vault-service.test.cjs:429](<../../../../../../electron/domains/universe/vault-service.test.cjs#L429>)
+- [&lt;anonymous@423:101&gt;.&lt;anonymous@426:19&gt;](<../../electron/domains/universe/vault-service.test.cjs.md#s-c556725fab4a6a91>) — [electron/domains/universe/vault-service.test.cjs:443](<../../../../../../electron/domains/universe/vault-service.test.cjs#L443>)
 - [main](<../acceptance/electron-pdf-image-smoke.cjs.md#s-f679c8105b6317ac>) — [scripts/acceptance/electron-pdf-image-smoke.cjs:22](<../../../../../../scripts/acceptance/electron-pdf-image-smoke.cjs#L22>)
 - [main](<../acceptance/electron-pdf-image-smoke.cjs.md#s-f679c8105b6317ac>) — [scripts/acceptance/electron-pdf-image-smoke.cjs:91](<../../../../../../scripts/acceptance/electron-pdf-image-smoke.cjs#L91>)
 - [verifyManualIndex](<../acceptance/worldview-phase05-check.cjs.md#s-bb1cef23f8fb8b75>) — [scripts/acceptance/worldview-phase05-check.cjs:36](<../../../../../../scripts/acceptance/worldview-phase05-check.cjs#L36>)
@@ -87,13 +87,13 @@ Unresolved / external call sites: 13.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/domains/universe/vault-service.test.cjs:426](<../../../../../../electron/domains/universe/vault-service.test.cjs#L426>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:440](<../../../../../../electron/domains/universe/vault-service.test.cjs#L440>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:429](<../../../../../../electron/domains/universe/vault-service.test.cjs#L429>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:443](<../../../../../../electron/domains/universe/vault-service.test.cjs#L443>) — static-call-site; coverage not established.
 - [scripts/acceptance/electron-pdf-image-smoke.cjs:22](<../../../../../../scripts/acceptance/electron-pdf-image-smoke.cjs#L22>) — static-call-site; coverage not established.
 - [scripts/acceptance/electron-pdf-image-smoke.cjs:91](<../../../../../../scripts/acceptance/electron-pdf-image-smoke.cjs#L91>) — static-call-site; coverage not established.
 - [scripts/acceptance/worldview-phase05-check.cjs:36](<../../../../../../scripts/acceptance/worldview-phase05-check.cjs#L36>) — static-call-site; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:46](<../../../../../../scripts/statistics-live-acceptance.cjs#L46>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:421](<../../../../../../electron/domains/universe/vault-service.test.cjs#L421>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:424](<../../../../../../electron/domains/universe/vault-service.test.cjs#L424>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-pdf-image-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-pdf-image-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/worldview-phase05-check.cjs:6](<../../../../../../scripts/acceptance/worldview-phase05-check.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:6](<../../../../../../scripts/statistics-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
@@ -130,7 +130,7 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/domains/universe/vault-service.test.cjs:421](<../../../../../../electron/domains/universe/vault-service.test.cjs#L421>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:424](<../../../../../../electron/domains/universe/vault-service.test.cjs#L424>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-pdf-image-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-pdf-image-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/worldview-phase05-check.cjs:6](<../../../../../../scripts/acceptance/worldview-phase05-check.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:6](<../../../../../../scripts/statistics-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
@@ -167,7 +167,7 @@ Unresolved / external call sites: 1.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/domains/universe/vault-service.test.cjs:421](<../../../../../../electron/domains/universe/vault-service.test.cjs#L421>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:424](<../../../../../../electron/domains/universe/vault-service.test.cjs#L424>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-pdf-image-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-pdf-image-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/worldview-phase05-check.cjs:6](<../../../../../../scripts/acceptance/worldview-phase05-check.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:6](<../../../../../../scripts/statistics-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
@@ -205,7 +205,7 @@ Unresolved / external call sites: 2.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/domains/universe/vault-service.test.cjs:421](<../../../../../../electron/domains/universe/vault-service.test.cjs#L421>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:424](<../../../../../../electron/domains/universe/vault-service.test.cjs#L424>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-pdf-image-smoke.cjs:6](<../../../../../../scripts/acceptance/electron-pdf-image-smoke.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/worldview-phase05-check.cjs:6](<../../../../../../scripts/acceptance/worldview-phase05-check.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:6](<../../../../../../scripts/statistics-live-acceptance.cjs#L6>) — file-import-only; coverage not established.

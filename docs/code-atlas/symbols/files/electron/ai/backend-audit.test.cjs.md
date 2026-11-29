@@ -20,17 +20,17 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 - [&lt;anonymous@96:65&gt;](<backend-audit.test.cjs.md#s-a94d01819c5fe5a5>) (ArrowFunction)
 - [&lt;anonymous@109:67&gt;](<backend-audit.test.cjs.md#s-2ed6410f2f314d5d>) (ArrowFunction)
 - [&lt;anonymous@109:67&gt;.&lt;anonymous@117:33&gt;](<backend-audit.test.cjs.md#s-c27437901d13023f>) (ArrowFunction)
-- [&lt;anonymous@126:108&gt;](<backend-audit.test.cjs.md#s-5998d09002d1b3c8>) (ArrowFunction)
-- [&lt;anonymous@159:87&gt;](<backend-audit.test.cjs.md#s-b10635eafc1a383a>) (ArrowFunction)
-- [&lt;anonymous@159:87&gt;.&lt;anonymous@162:29&gt;](<backend-audit.test.cjs.md#s-6ab66f43940f562c>) (ArrowFunction)
-- [&lt;anonymous@159:87&gt;.&lt;anonymous@168:5&gt;](<backend-audit.test.cjs.md#s-3319b294bcaecceb>) (ArrowFunction)
-- [&lt;anonymous@159:87&gt;.&lt;anonymous@168:5&gt;.&lt;anonymous@169:19&gt;](<backend-audit.test.cjs.md#s-d3eba2fa44bc3ccb>) (ArrowFunction)
-- [&lt;anonymous@159:87&gt;.&lt;anonymous@168:5&gt;.&lt;anonymous@169:19&gt;.&lt;anonymous@171:42&gt;](<backend-audit.test.cjs.md#s-b22c5bcbddf444f2>) (ArrowFunction)
-- [&lt;anonymous@159:87&gt;.&lt;anonymous@177:43&gt;](<backend-audit.test.cjs.md#s-cd6f3b859c08a629>) (ArrowFunction)
-- [&lt;anonymous@159:87&gt;.&lt;anonymous@181:19&gt;](<backend-audit.test.cjs.md#s-abf35df0a228d16c>) (ArrowFunction)
-- [&lt;anonymous@159:87&gt;.&lt;anonymous@181:19&gt;.&lt;anonymous@183:11&gt;](<backend-audit.test.cjs.md#s-20636b0a2fe4dcf3>) (ArrowFunction)
-- [&lt;anonymous@198:69&gt;](<backend-audit.test.cjs.md#s-32ef6162255076f5>) (ArrowFunction)
-- [&lt;anonymous@198:69&gt;.&lt;anonymous@202:60&gt;](<backend-audit.test.cjs.md#s-2bf3a9fff618388a>) (ArrowFunction)
+- [&lt;anonymous@126:117&gt;](<backend-audit.test.cjs.md#s-fca752fd38ef2937>) (ArrowFunction)
+- [&lt;anonymous@156:87&gt;](<backend-audit.test.cjs.md#s-8e1d7c01b8e3472a>) (ArrowFunction)
+- [&lt;anonymous@156:87&gt;.&lt;anonymous@159:29&gt;](<backend-audit.test.cjs.md#s-9a431515e78c727a>) (ArrowFunction)
+- [&lt;anonymous@156:87&gt;.&lt;anonymous@165:5&gt;](<backend-audit.test.cjs.md#s-51bf41b5e696d77b>) (ArrowFunction)
+- [&lt;anonymous@156:87&gt;.&lt;anonymous@165:5&gt;.&lt;anonymous@166:19&gt;](<backend-audit.test.cjs.md#s-97cd1b6a653bf1af>) (ArrowFunction)
+- [&lt;anonymous@156:87&gt;.&lt;anonymous@165:5&gt;.&lt;anonymous@166:19&gt;.&lt;anonymous@168:42&gt;](<backend-audit.test.cjs.md#s-297a82ca64ccf102>) (ArrowFunction)
+- [&lt;anonymous@156:87&gt;.&lt;anonymous@174:43&gt;](<backend-audit.test.cjs.md#s-9596a23cb2cdd128>) (ArrowFunction)
+- [&lt;anonymous@156:87&gt;.&lt;anonymous@178:19&gt;](<backend-audit.test.cjs.md#s-0fe9e7174a07b56b>) (ArrowFunction)
+- [&lt;anonymous@156:87&gt;.&lt;anonymous@178:19&gt;.&lt;anonymous@180:11&gt;](<backend-audit.test.cjs.md#s-47fbf548578f68a7>) (ArrowFunction)
+- [&lt;anonymous@195:69&gt;](<backend-audit.test.cjs.md#s-fe91d295ce90e600>) (ArrowFunction)
+- [&lt;anonymous@195:69&gt;.&lt;anonymous@199:60&gt;](<backend-audit.test.cjs.md#s-7e1737249b310ce5>) (ArrowFunction)
 
 <a id="s-dee75e53ed71e8c2"></a>
 
@@ -93,8 +93,8 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 - [&lt;anonymous@77:89&gt;](<backend-audit.test.cjs.md#s-2b329a7382c5a6fb>) — [electron/ai/backend-audit.test.cjs:85](<../../../../../../electron/ai/backend-audit.test.cjs#L85>)
 - [&lt;anonymous@96:65&gt;](<backend-audit.test.cjs.md#s-a94d01819c5fe5a5>) — [electron/ai/backend-audit.test.cjs:97](<../../../../../../electron/ai/backend-audit.test.cjs#L97>)
 - [&lt;anonymous@109:67&gt;](<backend-audit.test.cjs.md#s-2ed6410f2f314d5d>) — [electron/ai/backend-audit.test.cjs:110](<../../../../../../electron/ai/backend-audit.test.cjs#L110>)
-- [&lt;anonymous@126:108&gt;](<backend-audit.test.cjs.md#s-5998d09002d1b3c8>) — [electron/ai/backend-audit.test.cjs:127](<../../../../../../electron/ai/backend-audit.test.cjs#L127>)
-- [&lt;anonymous@126:108&gt;](<backend-audit.test.cjs.md#s-5998d09002d1b3c8>) — [electron/ai/backend-audit.test.cjs:139](<../../../../../../electron/ai/backend-audit.test.cjs#L139>)
+- [&lt;anonymous@126:117&gt;](<backend-audit.test.cjs.md#s-fca752fd38ef2937>) — [electron/ai/backend-audit.test.cjs:127](<../../../../../../electron/ai/backend-audit.test.cjs#L127>)
+- [&lt;anonymous@126:117&gt;](<backend-audit.test.cjs.md#s-fca752fd38ef2937>) — [electron/ai/backend-audit.test.cjs:139](<../../../../../../electron/ai/backend-audit.test.cjs#L139>)
 
 Unresolved / external call sites: 12.
 
@@ -561,9 +561,9 @@ Unresolved / external call sites: 1.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-5998d09002d1b3c8"></a>
+<a id="s-fca752fd38ef2937"></a>
 
-## &lt;anonymous@126:108&gt;
+## &lt;anonymous@126:117&gt;
 
 [electron/ai/backend-audit.test.cjs:126](<../../../../../../electron/ai/backend-audit.test.cjs#L126>) · ArrowFunction · test · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
@@ -584,7 +584,7 @@ Returns: any (compiler-inferred). Implementation present.
 - [fixture](<backend-audit.test.cjs.md#s-2ad2884897f828b2>) — [electron/ai/backend-audit.test.cjs:127](<../../../../../../electron/ai/backend-audit.test.cjs#L127>)
 - [resetBackend](<backend-reset.cjs.md#s-8923e8f07754093d>) — [electron/ai/backend-audit.test.cjs:132](<../../../../../../electron/ai/backend-audit.test.cjs#L132>)
 - [fixture](<backend-audit.test.cjs.md#s-2ad2884897f828b2>) — [electron/ai/backend-audit.test.cjs:139](<../../../../../../electron/ai/backend-audit.test.cjs#L139>)
-- [resetBackend](<backend-reset.cjs.md#s-8923e8f07754093d>) — [electron/ai/backend-audit.test.cjs:150](<../../../../../../electron/ai/backend-audit.test.cjs#L150>)
+- [resetBackend](<backend-reset.cjs.md#s-8923e8f07754093d>) — [electron/ai/backend-audit.test.cjs:147](<../../../../../../electron/ai/backend-audit.test.cjs#L147>)
 
 **Called by (statically resolved):**
 
@@ -606,11 +606,11 @@ Unresolved / external call sites: 13.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-b10635eafc1a383a"></a>
+<a id="s-8e1d7c01b8e3472a"></a>
 
-## &lt;anonymous@159:87&gt;
+## &lt;anonymous@156:87&gt;
 
-[electron/ai/backend-audit.test.cjs:159](<../../../../../../electron/ai/backend-audit.test.cjs#L159>) · ArrowFunction · test · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/backend-audit.test.cjs:156](<../../../../../../electron/ai/backend-audit.test.cjs#L156>) · ArrowFunction · test · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -626,10 +626,10 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [ChatService.constructor](<chat/chat-service.cjs.md#s-821f32a93ec900a8>) — [electron/ai/backend-audit.test.cjs:160](<../../../../../../electron/ai/backend-audit.test.cjs#L160>)
-- [ChatService.runAssignedRequest](<chat/chat-service.cjs.md#s-06b3e78cfbfbfb10>) — [electron/ai/backend-audit.test.cjs:165](<../../../../../../electron/ai/backend-audit.test.cjs#L165>)
-- [ChatService.changeKnowledge](<chat/chat-service.cjs.md#s-450f845b83e99c37>) — [electron/ai/backend-audit.test.cjs:177](<../../../../../../electron/ai/backend-audit.test.cjs#L177>)
-- [ChatService.cancelAll](<chat/chat-service.cjs.md#s-a13b96186264285e>) — [electron/ai/backend-audit.test.cjs:192](<../../../../../../electron/ai/backend-audit.test.cjs#L192>)
+- [ChatService.constructor](<chat/chat-service.cjs.md#s-821f32a93ec900a8>) — [electron/ai/backend-audit.test.cjs:157](<../../../../../../electron/ai/backend-audit.test.cjs#L157>)
+- [ChatService.runAssignedRequest](<chat/chat-service.cjs.md#s-06b3e78cfbfbfb10>) — [electron/ai/backend-audit.test.cjs:162](<../../../../../../electron/ai/backend-audit.test.cjs#L162>)
+- [ChatService.changeKnowledge](<chat/chat-service.cjs.md#s-450f845b83e99c37>) — [electron/ai/backend-audit.test.cjs:174](<../../../../../../electron/ai/backend-audit.test.cjs#L174>)
+- [ChatService.cancelAll](<chat/chat-service.cjs.md#s-a13b96186264285e>) — [electron/ai/backend-audit.test.cjs:189](<../../../../../../electron/ai/backend-audit.test.cjs#L189>)
 
 **Called by (statically resolved):**
 
@@ -637,29 +637,29 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 7.
 
-- Promise — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:162](<../../../../../../electron/ai/backend-audit.test.cjs#L162>)
-- randomUUID — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:167](<../../../../../../electron/ai/backend-audit.test.cjs#L167>)
-- Promise.race — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:179](<../../../../../../electron/ai/backend-audit.test.cjs#L179>)
-- Promise.all — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:180](<../../../../../../electron/ai/backend-audit.test.cjs#L180>)
-- Promise — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:181](<../../../../../../electron/ai/backend-audit.test.cjs#L181>)
-- assert.deepEqual — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:189](<../../../../../../electron/ai/backend-audit.test.cjs#L189>)
-- clearTimeout — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:191](<../../../../../../electron/ai/backend-audit.test.cjs#L191>)
+- Promise — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:159](<../../../../../../electron/ai/backend-audit.test.cjs#L159>)
+- randomUUID — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:164](<../../../../../../electron/ai/backend-audit.test.cjs#L164>)
+- Promise.race — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:176](<../../../../../../electron/ai/backend-audit.test.cjs#L176>)
+- Promise.all — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:177](<../../../../../../electron/ai/backend-audit.test.cjs#L177>)
+- Promise — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:178](<../../../../../../electron/ai/backend-audit.test.cjs#L178>)
+- assert.deepEqual — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:186](<../../../../../../electron/ai/backend-audit.test.cjs#L186>)
+- clearTimeout — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:188](<../../../../../../electron/ai/backend-audit.test.cjs#L188>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-6ab66f43940f562c"></a>
+<a id="s-9a431515e78c727a"></a>
 
-## &lt;anonymous@159:87&gt;.&lt;anonymous@162:29&gt;
+## &lt;anonymous@156:87&gt;.&lt;anonymous@159:29&gt;
 
-[electron/ai/backend-audit.test.cjs:162](<../../../../../../electron/ai/backend-audit.test.cjs#L162>) · ArrowFunction · test · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/backend-audit.test.cjs:159](<../../../../../../electron/ai/backend-audit.test.cjs#L159>) · ArrowFunction · test · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@159:87&gt;](<backend-audit.test.cjs.md#s-b10635eafc1a383a>).
+Lexical owner: [&lt;anonymous@156:87&gt;](<backend-audit.test.cjs.md#s-8e1d7c01b8e3472a>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -682,17 +682,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-3319b294bcaecceb"></a>
+<a id="s-51bf41b5e696d77b"></a>
 
-## &lt;anonymous@159:87&gt;.&lt;anonymous@168:5&gt;
+## &lt;anonymous@156:87&gt;.&lt;anonymous@165:5&gt;
 
-[electron/ai/backend-audit.test.cjs:168](<../../../../../../electron/ai/backend-audit.test.cjs#L168>) · ArrowFunction · test · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/backend-audit.test.cjs:165](<../../../../../../electron/ai/backend-audit.test.cjs#L165>) · ArrowFunction · test · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@159:87&gt;](<backend-audit.test.cjs.md#s-b10635eafc1a383a>).
+Lexical owner: [&lt;anonymous@156:87&gt;](<backend-audit.test.cjs.md#s-8e1d7c01b8e3472a>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -710,23 +710,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- Promise — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:169](<../../../../../../electron/ai/backend-audit.test.cjs#L169>)
+- Promise — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:166](<../../../../../../electron/ai/backend-audit.test.cjs#L166>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-d3eba2fa44bc3ccb"></a>
+<a id="s-97cd1b6a653bf1af"></a>
 
-## &lt;anonymous@159:87&gt;.&lt;anonymous@168:5&gt;.&lt;anonymous@169:19&gt;
+## &lt;anonymous@156:87&gt;.&lt;anonymous@165:5&gt;.&lt;anonymous@166:19&gt;
 
-[electron/ai/backend-audit.test.cjs:169](<../../../../../../electron/ai/backend-audit.test.cjs#L169>) · ArrowFunction · test · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/backend-audit.test.cjs:166](<../../../../../../electron/ai/backend-audit.test.cjs#L166>) · ArrowFunction · test · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@159:87&gt;.&lt;anonymous@168:5&gt;](<backend-audit.test.cjs.md#s-3319b294bcaecceb>).
+Lexical owner: [&lt;anonymous@156:87&gt;.&lt;anonymous@165:5&gt;](<backend-audit.test.cjs.md#s-51bf41b5e696d77b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -744,24 +744,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- started — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:170](<../../../../../../electron/ai/backend-audit.test.cjs#L170>)
-- signal.addEventListener — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:171](<../../../../../../electron/ai/backend-audit.test.cjs#L171>)
+- started — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:167](<../../../../../../electron/ai/backend-audit.test.cjs#L167>)
+- signal.addEventListener — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:168](<../../../../../../electron/ai/backend-audit.test.cjs#L168>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-b22c5bcbddf444f2"></a>
+<a id="s-297a82ca64ccf102"></a>
 
-## &lt;anonymous@159:87&gt;.&lt;anonymous@168:5&gt;.&lt;anonymous@169:19&gt;.&lt;anonymous@171:42&gt;
+## &lt;anonymous@156:87&gt;.&lt;anonymous@165:5&gt;.&lt;anonymous@166:19&gt;.&lt;anonymous@168:42&gt;
 
-[electron/ai/backend-audit.test.cjs:171](<../../../../../../electron/ai/backend-audit.test.cjs#L171>) · ArrowFunction · test · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/backend-audit.test.cjs:168](<../../../../../../electron/ai/backend-audit.test.cjs#L168>) · ArrowFunction · test · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@159:87&gt;.&lt;anonymous@168:5&gt;.&lt;anonymous@169:19&gt;](<backend-audit.test.cjs.md#s-d3eba2fa44bc3ccb>).
+Lexical owner: [&lt;anonymous@156:87&gt;.&lt;anonymous@165:5&gt;.&lt;anonymous@166:19&gt;](<backend-audit.test.cjs.md#s-97cd1b6a653bf1af>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -779,23 +779,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- resolve — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:171](<../../../../../../electron/ai/backend-audit.test.cjs#L171>)
+- resolve — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:168](<../../../../../../electron/ai/backend-audit.test.cjs#L168>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-cd6f3b859c08a629"></a>
+<a id="s-9596a23cb2cdd128"></a>
 
-## &lt;anonymous@159:87&gt;.&lt;anonymous@177:43&gt;
+## &lt;anonymous@156:87&gt;.&lt;anonymous@174:43&gt;
 
-[electron/ai/backend-audit.test.cjs:177](<../../../../../../electron/ai/backend-audit.test.cjs#L177>) · ArrowFunction · test · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/backend-audit.test.cjs:174](<../../../../../../electron/ai/backend-audit.test.cjs#L174>) · ArrowFunction · test · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@159:87&gt;](<backend-audit.test.cjs.md#s-b10635eafc1a383a>).
+Lexical owner: [&lt;anonymous@156:87&gt;](<backend-audit.test.cjs.md#s-8e1d7c01b8e3472a>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -818,17 +818,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-abf35df0a228d16c"></a>
+<a id="s-0fe9e7174a07b56b"></a>
 
-## &lt;anonymous@159:87&gt;.&lt;anonymous@181:19&gt;
+## &lt;anonymous@156:87&gt;.&lt;anonymous@178:19&gt;
 
-[electron/ai/backend-audit.test.cjs:181](<../../../../../../electron/ai/backend-audit.test.cjs#L181>) · ArrowFunction · test · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/backend-audit.test.cjs:178](<../../../../../../electron/ai/backend-audit.test.cjs#L178>) · ArrowFunction · test · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@159:87&gt;](<backend-audit.test.cjs.md#s-b10635eafc1a383a>).
+Lexical owner: [&lt;anonymous@156:87&gt;](<backend-audit.test.cjs.md#s-8e1d7c01b8e3472a>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -847,23 +847,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setTimeout — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:182](<../../../../../../electron/ai/backend-audit.test.cjs#L182>)
+- setTimeout — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:179](<../../../../../../electron/ai/backend-audit.test.cjs#L179>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-20636b0a2fe4dcf3"></a>
+<a id="s-47fbf548578f68a7"></a>
 
-## &lt;anonymous@159:87&gt;.&lt;anonymous@181:19&gt;.&lt;anonymous@183:11&gt;
+## &lt;anonymous@156:87&gt;.&lt;anonymous@178:19&gt;.&lt;anonymous@180:11&gt;
 
-[electron/ai/backend-audit.test.cjs:183](<../../../../../../electron/ai/backend-audit.test.cjs#L183>) · ArrowFunction · test · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/backend-audit.test.cjs:180](<../../../../../../electron/ai/backend-audit.test.cjs#L180>) · ArrowFunction · test · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@159:87&gt;.&lt;anonymous@181:19&gt;](<backend-audit.test.cjs.md#s-abf35df0a228d16c>).
+Lexical owner: [&lt;anonymous@156:87&gt;.&lt;anonymous@178:19&gt;](<backend-audit.test.cjs.md#s-0fe9e7174a07b56b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -881,18 +881,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- reject — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:184](<../../../../../../electron/ai/backend-audit.test.cjs#L184>)
-- Error — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:184](<../../../../../../electron/ai/backend-audit.test.cjs#L184>)
+- reject — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:181](<../../../../../../electron/ai/backend-audit.test.cjs#L181>)
+- Error — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:181](<../../../../../../electron/ai/backend-audit.test.cjs#L181>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-32ef6162255076f5"></a>
+<a id="s-fe91d295ce90e600"></a>
 
-## &lt;anonymous@198:69&gt;
+## &lt;anonymous@195:69&gt;
 
-[electron/ai/backend-audit.test.cjs:198](<../../../../../../electron/ai/backend-audit.test.cjs#L198>) · ArrowFunction · test · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/backend-audit.test.cjs:195](<../../../../../../electron/ai/backend-audit.test.cjs#L195>) · ArrowFunction · test · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -908,9 +908,9 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [ChatService.constructor](<chat/chat-service.cjs.md#s-821f32a93ec900a8>) — [electron/ai/backend-audit.test.cjs:199](<../../../../../../electron/ai/backend-audit.test.cjs#L199>)
-- [ChatService.runAssignedRequest](<chat/chat-service.cjs.md#s-06b3e78cfbfbfb10>) — [electron/ai/backend-audit.test.cjs:202](<../../../../../../electron/ai/backend-audit.test.cjs#L202>)
-- [ChatService.cancel](<chat/chat-service.cjs.md#s-5e5f3dca7d74aa4e>) — [electron/ai/backend-audit.test.cjs:204](<../../../../../../electron/ai/backend-audit.test.cjs#L204>)
+- [ChatService.constructor](<chat/chat-service.cjs.md#s-821f32a93ec900a8>) — [electron/ai/backend-audit.test.cjs:196](<../../../../../../electron/ai/backend-audit.test.cjs#L196>)
+- [ChatService.runAssignedRequest](<chat/chat-service.cjs.md#s-06b3e78cfbfbfb10>) — [electron/ai/backend-audit.test.cjs:199](<../../../../../../electron/ai/backend-audit.test.cjs#L199>)
+- [ChatService.cancel](<chat/chat-service.cjs.md#s-5e5f3dca7d74aa4e>) — [electron/ai/backend-audit.test.cjs:201](<../../../../../../electron/ai/backend-audit.test.cjs#L201>)
 
 **Called by (statically resolved):**
 
@@ -918,27 +918,27 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 5.
 
-- randomUUID — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:200](<../../../../../../electron/ai/backend-audit.test.cjs#L200>)
-- assert.rejects — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:203](<../../../../../../electron/ai/backend-audit.test.cjs#L203>)
+- randomUUID — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:197](<../../../../../../electron/ai/backend-audit.test.cjs#L197>)
+- assert.rejects — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:200](<../../../../../../electron/ai/backend-audit.test.cjs#L200>)
+- assert.equal — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:201](<../../../../../../electron/ai/backend-audit.test.cjs#L201>)
+- assert.equal — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:203](<../../../../../../electron/ai/backend-audit.test.cjs#L203>)
 - assert.equal — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:204](<../../../../../../electron/ai/backend-audit.test.cjs#L204>)
-- assert.equal — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:206](<../../../../../../electron/ai/backend-audit.test.cjs#L206>)
-- assert.equal — external-or-dynamic-dispatch; [electron/ai/backend-audit.test.cjs:207](<../../../../../../electron/ai/backend-audit.test.cjs#L207>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-2bf3a9fff618388a"></a>
+<a id="s-7e1737249b310ce5"></a>
 
-## &lt;anonymous@198:69&gt;.&lt;anonymous@202:60&gt;
+## &lt;anonymous@195:69&gt;.&lt;anonymous@199:60&gt;
 
-[electron/ai/backend-audit.test.cjs:202](<../../../../../../electron/ai/backend-audit.test.cjs#L202>) · ArrowFunction · test · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/backend-audit.test.cjs:199](<../../../../../../electron/ai/backend-audit.test.cjs#L199>) · ArrowFunction · test · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@198:69&gt;](<backend-audit.test.cjs.md#s-32ef6162255076f5>).
+Lexical owner: [&lt;anonymous@195:69&gt;](<backend-audit.test.cjs.md#s-fe91d295ce90e600>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |

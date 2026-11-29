@@ -63,7 +63,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@358:82&gt;.&lt;anonymous@359:19&gt;](<../../electron/domains/universe/vault-service.test.cjs.md#s-590b12cd4f528cc1>) — [electron/domains/universe/vault-service.test.cjs:360](<../../../../../../electron/domains/universe/vault-service.test.cjs#L360>)
+- [&lt;anonymous@361:82&gt;.&lt;anonymous@362:19&gt;](<../../electron/domains/universe/vault-service.test.cjs.md#s-8bbe468323fa22ca>) — [electron/domains/universe/vault-service.test.cjs:363](<../../../../../../electron/domains/universe/vault-service.test.cjs#L363>)
 - [main](<../acceptance/electron-chat-smoke.cjs.md#s-326416153147ca9a>) — [scripts/acceptance/electron-chat-smoke.cjs:531](<../../../../../../scripts/acceptance/electron-chat-smoke.cjs#L531>)
 
 Unresolved / external call sites: 8.
@@ -79,7 +79,7 @@ Unresolved / external call sites: 8.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/domains/universe/vault-service.test.cjs:360](<../../../../../../electron/domains/universe/vault-service.test.cjs#L360>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:363](<../../../../../../electron/domains/universe/vault-service.test.cjs#L363>) — static-call-site; coverage not established.
 - [scripts/acceptance/electron-chat-smoke.cjs:531](<../../../../../../scripts/acceptance/electron-chat-smoke.cjs#L531>) — static-call-site; coverage not established.
 - [electron/domains/universe/vault-service.test.cjs:6](<../../../../../../electron/domains/universe/vault-service.test.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-chat-smoke.cjs:9](<../../../../../../scripts/acceptance/electron-chat-smoke.cjs#L9>) — file-import-only; coverage not established.

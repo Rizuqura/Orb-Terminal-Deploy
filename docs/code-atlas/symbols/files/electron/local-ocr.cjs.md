@@ -68,8 +68,8 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [recognizePdfPages](<domains/universe/vault-service.cjs.md#s-b56a1bb119665f19>) — [electron/domains/universe/vault-service.cjs:180](<../../../../../electron/domains/universe/vault-service.cjs#L180>)
-- [readVaultFile](<domains/universe/vault-service.cjs.md#s-9d052ebb9a7eb12e>) — [electron/domains/universe/vault-service.cjs:599](<../../../../../electron/domains/universe/vault-service.cjs#L599>)
+- [recognizePdfPages](<domains/universe/vault-service.cjs.md#s-f42a748356d70554>) — [electron/domains/universe/vault-service.cjs:152](<../../../../../electron/domains/universe/vault-service.cjs#L152>)
+- [readVaultFile](<domains/universe/vault-service.cjs.md#s-fa33d262474b556f>) — [electron/domains/universe/vault-service.cjs:537](<../../../../../electron/domains/universe/vault-service.cjs#L537>)
 
 Unresolved / external call sites: 9.
 

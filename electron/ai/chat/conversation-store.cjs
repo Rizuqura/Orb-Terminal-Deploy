@@ -37,7 +37,7 @@ function validateConversation(value) {
   }
   if (
     !value ||
-    ![1, 2, 3, 4, 6, 7].includes(value.schemaVersion) ||
+    ![1, 2, 3, 4, 7].includes(value.schemaVersion) ||
     !ID.test(value.id) ||
     typeof value.title !== "string" ||
     !Number.isFinite(Date.parse(value.createdAt)) ||
@@ -45,7 +45,7 @@ function validateConversation(value) {
     !/^[a-f0-9]{64}$/.test(value.contextIdentity?.id ?? "") ||
     value.contextIdentity.mode !== "active-context" ||
     (!value.contextIdentity.sources?.length &&
-      ![6, 7].includes(value.schemaVersion)) ||
+      value.schemaVersion !== 7) ||
     !Array.isArray(value.messages) ||
     !Array.isArray(value.attempts)
   )
@@ -57,24 +57,7 @@ function validateConversation(value) {
             identity,
             value.agentId,
           )
-      : value.schemaVersion === 6
-        ? (identity) =>
-            require("../context-identity.cjs").validateEngineIdentity(
-              identity,
-              value.agentId,
-            )
-        : validateContextIdentity;
-  if (
-    value.schemaVersion === 6 &&
-    (value.engineOnly !== true ||
-      !ID.test(value.creationId) ||
-      value.contextBoxId !== undefined ||
-      value.contextFile !== undefined ||
-      value.agentKnowledge !== undefined)
-  )
-    throw new Error("Invalid Engine-only conversation.");
-  if (value.schemaVersion !== 6 && value.engineOnly !== undefined)
-    throw new Error("Engine-only mode requires schema 6.");
+      : validateContextIdentity;
   if (
     value.agentId !== undefined &&
     (typeof value.agentId !== "string" || !ID.test(value.agentId))
@@ -117,7 +100,7 @@ function validateConversation(value) {
   const source = value.contextIdentity.sources[0];
   checkIdentity(value.contextIdentity);
   if (
-    ![6, 7].includes(value.schemaVersion) &&
+    value.schemaVersion !== 7 &&
     (typeof source.sourceId !== "string" ||
       typeof source.relativePath !== "string" ||
       !/^[a-f0-9]{64}$/.test(source.contentHash))
@@ -127,26 +110,9 @@ function validateConversation(value) {
     if (
       message.standalone !== undefined &&
       (message.standalone !== true ||
-        message.role !== "assistant" ||
-        message.engineToolTurn === true)
+        message.role !== "assistant")
     )
       throw new Error("Invalid standalone message marker.");
-    if (
-      message.engineToolTurn !== undefined &&
-      typeof message.engineToolTurn !== "boolean"
-    )
-      throw new Error("Invalid Engine turn marker.");
-    if (message.engineReports !== undefined) {
-      if (message.role !== "assistant" || message.engineToolTurn !== true)
-        throw new Error("Invalid Engine attachment owner.");
-      require("../schemas.cjs").parse(
-        require("../schemas.cjs")
-          .z.array(require("../engine-chat.cjs").reportSchema)
-          .max(1),
-        message.engineReports,
-        "MODEL_STORAGE_INVALID",
-      );
-    }
     if (
       !ID.test(message.id) ||
       message.conversationId !== value.id ||
@@ -206,7 +172,7 @@ function validateConversation(value) {
       ) ||
       JSON.stringify(message.sources) !==
         JSON.stringify(
-          message.engineToolTurn || message.standalone === true
+          message.standalone === true
             ? []
             : (message.contextIdentity ?? value.contextIdentity).sources,
         )
@@ -272,12 +238,6 @@ function applyRun(conversation, attempt, record) {
       ...(record.diagnostics?.standalone === true ? { standalone: true } : {}),
       model: record.model,
       provider: record.provider,
-      ...(record.diagnostics?.engineToolTurn
-        ? {
-            engineToolTurn: true,
-            engineReports: record.diagnostics.engineReports ?? [],
-          }
-        : {}),
       ...(record.diagnostics?.agentKnowledge
         ? {
             knowledgeBox: {
@@ -350,23 +310,13 @@ class ConversationStore {
     agentId = "wonnyy-agent",
     agentKnowledge = null,
     contextFile = null,
-    engineOnly = false,
     standalone = false,
   ) {
     return this.queue(async () => {
       const timestamp = new Date().toISOString();
       const value = {
-        schemaVersion: standalone
-          ? 7
-          : engineOnly
-            ? 6
-            : contextFile
-              ? 4
-              : box
-                ? 3
-                : 1,
+        schemaVersion: standalone ? 7 : contextFile ? 4 : box ? 3 : 1,
         ...(standalone ? { standalone: true, creationId } : {}),
-        ...(engineOnly ? { engineOnly: true, creationId } : {}),
         agentId: validId(agentId),
         ...(agentKnowledge ? { agentKnowledge } : {}),
         ...(contextFile ? { contextFile, creationId } : {}),
@@ -380,9 +330,7 @@ class ConversationStore {
         id: randomUUID(),
         title: standalone
           ? "Untitled chat"
-          : engineOnly
-            ? "Engine chat"
-            : box || contextFile
+          : box || contextFile
               ? "Untitled chat"
               : path.basename(contextIdentity.sources[0].relativePath),
         createdAt: timestamp,

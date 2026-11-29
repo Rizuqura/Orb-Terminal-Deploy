@@ -330,7 +330,7 @@ test("inventory boundaries exclude secrets/state/generated files and resolve onl
   ])
     assert.equal(included(file), false, file);
   assert.equal(included(".env.example"), true);
-  assert.equal(included("examples/engines/number-tools/index.cjs"), true);
+  assert.equal(included("examples/basic/index.cjs"), true);
   const known = new Set(["electron/a.ts", "electron/nested/index.cjs"]);
   assert.equal(resolveLocal("electron/b.ts", "./a", known), "electron/a.ts");
   assert.equal(

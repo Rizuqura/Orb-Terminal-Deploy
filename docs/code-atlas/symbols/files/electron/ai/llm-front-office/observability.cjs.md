@@ -321,7 +321,7 @@ Returns: { complete: {}; finish: {}; snapshot: {}; } (compiler-inferred). Implem
 
 - [runAssignedTurn](<../agents/assigned-chat.cjs.md#s-d49a3f162aa849c6>) — [electron/ai/agents/assigned-chat.cjs:43](<../../../../../../../electron/ai/agents/assigned-chat.cjs#L43>)
 - [fixture](<../front-office.test.cjs.md#s-f508a64ef51f23b0>) — [electron/ai/front-office.test.cjs:15](<../../../../../../../electron/ai/front-office.test.cjs#L15>)
-- [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>) — [electron/ai/llm-front-office/service.cjs:185](<../../../../../../../electron/ai/llm-front-office/service.cjs#L185>)
+- [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>) — [electron/ai/llm-front-office/service.cjs:183](<../../../../../../../electron/ai/llm-front-office/service.cjs#L183>)
 - [createContextOrchestrator.run](<../orchestrator.cjs.md#s-be352215519f7acf>) — [electron/ai/orchestrator.cjs:234](<../../../../../../../electron/ai/orchestrator.cjs#L234>)
 - [&lt;anonymous@63:71&gt;](<../request-logger.test.cjs.md#s-bdf938808bed6d11>) — [electron/ai/request-logger.test.cjs:73](<../../../../../../../electron/ai/request-logger.test.cjs#L73>)
 - [&lt;anonymous@107:102&gt;](<../request-logger.test.cjs.md#s-ba137847289aa5b2>) — [electron/ai/request-logger.test.cjs:109](<../../../../../../../electron/ai/request-logger.test.cjs#L109>)

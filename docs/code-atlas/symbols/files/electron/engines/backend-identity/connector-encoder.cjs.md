@@ -1,6 +1,6 @@
 # electron/engines/backend-identity/connector-encoder.cjs: symbols
 
-[Atlas](<../../../../../README.md>) / [Backend Identity Engine](<../../../../../modules/identity.md>) / [electron/engines/backend-identity/connector-encoder.cjs:1](<../../../../../../../electron/engines/backend-identity/connector-encoder.cjs#L1>)
+[Atlas](<../../../../../README.md>) / [Backend Identity](<../../../../../modules/identity.md>) / [electron/engines/backend-identity/connector-encoder.cjs:1](<../../../../../../../electron/engines/backend-identity/connector-encoder.cjs#L1>)
 
 Compiler-inferred contracts exclude external/global types. No static relationship establishes execution, authorization or coverage.
 
@@ -14,7 +14,7 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 
 ## electron/engines/backend-identity/connector-encoder.cjs
 
-[electron/engines/backend-identity/connector-encoder.cjs:1](<../../../../../../../electron/engines/backend-identity/connector-encoder.cjs#L1>) · Module · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/connector-encoder.cjs:1](<../../../../../../../electron/engines/backend-identity/connector-encoder.cjs#L1>) · Module · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Source-file initialization scope; call edges here describe top-level expressions.
 
@@ -33,13 +33,13 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/backend-identity.test.cjs:34](<../../../../../../../electron/backend-identity.test.cjs#L34>) — file-import-only; coverage not established.
+- [electron/backend-identity.test.cjs:33](<../../../../../../../electron/backend-identity.test.cjs#L33>) — file-import-only; coverage not established.
 
 <a id="s-4cb717248b131954"></a>
 
 ## encodeConnections
 
-[electron/engines/backend-identity/connector-encoder.cjs:2](<../../../../../../../electron/engines/backend-identity/connector-encoder.cjs#L2>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/connector-encoder.cjs:2](<../../../../../../../electron/engines/backend-identity/connector-encoder.cjs#L2>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Encodes relationship metadata from the selected entity's perspective. Geometric ports never determine flow, and descriptions remain data rather than executable capabilities.
 
@@ -63,8 +63,8 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@37:127&gt;](<../../backend-identity.test.cjs.md#s-730796add039fe63>) — [electron/backend-identity.test.cjs:48](<../../../../../../../electron/backend-identity.test.cjs#L48>)
-- [&lt;anonymous@37:127&gt;](<../../backend-identity.test.cjs.md#s-730796add039fe63>) — [electron/backend-identity.test.cjs:77](<../../../../../../../electron/backend-identity.test.cjs#L77>)
+- [&lt;anonymous@36:127&gt;](<../../backend-identity.test.cjs.md#s-2487caf85af508d6>) — [electron/backend-identity.test.cjs:47](<../../../../../../../electron/backend-identity.test.cjs#L47>)
+- [&lt;anonymous@36:127&gt;](<../../backend-identity.test.cjs.md#s-2487caf85af508d6>) — [electron/backend-identity.test.cjs:76](<../../../../../../../electron/backend-identity.test.cjs#L76>)
 - [capture](<identity-compiler.cjs.md#s-1f99e7da5df73158>) — [electron/engines/backend-identity/identity-compiler.cjs:221](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L221>)
 
 Unresolved / external call sites: 3.
@@ -75,15 +75,15 @@ Unresolved / external call sites: 3.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/backend-identity.test.cjs:48](<../../../../../../../electron/backend-identity.test.cjs#L48>) — static-call-site; coverage not established.
-- [electron/backend-identity.test.cjs:77](<../../../../../../../electron/backend-identity.test.cjs#L77>) — static-call-site; coverage not established.
-- [electron/backend-identity.test.cjs:34](<../../../../../../../electron/backend-identity.test.cjs#L34>) — file-import-only; coverage not established.
+- [electron/backend-identity.test.cjs:47](<../../../../../../../electron/backend-identity.test.cjs#L47>) — static-call-site; coverage not established.
+- [electron/backend-identity.test.cjs:76](<../../../../../../../electron/backend-identity.test.cjs#L76>) — static-call-site; coverage not established.
+- [electron/backend-identity.test.cjs:33](<../../../../../../../electron/backend-identity.test.cjs#L33>) — file-import-only; coverage not established.
 
 <a id="s-4935688118947742"></a>
 
 ## encodeConnections.&lt;anonymous@5:48&gt;
 
-[electron/engines/backend-identity/connector-encoder.cjs:5](<../../../../../../../electron/engines/backend-identity/connector-encoder.cjs#L5>) · ArrowFunction · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/connector-encoder.cjs:5](<../../../../../../../electron/engines/backend-identity/connector-encoder.cjs#L5>) · ArrowFunction · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -111,4 +111,4 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/backend-identity.test.cjs:34](<../../../../../../../electron/backend-identity.test.cjs#L34>) — file-import-only; coverage not established.
+- [electron/backend-identity.test.cjs:33](<../../../../../../../electron/backend-identity.test.cjs#L33>) — file-import-only; coverage not established.

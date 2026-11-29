@@ -1,3 +1,12 @@
+# Orbistry Core cleanup — 29 November 2026
+
+- Removed the general Engine registry, embedded provider packages, Engine configuration and LiteLLM gateway wiring.
+- Preserved Backend Identity, Entity/WorldView, Knowledge Cards, and Assigned Agent construction, assignment and chat.
+- Backend Identity compiles local source references and serves scoped Knowledge; it does not execute provider operations.
+- See [the Engine retirement decision](docs/decisions/ORB-ENG-RETIREMENT-2026-11-29.md).
+
+---
+
 # Orbistry v1.0.5 Victoria (Beta)
 
 This release adds Yahoo financial statements and earnings to WorldView Knowledge Cards and reorganizes the WorldView documentation.

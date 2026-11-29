@@ -300,7 +300,6 @@ class ChatService {
         "creationId",
         "agentId",
         "includeAgentKnowledge",
-        "engineOnly",
       ]);
       validId(input.creationId);
       const agentId = input.agentId ?? "wonnyy-agent";
@@ -333,7 +332,6 @@ class ChatService {
         agentId,
         null,
         null,
-        false,
         true,
       );
     });
@@ -414,7 +412,7 @@ class ChatService {
   async run() {
     throw new ModelRuntimeError(
       "UNIVERSE_CHAT_RESET",
-      "Universe chat has been reset. Open an assigned Entity agent to chat; assignment, Identity and Engine tools remain available.",
+      "Universe chat has been reset. Open an assigned Entity agent to chat; assignment and Backend Identity remain available.",
     );
   }
 }

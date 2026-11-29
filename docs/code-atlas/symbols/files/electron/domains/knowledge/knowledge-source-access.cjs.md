@@ -44,7 +44,7 @@ Unresolved / external call sites: 7.
 
 **Related tests / acceptance harnesses:**
 
-- [tests/integration/architecture-contract.test.cjs:238](<../../../../../../../tests/integration/architecture-contract.test.cjs#L238>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:253](<../../../../../../../tests/integration/architecture-contract.test.cjs#L253>) — file-import-only; coverage not established.
 
 <a id="s-a59b66a0a3d42c60"></a>
 
@@ -84,7 +84,7 @@ Unresolved / external call sites: 5.
 
 **Related tests / acceptance harnesses:**
 
-- [tests/integration/architecture-contract.test.cjs:238](<../../../../../../../tests/integration/architecture-contract.test.cjs#L238>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:253](<../../../../../../../tests/integration/architecture-contract.test.cjs#L253>) — file-import-only; coverage not established.
 
 <a id="s-9e369167fc59d0c0"></a>
 
@@ -110,19 +110,17 @@ Returns: unknown (compiler-inferred). Implementation present.
 **Calls (statically resolved):**
 
 - [knowledgePath](<knowledge-source-access.cjs.md#s-a59b66a0a3d42c60>) — [electron/domains/knowledge/knowledge-source-access.cjs:25](<../../../../../../../electron/domains/knowledge/knowledge-source-access.cjs#L25>)
-- [parseKnowledgeIndex](<../indexing/knowledge-index.cjs.md#s-d6105072a8fa3f5f>) — [electron/domains/knowledge/knowledge-source-access.cjs:63](<../../../../../../../electron/domains/knowledge/knowledge-source-access.cjs#L63>)
+- [parseKnowledgeIndex](<../indexing/knowledge-index.cjs.md#s-3df08f93105e7e65>) — [electron/domains/knowledge/knowledge-source-access.cjs:63](<../../../../../../../electron/domains/knowledge/knowledge-source-access.cjs#L63>)
 
 **Called by (statically resolved):**
 
 - [resolveKnowledgeSource](<knowledge-source-access.cjs.md#s-533d0fd9803550f8>) — [electron/domains/knowledge/knowledge-source-access.cjs:83](<../../../../../../../electron/domains/knowledge/knowledge-source-access.cjs#L83>)
-- [readKnowledgeIndex](<knowledge-store.cjs.md#s-c0c55e94f399d0ad>) — [electron/domains/knowledge/knowledge-store.cjs:35](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L35>)
-- [saveKnowledgeIndex.writeIndex](<knowledge-store.cjs.md#s-b342ffff622fda36>) — [electron/domains/knowledge/knowledge-store.cjs:81](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L81>)
-- [saveKnowledgeIndex.writeIndex](<knowledge-store.cjs.md#s-b342ffff622fda36>) — [electron/domains/knowledge/knowledge-store.cjs:106](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L106>)
-- [resolveKnowledgeCarousel](<knowledge-store.cjs.md#s-258b76b0d80b1e40>) — [electron/domains/knowledge/knowledge-store.cjs:113](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L113>)
-- [saveKnowledgeNote.saveSourceNote](<knowledge-store.cjs.md#s-1654fd018e79f10a>) — [electron/domains/knowledge/knowledge-store.cjs:143](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L143>)
-- [saveKnowledgeNote.saveSourceNote](<knowledge-store.cjs.md#s-1654fd018e79f10a>) — [electron/domains/knowledge/knowledge-store.cjs:159](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L159>)
-- [savePriceSymbol.writePriceSymbol](<knowledge-store.cjs.md#s-f9823235072108c5>) — [electron/domains/knowledge/knowledge-store.cjs:168](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L168>)
-- [savePriceSymbol.writePriceSymbol](<knowledge-store.cjs.md#s-f9823235072108c5>) — [electron/domains/knowledge/knowledge-store.cjs:186](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L186>)
+- [readKnowledgeIndex](<knowledge-store.cjs.md#s-4c0c3edfce30b184>) — [electron/domains/knowledge/knowledge-store.cjs:31](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L31>)
+- [saveKnowledgeIndex.writeIndex](<knowledge-store.cjs.md#s-ab21395f497a6f7a>) — [electron/domains/knowledge/knowledge-store.cjs:77](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L77>)
+- [saveKnowledgeIndex.writeIndex](<knowledge-store.cjs.md#s-ab21395f497a6f7a>) — [electron/domains/knowledge/knowledge-store.cjs:102](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L102>)
+- [resolveKnowledgeCarousel](<knowledge-store.cjs.md#s-0a40595eebb2b005>) — [electron/domains/knowledge/knowledge-store.cjs:109](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L109>)
+- [saveKnowledgeNote.saveSourceNote](<knowledge-store.cjs.md#s-4291ad6c43deafce>) — [electron/domains/knowledge/knowledge-store.cjs:135](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L135>)
+- [saveKnowledgeNote.saveSourceNote](<knowledge-store.cjs.md#s-4291ad6c43deafce>) — [electron/domains/knowledge/knowledge-store.cjs:151](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L151>)
 
 Unresolved / external call sites: 12.
 
@@ -138,7 +136,7 @@ Unresolved / external call sites: 12.
 
 **Related tests / acceptance harnesses:**
 
-- [tests/integration/architecture-contract.test.cjs:238](<../../../../../../../tests/integration/architecture-contract.test.cjs#L238>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:253](<../../../../../../../tests/integration/architecture-contract.test.cjs#L253>) — file-import-only; coverage not established.
 
 <a id="s-533d0fd9803550f8"></a>
 
@@ -168,14 +166,10 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [registerWorldViewIpc."knowledge-reveal"](<../../core/ipc/worldview-ipc.cjs.md#s-dfb9b12a2bb8154c>) — [electron/core/ipc/worldview-ipc.cjs:243](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L243>)
-- [previewKnowledgeSource](<knowledge-store.cjs.md#s-5b3b21e330d3d260>) — [electron/domains/knowledge/knowledge-store.cjs:124](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L124>)
-- [previewKnowledgeSource.previewSource](<knowledge-store.cjs.md#s-99313261c10e747c>) — [electron/domains/knowledge/knowledge-store.cjs:132](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L132>)
-- [saveKnowledgeNote.saveSourceNote](<knowledge-store.cjs.md#s-1654fd018e79f10a>) — [electron/domains/knowledge/knowledge-store.cjs:142](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L142>)
-- [createExcelService.load](<../../excel-service.cjs.md#s-64735e7127d8128a>) — [electron/excel-service.cjs:77](<../../../../../../../electron/excel-service.cjs#L77>)
-- [createExcelService.load](<../../excel-service.cjs.md#s-64735e7127d8128a>) — [electron/excel-service.cjs:117](<../../../../../../../electron/excel-service.cjs#L117>)
-- [createExcelService.request](<../../excel-service.cjs.md#s-7424ee532b0e8969>) — [electron/excel-service.cjs:162](<../../../../../../../electron/excel-service.cjs#L162>)
-- [createImageParserService.authorize](<../../image-parser-service.cjs.md#s-1c83efa203bf22bd>) — [electron/image-parser-service.cjs:179](<../../../../../../../electron/image-parser-service.cjs#L179>)
+- [registerWorldViewIpc."knowledge-reveal"](<../../core/ipc/worldview-ipc.cjs.md#s-d5a23fbe1c3ce54d>) — [electron/core/ipc/worldview-ipc.cjs:39](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L39>)
+- [previewKnowledgeSource](<knowledge-store.cjs.md#s-a88534ef3749fde8>) — [electron/domains/knowledge/knowledge-store.cjs:120](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L120>)
+- [previewKnowledgeSource.previewSource](<knowledge-store.cjs.md#s-7bbe281df15093b6>) — [electron/domains/knowledge/knowledge-store.cjs:124](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L124>)
+- [saveKnowledgeNote.saveSourceNote](<knowledge-store.cjs.md#s-4291ad6c43deafce>) — [electron/domains/knowledge/knowledge-store.cjs:134](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L134>)
 
 Unresolved / external call sites: 6.
 
@@ -188,7 +182,7 @@ Unresolved / external call sites: 6.
 
 **Related tests / acceptance harnesses:**
 
-- [tests/integration/architecture-contract.test.cjs:238](<../../../../../../../tests/integration/architecture-contract.test.cjs#L238>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:253](<../../../../../../../tests/integration/architecture-contract.test.cjs#L253>) — file-import-only; coverage not established.
 
 <a id="s-0328591661d8c451"></a>
 
@@ -222,7 +216,7 @@ Unresolved / external call sites: 1.
 
 **Related tests / acceptance harnesses:**
 
-- [tests/integration/architecture-contract.test.cjs:238](<../../../../../../../tests/integration/architecture-contract.test.cjs#L238>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:253](<../../../../../../../tests/integration/architecture-contract.test.cjs#L253>) — file-import-only; coverage not established.
 
 <a id="s-5bd175ceeb7f4140"></a>
 
@@ -256,7 +250,7 @@ Unresolved / external call sites: 1.
 
 **Related tests / acceptance harnesses:**
 
-- [tests/integration/architecture-contract.test.cjs:238](<../../../../../../../tests/integration/architecture-contract.test.cjs#L238>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:253](<../../../../../../../tests/integration/architecture-contract.test.cjs#L253>) — file-import-only; coverage not established.
 
 <a id="s-da82000a0e4a9d8f"></a>
 
@@ -289,4 +283,4 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [tests/integration/architecture-contract.test.cjs:238](<../../../../../../../tests/integration/architecture-contract.test.cjs#L238>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:253](<../../../../../../../tests/integration/architecture-contract.test.cjs#L253>) — file-import-only; coverage not established.

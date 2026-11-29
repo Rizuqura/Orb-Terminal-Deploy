@@ -26,7 +26,7 @@ const { CapabilityRegistry } = require("./model-registry.cjs");
 const { routeModels } = require("./model-router.cjs");
 const { reliabilityProfile } = require("./long-context-reliability.cjs");
 const { ReliabilityController } = require("./reliability.cjs");
-const { createLLMClient, gatewayHealth } = require("./provider-gateway.cjs");
+const { createLLMClient } = require("./provider-gateway.cjs");
 const { createBaselineObserver } = require("./observability.cjs");
 const { validateTrace } = require("./contracts.cjs");
 const { processResponse } = require("./response-processor.cjs");
@@ -100,8 +100,6 @@ class FrontOfficeService {
           Date.now() - Date.parse(p.source.checkedAt) >
           config.routing.benchmarkMaxAgeDays * 86400000,
       })),
-      gatewayCredentialConfigured: (await this.credentials.status("litellm"))
-        .configured,
     };
   }
   /** Refresh exactly the requested provider's metadata; no inference. */
@@ -158,7 +156,7 @@ class FrontOfficeService {
   }
   /** Reachability is not proof of the server version or provider quota. */
   async health() {
-    return gatewayHealth(await this.config(), this.credentials);
+    return { status: "unavailable" };
   }
 
   /** Run one idempotent, owner-cancellable experiment; full history is preflighted and never truncated. */

@@ -101,7 +101,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [registerAiIpc](<ipc.cjs.md#s-72b9bbec8be3a0eb>) — [electron/ai/ipc.cjs:67](<../../../../../../electron/ai/ipc.cjs#L67>)
+- [registerAiIpc](<ipc.cjs.md#s-72b9bbec8be3a0eb>) — [electron/ai/ipc.cjs:66](<../../../../../../electron/ai/ipc.cjs#L66>)
 - [&lt;anonymous@6:98&gt;](<model-pull.test.cjs.md#s-292ddc45e790fd8a>) — [electron/ai/model-pull.test.cjs:10](<../../../../../../electron/ai/model-pull.test.cjs#L10>)
 - [&lt;anonymous@38:67&gt;](<model-pull.test.cjs.md#s-eb82e9313d4fe874>) — [electron/ai/model-pull.test.cjs:40](<../../../../../../electron/ai/model-pull.test.cjs#L40>)
 - [&lt;anonymous@58:71&gt;](<model-pull.test.cjs.md#s-b7080d32d075dba1>) — [electron/ai/model-pull.test.cjs:60](<../../../../../../electron/ai/model-pull.test.cjs#L60>)
@@ -174,8 +174,8 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [registerAiIpc.&lt;anonymous@160:24&gt;](<ipc.cjs.md#s-8c42f25c46bf293e>) — [electron/ai/ipc.cjs:160](<../../../../../../electron/ai/ipc.cjs#L160>)
-- [registerAiIpc.&lt;anonymous@462:18&gt;](<ipc.cjs.md#s-0ecb0379d6241da5>) — [electron/ai/ipc.cjs:463](<../../../../../../electron/ai/ipc.cjs#L463>)
+- [registerAiIpc.&lt;anonymous@158:24&gt;](<ipc.cjs.md#s-b37f5909b95361d2>) — [electron/ai/ipc.cjs:158](<../../../../../../electron/ai/ipc.cjs#L158>)
+- [registerAiIpc.&lt;anonymous@402:18&gt;](<ipc.cjs.md#s-1e7c0b1b69f43713>) — [electron/ai/ipc.cjs:403](<../../../../../../electron/ai/ipc.cjs#L403>)
 - [ModelPullService.start](<model-pull.cjs.md#s-640cb0eef0657584>) — [electron/ai/model-pull.cjs:27](<../../../../../../electron/ai/model-pull.cjs#L27>)
 - [&lt;anonymous@6:98&gt;](<model-pull.test.cjs.md#s-292ddc45e790fd8a>) — [electron/ai/model-pull.test.cjs:29](<../../../../../../electron/ai/model-pull.test.cjs#L29>)
 - [&lt;anonymous@38:67&gt;](<model-pull.test.cjs.md#s-eb82e9313d4fe874>) — [electron/ai/model-pull.test.cjs:52](<../../../../../../electron/ai/model-pull.test.cjs#L52>)
@@ -252,7 +252,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [registerAiIpc.&lt;anonymous@214:23&gt;](<ipc.cjs.md#s-f19ef0c4384b1262>) — [electron/ai/ipc.cjs:216](<../../../../../../electron/ai/ipc.cjs#L216>)
+- [registerAiIpc.&lt;anonymous@212:23&gt;](<ipc.cjs.md#s-83e8cae795723900>) — [electron/ai/ipc.cjs:214](<../../../../../../electron/ai/ipc.cjs#L214>)
 - [&lt;anonymous@6:98&gt;](<model-pull.test.cjs.md#s-292ddc45e790fd8a>) — [electron/ai/model-pull.test.cjs:25](<../../../../../../electron/ai/model-pull.test.cjs#L25>)
 - [&lt;anonymous@6:98&gt;](<model-pull.test.cjs.md#s-292ddc45e790fd8a>) — [electron/ai/model-pull.test.cjs:26](<../../../../../../electron/ai/model-pull.test.cjs#L26>)
 - [&lt;anonymous@6:98&gt;.&lt;anonymous@30:17&gt;](<model-pull.test.cjs.md#s-7c089fc57ef772a5>) — [electron/ai/model-pull.test.cjs:30](<../../../../../../electron/ai/model-pull.test.cjs#L30>)
@@ -482,7 +482,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [registerAiIpc.&lt;anonymous@218:24&gt;](<ipc.cjs.md#s-c39eba2d3d08e0c2>) — [electron/ai/ipc.cjs:224](<../../../../../../electron/ai/ipc.cjs#L224>)
+- [registerAiIpc.&lt;anonymous@216:24&gt;](<ipc.cjs.md#s-1cf0c81255888093>) — [electron/ai/ipc.cjs:222](<../../../../../../electron/ai/ipc.cjs#L222>)
 - [&lt;anonymous@38:67&gt;](<model-pull.test.cjs.md#s-eb82e9313d4fe874>) — [electron/ai/model-pull.test.cjs:51](<../../../../../../electron/ai/model-pull.test.cjs#L51>)
 - [&lt;anonymous@38:67&gt;](<model-pull.test.cjs.md#s-eb82e9313d4fe874>) — [electron/ai/model-pull.test.cjs:53](<../../../../../../electron/ai/model-pull.test.cjs#L53>)
 
@@ -522,7 +522,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [registerAiIpc.&lt;anonymous@71:34&gt;.&lt;anonymous@76:42&gt;](<ipc.cjs.md#s-46b0d1b00ee0d663>) — [electron/ai/ipc.cjs:79](<../../../../../../electron/ai/ipc.cjs#L79>)
+- [registerAiIpc.&lt;anonymous@70:34&gt;.&lt;anonymous@75:42&gt;](<ipc.cjs.md#s-6bd64a756edd413c>) — [electron/ai/ipc.cjs:78](<../../../../../../electron/ai/ipc.cjs#L78>)
 
 Unresolved / external call sites: 2.
 

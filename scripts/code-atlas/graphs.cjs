@@ -61,15 +61,8 @@ function selectCallEdges(data) {
   const byId = new Map(data.symbols.map((symbol) => [symbol.id, symbol]));
   const selected = new Map();
   const reviewedEntries = [
-    ["electron/engines/registry/registry.cjs", "EnginePackageRegistry.execute"],
-    [
-      "electron/engines/registry/registry.cjs",
-      "EnginePackageRegistry.readResult",
-    ],
-    ["electron/engines/registry/registry.cjs", "EnginePackageRegistry.catalog"],
     ["electron/ai/agents/entity-agents.cjs", "EntityAgentService.assign"],
     ["electron/ai/agents/entity-agents.cjs", "EntityAgentService.sendTurn"],
-    ["electron/ai/agents/entity-agents.cjs", "EntityAgentService.readResult"],
     ["electron/ai/agents/assigned-chat.cjs", "runAssignedTurn"],
     [
       "electron/domains/knowledge/knowledge-source-access.cjs",
@@ -112,14 +105,12 @@ function selectCallEdges(data) {
   const priorities = [
     "worldview-domain",
     "entity-domain",
-    "engine-registry",
     "identity",
     "agents",
     "worldview",
     "knowledge",
     "vault",
     "desktop",
-    "engines",
     "portal-agents",
     "portal-settings",
     "portal-worldview",

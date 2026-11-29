@@ -27,7 +27,6 @@
     select,
     .entity-agent-message,
     .entity-agent-request,
-    .entity-agent-engine,
     .entity-agent-assignment
   ) {
   border-color: #566373 !important;
@@ -73,14 +72,9 @@
 .entity-agents-dialog [role="alert"] {
   color: #ffb4a9;
 }
-.entity-agent-assignment,
-.entity-agent-engine {
+.entity-agent-assignment {
   padding: 12px 0;
   border-bottom: 1px solid #566373;
-}
-.entity-agent-engine small {
-  display: block;
-  overflow-wrap: anywhere;
 }
 .entity-agent-messages {
   max-height: 340px;

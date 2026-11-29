@@ -185,7 +185,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [registerAiIpc](<ipc.cjs.md#s-72b9bbec8be3a0eb>) — [electron/ai/ipc.cjs:52](<../../../../../../electron/ai/ipc.cjs#L52>)
+- [registerAiIpc](<ipc.cjs.md#s-72b9bbec8be3a0eb>) — [electron/ai/ipc.cjs:51](<../../../../../../electron/ai/ipc.cjs#L51>)
 - [harness](<model-access.test.cjs.md#s-3df263f20c6b7cf5>) — [electron/ai/model-access.test.cjs:19](<../../../../../../electron/ai/model-access.test.cjs#L19>)
 
 Unresolved / external call sites: 1.
@@ -221,7 +221,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [registerAiIpc.&lt;anonymous@362:30&gt;.&lt;anonymous@376:30&gt;](<ipc.cjs.md#s-5079164e803c5023>) — [electron/ai/ipc.cjs:391](<../../../../../../electron/ai/ipc.cjs#L391>)
+- [registerAiIpc.&lt;anonymous@302:30&gt;.&lt;anonymous@316:30&gt;](<ipc.cjs.md#s-b21beb87352a7b35>) — [electron/ai/ipc.cjs:331](<../../../../../../electron/ai/ipc.cjs#L331>)
 
 Unresolved / external call sites: 1.
 
@@ -289,8 +289,8 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [registerAiIpc.&lt;anonymous@405:28&gt;.&lt;anonymous@406:23&gt;](<ipc.cjs.md#s-89a4e9ad1144b298>) — [electron/ai/ipc.cjs:409](<../../../../../../electron/ai/ipc.cjs#L409>)
-- [registerAiIpc.&lt;anonymous@415:30&gt;.&lt;anonymous@416:23&gt;](<ipc.cjs.md#s-d4e3b18ed9532963>) — [electron/ai/ipc.cjs:419](<../../../../../../electron/ai/ipc.cjs#L419>)
+- [registerAiIpc.&lt;anonymous@345:28&gt;.&lt;anonymous@346:23&gt;](<ipc.cjs.md#s-305593efe09adb87>) — [electron/ai/ipc.cjs:349](<../../../../../../electron/ai/ipc.cjs#L349>)
+- [registerAiIpc.&lt;anonymous@355:30&gt;.&lt;anonymous@356:23&gt;](<ipc.cjs.md#s-e22b8cb514ffe8cd>) — [electron/ai/ipc.cjs:359](<../../../../../../electron/ai/ipc.cjs#L359>)
 - [ModelAccess.connect](<model-access.cjs.md#s-288ebd01a07b9da9>) — [electron/ai/model-access.cjs:98](<../../../../../../electron/ai/model-access.cjs#L98>)
 
 Unresolved / external call sites: 3.
@@ -330,7 +330,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [registerAiIpc.&lt;anonymous@172:31&gt;.&lt;anonymous@173:23&gt;](<ipc.cjs.md#s-adddf3bc0e1bf9e0>) — [electron/ai/ipc.cjs:174](<../../../../../../electron/ai/ipc.cjs#L174>)
+- [registerAiIpc.&lt;anonymous@170:31&gt;.&lt;anonymous@171:23&gt;](<ipc.cjs.md#s-51dc729fb92166d1>) — [electron/ai/ipc.cjs:172](<../../../../../../electron/ai/ipc.cjs#L172>)
 - [&lt;anonymous@26:73&gt;](<model-access.test.cjs.md#s-93b95c2d6c69ccdb>) — [electron/ai/model-access.test.cjs:32](<../../../../../../electron/ai/model-access.test.cjs#L32>)
 - [&lt;anonymous@38:90&gt;](<model-access.test.cjs.md#s-149c585101e92002>) — [electron/ai/model-access.test.cjs:51](<../../../../../../electron/ai/model-access.test.cjs#L51>)
 - [&lt;anonymous@38:90&gt;](<model-access.test.cjs.md#s-149c585101e92002>) — [electron/ai/model-access.test.cjs:60](<../../../../../../electron/ai/model-access.test.cjs#L60>)

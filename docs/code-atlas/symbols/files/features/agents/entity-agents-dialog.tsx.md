@@ -12,56 +12,43 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 - [EntityAgentsDialog.&lt;anonymous@24:14&gt;](<entity-agents-dialog.tsx.md#s-29b5f23bd95d2d70>) (FunctionType)
 - [EntityAgentsDialog.&lt;anonymous@25:16&gt;](<entity-agents-dialog.tsx.md#s-22aef046570f0db3>) (FunctionType)
 - [EntityAgentsDialog.&lt;anonymous@26:18&gt;](<entity-agents-dialog.tsx.md#s-64cd94466e97cbe0>) (FunctionType)
-- [EntityAgentsDialog.&lt;anonymous@44:13&gt;](<entity-agents-dialog.tsx.md#s-ed2b4609ce1d8cf6>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@44:13&gt;.&lt;anonymous@53:13&gt;](<entity-agents-dialog.tsx.md#s-de594e6fc5182bc9>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@44:13&gt;.&lt;anonymous@59:14&gt;](<entity-agents-dialog.tsx.md#s-a934ed467ab87b3f>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@44:13&gt;.&lt;anonymous@62:16&gt;](<entity-agents-dialog.tsx.md#s-1901d80b8429b0b9>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@44:13&gt;.&lt;anonymous@65:12&gt;](<entity-agents-dialog.tsx.md#s-8304e61a3b703fb5>) (ArrowFunction)
-- [EntityAgentsDialog.perform](<entity-agents-dialog.tsx.md#s-c6354cc69b4e1493>) (FunctionDeclaration)
-- [EntityAgentsDialog.perform.&lt;anonymous@74:34&gt;](<entity-agents-dialog.tsx.md#s-57b02d5624d3e8e1>) (FunctionType)
-- [EntityAgentsDialog.refreshAssignments](<entity-agents-dialog.tsx.md#s-cfba7e16216b8932>) (FunctionDeclaration)
-- [EntityAgentsDialog.refreshAssignments.&lt;anonymous@94:35&gt;](<entity-agents-dialog.tsx.md#s-74e83f66754adacc>) (ArrowFunction)
-- [EntityAgentsDialog.openWorkbench](<entity-agents-dialog.tsx.md#s-6ef5bf2e8badcb71>) (FunctionDeclaration)
-- [EntityAgentsDialog.&lt;anonymous@114:17&gt;](<entity-agents-dialog.tsx.md#s-ce76eaaaf269f7d9>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@138:28&gt;](<entity-agents-dialog.tsx.md#s-0bb6bf6352c6a73f>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@143:24&gt;](<entity-agents-dialog.tsx.md#s-4dd2932be001e181>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@171:22&gt;](<entity-agents-dialog.tsx.md#s-f983e330c91c4376>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@171:22&gt;.&lt;anonymous@171:41&gt;](<entity-agents-dialog.tsx.md#s-2d7b3e2f7709c01f>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@176:21&gt;](<entity-agents-dialog.tsx.md#s-cebd38128e9ccb70>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@177:18&gt;](<entity-agents-dialog.tsx.md#s-c7e38c5f278d04e5>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@177:18&gt;.&lt;anonymous@194:28&gt;](<entity-agents-dialog.tsx.md#s-0b076cf62c10eb05>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@177:18&gt;.&lt;anonymous@194:28&gt;.&lt;anonymous@195:34&gt;](<entity-agents-dialog.tsx.md#s-a078a1858fc693c7>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@177:18&gt;.&lt;anonymous@211:28&gt;](<entity-agents-dialog.tsx.md#s-0374c31a9089764d>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@177:18&gt;.&lt;anonymous@211:28&gt;.&lt;anonymous@212:34&gt;](<entity-agents-dialog.tsx.md#s-5354c8ede3245264>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@242:22&gt;](<entity-agents-dialog.tsx.md#s-8a0f7357499b5761>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@242:22&gt;.&lt;anonymous@243:28&gt;](<entity-agents-dialog.tsx.md#s-ba7fc981ad868a42>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@261:41&gt;](<entity-agents-dialog.tsx.md#s-55fa79c8e0677ed9>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@261:41&gt;.&lt;anonymous@271:45&gt;](<entity-agents-dialog.tsx.md#s-dd3cfc618b141e6e>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@291:23&gt;](<entity-agents-dialog.tsx.md#s-605beba8c453fa64>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@291:23&gt;.&lt;anonymous@295:30&gt;](<entity-agents-dialog.tsx.md#s-442056872770db4a>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@318:27&gt;](<entity-agents-dialog.tsx.md#s-da1acefa409fe420>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@337:40&gt;](<entity-agents-dialog.tsx.md#s-09f15a441c469537>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@337:40&gt;.&lt;anonymous@363:21&gt;](<entity-agents-dialog.tsx.md#s-05110918f70ff1f5>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@337:40&gt;.&lt;anonymous@366:42&gt;](<entity-agents-dialog.tsx.md#s-9dc3db56dd17f06e>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@337:40&gt;.&lt;anonymous@366:42&gt;.&lt;anonymous@374:30&gt;](<entity-agents-dialog.tsx.md#s-2841b8c62b9cec00>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@337:40&gt;.&lt;anonymous@366:42&gt;.&lt;anonymous@374:30&gt;.&lt;anonymous@375:36&gt;](<entity-agents-dialog.tsx.md#s-8d368e7d13041583>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@337:40&gt;.&lt;anonymous@366:42&gt;.&lt;anonymous@374:30&gt;.&lt;anonymous@375:36&gt;.&lt;anonymous@402:29&gt;](<entity-agents-dialog.tsx.md#s-6e4a755c76f610e8>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@429:47&gt;](<entity-agents-dialog.tsx.md#s-dfae0ffbb7e3de62>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@498:27&gt;](<entity-agents-dialog.tsx.md#s-be448ae7ff942fb7>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@501:29&gt;](<entity-agents-dialog.tsx.md#s-6fc41133a1de963e>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@510:24&gt;](<entity-agents-dialog.tsx.md#s-a8fef5d504e6ac7e>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@510:24&gt;.&lt;anonymous@511:30&gt;](<entity-agents-dialog.tsx.md#s-4782071792e218a9>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@533:27&gt;](<entity-agents-dialog.tsx.md#s-e07fb5d6e02b7871>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@538:24&gt;](<entity-agents-dialog.tsx.md#s-3994df869e9e2349>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@538:24&gt;.&lt;anonymous@539:30&gt;](<entity-agents-dialog.tsx.md#s-0e08ffc0faa603e6>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@566:32&gt;](<entity-agents-dialog.tsx.md#s-9fc84ac9f38fe330>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@566:32&gt;.&lt;anonymous@572:34&gt;](<entity-agents-dialog.tsx.md#s-9099a2f5987e89d1>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@566:32&gt;.&lt;anonymous@578:32&gt;](<entity-agents-dialog.tsx.md#s-34309a2d697c9d23>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@566:32&gt;.&lt;anonymous@578:32&gt;.&lt;anonymous@579:38&gt;](<entity-agents-dialog.tsx.md#s-ed91b875927e4195>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@566:32&gt;.&lt;anonymous@593:32&gt;](<entity-agents-dialog.tsx.md#s-44098aafeb300a9c>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@566:32&gt;.&lt;anonymous@593:32&gt;.&lt;anonymous@594:38&gt;](<entity-agents-dialog.tsx.md#s-f2066abec92a7cd9>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@566:32&gt;.&lt;anonymous@601:32&gt;](<entity-agents-dialog.tsx.md#s-3b8fc5be1631b4af>) (ArrowFunction)
-- [EntityAgentsDialog.&lt;anonymous@566:32&gt;.&lt;anonymous@601:32&gt;.&lt;anonymous@602:38&gt;](<entity-agents-dialog.tsx.md#s-a694fd071650726c>) (ArrowFunction)
+- [EntityAgentsDialog.&lt;anonymous@41:13&gt;](<entity-agents-dialog.tsx.md#s-53b6d4c481f67c93>) (ArrowFunction)
+- [EntityAgentsDialog.&lt;anonymous@41:13&gt;.&lt;anonymous@50:13&gt;](<entity-agents-dialog.tsx.md#s-df30b72e7bd49154>) (ArrowFunction)
+- [EntityAgentsDialog.&lt;anonymous@41:13&gt;.&lt;anonymous@56:14&gt;](<entity-agents-dialog.tsx.md#s-48f65f9ea9cb0829>) (ArrowFunction)
+- [EntityAgentsDialog.&lt;anonymous@41:13&gt;.&lt;anonymous@59:16&gt;](<entity-agents-dialog.tsx.md#s-1100043f3644a0f1>) (ArrowFunction)
+- [EntityAgentsDialog.&lt;anonymous@41:13&gt;.&lt;anonymous@62:12&gt;](<entity-agents-dialog.tsx.md#s-69104846c9efce3b>) (ArrowFunction)
+- [EntityAgentsDialog.perform](<entity-agents-dialog.tsx.md#s-26f5b78a639fafa1>) (FunctionDeclaration)
+- [EntityAgentsDialog.perform.&lt;anonymous@71:34&gt;](<entity-agents-dialog.tsx.md#s-f4fca4aa281de519>) (FunctionType)
+- [EntityAgentsDialog.refreshAssignments](<entity-agents-dialog.tsx.md#s-4cce69cebe7a28e3>) (FunctionDeclaration)
+- [EntityAgentsDialog.refreshAssignments.&lt;anonymous@91:35&gt;](<entity-agents-dialog.tsx.md#s-bcdfe44904283f03>) (ArrowFunction)
+- [EntityAgentsDialog.openWorkbench](<entity-agents-dialog.tsx.md#s-183dec146c0c4676>) (FunctionDeclaration)
+- [EntityAgentsDialog.&lt;anonymous@111:17&gt;](<entity-agents-dialog.tsx.md#s-5685e1854b8224f7>) (ArrowFunction)
+- [EntityAgentsDialog.&lt;anonymous@135:28&gt;](<entity-agents-dialog.tsx.md#s-d37c233b0921c9d3>) (ArrowFunction)
+- [EntityAgentsDialog.&lt;anonymous@140:24&gt;](<entity-agents-dialog.tsx.md#s-f10935ee8c20b4a4>) (ArrowFunction)
+- [EntityAgentsDialog.&lt;anonymous@166:22&gt;](<entity-agents-dialog.tsx.md#s-eb2e621a647f8521>) (ArrowFunction)
+- [EntityAgentsDialog.&lt;anonymous@166:22&gt;.&lt;anonymous@166:41&gt;](<entity-agents-dialog.tsx.md#s-bd282aa786c832ec>) (ArrowFunction)
+- [EntityAgentsDialog.&lt;anonymous@184:22&gt;](<entity-agents-dialog.tsx.md#s-de5983fff3cce93a>) (ArrowFunction)
+- [EntityAgentsDialog.&lt;anonymous@184:22&gt;.&lt;anonymous@185:28&gt;](<entity-agents-dialog.tsx.md#s-9d4e7f2e04e447d0>) (ArrowFunction)
+- [EntityAgentsDialog.&lt;anonymous@203:41&gt;](<entity-agents-dialog.tsx.md#s-6ff73913b46929e6>) (ArrowFunction)
+- [EntityAgentsDialog.&lt;anonymous@203:41&gt;.&lt;anonymous@213:45&gt;](<entity-agents-dialog.tsx.md#s-68d7450968ef2533>) (ArrowFunction)
+- [EntityAgentsDialog.&lt;anonymous@233:23&gt;](<entity-agents-dialog.tsx.md#s-16e1675e3e07d5c4>) (ArrowFunction)
+- [EntityAgentsDialog.&lt;anonymous@233:23&gt;.&lt;anonymous@237:30&gt;](<entity-agents-dialog.tsx.md#s-950a69bd6935543d>) (ArrowFunction)
+- [EntityAgentsDialog.&lt;anonymous@259:27&gt;](<entity-agents-dialog.tsx.md#s-e317463aeefa0cba>) (ArrowFunction)
+- [EntityAgentsDialog.&lt;anonymous@276:27&gt;](<entity-agents-dialog.tsx.md#s-20f2c7730bc37f39>) (ArrowFunction)
+- [EntityAgentsDialog.&lt;anonymous@279:29&gt;](<entity-agents-dialog.tsx.md#s-662e5d1c72320620>) (ArrowFunction)
+- [EntityAgentsDialog.&lt;anonymous@288:24&gt;](<entity-agents-dialog.tsx.md#s-d198d4d7b9ac0cb5>) (ArrowFunction)
+- [EntityAgentsDialog.&lt;anonymous@288:24&gt;.&lt;anonymous@289:30&gt;](<entity-agents-dialog.tsx.md#s-d3c7bba39b1b850f>) (ArrowFunction)
+- [EntityAgentsDialog.&lt;anonymous@311:27&gt;](<entity-agents-dialog.tsx.md#s-5cef6db8f4e801a3>) (ArrowFunction)
+- [EntityAgentsDialog.&lt;anonymous@316:24&gt;](<entity-agents-dialog.tsx.md#s-e915a8c4212b8c72>) (ArrowFunction)
+- [EntityAgentsDialog.&lt;anonymous@316:24&gt;.&lt;anonymous@317:30&gt;](<entity-agents-dialog.tsx.md#s-bd7888d9c7017e90>) (ArrowFunction)
+- [EntityAgentsDialog.&lt;anonymous@344:32&gt;](<entity-agents-dialog.tsx.md#s-be48723d9360ea57>) (ArrowFunction)
+- [EntityAgentsDialog.&lt;anonymous@344:32&gt;.&lt;anonymous@350:34&gt;](<entity-agents-dialog.tsx.md#s-a0792ec4b00e32dd>) (ArrowFunction)
+- [EntityAgentsDialog.&lt;anonymous@344:32&gt;.&lt;anonymous@356:32&gt;](<entity-agents-dialog.tsx.md#s-378b4441154cb044>) (ArrowFunction)
+- [EntityAgentsDialog.&lt;anonymous@344:32&gt;.&lt;anonymous@356:32&gt;.&lt;anonymous@357:38&gt;](<entity-agents-dialog.tsx.md#s-dfeb3a892c1e86bf>) (ArrowFunction)
+- [EntityAgentsDialog.&lt;anonymous@344:32&gt;.&lt;anonymous@371:32&gt;](<entity-agents-dialog.tsx.md#s-0ce02c9f0acf5582>) (ArrowFunction)
+- [EntityAgentsDialog.&lt;anonymous@344:32&gt;.&lt;anonymous@371:32&gt;.&lt;anonymous@372:38&gt;](<entity-agents-dialog.tsx.md#s-de1411e486e366a2>) (ArrowFunction)
+- [EntityAgentsDialog.&lt;anonymous@344:32&gt;.&lt;anonymous@379:32&gt;](<entity-agents-dialog.tsx.md#s-86132b30c479247b>) (ArrowFunction)
+- [EntityAgentsDialog.&lt;anonymous@344:32&gt;.&lt;anonymous@379:32&gt;.&lt;anonymous@380:38&gt;](<entity-agents-dialog.tsx.md#s-95c9a5bea5155c25>) (ArrowFunction)
 
 <a id="s-aed78d7f25c5601c"></a>
 
@@ -116,17 +103,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 28.
+Unresolved / external call sites: 19.
 
 - useRef — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:28](<../../../../../../features/agents/entity-agents-dialog.tsx#L28>)
 - useRef — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:29](<../../../../../../features/agents/entity-agents-dialog.tsx#L29>)
 - useRef — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:30](<../../../../../../features/agents/entity-agents-dialog.tsx#L30>)
 - useRef — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:31](<../../../../../../features/agents/entity-agents-dialog.tsx#L31>)
-- useRef — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:32](<../../../../../../features/agents/entity-agents-dialog.tsx#L32>)
-- Map — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:32](<../../../../../../features/agents/entity-agents-dialog.tsx#L32>)
+- useState — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:32](<../../../../../../features/agents/entity-agents-dialog.tsx#L32>)
 - useState — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:33](<../../../../../../features/agents/entity-agents-dialog.tsx#L33>)
 - useState — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:34](<../../../../../../features/agents/entity-agents-dialog.tsx#L34>)
-- 20 additional sites in [symbol-index.json](<../../../symbol-index.json>).
+- useState — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:35](<../../../../../../features/agents/entity-agents-dialog.tsx#L35>)
+- 11 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
@@ -266,11 +253,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-ed2b4609ce1d8cf6"></a>
+<a id="s-53b6d4c481f67c93"></a>
 
-## EntityAgentsDialog.&lt;anonymous@44:13&gt;
+## EntityAgentsDialog.&lt;anonymous@41:13&gt;
 
-[features/agents/entity-agents-dialog.tsx:44](<../../../../../../features/agents/entity-agents-dialog.tsx#L44>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:41](<../../../../../../features/agents/entity-agents-dialog.tsx#L41>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -294,29 +281,29 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 7.
 
-- element.showModal — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:48](<../../../../../../features/agents/entity-agents-dialog.tsx#L48>)
-- Promise.all(&#91; api.listAgents!(), api.listEntityAgents({ vaultPath, entityId: chip.id }), &#93;) .then((&#91;profiles, records&#93;) =&gt; { if (alive) { setAgents(profiles); setAssignments(record — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:49](<../../../../../../features/agents/entity-agents-dialog.tsx#L49>)
-- Promise.all(&#91; api.listAgents!(), api.listEntityAgents({ vaultPath, entityId: chip.id }), &#93;) .then((&#91;profiles, records&#93;) =&gt; { if (alive) { setAgents(profiles); setAssignments(record — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:49](<../../../../../../features/agents/entity-agents-dialog.tsx#L49>)
-- Promise.all(&#91; api.listAgents!(), api.listEntityAgents({ vaultPath, entityId: chip.id }), &#93;) .then — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:49](<../../../../../../features/agents/entity-agents-dialog.tsx#L49>)
-- Promise.all — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:49](<../../../../../../features/agents/entity-agents-dialog.tsx#L49>)
-- api.listAgents! — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:50](<../../../../../../features/agents/entity-agents-dialog.tsx#L50>)
-- api.listEntityAgents — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:51](<../../../../../../features/agents/entity-agents-dialog.tsx#L51>)
+- element.showModal — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:45](<../../../../../../features/agents/entity-agents-dialog.tsx#L45>)
+- Promise.all(&#91; api.listAgents!(), api.listEntityAgents({ vaultPath, entityId: chip.id }), &#93;) .then((&#91;profiles, records&#93;) =&gt; { if (alive) { setAgents(profiles); setAssignments(record — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:46](<../../../../../../features/agents/entity-agents-dialog.tsx#L46>)
+- Promise.all(&#91; api.listAgents!(), api.listEntityAgents({ vaultPath, entityId: chip.id }), &#93;) .then((&#91;profiles, records&#93;) =&gt; { if (alive) { setAgents(profiles); setAssignments(record — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:46](<../../../../../../features/agents/entity-agents-dialog.tsx#L46>)
+- Promise.all(&#91; api.listAgents!(), api.listEntityAgents({ vaultPath, entityId: chip.id }), &#93;) .then — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:46](<../../../../../../features/agents/entity-agents-dialog.tsx#L46>)
+- Promise.all — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:46](<../../../../../../features/agents/entity-agents-dialog.tsx#L46>)
+- api.listAgents! — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:47](<../../../../../../features/agents/entity-agents-dialog.tsx#L47>)
+- api.listEntityAgents — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:48](<../../../../../../features/agents/entity-agents-dialog.tsx#L48>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-de594e6fc5182bc9"></a>
+<a id="s-df30b72e7bd49154"></a>
 
-## EntityAgentsDialog.&lt;anonymous@44:13&gt;.&lt;anonymous@53:13&gt;
+## EntityAgentsDialog.&lt;anonymous@41:13&gt;.&lt;anonymous@50:13&gt;
 
-[features/agents/entity-agents-dialog.tsx:53](<../../../../../../features/agents/entity-agents-dialog.tsx#L53>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:50](<../../../../../../features/agents/entity-agents-dialog.tsx#L50>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [EntityAgentsDialog.&lt;anonymous@44:13&gt;](<entity-agents-dialog.tsx.md#s-ed2b4609ce1d8cf6>).
+Lexical owner: [EntityAgentsDialog.&lt;anonymous@41:13&gt;](<entity-agents-dialog.tsx.md#s-53b6d4c481f67c93>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -334,24 +321,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- setAgents — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:55](<../../../../../../features/agents/entity-agents-dialog.tsx#L55>)
-- setAssignments — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:56](<../../../../../../features/agents/entity-agents-dialog.tsx#L56>)
+- setAgents — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:52](<../../../../../../features/agents/entity-agents-dialog.tsx#L52>)
+- setAssignments — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:53](<../../../../../../features/agents/entity-agents-dialog.tsx#L53>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-a934ed467ab87b3f"></a>
+<a id="s-48f65f9ea9cb0829"></a>
 
-## EntityAgentsDialog.&lt;anonymous@44:13&gt;.&lt;anonymous@59:14&gt;
+## EntityAgentsDialog.&lt;anonymous@41:13&gt;.&lt;anonymous@56:14&gt;
 
-[features/agents/entity-agents-dialog.tsx:59](<../../../../../../features/agents/entity-agents-dialog.tsx#L59>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:56](<../../../../../../features/agents/entity-agents-dialog.tsx#L56>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [EntityAgentsDialog.&lt;anonymous@44:13&gt;](<entity-agents-dialog.tsx.md#s-ed2b4609ce1d8cf6>).
+Lexical owner: [EntityAgentsDialog.&lt;anonymous@41:13&gt;](<entity-agents-dialog.tsx.md#s-53b6d4c481f67c93>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -369,23 +356,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setError — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:60](<../../../../../../features/agents/entity-agents-dialog.tsx#L60>)
+- setError — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:57](<../../../../../../features/agents/entity-agents-dialog.tsx#L57>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-1901d80b8429b0b9"></a>
+<a id="s-1100043f3644a0f1"></a>
 
-## EntityAgentsDialog.&lt;anonymous@44:13&gt;.&lt;anonymous@62:16&gt;
+## EntityAgentsDialog.&lt;anonymous@41:13&gt;.&lt;anonymous@59:16&gt;
 
-[features/agents/entity-agents-dialog.tsx:62](<../../../../../../features/agents/entity-agents-dialog.tsx#L62>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:59](<../../../../../../features/agents/entity-agents-dialog.tsx#L59>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [EntityAgentsDialog.&lt;anonymous@44:13&gt;](<entity-agents-dialog.tsx.md#s-ed2b4609ce1d8cf6>).
+Lexical owner: [EntityAgentsDialog.&lt;anonymous@41:13&gt;](<entity-agents-dialog.tsx.md#s-53b6d4c481f67c93>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -403,23 +390,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setBusy — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:63](<../../../../../../features/agents/entity-agents-dialog.tsx#L63>)
+- setBusy — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:60](<../../../../../../features/agents/entity-agents-dialog.tsx#L60>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-8304e61a3b703fb5"></a>
+<a id="s-69104846c9efce3b"></a>
 
-## EntityAgentsDialog.&lt;anonymous@44:13&gt;.&lt;anonymous@65:12&gt;
+## EntityAgentsDialog.&lt;anonymous@41:13&gt;.&lt;anonymous@62:12&gt;
 
-[features/agents/entity-agents-dialog.tsx:65](<../../../../../../features/agents/entity-agents-dialog.tsx#L65>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:62](<../../../../../../features/agents/entity-agents-dialog.tsx#L62>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [EntityAgentsDialog.&lt;anonymous@44:13&gt;](<entity-agents-dialog.tsx.md#s-ed2b4609ce1d8cf6>).
+Lexical owner: [EntityAgentsDialog.&lt;anonymous@41:13&gt;](<entity-agents-dialog.tsx.md#s-53b6d4c481f67c93>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -437,18 +424,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- element.close — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:67](<../../../../../../features/agents/entity-agents-dialog.tsx#L67>)
-- previous.focus — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:69](<../../../../../../features/agents/entity-agents-dialog.tsx#L69>)
+- element.close — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:64](<../../../../../../features/agents/entity-agents-dialog.tsx#L64>)
+- previous.focus — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:66](<../../../../../../features/agents/entity-agents-dialog.tsx#L66>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-c6354cc69b4e1493"></a>
+<a id="s-26f5b78a639fafa1"></a>
 
 ## EntityAgentsDialog.perform
 
-[features/agents/entity-agents-dialog.tsx:74](<../../../../../../features/agents/entity-agents-dialog.tsx#L74>) · FunctionDeclaration · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:71](<../../../../../../features/agents/entity-agents-dialog.tsx#L71>) · FunctionDeclaration · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 Serializes user actions and surfaces backend failures, preventing double assignment or overlapping chat requests.
 
@@ -468,41 +455,38 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [EntityAgentsDialog.&lt;anonymous@171:22&gt;](<entity-agents-dialog.tsx.md#s-f983e330c91c4376>) — [features/agents/entity-agents-dialog.tsx:171](<../../../../../../features/agents/entity-agents-dialog.tsx#L171>)
-- [EntityAgentsDialog.&lt;anonymous@177:18&gt;.&lt;anonymous@194:28&gt;](<entity-agents-dialog.tsx.md#s-0b076cf62c10eb05>) — [features/agents/entity-agents-dialog.tsx:195](<../../../../../../features/agents/entity-agents-dialog.tsx#L195>)
-- [EntityAgentsDialog.&lt;anonymous@177:18&gt;.&lt;anonymous@211:28&gt;](<entity-agents-dialog.tsx.md#s-0374c31a9089764d>) — [features/agents/entity-agents-dialog.tsx:212](<../../../../../../features/agents/entity-agents-dialog.tsx#L212>)
-- [EntityAgentsDialog.&lt;anonymous@242:22&gt;](<entity-agents-dialog.tsx.md#s-8a0f7357499b5761>) — [features/agents/entity-agents-dialog.tsx:243](<../../../../../../features/agents/entity-agents-dialog.tsx#L243>)
-- [EntityAgentsDialog.&lt;anonymous@291:23&gt;](<entity-agents-dialog.tsx.md#s-605beba8c453fa64>) — [features/agents/entity-agents-dialog.tsx:295](<../../../../../../features/agents/entity-agents-dialog.tsx#L295>)
-- [EntityAgentsDialog.&lt;anonymous@337:40&gt;.&lt;anonymous@366:42&gt;.&lt;anonymous@374:30&gt;](<entity-agents-dialog.tsx.md#s-2841b8c62b9cec00>) — [features/agents/entity-agents-dialog.tsx:375](<../../../../../../features/agents/entity-agents-dialog.tsx#L375>)
-- [EntityAgentsDialog.&lt;anonymous@510:24&gt;](<entity-agents-dialog.tsx.md#s-a8fef5d504e6ac7e>) — [features/agents/entity-agents-dialog.tsx:511](<../../../../../../features/agents/entity-agents-dialog.tsx#L511>)
-- [EntityAgentsDialog.&lt;anonymous@538:24&gt;](<entity-agents-dialog.tsx.md#s-3994df869e9e2349>) — [features/agents/entity-agents-dialog.tsx:539](<../../../../../../features/agents/entity-agents-dialog.tsx#L539>)
-- [EntityAgentsDialog.&lt;anonymous@566:32&gt;.&lt;anonymous@578:32&gt;](<entity-agents-dialog.tsx.md#s-34309a2d697c9d23>) — [features/agents/entity-agents-dialog.tsx:579](<../../../../../../features/agents/entity-agents-dialog.tsx#L579>)
-- [EntityAgentsDialog.&lt;anonymous@566:32&gt;.&lt;anonymous@593:32&gt;](<entity-agents-dialog.tsx.md#s-44098aafeb300a9c>) — [features/agents/entity-agents-dialog.tsx:594](<../../../../../../features/agents/entity-agents-dialog.tsx#L594>)
-- [EntityAgentsDialog.&lt;anonymous@566:32&gt;.&lt;anonymous@601:32&gt;](<entity-agents-dialog.tsx.md#s-3b8fc5be1631b4af>) — [features/agents/entity-agents-dialog.tsx:602](<../../../../../../features/agents/entity-agents-dialog.tsx#L602>)
+- [EntityAgentsDialog.&lt;anonymous@166:22&gt;](<entity-agents-dialog.tsx.md#s-eb2e621a647f8521>) — [features/agents/entity-agents-dialog.tsx:166](<../../../../../../features/agents/entity-agents-dialog.tsx#L166>)
+- [EntityAgentsDialog.&lt;anonymous@184:22&gt;](<entity-agents-dialog.tsx.md#s-de5983fff3cce93a>) — [features/agents/entity-agents-dialog.tsx:185](<../../../../../../features/agents/entity-agents-dialog.tsx#L185>)
+- [EntityAgentsDialog.&lt;anonymous@233:23&gt;](<entity-agents-dialog.tsx.md#s-16e1675e3e07d5c4>) — [features/agents/entity-agents-dialog.tsx:237](<../../../../../../features/agents/entity-agents-dialog.tsx#L237>)
+- [EntityAgentsDialog.&lt;anonymous@288:24&gt;](<entity-agents-dialog.tsx.md#s-d198d4d7b9ac0cb5>) — [features/agents/entity-agents-dialog.tsx:289](<../../../../../../features/agents/entity-agents-dialog.tsx#L289>)
+- [EntityAgentsDialog.&lt;anonymous@316:24&gt;](<entity-agents-dialog.tsx.md#s-e915a8c4212b8c72>) — [features/agents/entity-agents-dialog.tsx:317](<../../../../../../features/agents/entity-agents-dialog.tsx#L317>)
+- [EntityAgentsDialog.&lt;anonymous@344:32&gt;.&lt;anonymous@356:32&gt;](<entity-agents-dialog.tsx.md#s-378b4441154cb044>) — [features/agents/entity-agents-dialog.tsx:357](<../../../../../../features/agents/entity-agents-dialog.tsx#L357>)
+- [EntityAgentsDialog.&lt;anonymous@344:32&gt;.&lt;anonymous@371:32&gt;](<entity-agents-dialog.tsx.md#s-0ce02c9f0acf5582>) — [features/agents/entity-agents-dialog.tsx:372](<../../../../../../features/agents/entity-agents-dialog.tsx#L372>)
+- [EntityAgentsDialog.&lt;anonymous@344:32&gt;.&lt;anonymous@379:32&gt;](<entity-agents-dialog.tsx.md#s-86132b30c479247b>) — [features/agents/entity-agents-dialog.tsx:380](<../../../../../../features/agents/entity-agents-dialog.tsx#L380>)
 
 Unresolved / external call sites: 5.
 
-- setBusy — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:77](<../../../../../../features/agents/entity-agents-dialog.tsx#L77>)
-- setError — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:78](<../../../../../../features/agents/entity-agents-dialog.tsx#L78>)
-- action — declaration-without-runtime-body; [features/agents/entity-agents-dialog.tsx:80](<../../../../../../features/agents/entity-agents-dialog.tsx#L80>)
-- setError — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:82](<../../../../../../features/agents/entity-agents-dialog.tsx#L82>)
-- setBusy — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:87](<../../../../../../features/agents/entity-agents-dialog.tsx#L87>)
+- setBusy — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:74](<../../../../../../features/agents/entity-agents-dialog.tsx#L74>)
+- setError — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:75](<../../../../../../features/agents/entity-agents-dialog.tsx#L75>)
+- action — declaration-without-runtime-body; [features/agents/entity-agents-dialog.tsx:77](<../../../../../../features/agents/entity-agents-dialog.tsx#L77>)
+- setError — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:79](<../../../../../../features/agents/entity-agents-dialog.tsx#L79>)
+- setBusy — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:84](<../../../../../../features/agents/entity-agents-dialog.tsx#L84>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-57b02d5624d3e8e1"></a>
+<a id="s-f4fca4aa281de519"></a>
 
-## EntityAgentsDialog.perform.&lt;anonymous@74:34&gt;
+## EntityAgentsDialog.perform.&lt;anonymous@71:34&gt;
 
-[features/agents/entity-agents-dialog.tsx:74](<../../../../../../features/agents/entity-agents-dialog.tsx#L74>) · FunctionType · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:71](<../../../../../../features/agents/entity-agents-dialog.tsx#L71>) · FunctionType · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [EntityAgentsDialog.perform](<entity-agents-dialog.tsx.md#s-c6354cc69b4e1493>).
+Lexical owner: [EntityAgentsDialog.perform](<entity-agents-dialog.tsx.md#s-26f5b78a639fafa1>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -525,11 +509,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-cfba7e16216b8932"></a>
+<a id="s-4cce69cebe7a28e3"></a>
 
 ## EntityAgentsDialog.refreshAssignments
 
-[features/agents/entity-agents-dialog.tsx:92](<../../../../../../features/agents/entity-agents-dialog.tsx#L92>) · FunctionDeclaration · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:89](<../../../../../../features/agents/entity-agents-dialog.tsx#L89>) · FunctionDeclaration · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 Refreshes chip counts and the current manager after an association changes. Definitions and sessions remain referenced by ID.
 
@@ -549,32 +533,32 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [EntityAgentsDialog.&lt;anonymous@510:24&gt;.&lt;anonymous@511:30&gt;](<entity-agents-dialog.tsx.md#s-4782071792e218a9>) — [features/agents/entity-agents-dialog.tsx:517](<../../../../../../features/agents/entity-agents-dialog.tsx#L517>)
-- [EntityAgentsDialog.&lt;anonymous@538:24&gt;.&lt;anonymous@539:30&gt;](<entity-agents-dialog.tsx.md#s-0e08ffc0faa603e6>) — [features/agents/entity-agents-dialog.tsx:554](<../../../../../../features/agents/entity-agents-dialog.tsx#L554>)
-- [EntityAgentsDialog.&lt;anonymous@566:32&gt;.&lt;anonymous@601:32&gt;.&lt;anonymous@602:38&gt;](<entity-agents-dialog.tsx.md#s-a694fd071650726c>) — [features/agents/entity-agents-dialog.tsx:607](<../../../../../../features/agents/entity-agents-dialog.tsx#L607>)
+- [EntityAgentsDialog.&lt;anonymous@288:24&gt;.&lt;anonymous@289:30&gt;](<entity-agents-dialog.tsx.md#s-d3c7bba39b1b850f>) — [features/agents/entity-agents-dialog.tsx:295](<../../../../../../features/agents/entity-agents-dialog.tsx#L295>)
+- [EntityAgentsDialog.&lt;anonymous@316:24&gt;.&lt;anonymous@317:30&gt;](<entity-agents-dialog.tsx.md#s-bd7888d9c7017e90>) — [features/agents/entity-agents-dialog.tsx:332](<../../../../../../features/agents/entity-agents-dialog.tsx#L332>)
+- [EntityAgentsDialog.&lt;anonymous@344:32&gt;.&lt;anonymous@379:32&gt;.&lt;anonymous@380:38&gt;](<entity-agents-dialog.tsx.md#s-95c9a5bea5155c25>) — [features/agents/entity-agents-dialog.tsx:385](<../../../../../../features/agents/entity-agents-dialog.tsx#L385>)
 
 Unresolved / external call sites: 4.
 
-- api.listEntityAgents — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:93](<../../../../../../features/agents/entity-agents-dialog.tsx#L93>)
-- setAssignments — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:94](<../../../../../../features/agents/entity-agents-dialog.tsx#L94>)
-- records.filter — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:94](<../../../../../../features/agents/entity-agents-dialog.tsx#L94>)
-- onChanged — declaration-without-runtime-body; [features/agents/entity-agents-dialog.tsx:95](<../../../../../../features/agents/entity-agents-dialog.tsx#L95>)
+- api.listEntityAgents — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:90](<../../../../../../features/agents/entity-agents-dialog.tsx#L90>)
+- setAssignments — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:91](<../../../../../../features/agents/entity-agents-dialog.tsx#L91>)
+- records.filter — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:91](<../../../../../../features/agents/entity-agents-dialog.tsx#L91>)
+- onChanged — declaration-without-runtime-body; [features/agents/entity-agents-dialog.tsx:92](<../../../../../../features/agents/entity-agents-dialog.tsx#L92>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-74e83f66754adacc"></a>
+<a id="s-bcdfe44904283f03"></a>
 
-## EntityAgentsDialog.refreshAssignments.&lt;anonymous@94:35&gt;
+## EntityAgentsDialog.refreshAssignments.&lt;anonymous@91:35&gt;
 
-[features/agents/entity-agents-dialog.tsx:94](<../../../../../../features/agents/entity-agents-dialog.tsx#L94>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:91](<../../../../../../features/agents/entity-agents-dialog.tsx#L91>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [EntityAgentsDialog.refreshAssignments](<entity-agents-dialog.tsx.md#s-cfba7e16216b8932>).
+Lexical owner: [EntityAgentsDialog.refreshAssignments](<entity-agents-dialog.tsx.md#s-4cce69cebe7a28e3>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -597,11 +581,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-6ef5bf2e8badcb71"></a>
+<a id="s-183dec146c0c4676"></a>
 
 ## EntityAgentsDialog.openWorkbench
 
-[features/agents/entity-agents-dialog.tsx:99](<../../../../../../features/agents/entity-agents-dialog.tsx#L99>) · FunctionDeclaration · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:96](<../../../../../../features/agents/entity-agents-dialog.tsx#L96>) · FunctionDeclaration · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 Passes the stable assignment into the existing editor, allowing the shell to retain entity context through save and close.
 
@@ -621,24 +605,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [EntityAgentsDialog.&lt;anonymous@171:22&gt;.&lt;anonymous@171:41&gt;](<entity-agents-dialog.tsx.md#s-2d7b3e2f7709c01f>) — [features/agents/entity-agents-dialog.tsx:171](<../../../../../../features/agents/entity-agents-dialog.tsx#L171>)
-- [EntityAgentsDialog.&lt;anonymous@538:24&gt;.&lt;anonymous@539:30&gt;](<entity-agents-dialog.tsx.md#s-0e08ffc0faa603e6>) — [features/agents/entity-agents-dialog.tsx:556](<../../../../../../features/agents/entity-agents-dialog.tsx#L556>)
-- [EntityAgentsDialog.&lt;anonymous@566:32&gt;.&lt;anonymous@593:32&gt;.&lt;anonymous@594:38&gt;](<entity-agents-dialog.tsx.md#s-f2066abec92a7cd9>) — [features/agents/entity-agents-dialog.tsx:594](<../../../../../../features/agents/entity-agents-dialog.tsx#L594>)
+- [EntityAgentsDialog.&lt;anonymous@166:22&gt;.&lt;anonymous@166:41&gt;](<entity-agents-dialog.tsx.md#s-bd282aa786c832ec>) — [features/agents/entity-agents-dialog.tsx:166](<../../../../../../features/agents/entity-agents-dialog.tsx#L166>)
+- [EntityAgentsDialog.&lt;anonymous@316:24&gt;.&lt;anonymous@317:30&gt;](<entity-agents-dialog.tsx.md#s-bd7888d9c7017e90>) — [features/agents/entity-agents-dialog.tsx:334](<../../../../../../features/agents/entity-agents-dialog.tsx#L334>)
+- [EntityAgentsDialog.&lt;anonymous@344:32&gt;.&lt;anonymous@371:32&gt;.&lt;anonymous@372:38&gt;](<entity-agents-dialog.tsx.md#s-de1411e486e366a2>) — [features/agents/entity-agents-dialog.tsx:372](<../../../../../../features/agents/entity-agents-dialog.tsx#L372>)
 
 Unresolved / external call sites: 2.
 
-- onWorkbench — declaration-without-runtime-body; [features/agents/entity-agents-dialog.tsx:100](<../../../../../../features/agents/entity-agents-dialog.tsx#L100>)
-- onClose — declaration-without-runtime-body; [features/agents/entity-agents-dialog.tsx:106](<../../../../../../features/agents/entity-agents-dialog.tsx#L106>)
+- onWorkbench — declaration-without-runtime-body; [features/agents/entity-agents-dialog.tsx:97](<../../../../../../features/agents/entity-agents-dialog.tsx#L97>)
+- onClose — declaration-without-runtime-body; [features/agents/entity-agents-dialog.tsx:103](<../../../../../../features/agents/entity-agents-dialog.tsx#L103>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-ce76eaaaf269f7d9"></a>
+<a id="s-5685e1854b8224f7"></a>
 
-## EntityAgentsDialog.&lt;anonymous@114:17&gt;
+## EntityAgentsDialog.&lt;anonymous@111:17&gt;
 
-[features/agents/entity-agents-dialog.tsx:114](<../../../../../../features/agents/entity-agents-dialog.tsx#L114>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:111](<../../../../../../features/agents/entity-agents-dialog.tsx#L111>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -662,18 +646,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- event.preventDefault — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:115](<../../../../../../features/agents/entity-agents-dialog.tsx#L115>)
-- onClose — declaration-without-runtime-body; [features/agents/entity-agents-dialog.tsx:116](<../../../../../../features/agents/entity-agents-dialog.tsx#L116>)
+- event.preventDefault — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:112](<../../../../../../features/agents/entity-agents-dialog.tsx#L112>)
+- onClose — declaration-without-runtime-body; [features/agents/entity-agents-dialog.tsx:113](<../../../../../../features/agents/entity-agents-dialog.tsx#L113>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-0bb6bf6352c6a73f"></a>
+<a id="s-d37c233b0921c9d3"></a>
 
-## EntityAgentsDialog.&lt;anonymous@138:28&gt;
+## EntityAgentsDialog.&lt;anonymous@135:28&gt;
 
-[features/agents/entity-agents-dialog.tsx:138](<../../../../../../features/agents/entity-agents-dialog.tsx#L138>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:135](<../../../../../../features/agents/entity-agents-dialog.tsx#L135>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -702,11 +686,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-4dd2932be001e181"></a>
+<a id="s-f10935ee8c20b4a4"></a>
 
-## EntityAgentsDialog.&lt;anonymous@143:24&gt;
+## EntityAgentsDialog.&lt;anonymous@140:24&gt;
 
-[features/agents/entity-agents-dialog.tsx:143](<../../../../../../features/agents/entity-agents-dialog.tsx#L143>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:140](<../../../../../../features/agents/entity-agents-dialog.tsx#L140>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -728,22 +712,20 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 4.
+Unresolved / external call sites: 2.
 
-- setState — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:144](<../../../../../../features/agents/entity-agents-dialog.tsx#L144>)
-- setDraft — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:145](<../../../../../../features/agents/entity-agents-dialog.tsx#L145>)
-- setToolResult — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:146](<../../../../../../features/agents/entity-agents-dialog.tsx#L146>)
-- setToolStatus — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:147](<../../../../../../features/agents/entity-agents-dialog.tsx#L147>)
+- setState — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:141](<../../../../../../features/agents/entity-agents-dialog.tsx#L141>)
+- setDraft — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:142](<../../../../../../features/agents/entity-agents-dialog.tsx#L142>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-f983e330c91c4376"></a>
+<a id="s-eb2e621a647f8521"></a>
 
-## EntityAgentsDialog.&lt;anonymous@171:22&gt;
+## EntityAgentsDialog.&lt;anonymous@166:22&gt;
 
-[features/agents/entity-agents-dialog.tsx:171](<../../../../../../features/agents/entity-agents-dialog.tsx#L171>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:166](<../../../../../../features/agents/entity-agents-dialog.tsx#L166>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -759,7 +741,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [EntityAgentsDialog.perform](<entity-agents-dialog.tsx.md#s-c6354cc69b4e1493>) — [features/agents/entity-agents-dialog.tsx:171](<../../../../../../features/agents/entity-agents-dialog.tsx#L171>)
+- [EntityAgentsDialog.perform](<entity-agents-dialog.tsx.md#s-26f5b78a639fafa1>) — [features/agents/entity-agents-dialog.tsx:166](<../../../../../../features/agents/entity-agents-dialog.tsx#L166>)
 
 **Called by (statically resolved):**
 
@@ -772,17 +754,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-2d7b3e2f7709c01f"></a>
+<a id="s-bd282aa786c832ec"></a>
 
-## EntityAgentsDialog.&lt;anonymous@171:22&gt;.&lt;anonymous@171:41&gt;
+## EntityAgentsDialog.&lt;anonymous@166:22&gt;.&lt;anonymous@166:41&gt;
 
-[features/agents/entity-agents-dialog.tsx:171](<../../../../../../features/agents/entity-agents-dialog.tsx#L171>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:166](<../../../../../../features/agents/entity-agents-dialog.tsx#L166>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [EntityAgentsDialog.&lt;anonymous@171:22&gt;](<entity-agents-dialog.tsx.md#s-f983e330c91c4376>).
+Lexical owner: [EntityAgentsDialog.&lt;anonymous@166:22&gt;](<entity-agents-dialog.tsx.md#s-eb2e621a647f8521>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -792,7 +774,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [EntityAgentsDialog.openWorkbench](<entity-agents-dialog.tsx.md#s-6ef5bf2e8badcb71>) — [features/agents/entity-agents-dialog.tsx:171](<../../../../../../features/agents/entity-agents-dialog.tsx#L171>)
+- [EntityAgentsDialog.openWorkbench](<entity-agents-dialog.tsx.md#s-183dec146c0c4676>) — [features/agents/entity-agents-dialog.tsx:166](<../../../../../../features/agents/entity-agents-dialog.tsx#L166>)
 
 **Called by (statically resolved):**
 
@@ -805,11 +787,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-cebd38128e9ccb70"></a>
+<a id="s-de5983fff3cce93a"></a>
 
-## EntityAgentsDialog.&lt;anonymous@176:21&gt;
+## EntityAgentsDialog.&lt;anonymous@184:22&gt;
 
-[features/agents/entity-agents-dialog.tsx:176](<../../../../../../features/agents/entity-agents-dialog.tsx#L176>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:184](<../../../../../../features/agents/entity-agents-dialog.tsx#L184>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -819,13 +801,13 @@ Lexical owner: [EntityAgentsDialog](<entity-agents-dialog.tsx.md#s-51a4d143dccfc
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| request | any | compiler-inferred | required |
+| (none) | — | source syntax | — |
 
-Returns: boolean (compiler-inferred). Implementation present.
+Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-No resolved sites. This does not prove absence of runtime callers or callees.
+- [EntityAgentsDialog.perform](<entity-agents-dialog.tsx.md#s-26f5b78a639fafa1>) — [features/agents/entity-agents-dialog.tsx:185](<../../../../../../features/agents/entity-agents-dialog.tsx#L185>)
 
 **Called by (statically resolved):**
 
@@ -838,155 +820,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-c7e38c5f278d04e5"></a>
+<a id="s-9d4e7f2e04e447d0"></a>
 
-## EntityAgentsDialog.&lt;anonymous@177:18&gt;
+## EntityAgentsDialog.&lt;anonymous@184:22&gt;.&lt;anonymous@185:28&gt;
 
-[features/agents/entity-agents-dialog.tsx:177](<../../../../../../features/agents/entity-agents-dialog.tsx#L177>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [EntityAgentsDialog](<entity-agents-dialog.tsx.md#s-51a4d143dccfc064>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| request | any | compiler-inferred | required |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 3.
-
-- JSON.stringify — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:189](<../../../../../../features/agents/entity-agents-dialog.tsx#L189>)
-- Date.parse — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:193](<../../../../../../features/agents/entity-agents-dialog.tsx#L193>)
-- Date.now — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:193](<../../../../../../features/agents/entity-agents-dialog.tsx#L193>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-0b076cf62c10eb05"></a>
-
-## EntityAgentsDialog.&lt;anonymous@177:18&gt;.&lt;anonymous@194:28&gt;
-
-[features/agents/entity-agents-dialog.tsx:194](<../../../../../../features/agents/entity-agents-dialog.tsx#L194>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:185](<../../../../../../features/agents/entity-agents-dialog.tsx#L185>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [EntityAgentsDialog.&lt;anonymous@177:18&gt;](<entity-agents-dialog.tsx.md#s-c7e38c5f278d04e5>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [EntityAgentsDialog.perform](<entity-agents-dialog.tsx.md#s-c6354cc69b4e1493>) — [features/agents/entity-agents-dialog.tsx:195](<../../../../../../features/agents/entity-agents-dialog.tsx#L195>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-a078a1858fc693c7"></a>
-
-## EntityAgentsDialog.&lt;anonymous@177:18&gt;.&lt;anonymous@194:28&gt;.&lt;anonymous@195:34&gt;
-
-[features/agents/entity-agents-dialog.tsx:195](<../../../../../../features/agents/entity-agents-dialog.tsx#L195>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [EntityAgentsDialog.&lt;anonymous@177:18&gt;.&lt;anonymous@194:28&gt;](<entity-agents-dialog.tsx.md#s-0b076cf62c10eb05>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 3.
-
-- api.decideEntityAgentRequest — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:196](<../../../../../../features/agents/entity-agents-dialog.tsx#L196>)
-- setState — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:202](<../../../../../../features/agents/entity-agents-dialog.tsx#L202>)
-- setToolResult — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:203](<../../../../../../features/agents/entity-agents-dialog.tsx#L203>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-0374c31a9089764d"></a>
-
-## EntityAgentsDialog.&lt;anonymous@177:18&gt;.&lt;anonymous@211:28&gt;
-
-[features/agents/entity-agents-dialog.tsx:211](<../../../../../../features/agents/entity-agents-dialog.tsx#L211>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [EntityAgentsDialog.&lt;anonymous@177:18&gt;](<entity-agents-dialog.tsx.md#s-c7e38c5f278d04e5>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [EntityAgentsDialog.perform](<entity-agents-dialog.tsx.md#s-c6354cc69b4e1493>) — [features/agents/entity-agents-dialog.tsx:212](<../../../../../../features/agents/entity-agents-dialog.tsx#L212>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-5354c8ede3245264"></a>
-
-## EntityAgentsDialog.&lt;anonymous@177:18&gt;.&lt;anonymous@211:28&gt;.&lt;anonymous@212:34&gt;
-
-[features/agents/entity-agents-dialog.tsx:212](<../../../../../../features/agents/entity-agents-dialog.tsx#L212>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [EntityAgentsDialog.&lt;anonymous@177:18&gt;.&lt;anonymous@211:28&gt;](<entity-agents-dialog.tsx.md#s-0374c31a9089764d>).
+Lexical owner: [EntityAgentsDialog.&lt;anonymous@184:22&gt;](<entity-agents-dialog.tsx.md#s-de5983fff3cce93a>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1004,86 +848,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- setState — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:213](<../../../../../../features/agents/entity-agents-dialog.tsx#L213>)
-- api.decideEntityAgentRequest — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:214](<../../../../../../features/agents/entity-agents-dialog.tsx#L214>)
+- setState — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:186](<../../../../../../features/agents/entity-agents-dialog.tsx#L186>)
+- api.openEntityAgent — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:187](<../../../../../../features/agents/entity-agents-dialog.tsx#L187>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-8a0f7357499b5761"></a>
+<a id="s-6ff73913b46929e6"></a>
 
-## EntityAgentsDialog.&lt;anonymous@242:22&gt;
+## EntityAgentsDialog.&lt;anonymous@203:41&gt;
 
-[features/agents/entity-agents-dialog.tsx:242](<../../../../../../features/agents/entity-agents-dialog.tsx#L242>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [EntityAgentsDialog](<entity-agents-dialog.tsx.md#s-51a4d143dccfc064>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [EntityAgentsDialog.perform](<entity-agents-dialog.tsx.md#s-c6354cc69b4e1493>) — [features/agents/entity-agents-dialog.tsx:243](<../../../../../../features/agents/entity-agents-dialog.tsx#L243>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-ba7fc981ad868a42"></a>
-
-## EntityAgentsDialog.&lt;anonymous@242:22&gt;.&lt;anonymous@243:28&gt;
-
-[features/agents/entity-agents-dialog.tsx:243](<../../../../../../features/agents/entity-agents-dialog.tsx#L243>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [EntityAgentsDialog.&lt;anonymous@242:22&gt;](<entity-agents-dialog.tsx.md#s-8a0f7357499b5761>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 2.
-
-- setState — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:244](<../../../../../../features/agents/entity-agents-dialog.tsx#L244>)
-- api.openEntityAgent — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:245](<../../../../../../features/agents/entity-agents-dialog.tsx#L245>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-55fa79c8e0677ed9"></a>
-
-## EntityAgentsDialog.&lt;anonymous@261:41&gt;
-
-[features/agents/entity-agents-dialog.tsx:261](<../../../../../../features/agents/entity-agents-dialog.tsx#L261>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:203](<../../../../../../features/agents/entity-agents-dialog.tsx#L203>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1107,23 +883,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- message.references.map — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:271](<../../../../../../features/agents/entity-agents-dialog.tsx#L271>)
+- message.references.map — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:213](<../../../../../../features/agents/entity-agents-dialog.tsx#L213>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-dd3cfc618b141e6e"></a>
+<a id="s-68d7450968ef2533"></a>
 
-## EntityAgentsDialog.&lt;anonymous@261:41&gt;.&lt;anonymous@271:45&gt;
+## EntityAgentsDialog.&lt;anonymous@203:41&gt;.&lt;anonymous@213:45&gt;
 
-[features/agents/entity-agents-dialog.tsx:271](<../../../../../../features/agents/entity-agents-dialog.tsx#L271>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:213](<../../../../../../features/agents/entity-agents-dialog.tsx#L213>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [EntityAgentsDialog.&lt;anonymous@261:41&gt;](<entity-agents-dialog.tsx.md#s-55fa79c8e0677ed9>).
+Lexical owner: [EntityAgentsDialog.&lt;anonymous@203:41&gt;](<entity-agents-dialog.tsx.md#s-6ff73913b46929e6>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1141,17 +917,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- reference.headingPath.join — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:275](<../../../../../../features/agents/entity-agents-dialog.tsx#L275>)
+- reference.headingPath.join — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:217](<../../../../../../features/agents/entity-agents-dialog.tsx#L217>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-605beba8c453fa64"></a>
+<a id="s-16e1675e3e07d5c4"></a>
 
-## EntityAgentsDialog.&lt;anonymous@291:23&gt;
+## EntityAgentsDialog.&lt;anonymous@233:23&gt;
 
-[features/agents/entity-agents-dialog.tsx:291](<../../../../../../features/agents/entity-agents-dialog.tsx#L291>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:233](<../../../../../../features/agents/entity-agents-dialog.tsx#L233>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1167,7 +943,7 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [EntityAgentsDialog.perform](<entity-agents-dialog.tsx.md#s-c6354cc69b4e1493>) — [features/agents/entity-agents-dialog.tsx:295](<../../../../../../features/agents/entity-agents-dialog.tsx#L295>)
+- [EntityAgentsDialog.perform](<entity-agents-dialog.tsx.md#s-26f5b78a639fafa1>) — [features/agents/entity-agents-dialog.tsx:237](<../../../../../../features/agents/entity-agents-dialog.tsx#L237>)
 
 **Called by (statically resolved):**
 
@@ -1175,24 +951,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- event.preventDefault — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:292](<../../../../../../features/agents/entity-agents-dialog.tsx#L292>)
-- draft.trim — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:293](<../../../../../../features/agents/entity-agents-dialog.tsx#L293>)
+- event.preventDefault — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:234](<../../../../../../features/agents/entity-agents-dialog.tsx#L234>)
+- draft.trim — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:235](<../../../../../../features/agents/entity-agents-dialog.tsx#L235>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-442056872770db4a"></a>
+<a id="s-950a69bd6935543d"></a>
 
-## EntityAgentsDialog.&lt;anonymous@291:23&gt;.&lt;anonymous@295:30&gt;
+## EntityAgentsDialog.&lt;anonymous@233:23&gt;.&lt;anonymous@237:30&gt;
 
-[features/agents/entity-agents-dialog.tsx:295](<../../../../../../features/agents/entity-agents-dialog.tsx#L295>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:237](<../../../../../../features/agents/entity-agents-dialog.tsx#L237>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [EntityAgentsDialog.&lt;anonymous@291:23&gt;](<entity-agents-dialog.tsx.md#s-605beba8c453fa64>).
+Lexical owner: [EntityAgentsDialog.&lt;anonymous@233:23&gt;](<entity-agents-dialog.tsx.md#s-16e1675e3e07d5c4>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1208,23 +984,22 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 5.
+Unresolved / external call sites: 4.
 
-- crypto.randomUUID — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:297](<../../../../../../features/agents/entity-agents-dialog.tsx#L297>)
-- api.sendEntityAgent — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:298](<../../../../../../features/agents/entity-agents-dialog.tsx#L298>)
-- setState — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:304](<../../../../../../features/agents/entity-agents-dialog.tsx#L304>)
-- setToolResult — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:305](<../../../../../../features/agents/entity-agents-dialog.tsx#L305>)
-- setDraft — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:306](<../../../../../../features/agents/entity-agents-dialog.tsx#L306>)
+- crypto.randomUUID — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:239](<../../../../../../features/agents/entity-agents-dialog.tsx#L239>)
+- api.sendEntityAgent — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:240](<../../../../../../features/agents/entity-agents-dialog.tsx#L240>)
+- setState — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:246](<../../../../../../features/agents/entity-agents-dialog.tsx#L246>)
+- setDraft — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:247](<../../../../../../features/agents/entity-agents-dialog.tsx#L247>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-da1acefa409fe420"></a>
+<a id="s-e317463aeefa0cba"></a>
 
-## EntityAgentsDialog.&lt;anonymous@318:27&gt;
+## EntityAgentsDialog.&lt;anonymous@259:27&gt;
 
-[features/agents/entity-agents-dialog.tsx:318](<../../../../../../features/agents/entity-agents-dialog.tsx#L318>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:259](<../../../../../../features/agents/entity-agents-dialog.tsx#L259>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1248,259 +1023,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setDraft — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:318](<../../../../../../features/agents/entity-agents-dialog.tsx#L318>)
+- setDraft — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:259](<../../../../../../features/agents/entity-agents-dialog.tsx#L259>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-09f15a441c469537"></a>
+<a id="s-20f2c7730bc37f39"></a>
 
-## EntityAgentsDialog.&lt;anonymous@337:40&gt;
+## EntityAgentsDialog.&lt;anonymous@276:27&gt;
 
-[features/agents/entity-agents-dialog.tsx:337](<../../../../../../features/agents/entity-agents-dialog.tsx#L337>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [EntityAgentsDialog](<entity-agents-dialog.tsx.md#s-51a4d143dccfc064>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| engine | any | compiler-inferred | required |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 2.
-
-- state.session.executions.findLast — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:362](<../../../../../../features/agents/entity-agents-dialog.tsx#L362>)
-- engine.capabilities.map — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:366](<../../../../../../features/agents/entity-agents-dialog.tsx#L366>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-05110918f70ff1f5"></a>
-
-## EntityAgentsDialog.&lt;anonymous@337:40&gt;.&lt;anonymous@363:21&gt;
-
-[features/agents/entity-agents-dialog.tsx:363](<../../../../../../features/agents/entity-agents-dialog.tsx#L363>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [EntityAgentsDialog.&lt;anonymous@337:40&gt;](<entity-agents-dialog.tsx.md#s-09f15a441c469537>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| execution | any | compiler-inferred | required |
-
-Returns: boolean (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-9dc3db56dd17f06e"></a>
-
-## EntityAgentsDialog.&lt;anonymous@337:40&gt;.&lt;anonymous@366:42&gt;
-
-[features/agents/entity-agents-dialog.tsx:366](<../../../../../../features/agents/entity-agents-dialog.tsx#L366>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [EntityAgentsDialog.&lt;anonymous@337:40&gt;](<entity-agents-dialog.tsx.md#s-09f15a441c469537>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| capability | any | compiler-inferred | required |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-2841b8c62b9cec00"></a>
-
-## EntityAgentsDialog.&lt;anonymous@337:40&gt;.&lt;anonymous@366:42&gt;.&lt;anonymous@374:30&gt;
-
-[features/agents/entity-agents-dialog.tsx:374](<../../../../../../features/agents/entity-agents-dialog.tsx#L374>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [EntityAgentsDialog.&lt;anonymous@337:40&gt;.&lt;anonymous@366:42&gt;](<entity-agents-dialog.tsx.md#s-9dc3db56dd17f06e>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [EntityAgentsDialog.perform](<entity-agents-dialog.tsx.md#s-c6354cc69b4e1493>) — [features/agents/entity-agents-dialog.tsx:375](<../../../../../../features/agents/entity-agents-dialog.tsx#L375>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-8d368e7d13041583"></a>
-
-## EntityAgentsDialog.&lt;anonymous@337:40&gt;.&lt;anonymous@366:42&gt;.&lt;anonymous@374:30&gt;.&lt;anonymous@375:36&gt;
-
-[features/agents/entity-agents-dialog.tsx:375](<../../../../../../features/agents/entity-agents-dialog.tsx#L375>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [EntityAgentsDialog.&lt;anonymous@337:40&gt;.&lt;anonymous@366:42&gt;.&lt;anonymous@374:30&gt;](<entity-agents-dialog.tsx.md#s-2841b8c62b9cec00>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 13.
-
-- setToolResult — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:376](<../../../../../../features/agents/entity-agents-dialog.tsx#L376>)
-- setToolStatus — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:377](<../../../../../../features/agents/entity-agents-dialog.tsx#L377>)
-- manualRequests.current.get — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:383](<../../../../../../features/agents/entity-agents-dialog.tsx#L383>)
-- crypto.randomUUID — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:384](<../../../../../../features/agents/entity-agents-dialog.tsx#L384>)
-- manualRequests.current.set — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:385](<../../../../../../features/agents/entity-agents-dialog.tsx#L385>)
-- api.proposeEntityAgent — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:386](<../../../../../../features/agents/entity-agents-dialog.tsx#L386>)
-- api.decideEntityAgentRequest — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:393](<../../../../../../features/agents/entity-agents-dialog.tsx#L393>)
-- setState — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:399](<../../../../../../features/agents/entity-agents-dialog.tsx#L399>)
-- 5 additional sites in [symbol-index.json](<../../../symbol-index.json>).
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-6e4a755c76f610e8"></a>
-
-## EntityAgentsDialog.&lt;anonymous@337:40&gt;.&lt;anonymous@366:42&gt;.&lt;anonymous@374:30&gt;.&lt;anonymous@375:36&gt;.&lt;anonymous@402:29&gt;
-
-[features/agents/entity-agents-dialog.tsx:402](<../../../../../../features/agents/entity-agents-dialog.tsx#L402>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [EntityAgentsDialog.&lt;anonymous@337:40&gt;.&lt;anonymous@366:42&gt;.&lt;anonymous@374:30&gt;.&lt;anonymous@375:36&gt;](<entity-agents-dialog.tsx.md#s-8d368e7d13041583>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| request | any | compiler-inferred | required |
-
-Returns: boolean (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-dfae0ffbb7e3de62"></a>
-
-## EntityAgentsDialog.&lt;anonymous@429:47&gt;
-
-[features/agents/entity-agents-dialog.tsx:429](<../../../../../../features/agents/entity-agents-dialog.tsx#L429>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [EntityAgentsDialog](<entity-agents-dialog.tsx.md#s-51a4d143dccfc064>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| execution | any | compiler-inferred | required |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-be448ae7ff942fb7"></a>
-
-## EntityAgentsDialog.&lt;anonymous@498:27&gt;
-
-[features/agents/entity-agents-dialog.tsx:498](<../../../../../../features/agents/entity-agents-dialog.tsx#L498>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:276](<../../../../../../features/agents/entity-agents-dialog.tsx#L276>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1524,17 +1057,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setSelectedAgent — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:498](<../../../../../../features/agents/entity-agents-dialog.tsx#L498>)
+- setSelectedAgent — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:276](<../../../../../../features/agents/entity-agents-dialog.tsx#L276>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-6fc41133a1de963e"></a>
+<a id="s-662e5d1c72320620"></a>
 
-## EntityAgentsDialog.&lt;anonymous@501:29&gt;
+## EntityAgentsDialog.&lt;anonymous@279:29&gt;
 
-[features/agents/entity-agents-dialog.tsx:501](<../../../../../../features/agents/entity-agents-dialog.tsx#L501>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:279](<../../../../../../features/agents/entity-agents-dialog.tsx#L279>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1563,11 +1096,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-a8fef5d504e6ac7e"></a>
+<a id="s-d198d4d7b9ac0cb5"></a>
 
-## EntityAgentsDialog.&lt;anonymous@510:24&gt;
+## EntityAgentsDialog.&lt;anonymous@288:24&gt;
 
-[features/agents/entity-agents-dialog.tsx:510](<../../../../../../features/agents/entity-agents-dialog.tsx#L510>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:288](<../../../../../../features/agents/entity-agents-dialog.tsx#L288>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1583,7 +1116,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [EntityAgentsDialog.perform](<entity-agents-dialog.tsx.md#s-c6354cc69b4e1493>) — [features/agents/entity-agents-dialog.tsx:511](<../../../../../../features/agents/entity-agents-dialog.tsx#L511>)
+- [EntityAgentsDialog.perform](<entity-agents-dialog.tsx.md#s-26f5b78a639fafa1>) — [features/agents/entity-agents-dialog.tsx:289](<../../../../../../features/agents/entity-agents-dialog.tsx#L289>)
 
 **Called by (statically resolved):**
 
@@ -1596,17 +1129,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-4782071792e218a9"></a>
+<a id="s-d3c7bba39b1b850f"></a>
 
-## EntityAgentsDialog.&lt;anonymous@510:24&gt;.&lt;anonymous@511:30&gt;
+## EntityAgentsDialog.&lt;anonymous@288:24&gt;.&lt;anonymous@289:30&gt;
 
-[features/agents/entity-agents-dialog.tsx:511](<../../../../../../features/agents/entity-agents-dialog.tsx#L511>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:289](<../../../../../../features/agents/entity-agents-dialog.tsx#L289>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [EntityAgentsDialog.&lt;anonymous@510:24&gt;](<entity-agents-dialog.tsx.md#s-a8fef5d504e6ac7e>).
+Lexical owner: [EntityAgentsDialog.&lt;anonymous@288:24&gt;](<entity-agents-dialog.tsx.md#s-d198d4d7b9ac0cb5>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1616,7 +1149,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [EntityAgentsDialog.refreshAssignments](<entity-agents-dialog.tsx.md#s-cfba7e16216b8932>) — [features/agents/entity-agents-dialog.tsx:517](<../../../../../../features/agents/entity-agents-dialog.tsx#L517>)
+- [EntityAgentsDialog.refreshAssignments](<entity-agents-dialog.tsx.md#s-4cce69cebe7a28e3>) — [features/agents/entity-agents-dialog.tsx:295](<../../../../../../features/agents/entity-agents-dialog.tsx#L295>)
 
 **Called by (statically resolved):**
 
@@ -1624,17 +1157,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- api.assignEntityAgent — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:512](<../../../../../../features/agents/entity-agents-dialog.tsx#L512>)
+- api.assignEntityAgent — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:290](<../../../../../../features/agents/entity-agents-dialog.tsx#L290>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-e07fb5d6e02b7871"></a>
+<a id="s-5cef6db8f4e801a3"></a>
 
-## EntityAgentsDialog.&lt;anonymous@533:27&gt;
+## EntityAgentsDialog.&lt;anonymous@311:27&gt;
 
-[features/agents/entity-agents-dialog.tsx:533](<../../../../../../features/agents/entity-agents-dialog.tsx#L533>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:311](<../../../../../../features/agents/entity-agents-dialog.tsx#L311>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1658,17 +1191,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setNewName — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:533](<../../../../../../features/agents/entity-agents-dialog.tsx#L533>)
+- setNewName — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:311](<../../../../../../features/agents/entity-agents-dialog.tsx#L311>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-3994df869e9e2349"></a>
+<a id="s-e915a8c4212b8c72"></a>
 
-## EntityAgentsDialog.&lt;anonymous@538:24&gt;
+## EntityAgentsDialog.&lt;anonymous@316:24&gt;
 
-[features/agents/entity-agents-dialog.tsx:538](<../../../../../../features/agents/entity-agents-dialog.tsx#L538>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:316](<../../../../../../features/agents/entity-agents-dialog.tsx#L316>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1684,7 +1217,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [EntityAgentsDialog.perform](<entity-agents-dialog.tsx.md#s-c6354cc69b4e1493>) — [features/agents/entity-agents-dialog.tsx:539](<../../../../../../features/agents/entity-agents-dialog.tsx#L539>)
+- [EntityAgentsDialog.perform](<entity-agents-dialog.tsx.md#s-26f5b78a639fafa1>) — [features/agents/entity-agents-dialog.tsx:317](<../../../../../../features/agents/entity-agents-dialog.tsx#L317>)
 
 **Called by (statically resolved):**
 
@@ -1697,17 +1230,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-0e08ffc0faa603e6"></a>
+<a id="s-bd7888d9c7017e90"></a>
 
-## EntityAgentsDialog.&lt;anonymous@538:24&gt;.&lt;anonymous@539:30&gt;
+## EntityAgentsDialog.&lt;anonymous@316:24&gt;.&lt;anonymous@317:30&gt;
 
-[features/agents/entity-agents-dialog.tsx:539](<../../../../../../features/agents/entity-agents-dialog.tsx#L539>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:317](<../../../../../../features/agents/entity-agents-dialog.tsx#L317>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [EntityAgentsDialog.&lt;anonymous@538:24&gt;](<entity-agents-dialog.tsx.md#s-3994df869e9e2349>).
+Lexical owner: [EntityAgentsDialog.&lt;anonymous@316:24&gt;](<entity-agents-dialog.tsx.md#s-e915a8c4212b8c72>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1717,8 +1250,8 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [EntityAgentsDialog.refreshAssignments](<entity-agents-dialog.tsx.md#s-cfba7e16216b8932>) — [features/agents/entity-agents-dialog.tsx:554](<../../../../../../features/agents/entity-agents-dialog.tsx#L554>)
-- [EntityAgentsDialog.openWorkbench](<entity-agents-dialog.tsx.md#s-6ef5bf2e8badcb71>) — [features/agents/entity-agents-dialog.tsx:556](<../../../../../../features/agents/entity-agents-dialog.tsx#L556>)
+- [EntityAgentsDialog.refreshAssignments](<entity-agents-dialog.tsx.md#s-4cce69cebe7a28e3>) — [features/agents/entity-agents-dialog.tsx:332](<../../../../../../features/agents/entity-agents-dialog.tsx#L332>)
+- [EntityAgentsDialog.openWorkbench](<entity-agents-dialog.tsx.md#s-183dec146c0c4676>) — [features/agents/entity-agents-dialog.tsx:334](<../../../../../../features/agents/entity-agents-dialog.tsx#L334>)
 
 **Called by (statically resolved):**
 
@@ -1726,23 +1259,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 7.
 
-- newName.trim — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:541](<../../../../../../features/agents/entity-agents-dialog.tsx#L541>)
-- crypto.randomUUID — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:543](<../../../../../../features/agents/entity-agents-dialog.tsx#L543>)
-- onCreateAgent — declaration-without-runtime-body; [features/agents/entity-agents-dialog.tsx:545](<../../../../../../features/agents/entity-agents-dialog.tsx#L545>)
-- Error — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:546](<../../../../../../features/agents/entity-agents-dialog.tsx#L546>)
-- api.assignEntityAgent — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:549](<../../../../../../features/agents/entity-agents-dialog.tsx#L549>)
-- setAgents — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:555](<../../../../../../features/agents/entity-agents-dialog.tsx#L555>)
-- api.listAgents! — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:555](<../../../../../../features/agents/entity-agents-dialog.tsx#L555>)
+- newName.trim — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:319](<../../../../../../features/agents/entity-agents-dialog.tsx#L319>)
+- crypto.randomUUID — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:321](<../../../../../../features/agents/entity-agents-dialog.tsx#L321>)
+- onCreateAgent — declaration-without-runtime-body; [features/agents/entity-agents-dialog.tsx:323](<../../../../../../features/agents/entity-agents-dialog.tsx#L323>)
+- Error — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:324](<../../../../../../features/agents/entity-agents-dialog.tsx#L324>)
+- api.assignEntityAgent — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:327](<../../../../../../features/agents/entity-agents-dialog.tsx#L327>)
+- setAgents — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:333](<../../../../../../features/agents/entity-agents-dialog.tsx#L333>)
+- api.listAgents! — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:333](<../../../../../../features/agents/entity-agents-dialog.tsx#L333>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-9fc84ac9f38fe330"></a>
+<a id="s-be48723d9360ea57"></a>
 
-## EntityAgentsDialog.&lt;anonymous@566:32&gt;
+## EntityAgentsDialog.&lt;anonymous@344:32&gt;
 
-[features/agents/entity-agents-dialog.tsx:566](<../../../../../../features/agents/entity-agents-dialog.tsx#L566>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:344](<../../../../../../features/agents/entity-agents-dialog.tsx#L344>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1766,23 +1299,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- agents.find — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:572](<../../../../../../features/agents/entity-agents-dialog.tsx#L572>)
+- agents.find — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:350](<../../../../../../features/agents/entity-agents-dialog.tsx#L350>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-9099a2f5987e89d1"></a>
+<a id="s-a0792ec4b00e32dd"></a>
 
-## EntityAgentsDialog.&lt;anonymous@566:32&gt;.&lt;anonymous@572:34&gt;
+## EntityAgentsDialog.&lt;anonymous@344:32&gt;.&lt;anonymous@350:34&gt;
 
-[features/agents/entity-agents-dialog.tsx:572](<../../../../../../features/agents/entity-agents-dialog.tsx#L572>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:350](<../../../../../../features/agents/entity-agents-dialog.tsx#L350>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [EntityAgentsDialog.&lt;anonymous@566:32&gt;](<entity-agents-dialog.tsx.md#s-9fc84ac9f38fe330>).
+Lexical owner: [EntityAgentsDialog.&lt;anonymous@344:32&gt;](<entity-agents-dialog.tsx.md#s-be48723d9360ea57>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1805,17 +1338,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-34309a2d697c9d23"></a>
+<a id="s-378b4441154cb044"></a>
 
-## EntityAgentsDialog.&lt;anonymous@566:32&gt;.&lt;anonymous@578:32&gt;
+## EntityAgentsDialog.&lt;anonymous@344:32&gt;.&lt;anonymous@356:32&gt;
 
-[features/agents/entity-agents-dialog.tsx:578](<../../../../../../features/agents/entity-agents-dialog.tsx#L578>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:356](<../../../../../../features/agents/entity-agents-dialog.tsx#L356>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [EntityAgentsDialog.&lt;anonymous@566:32&gt;](<entity-agents-dialog.tsx.md#s-9fc84ac9f38fe330>).
+Lexical owner: [EntityAgentsDialog.&lt;anonymous@344:32&gt;](<entity-agents-dialog.tsx.md#s-be48723d9360ea57>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1825,7 +1358,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [EntityAgentsDialog.perform](<entity-agents-dialog.tsx.md#s-c6354cc69b4e1493>) — [features/agents/entity-agents-dialog.tsx:579](<../../../../../../features/agents/entity-agents-dialog.tsx#L579>)
+- [EntityAgentsDialog.perform](<entity-agents-dialog.tsx.md#s-26f5b78a639fafa1>) — [features/agents/entity-agents-dialog.tsx:357](<../../../../../../features/agents/entity-agents-dialog.tsx#L357>)
 
 **Called by (statically resolved):**
 
@@ -1838,17 +1371,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-ed91b875927e4195"></a>
+<a id="s-dfeb3a892c1e86bf"></a>
 
-## EntityAgentsDialog.&lt;anonymous@566:32&gt;.&lt;anonymous@578:32&gt;.&lt;anonymous@579:38&gt;
+## EntityAgentsDialog.&lt;anonymous@344:32&gt;.&lt;anonymous@356:32&gt;.&lt;anonymous@357:38&gt;
 
-[features/agents/entity-agents-dialog.tsx:579](<../../../../../../features/agents/entity-agents-dialog.tsx#L579>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:357](<../../../../../../features/agents/entity-agents-dialog.tsx#L357>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [EntityAgentsDialog.&lt;anonymous@566:32&gt;.&lt;anonymous@578:32&gt;](<entity-agents-dialog.tsx.md#s-34309a2d697c9d23>).
+Lexical owner: [EntityAgentsDialog.&lt;anonymous@344:32&gt;.&lt;anonymous@356:32&gt;](<entity-agents-dialog.tsx.md#s-378b4441154cb044>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1866,24 +1399,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- setState — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:580](<../../../../../../features/agents/entity-agents-dialog.tsx#L580>)
-- api.openEntityAgent — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:581](<../../../../../../features/agents/entity-agents-dialog.tsx#L581>)
+- setState — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:358](<../../../../../../features/agents/entity-agents-dialog.tsx#L358>)
+- api.openEntityAgent — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:359](<../../../../../../features/agents/entity-agents-dialog.tsx#L359>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-44098aafeb300a9c"></a>
+<a id="s-0ce02c9f0acf5582"></a>
 
-## EntityAgentsDialog.&lt;anonymous@566:32&gt;.&lt;anonymous@593:32&gt;
+## EntityAgentsDialog.&lt;anonymous@344:32&gt;.&lt;anonymous@371:32&gt;
 
-[features/agents/entity-agents-dialog.tsx:593](<../../../../../../features/agents/entity-agents-dialog.tsx#L593>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:371](<../../../../../../features/agents/entity-agents-dialog.tsx#L371>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [EntityAgentsDialog.&lt;anonymous@566:32&gt;](<entity-agents-dialog.tsx.md#s-9fc84ac9f38fe330>).
+Lexical owner: [EntityAgentsDialog.&lt;anonymous@344:32&gt;](<entity-agents-dialog.tsx.md#s-be48723d9360ea57>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1893,7 +1426,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [EntityAgentsDialog.perform](<entity-agents-dialog.tsx.md#s-c6354cc69b4e1493>) — [features/agents/entity-agents-dialog.tsx:594](<../../../../../../features/agents/entity-agents-dialog.tsx#L594>)
+- [EntityAgentsDialog.perform](<entity-agents-dialog.tsx.md#s-26f5b78a639fafa1>) — [features/agents/entity-agents-dialog.tsx:372](<../../../../../../features/agents/entity-agents-dialog.tsx#L372>)
 
 **Called by (statically resolved):**
 
@@ -1906,17 +1439,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-f2066abec92a7cd9"></a>
+<a id="s-de1411e486e366a2"></a>
 
-## EntityAgentsDialog.&lt;anonymous@566:32&gt;.&lt;anonymous@593:32&gt;.&lt;anonymous@594:38&gt;
+## EntityAgentsDialog.&lt;anonymous@344:32&gt;.&lt;anonymous@371:32&gt;.&lt;anonymous@372:38&gt;
 
-[features/agents/entity-agents-dialog.tsx:594](<../../../../../../features/agents/entity-agents-dialog.tsx#L594>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:372](<../../../../../../features/agents/entity-agents-dialog.tsx#L372>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [EntityAgentsDialog.&lt;anonymous@566:32&gt;.&lt;anonymous@593:32&gt;](<entity-agents-dialog.tsx.md#s-44098aafeb300a9c>).
+Lexical owner: [EntityAgentsDialog.&lt;anonymous@344:32&gt;.&lt;anonymous@371:32&gt;](<entity-agents-dialog.tsx.md#s-0ce02c9f0acf5582>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1926,7 +1459,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [EntityAgentsDialog.openWorkbench](<entity-agents-dialog.tsx.md#s-6ef5bf2e8badcb71>) — [features/agents/entity-agents-dialog.tsx:594](<../../../../../../features/agents/entity-agents-dialog.tsx#L594>)
+- [EntityAgentsDialog.openWorkbench](<entity-agents-dialog.tsx.md#s-183dec146c0c4676>) — [features/agents/entity-agents-dialog.tsx:372](<../../../../../../features/agents/entity-agents-dialog.tsx#L372>)
 
 **Called by (statically resolved):**
 
@@ -1939,17 +1472,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-3b8fc5be1631b4af"></a>
+<a id="s-86132b30c479247b"></a>
 
-## EntityAgentsDialog.&lt;anonymous@566:32&gt;.&lt;anonymous@601:32&gt;
+## EntityAgentsDialog.&lt;anonymous@344:32&gt;.&lt;anonymous@379:32&gt;
 
-[features/agents/entity-agents-dialog.tsx:601](<../../../../../../features/agents/entity-agents-dialog.tsx#L601>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:379](<../../../../../../features/agents/entity-agents-dialog.tsx#L379>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [EntityAgentsDialog.&lt;anonymous@566:32&gt;](<entity-agents-dialog.tsx.md#s-9fc84ac9f38fe330>).
+Lexical owner: [EntityAgentsDialog.&lt;anonymous@344:32&gt;](<entity-agents-dialog.tsx.md#s-be48723d9360ea57>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1959,7 +1492,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [EntityAgentsDialog.perform](<entity-agents-dialog.tsx.md#s-c6354cc69b4e1493>) — [features/agents/entity-agents-dialog.tsx:602](<../../../../../../features/agents/entity-agents-dialog.tsx#L602>)
+- [EntityAgentsDialog.perform](<entity-agents-dialog.tsx.md#s-26f5b78a639fafa1>) — [features/agents/entity-agents-dialog.tsx:380](<../../../../../../features/agents/entity-agents-dialog.tsx#L380>)
 
 **Called by (statically resolved):**
 
@@ -1972,17 +1505,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-a694fd071650726c"></a>
+<a id="s-95c9a5bea5155c25"></a>
 
-## EntityAgentsDialog.&lt;anonymous@566:32&gt;.&lt;anonymous@601:32&gt;.&lt;anonymous@602:38&gt;
+## EntityAgentsDialog.&lt;anonymous@344:32&gt;.&lt;anonymous@379:32&gt;.&lt;anonymous@380:38&gt;
 
-[features/agents/entity-agents-dialog.tsx:602](<../../../../../../features/agents/entity-agents-dialog.tsx#L602>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/entity-agents-dialog.tsx:380](<../../../../../../features/agents/entity-agents-dialog.tsx#L380>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [EntityAgentsDialog.&lt;anonymous@566:32&gt;.&lt;anonymous@601:32&gt;](<entity-agents-dialog.tsx.md#s-3b8fc5be1631b4af>).
+Lexical owner: [EntityAgentsDialog.&lt;anonymous@344:32&gt;.&lt;anonymous@379:32&gt;](<entity-agents-dialog.tsx.md#s-86132b30c479247b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1992,7 +1525,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [EntityAgentsDialog.refreshAssignments](<entity-agents-dialog.tsx.md#s-cfba7e16216b8932>) — [features/agents/entity-agents-dialog.tsx:607](<../../../../../../features/agents/entity-agents-dialog.tsx#L607>)
+- [EntityAgentsDialog.refreshAssignments](<entity-agents-dialog.tsx.md#s-4cce69cebe7a28e3>) — [features/agents/entity-agents-dialog.tsx:385](<../../../../../../features/agents/entity-agents-dialog.tsx#L385>)
 
 **Called by (statically resolved):**
 
@@ -2000,7 +1533,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- api.removeEntityAgent — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:603](<../../../../../../features/agents/entity-agents-dialog.tsx#L603>)
+- api.removeEntityAgent — external-or-dynamic-dispatch; [features/agents/entity-agents-dialog.tsx:381](<../../../../../../features/agents/entity-agents-dialog.tsx#L381>)
 
 **Related tests / acceptance harnesses:**
 

@@ -66,19 +66,17 @@ Returns: any (compiler-inferred). Implementation present.
 **Calls (statically resolved):**
 
 - [AgentStore.constructor](<../electron/ai/agents/agent-store.cjs.md#s-61feae93fee7ec73>) — [scripts/enable-entity-agent-read-access.cjs:25](<../../../../../scripts/enable-entity-agent-read-access.cjs#L25>)
-- [EntityAgentService.constructor](<../electron/ai/agents/entity-agents.cjs.md#s-5a0d96fd03e3907e>) — [scripts/enable-entity-agent-read-access.cjs:26](<../../../../../scripts/enable-entity-agent-read-access.cjs#L26>)
-- [EntityAgentService.list](<../electron/ai/agents/entity-agents.cjs.md#s-22f970b7a598798f>) — [scripts/enable-entity-agent-read-access.cjs:29](<../../../../../scripts/enable-entity-agent-read-access.cjs#L29>)
+- [EntityAgentService.constructor](<../electron/ai/agents/entity-agents.cjs.md#s-dd8de82f9389f39f>) — [scripts/enable-entity-agent-read-access.cjs:26](<../../../../../scripts/enable-entity-agent-read-access.cjs#L26>)
+- [EntityAgentService.list](<../electron/ai/agents/entity-agents.cjs.md#s-ab09f223beb9b320>) — [scripts/enable-entity-agent-read-access.cjs:29](<../../../../../scripts/enable-entity-agent-read-access.cjs#L29>)
 - [AgentStore.get](<../electron/ai/agents/agent-store.cjs.md#s-feff3820609fc57c>) — [scripts/enable-entity-agent-read-access.cjs:34](<../../../../../scripts/enable-entity-agent-read-access.cjs#L34>)
-- [withReadOnlyAccess](<../electron/ai/agents/entity-agent-access.cjs.md#s-380698e47cd9410a>) — [scripts/enable-entity-agent-read-access.cjs:37](<../../../../../scripts/enable-entity-agent-read-access.cjs#L37>)
 - [AgentStore.saveConstruction](<../electron/ai/agents/agent-store.cjs.md#s-79e9bb1291ef0de1>) — [scripts/enable-entity-agent-read-access.cjs:52](<../../../../../scripts/enable-entity-agent-read-access.cjs#L52>)
 - [AgentStore.saveConstruction](<../electron/ai/agents/agent-store.cjs.md#s-79e9bb1291ef0de1>) — [scripts/enable-entity-agent-read-access.cjs:59](<../../../../../scripts/enable-entity-agent-read-access.cjs#L59>)
-- [withReadOnlyAccess](<../electron/ai/agents/entity-agent-access.cjs.md#s-380698e47cd9410a>) — [scripts/enable-entity-agent-read-access.cjs:63](<../../../../../scripts/enable-entity-agent-read-access.cjs#L63>)
 
 **Called by (statically resolved):**
 
 - [scripts/enable-entity-agent-read-access.cjs](<enable-entity-agent-read-access.cjs.md#s-4553ac306ce744d3>) — [scripts/enable-entity-agent-read-access.cjs:80](<../../../../../scripts/enable-entity-agent-read-access.cjs#L80>)
 
-Unresolved / external call sites: 20.
+Unresolved / external call sites: 22.
 
 - process.argv.slice — external-or-dynamic-dispatch; [scripts/enable-entity-agent-read-access.cjs:13](<../../../../../scripts/enable-entity-agent-read-access.cjs#L13>)
 - path.isAbsolute — external-or-dynamic-dispatch; [scripts/enable-entity-agent-read-access.cjs:17](<../../../../../scripts/enable-entity-agent-read-access.cjs#L17>)
@@ -88,7 +86,7 @@ Unresolved / external call sites: 20.
 - fs.realpath — external-or-dynamic-dispatch; [scripts/enable-entity-agent-read-access.cjs:24](<../../../../../scripts/enable-entity-agent-read-access.cjs#L24>)
 - Set — external-or-dynamic-dispatch; [scripts/enable-entity-agent-read-access.cjs:28](<../../../../../scripts/enable-entity-agent-read-access.cjs#L28>)
 - (await service.list({ vaultPath: root })).map — external-or-dynamic-dispatch; [scripts/enable-entity-agent-read-access.cjs:29](<../../../../../scripts/enable-entity-agent-read-access.cjs#L29>)
-- 12 additional sites in [symbol-index.json](<../../symbol-index.json>).
+- 14 additional sites in [symbol-index.json](<../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 

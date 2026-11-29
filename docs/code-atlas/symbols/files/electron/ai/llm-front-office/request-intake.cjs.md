@@ -70,7 +70,8 @@ Returns: any (compiler-inferred). Implementation present.
 
 - [&lt;anonymous@311:91&gt;.&lt;anonymous@326:19&gt;](<../front-office-engine.test.cjs.md#s-83125ea4b77f03b0>) — [electron/ai/front-office-engine.test.cjs:326](<../../../../../../../electron/ai/front-office-engine.test.cjs#L326>)
 - [&lt;anonymous@311:91&gt;](<../front-office-engine.test.cjs.md#s-d5cbfbde86c7c6c3>) — [electron/ai/front-office-engine.test.cjs:329](<../../../../../../../electron/ai/front-office-engine.test.cjs#L329>)
-- [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>) — [electron/ai/llm-front-office/service.cjs:166](<../../../../../../../electron/ai/llm-front-office/service.cjs#L166>)
+- [&lt;anonymous@726:106&gt;.&lt;anonymous@750:5&gt;](<../front-office-engine.test.cjs.md#s-adb34e415c9e2106>) — [electron/ai/front-office-engine.test.cjs:751](<../../../../../../../electron/ai/front-office-engine.test.cjs#L751>)
+- [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>) — [electron/ai/llm-front-office/service.cjs:164](<../../../../../../../electron/ai/llm-front-office/service.cjs#L164>)
 
 Unresolved / external call sites: 0.
 
@@ -79,6 +80,7 @@ Unresolved / external call sites: 0.
 
 - [electron/ai/front-office-engine.test.cjs:326](<../../../../../../../electron/ai/front-office-engine.test.cjs#L326>) — static-call-site; coverage not established.
 - [electron/ai/front-office-engine.test.cjs:329](<../../../../../../../electron/ai/front-office-engine.test.cjs#L329>) — static-call-site; coverage not established.
+- [electron/ai/front-office-engine.test.cjs:751](<../../../../../../../electron/ai/front-office-engine.test.cjs#L751>) — static-call-site; coverage not established.
 - [electron/ai/front-office-engine.test.cjs:15](<../../../../../../../electron/ai/front-office-engine.test.cjs#L15>) — file-import-only; coverage not established.
 
 <a id="s-5b3f5a0d78c3210f"></a>
@@ -109,7 +111,7 @@ Returns: {} (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>) — [electron/ai/llm-front-office/service.cjs:387](<../../../../../../../electron/ai/llm-front-office/service.cjs#L387>)
+- [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>) — [electron/ai/llm-front-office/service.cjs:385](<../../../../../../../electron/ai/llm-front-office/service.cjs#L385>)
 
 Unresolved / external call sites: 5.
 
@@ -253,9 +255,9 @@ Returns: { taskType: any; transport: any; requiredModalities: {}; needsTools: bo
 **Called by (statically resolved):**
 
 - [requirements](<../front-office-engine.test.cjs.md#s-70f700e50a6565c2>) — [electron/ai/front-office-engine.test.cjs:73](<../../../../../../../electron/ai/front-office-engine.test.cjs#L73>)
-- [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>) — [electron/ai/llm-front-office/service.cjs:390](<../../../../../../../electron/ai/llm-front-office/service.cjs#L390>)
-- [main](<../../../scripts/front-office-benchmark.cjs.md#s-8f8223991922089c>) — [scripts/front-office-benchmark.cjs:168](<../../../../../../../scripts/front-office-benchmark.cjs#L168>)
-- [main.runClient.&lt;anonymous@189:9&gt;](<../../../scripts/front-office-benchmark.cjs.md#s-f33b1bcd6cf84c2a>) — [scripts/front-office-benchmark.cjs:193](<../../../../../../../scripts/front-office-benchmark.cjs#L193>)
+- [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>) — [electron/ai/llm-front-office/service.cjs:388](<../../../../../../../electron/ai/llm-front-office/service.cjs#L388>)
+- [main](<../../../scripts/front-office-benchmark.cjs.md#s-d442b73ca4bde2b7>) — [scripts/front-office-benchmark.cjs:164](<../../../../../../../scripts/front-office-benchmark.cjs#L164>)
+- [main.runClient.&lt;anonymous@185:9&gt;](<../../../scripts/front-office-benchmark.cjs.md#s-bdd595f3f7cf407c>) — [scripts/front-office-benchmark.cjs:189](<../../../../../../../scripts/front-office-benchmark.cjs#L189>)
 
 Unresolved / external call sites: 0.
 

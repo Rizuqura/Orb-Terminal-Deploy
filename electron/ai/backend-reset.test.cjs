@@ -54,17 +54,17 @@ async function fixture(t) {
       construction: { active: "retain graph" },
     }),
   );
-  protectedFiles.push(await put(profile, "engines.json", { engine: "retain" }));
-  for (const name of [
-    "assignments.json",
-    "executions/retained.json",
-    "results/retained.json",
-  ])
+  for (const name of ["assignments.json"])
     protectedFiles.push(
       await put(vault, ".wonnyy/worldview/agents/" + name, { retained: name }),
     );
   protectedFiles.push(
     await put(vault, "original-source.md", { untouched: true }),
+  );
+  protectedFiles.push(
+    await put(vault, ".engine/backend-identity/retained.json", {
+      identity: "retained",
+    }),
   );
   const session = await put(
     vault,
@@ -72,8 +72,6 @@ async function fixture(t) {
     {
       messages: [{ content: "old conversation" }],
       error: "old",
-      executions: [{ id: "retained-execution" }],
-      requests: [{ status: "awaiting-approval" }],
     },
   );
   return { root, profile, vault, protectedFiles, session };
@@ -96,7 +94,7 @@ test("Universe reset rejects generation without invoking providers, tools or his
   assert.deepEqual(await service.gatewayActivity(), []);
 });
 
-test("preview and repeated reset preserve NVIDIA, construction, assignments, sources and Engine evidence", async (t) => {
+test("preview and repeated reset preserve NVIDIA, construction, assignments, Backend Identity and sources", async (t) => {
   const f = await fixture(t),
     before = await Promise.all(
       f.protectedFiles.map((file) => fs.readFile(file, "utf8")),
@@ -126,8 +124,7 @@ test("preview and repeated reset preserve NVIDIA, construction, assignments, sou
   const session = JSON.parse(await fs.readFile(f.session));
   assert.deepEqual(session.messages, []);
   assert.equal(session.error, null);
-  assert.deepEqual(session.executions, [{ id: "retained-execution" }]);
-  assert.equal(session.requests[0].status, "cancelled");
+  assert.deepEqual(Object.keys(session).sort(), ["error", "messages"]);
   assert.equal((await resetBackend({ ...f, apply: true })).historyFiles, 0);
   assert.equal(
     (await fs.readdir(path.join(f.vault, ".wonnyy"))).includes("conversations"),

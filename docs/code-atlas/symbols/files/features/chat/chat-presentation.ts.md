@@ -63,7 +63,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 **Called by (statically resolved):**
 
 - [AgentContact](<../agents/agent-contacts.tsx.md#s-9d6c2af33535b7ae>) — [features/agents/agent-contacts.tsx:69](<../../../../../../features/agents/agent-contacts.tsx#L69>)
-- [ChatPanel](<chat-panel.tsx.md#s-e38ffd3c06175ce1>) — [features/chat/chat-panel.tsx:587](<../../../../../../features/chat/chat-panel.tsx#L587>)
+- [ChatPanel](<chat-panel.tsx.md#s-a5adc6c20be1eb2a>) — [features/chat/chat-panel.tsx:586](<../../../../../../features/chat/chat-panel.tsx#L586>)
 
 Unresolved / external call sites: 0.
 
@@ -98,7 +98,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [AgentConstruction.&lt;anonymous@544:39&gt;](<../agents/agent-construction.tsx.md#s-eca646042b2b8de2>) — [features/agents/agent-construction.tsx:546](<../../../../../../features/agents/agent-construction.tsx#L546>)
+- [AgentConstruction.&lt;anonymous@479:39&gt;](<../agents/agent-construction.tsx.md#s-3b6c449a021a2d1c>) — [features/agents/agent-construction.tsx:481](<../../../../../../features/agents/agent-construction.tsx#L481>)
 - [wallpaperStyle](<chat-presentation.ts.md#s-f651f5a4d6934160>) — [features/chat/chat-presentation.ts:21](<../../../../../../features/chat/chat-presentation.ts#L21>)
 
 Unresolved / external call sites: 1.
@@ -135,8 +135,8 @@ Returns: CSSProperties (annotation). Implementation present.
 
 **Called by (statically resolved):**
 
-- [AgentConstruction](<../agents/agent-construction.tsx.md#s-56fc0c6bc133a86f>) — [features/agents/agent-construction.tsx:556](<../../../../../../features/agents/agent-construction.tsx#L556>)
-- [ChatPanel](<chat-panel.tsx.md#s-e38ffd3c06175ce1>) — [features/chat/chat-panel.tsx:632](<../../../../../../features/chat/chat-panel.tsx#L632>)
+- [AgentConstruction](<../agents/agent-construction.tsx.md#s-b9e6d02ff9e862f2>) — [features/agents/agent-construction.tsx:491](<../../../../../../features/agents/agent-construction.tsx#L491>)
+- [ChatPanel](<chat-panel.tsx.md#s-a5adc6c20be1eb2a>) — [features/chat/chat-panel.tsx:629](<../../../../../../features/chat/chat-panel.tsx#L629>)
 
 Unresolved / external call sites: 0.
 

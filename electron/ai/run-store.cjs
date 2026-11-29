@@ -106,53 +106,20 @@ function validateRunRecord(value) {
     });
   if (value.schemaVersion === 2) {
     try {
-      if (
-        value.diagnostics?.engineOnly === true &&
-        value.diagnostics.engineToolTurn !== true
-      )
-        throw new Error("Source-free runs require the Engine runtime.");
-      if (value.diagnostics?.engineToolTurn === true) {
-        require("./schemas.cjs").parse(
-          require("./schemas.cjs")
-            .z.array(require("./engine-chat.cjs").reportSchema)
-            .max(1),
-          value.diagnostics.engineReports,
-        );
-        if (value.sourcesAvailable?.length || value.sourcesActuallyRead?.length)
-          throw new Error(
-            "Engine reports are attachments, not reviewed evidence.",
-          );
-      }
       if (value.diagnostics?.standalone === true) {
         if (
           value.sourcesAvailable?.length ||
-          value.sourcesActuallyRead?.length ||
-          value.diagnostics.engineToolTurn
+          value.sourcesActuallyRead?.length
         )
           throw new Error("Standalone runs cannot contain evidence or tools.");
         if (value.contextIdentity?.sources?.length)
           validateContextIdentity(value.contextIdentity);
-        else if (
-          value.contextIdentity?.id ===
-          require("./context-identity.cjs").engineIdentity(
-            value.diagnostics.agentId,
-          ).id
-        )
-          require("./context-identity.cjs").validateEngineIdentity(
-            value.contextIdentity,
-            value.diagnostics.agentId,
-          );
         else
           require("./context-identity.cjs").validateStandaloneIdentity(
             value.contextIdentity,
             value.diagnostics.agentId,
           );
-      } else if (value.diagnostics?.engineOnly === true)
-        require("./context-identity.cjs").validateEngineIdentity(
-          value.contextIdentity,
-          value.diagnostics.agentId,
-        );
-      else validateContextIdentity(value.contextIdentity);
+      } else validateContextIdentity(value.contextIdentity);
       validateSettings(value.settings);
       if (
         !value.diagnostics ||

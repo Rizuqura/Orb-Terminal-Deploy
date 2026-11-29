@@ -43,7 +43,7 @@ Unresolved / external call sites: 3.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/front-office-evaluation.test.cjs:240](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L240>) — file-import-only; coverage not established.
+- [electron/ai/front-office-evaluation.test.cjs:199](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L199>) — file-import-only; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:3](<../../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L3>) — file-import-only; coverage not established.
 - [electron/ai/request-logger.test.cjs:12](<../../../../../../../electron/ai/request-logger.test.cjs#L12>) — file-import-only; coverage not established.
 
@@ -78,7 +78,7 @@ Unresolved / external call sites: 4.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/front-office-evaluation.test.cjs:240](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L240>) — file-import-only; coverage not established.
+- [electron/ai/front-office-evaluation.test.cjs:199](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L199>) — file-import-only; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:3](<../../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L3>) — file-import-only; coverage not established.
 - [electron/ai/request-logger.test.cjs:12](<../../../../../../../electron/ai/request-logger.test.cjs#L12>) — file-import-only; coverage not established.
 
@@ -118,7 +118,7 @@ Unresolved / external call sites: 39.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/front-office-evaluation.test.cjs:240](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L240>) — file-import-only; coverage not established.
+- [electron/ai/front-office-evaluation.test.cjs:199](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L199>) — file-import-only; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:3](<../../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L3>) — file-import-only; coverage not established.
 - [electron/ai/request-logger.test.cjs:12](<../../../../../../../electron/ai/request-logger.test.cjs#L12>) — file-import-only; coverage not established.
 
@@ -153,7 +153,7 @@ Unresolved / external call sites: 4.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/front-office-evaluation.test.cjs:240](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L240>) — file-import-only; coverage not established.
+- [electron/ai/front-office-evaluation.test.cjs:199](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L199>) — file-import-only; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:3](<../../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L3>) — file-import-only; coverage not established.
 - [electron/ai/request-logger.test.cjs:12](<../../../../../../../electron/ai/request-logger.test.cjs#L12>) — file-import-only; coverage not established.
 
@@ -184,7 +184,7 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/front-office-evaluation.test.cjs:240](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L240>) — file-import-only; coverage not established.
+- [electron/ai/front-office-evaluation.test.cjs:199](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L199>) — file-import-only; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:3](<../../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L3>) — file-import-only; coverage not established.
 - [electron/ai/request-logger.test.cjs:12](<../../../../../../../electron/ai/request-logger.test.cjs#L12>) — file-import-only; coverage not established.
 
@@ -212,7 +212,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@237:5&gt;](<../front-office-evaluation.test.cjs.md#s-ef8fa49271a8596e>) — [electron/ai/front-office-evaluation.test.cjs:245](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L245>)
+- [&lt;anonymous@196:5&gt;](<../front-office-evaluation.test.cjs.md#s-af53a2d3ea01a8d7>) — [electron/ai/front-office-evaluation.test.cjs:204](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L204>)
 - [&lt;anonymous@40:81&gt;](<openrouter-provider.test.cjs.md#s-0c156f842c2a7eb4>) — [electron/ai/providers/openrouter-provider.test.cjs:41](<../../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L41>)
 - [&lt;anonymous@40:81&gt;](<openrouter-provider.test.cjs.md#s-0c156f842c2a7eb4>) — [electron/ai/providers/openrouter-provider.test.cjs:75](<../../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L75>)
 - [&lt;anonymous@85:95&gt;](<openrouter-provider.test.cjs.md#s-6323b0b0b4df80ca>) — [electron/ai/providers/openrouter-provider.test.cjs:86](<../../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L86>)
@@ -221,8 +221,8 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 - [&lt;anonymous@193:99&gt;](<openrouter-provider.test.cjs.md#s-b37df0113de914e9>) — [electron/ai/providers/openrouter-provider.test.cjs:201](<../../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L201>)
 - [&lt;anonymous@224:71&gt;](<openrouter-provider.test.cjs.md#s-6af6d69ab60275e4>) — [electron/ai/providers/openrouter-provider.test.cjs:225](<../../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L225>)
 - [&lt;anonymous@154:111&gt;](<../request-logger.test.cjs.md#s-af56a97d64a0db63>) — [electron/ai/request-logger.test.cjs:214](<../../../../../../../electron/ai/request-logger.test.cjs#L214>)
-- [main](<../../../scripts/front-office-benchmark.cjs.md#s-8f8223991922089c>) — [scripts/front-office-benchmark.cjs:141](<../../../../../../../scripts/front-office-benchmark.cjs#L141>)
-- [scripts/provider-rca-main.cjs](<../../../scripts/provider-rca-main.cjs.md#s-b21a107abae20886>) — [scripts/provider-rca-main.cjs:53](<../../../../../../../scripts/provider-rca-main.cjs#L53>)
+- [main](<../../../scripts/front-office-benchmark.cjs.md#s-d442b73ca4bde2b7>) — [scripts/front-office-benchmark.cjs:137](<../../../../../../../scripts/front-office-benchmark.cjs#L137>)
+- [scripts/provider-rca-main.cjs](<../../../scripts/provider-rca-main.cjs.md#s-b21a107abae20886>) — [scripts/provider-rca-main.cjs:52](<../../../../../../../scripts/provider-rca-main.cjs#L52>)
 
 Unresolved / external call sites: 1.
 
@@ -230,7 +230,7 @@ Unresolved / external call sites: 1.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/front-office-evaluation.test.cjs:245](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L245>) — static-call-site; coverage not established.
+- [electron/ai/front-office-evaluation.test.cjs:204](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L204>) — static-call-site; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:41](<../../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L41>) — static-call-site; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:75](<../../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L75>) — static-call-site; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:86](<../../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L86>) — static-call-site; coverage not established.
@@ -239,7 +239,7 @@ Unresolved / external call sites: 1.
 - [electron/ai/providers/openrouter-provider.test.cjs:201](<../../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L201>) — static-call-site; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:225](<../../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L225>) — static-call-site; coverage not established.
 - [electron/ai/request-logger.test.cjs:214](<../../../../../../../electron/ai/request-logger.test.cjs#L214>) — static-call-site; coverage not established.
-- [electron/ai/front-office-evaluation.test.cjs:240](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L240>) — file-import-only; coverage not established.
+- [electron/ai/front-office-evaluation.test.cjs:199](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L199>) — file-import-only; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:3](<../../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L3>) — file-import-only; coverage not established.
 - [electron/ai/request-logger.test.cjs:12](<../../../../../../../electron/ai/request-logger.test.cjs#L12>) — file-import-only; coverage not established.
 
@@ -277,7 +277,7 @@ Unresolved / external call sites: 0.
 
 - [electron/ai/providers/openrouter-provider.test.cjs:62](<../../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L62>) — static-call-site; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:80](<../../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L80>) — static-call-site; coverage not established.
-- [electron/ai/front-office-evaluation.test.cjs:240](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L240>) — file-import-only; coverage not established.
+- [electron/ai/front-office-evaluation.test.cjs:199](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L199>) — file-import-only; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:3](<../../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L3>) — file-import-only; coverage not established.
 - [electron/ai/request-logger.test.cjs:12](<../../../../../../../electron/ai/request-logger.test.cjs#L12>) — file-import-only; coverage not established.
 
@@ -324,7 +324,7 @@ Unresolved / external call sites: 15.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/front-office-evaluation.test.cjs:240](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L240>) — file-import-only; coverage not established.
+- [electron/ai/front-office-evaluation.test.cjs:199](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L199>) — file-import-only; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:3](<../../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L3>) — file-import-only; coverage not established.
 - [electron/ai/request-logger.test.cjs:12](<../../../../../../../electron/ai/request-logger.test.cjs#L12>) — file-import-only; coverage not established.
 
@@ -370,7 +370,7 @@ Unresolved / external call sites: 2.
 - [electron/ai/providers/openrouter-provider.test.cjs:215](<../../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L215>) — static-call-site; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:229](<../../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L229>) — static-call-site; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:240](<../../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L240>) — static-call-site; coverage not established.
-- [electron/ai/front-office-evaluation.test.cjs:240](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L240>) — file-import-only; coverage not established.
+- [electron/ai/front-office-evaluation.test.cjs:199](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L199>) — file-import-only; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:3](<../../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L3>) — file-import-only; coverage not established.
 - [electron/ai/request-logger.test.cjs:12](<../../../../../../../electron/ai/request-logger.test.cjs#L12>) — file-import-only; coverage not established.
 
@@ -409,6 +409,6 @@ Unresolved / external call sites: 3.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/front-office-evaluation.test.cjs:240](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L240>) — file-import-only; coverage not established.
+- [electron/ai/front-office-evaluation.test.cjs:199](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L199>) — file-import-only; coverage not established.
 - [electron/ai/providers/openrouter-provider.test.cjs:3](<../../../../../../../electron/ai/providers/openrouter-provider.test.cjs#L3>) — file-import-only; coverage not established.
 - [electron/ai/request-logger.test.cjs:12](<../../../../../../../electron/ai/request-logger.test.cjs#L12>) — file-import-only; coverage not established.

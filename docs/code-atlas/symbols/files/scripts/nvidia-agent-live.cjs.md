@@ -79,7 +79,7 @@ Returns: any (compiler-inferred). Implementation present.
 - [main.stopChecks](<nvidia-agent-live.cjs.md#s-04efcabd7b419a15>) — [scripts/nvidia-agent-live.cjs:90](<../../../../../scripts/nvidia-agent-live.cjs#L90>)
 - [main.checkpoint](<nvidia-agent-live.cjs.md#s-85370e4efbb7ee50>) — [scripts/nvidia-agent-live.cjs:91](<../../../../../scripts/nvidia-agent-live.cjs#L91>)
 - [main.checkpoint](<nvidia-agent-live.cjs.md#s-85370e4efbb7ee50>) — [scripts/nvidia-agent-live.cjs:103](<../../../../../scripts/nvidia-agent-live.cjs#L103>)
-- [readModelRun](<../electron/ai/run-store.cjs.md#s-260afe334a71b9ae>) — [scripts/nvidia-agent-live.cjs:125](<../../../../../scripts/nvidia-agent-live.cjs#L125>)
+- [readModelRun](<../electron/ai/run-store.cjs.md#s-75a890877dc85513>) — [scripts/nvidia-agent-live.cjs:125](<../../../../../scripts/nvidia-agent-live.cjs#L125>)
 
 **Called by (statically resolved):**
 

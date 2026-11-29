@@ -19,16 +19,15 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 - [configSchema](<experiment-contracts.cjs.md#s-2b0840364244df29>) (SchemaBinding)
 - [configSchema.&lt;anonymous@49:19&gt;](<experiment-contracts.cjs.md#s-c4c2def25a9e10f6>) (ArrowFunction)
 - [configSchema.&lt;anonymous@49:19&gt;.&lt;anonymous@49:48&gt;](<experiment-contracts.cjs.md#s-44e180e00c389b94>) (ArrowFunction)
-- [configSchema.&lt;anonymous@85:19&gt;](<experiment-contracts.cjs.md#s-f377d707a82df6ba>) (ArrowFunction)
-- [configSchema.&lt;anonymous@104:11&gt;](<experiment-contracts.cjs.md#s-8c28894c6c564262>) (ArrowFunction)
-- [profileSchema](<experiment-contracts.cjs.md#s-21a283888527a0fe>) (SchemaBinding)
-- [evidenceSchema](<experiment-contracts.cjs.md#s-1223ff69e5a0cae6>) (SchemaBinding)
-- [errorSchema](<experiment-contracts.cjs.md#s-1b73a61b2ae1aa83>) (SchemaBinding)
-- [messageSchema](<experiment-contracts.cjs.md#s-c0e36a686ff51a7b>) (SchemaBinding)
-- [conversationSchema](<experiment-contracts.cjs.md#s-b8dd1ea2dfe1de5e>) (SchemaBinding)
-- [requestSchema](<experiment-contracts.cjs.md#s-e7adc0d26642224a>) (SchemaBinding)
-- [validateConfig](<experiment-contracts.cjs.md#s-3012ca16a371ad08>) (FunctionDeclaration)
-- [defaultConfig](<experiment-contracts.cjs.md#s-fc7106338dbce48b>) (FunctionDeclaration)
+- [configSchema.&lt;anonymous@88:11&gt;](<experiment-contracts.cjs.md#s-c72c3caeede3e695>) (ArrowFunction)
+- [profileSchema](<experiment-contracts.cjs.md#s-b3ad8e99e1e13fe5>) (SchemaBinding)
+- [evidenceSchema](<experiment-contracts.cjs.md#s-22e7f978f8dba7b4>) (SchemaBinding)
+- [errorSchema](<experiment-contracts.cjs.md#s-3e6974c5bf2bf3c2>) (SchemaBinding)
+- [messageSchema](<experiment-contracts.cjs.md#s-8aa158ac20902c9d>) (SchemaBinding)
+- [conversationSchema](<experiment-contracts.cjs.md#s-224ea2f513d8c129>) (SchemaBinding)
+- [requestSchema](<experiment-contracts.cjs.md#s-b5fd47266ceb873a>) (SchemaBinding)
+- [validateConfig](<experiment-contracts.cjs.md#s-ba8deea41288e5d6>) (FunctionDeclaration)
+- [defaultConfig](<experiment-contracts.cjs.md#s-34da979e2a21b4c8>) (FunctionDeclaration)
 
 <a id="s-be7d3013d8cd6ac8"></a>
 
@@ -394,7 +393,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 82.
+Unresolved / external call sites: 75.
 
 - z .object({ schemaVersion: z.literal(1), enabled: z.boolean(), routing: z .object({ mode: z.enum(&#91;"manual", "auto"&#93;), priority: z.enum(&#91;"balanced", "quality", "cost", "speed"&#93;), se — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:27](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L27>)
 - z .object({ schemaVersion: z.literal(1), enabled: z.boolean(), routing: z .object({ mode: z.enum(&#91;"manual", "auto"&#93;), priority: z.enum(&#91;"balanced", "quality", "cost", "speed"&#93;), se — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:27](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L27>)
@@ -404,7 +403,7 @@ Unresolved / external call sites: 82.
 - z .object({ mode: z.enum(&#91;"manual", "auto"&#93;), priority: z.enum(&#91;"balanced", "quality", "cost", "speed"&#93;), selectedDeploymentId: deploymentId.nullable(), allowedProviders: z.array(p — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:31](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L31>)
 - z .object — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:31](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L31>)
 - z.enum — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:33](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L33>)
-- 74 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
+- 67 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
@@ -481,47 +480,11 @@ Unresolved / external call sites: 0.
 - [electron/ai/front-office-engine.test.cjs:10](<../../../../../../../electron/ai/front-office-engine.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/ai/front-office-evaluation.test.cjs:16](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L16>) — file-import-only; coverage not established.
 
-<a id="s-f377d707a82df6ba"></a>
+<a id="s-c72c3caeede3e695"></a>
 
-## configSchema.&lt;anonymous@85:19&gt;
+## configSchema.&lt;anonymous@88:11&gt;
 
-[electron/ai/llm-front-office/experiment-contracts.cjs:85](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L85>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [configSchema](<experiment-contracts.cjs.md#s-2b0840364244df29>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| v | any | compiler-inferred | required |
-
-Returns: boolean (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 2.
-
-- Number — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:87](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L87>)
-- URL — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:87](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L87>)
-
-**Related tests / acceptance harnesses:**
-
-- [electron/ai/front-office-engine.test.cjs:10](<../../../../../../../electron/ai/front-office-engine.test.cjs#L10>) — file-import-only; coverage not established.
-- [electron/ai/front-office-evaluation.test.cjs:16](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L16>) — file-import-only; coverage not established.
-
-<a id="s-8c28894c6c564262"></a>
-
-## configSchema.&lt;anonymous@104:11&gt;
-
-[electron/ai/llm-front-office/experiment-contracts.cjs:104](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L104>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/experiment-contracts.cjs:88](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L88>) · ArrowFunction · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -551,11 +514,11 @@ Unresolved / external call sites: 0.
 - [electron/ai/front-office-engine.test.cjs:10](<../../../../../../../electron/ai/front-office-engine.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/ai/front-office-evaluation.test.cjs:16](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L16>) — file-import-only; coverage not established.
 
-<a id="s-21a283888527a0fe"></a>
+<a id="s-b3ad8e99e1e13fe5"></a>
 
 ## profileSchema
 
-[electron/ai/llm-front-office/experiment-contracts.cjs:105](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L105>) · SchemaBinding · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/experiment-contracts.cjs:89](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L89>) · SchemaBinding · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -577,14 +540,14 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 26.
 
-- z .object({ deploymentId, modelId, logicalModelId: modelId, providerId: provider, label: z.string().min(1).max(300), inputModalities: z.array(z.string().max(30)).max(10), outputMod — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:105](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L105>)
-- z .object — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:105](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L105>)
-- z.string().min(1).max — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:111](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L111>)
-- z.string().min — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:111](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L111>)
-- z.string — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:111](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L111>)
-- z.array(z.string().max(30)).max — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:112](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L112>)
-- z.array — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:112](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L112>)
-- z.string().max — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:112](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L112>)
+- z .object({ deploymentId, modelId, logicalModelId: modelId, providerId: provider, label: z.string().min(1).max(300), inputModalities: z.array(z.string().max(30)).max(10), outputMod — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:89](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L89>)
+- z .object — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:89](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L89>)
+- z.string().min(1).max — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:95](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L95>)
+- z.string().min — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:95](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L95>)
+- z.string — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:95](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L95>)
+- z.array(z.string().max(30)).max — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:96](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L96>)
+- z.array — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:96](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L96>)
+- z.string().max — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:96](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L96>)
 - 18 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
@@ -592,11 +555,11 @@ Unresolved / external call sites: 26.
 - [electron/ai/front-office-engine.test.cjs:10](<../../../../../../../electron/ai/front-office-engine.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/ai/front-office-evaluation.test.cjs:16](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L16>) — file-import-only; coverage not established.
 
-<a id="s-1223ff69e5a0cae6"></a>
+<a id="s-22e7f978f8dba7b4"></a>
 
 ## evidenceSchema
 
-[electron/ai/llm-front-office/experiment-contracts.cjs:134](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L134>) · SchemaBinding · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/experiment-contracts.cjs:118](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L118>) · SchemaBinding · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -618,14 +581,14 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 26.
 
-- z .object({ deploymentId, modelVersion: modelId, task: z.enum(&#91;"general", "finance", "format", "retrieval", "conversation"&#93;), benchmark: z.string().min(1).max(128), dataset: z.stri — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:134](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L134>)
-- z .object — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:134](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L134>)
-- z.enum — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:138](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L138>)
-- z.string().min(1).max — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:139](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L139>)
-- z.string().min — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:139](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L139>)
-- z.string — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:139](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L139>)
-- z.string().min(1).max — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:140](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L140>)
-- z.string().min — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:140](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L140>)
+- z .object({ deploymentId, modelVersion: modelId, task: z.enum(&#91;"general", "finance", "format", "retrieval", "conversation"&#93;), benchmark: z.string().min(1).max(128), dataset: z.stri — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:118](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L118>)
+- z .object — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:118](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L118>)
+- z.enum — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:122](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L122>)
+- z.string().min(1).max — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:123](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L123>)
+- z.string().min — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:123](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L123>)
+- z.string — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:123](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L123>)
+- z.string().min(1).max — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:124](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L124>)
+- z.string().min — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:124](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L124>)
 - 18 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
@@ -633,11 +596,11 @@ Unresolved / external call sites: 26.
 - [electron/ai/front-office-engine.test.cjs:10](<../../../../../../../electron/ai/front-office-engine.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/ai/front-office-evaluation.test.cjs:16](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L16>) — file-import-only; coverage not established.
 
-<a id="s-1b73a61b2ae1aa83"></a>
+<a id="s-3e6974c5bf2bf3c2"></a>
 
 ## errorSchema
 
-[electron/ai/llm-front-office/experiment-contracts.cjs:157](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L157>) · SchemaBinding · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/experiment-contracts.cjs:141](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L141>) · SchemaBinding · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -657,25 +620,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 8.
 
-- z.object — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:157](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L157>)
-- z.string().max — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:158](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L158>)
-- z.string — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:158](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L158>)
-- z.string().max — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:159](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L159>)
-- z.string — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:159](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L159>)
-- z.record — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:160](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L160>)
-- z.string — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:160](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L160>)
-- z.unknown — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:160](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L160>)
+- z.object — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:141](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L141>)
+- z.string().max — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:142](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L142>)
+- z.string — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:142](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L142>)
+- z.string().max — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:143](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L143>)
+- z.string — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:143](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L143>)
+- z.record — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:144](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L144>)
+- z.string — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:144](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L144>)
+- z.unknown — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:144](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L144>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/front-office-engine.test.cjs:10](<../../../../../../../electron/ai/front-office-engine.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/ai/front-office-evaluation.test.cjs:16](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L16>) — file-import-only; coverage not established.
 
-<a id="s-c0e36a686ff51a7b"></a>
+<a id="s-8aa158ac20902c9d"></a>
 
 ## messageSchema
 
-[electron/ai/llm-front-office/experiment-contracts.cjs:162](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L162>) · SchemaBinding · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/experiment-contracts.cjs:146](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L146>) · SchemaBinding · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -695,14 +658,14 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 10.
 
-- z .object({ id, conversationId: id, role: z.enum(&#91;"user", "assistant"&#93;), content: z.string().min(1).max(2000000), createdAt: date, runId: id.optional(), userMessageId: id.optional( — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:162](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L162>)
-- z .object — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:162](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L162>)
-- z.enum — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:166](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L166>)
-- z.string().min(1).max — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:167](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L167>)
-- z.string().min — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:167](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L167>)
-- z.string — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:167](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L167>)
-- id.optional — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:169](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L169>)
-- id.optional — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:170](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L170>)
+- z .object({ id, conversationId: id, role: z.enum(&#91;"user", "assistant"&#93;), content: z.string().min(1).max(2000000), createdAt: date, runId: id.optional(), userMessageId: id.optional( — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:146](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L146>)
+- z .object — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:146](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L146>)
+- z.enum — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:150](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L150>)
+- z.string().min(1).max — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:151](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L151>)
+- z.string().min — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:151](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L151>)
+- z.string — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:151](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L151>)
+- id.optional — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:153](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L153>)
+- id.optional — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:154](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L154>)
 - 2 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
@@ -710,11 +673,11 @@ Unresolved / external call sites: 10.
 - [electron/ai/front-office-engine.test.cjs:10](<../../../../../../../electron/ai/front-office-engine.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/ai/front-office-evaluation.test.cjs:16](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L16>) — file-import-only; coverage not established.
 
-<a id="s-b8dd1ea2dfe1de5e"></a>
+<a id="s-224ea2f513d8c129"></a>
 
 ## conversationSchema
 
-[electron/ai/llm-front-office/experiment-contracts.cjs:175](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L175>) · SchemaBinding · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/experiment-contracts.cjs:159](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L159>) · SchemaBinding · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -736,14 +699,14 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 16.
 
-- z .object({ schemaVersion: z.literal(5), mode: z.literal("front-office"), id, title: z.string().min(1).max(120), createdAt: date, updatedAt: date, selection: deploymentId.nullable( — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:175](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L175>)
-- z .object — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:175](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L175>)
-- z.literal — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:177](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L177>)
-- z.literal — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:178](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L178>)
-- z.string().min(1).max — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:180](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L180>)
-- z.string().min — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:180](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L180>)
-- z.string — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:180](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L180>)
-- deploymentId.nullable — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:183](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L183>)
+- z .object({ schemaVersion: z.literal(5), mode: z.literal("front-office"), id, title: z.string().min(1).max(120), createdAt: date, updatedAt: date, selection: deploymentId.nullable( — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:159](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L159>)
+- z .object — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:159](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L159>)
+- z.literal — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:161](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L161>)
+- z.literal — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:162](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L162>)
+- z.string().min(1).max — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:164](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L164>)
+- z.string().min — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:164](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L164>)
+- z.string — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:164](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L164>)
+- deploymentId.nullable — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:167](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L167>)
 - 8 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
@@ -751,11 +714,11 @@ Unresolved / external call sites: 16.
 - [electron/ai/front-office-engine.test.cjs:10](<../../../../../../../electron/ai/front-office-engine.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/ai/front-office-evaluation.test.cjs:16](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L16>) — file-import-only; coverage not established.
 
-<a id="s-e7adc0d26642224a"></a>
+<a id="s-b5fd47266ceb873a"></a>
 
 ## requestSchema
 
-[electron/ai/llm-front-office/experiment-contracts.cjs:206](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L206>) · SchemaBinding · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/experiment-contracts.cjs:190](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L190>) · SchemaBinding · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -777,14 +740,14 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 11.
 
-- z .object({ conversationId: id, requestId: id, userMessage: z.string().trim().min(1).max(200000), transport: z.enum(&#91;"direct", "litellm"&#93;).default("direct"), task: z .enum(&#91;"genera — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:206](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L206>)
-- z .object — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:206](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L206>)
-- z.string().trim().min(1).max — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:210](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L210>)
-- z.string().trim().min — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:210](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L210>)
-- z.string().trim — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:210](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L210>)
-- z.string — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:210](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L210>)
-- z.enum(&#91;"direct", "litellm"&#93;).default — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:211](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L211>)
-- z.enum — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:211](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L211>)
+- z .object({ conversationId: id, requestId: id, userMessage: z.string().trim().min(1).max(200000), transport: z.literal("direct").default("direct"), task: z .enum(&#91;"general", "finan — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:190](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L190>)
+- z .object — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:190](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L190>)
+- z.string().trim().min(1).max — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:194](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L194>)
+- z.string().trim().min — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:194](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L194>)
+- z.string().trim — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:194](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L194>)
+- z.string — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:194](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L194>)
+- z.literal("direct").default — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:195](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L195>)
+- z.literal — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:195](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L195>)
 - 3 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
@@ -792,11 +755,11 @@ Unresolved / external call sites: 11.
 - [electron/ai/front-office-engine.test.cjs:10](<../../../../../../../electron/ai/front-office-engine.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/ai/front-office-evaluation.test.cjs:16](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L16>) — file-import-only; coverage not established.
 
-<a id="s-3012ca16a371ad08"></a>
+<a id="s-ba8deea41288e5d6"></a>
 
 ## validateConfig
 
-[electron/ai/llm-front-office/experiment-contracts.cjs:220](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L220>) · FunctionDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/experiment-contracts.cjs:204](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L204>) · FunctionDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 Validate complete non-secret configuration; no silent unknown fields.
 
@@ -814,33 +777,32 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [parse](<../../shared/validation.cjs.md#s-f29367528a73f24d>) — [electron/ai/llm-front-office/experiment-contracts.cjs:221](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L221>)
-- [validateSchemaDefinition](<response-processor.cjs.md#s-8c18e97b6f76e62b>) — [electron/ai/llm-front-office/experiment-contracts.cjs:222](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L222>)
+- [parse](<../../shared/validation.cjs.md#s-f29367528a73f24d>) — [electron/ai/llm-front-office/experiment-contracts.cjs:205](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L205>)
+- [validateSchemaDefinition](<response-processor.cjs.md#s-8c18e97b6f76e62b>) — [electron/ai/llm-front-office/experiment-contracts.cjs:206](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L206>)
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@332:98&gt;.&lt;anonymous@346:19&gt;](<../front-office-engine.test.cjs.md#s-a954007272dd0951>) — [electron/ai/front-office-engine.test.cjs:346](<../../../../../../../electron/ai/front-office-engine.test.cjs#L346>)
+- [&lt;anonymous@332:98&gt;.&lt;anonymous@343:19&gt;](<../front-office-engine.test.cjs.md#s-93cc83cc74c3d802>) — [electron/ai/front-office-engine.test.cjs:343](<../../../../../../../electron/ai/front-office-engine.test.cjs#L343>)
 - [validateExperimentalRun](<conversation-manager.cjs.md#s-ffc7705100d0fefb>) — [electron/ai/llm-front-office/conversation-manager.cjs:122](<../../../../../../../electron/ai/llm-front-office/conversation-manager.cjs#L122>)
-- [defaultConfig](<experiment-contracts.cjs.md#s-fc7106338dbce48b>) — [electron/ai/llm-front-office/experiment-contracts.cjs:229](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L229>)
-- [createLLMClient](<provider-gateway.cjs.md#s-865c43e6ea2bf755>) — [electron/ai/llm-front-office/provider-gateway.cjs:286](<../../../../../../../electron/ai/llm-front-office/provider-gateway.cjs#L286>)
-- [gatewayHealth](<provider-gateway.cjs.md#s-9b77cb86cb8f8044>) — [electron/ai/llm-front-office/provider-gateway.cjs:402](<../../../../../../../electron/ai/llm-front-office/provider-gateway.cjs#L402>)
+- [defaultConfig](<experiment-contracts.cjs.md#s-34da979e2a21b4c8>) — [electron/ai/llm-front-office/experiment-contracts.cjs:213](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L213>)
+- [createLLMClient](<provider-gateway.cjs.md#s-64c8ca8e957a8acc>) — [electron/ai/llm-front-office/provider-gateway.cjs:285](<../../../../../../../electron/ai/llm-front-office/provider-gateway.cjs#L285>)
 - [FrontOfficeService.saveConfig](<service.cjs.md#s-eefc8f4ae26d619e>) — [electron/ai/llm-front-office/service.cjs:67](<../../../../../../../electron/ai/llm-front-office/service.cjs#L67>)
 
 Unresolved / external call sites: 1.
 
-- require — module-loader; [electron/ai/llm-front-office/experiment-contracts.cjs:222](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L222>)
+- require — module-loader; [electron/ai/llm-front-office/experiment-contracts.cjs:206](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L206>)
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/front-office-engine.test.cjs:346](<../../../../../../../electron/ai/front-office-engine.test.cjs#L346>) — static-call-site; coverage not established.
+- [electron/ai/front-office-engine.test.cjs:343](<../../../../../../../electron/ai/front-office-engine.test.cjs#L343>) — static-call-site; coverage not established.
 - [electron/ai/front-office-engine.test.cjs:10](<../../../../../../../electron/ai/front-office-engine.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/ai/front-office-evaluation.test.cjs:16](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L16>) — file-import-only; coverage not established.
 
-<a id="s-fc7106338dbce48b"></a>
+<a id="s-34da979e2a21b4c8"></a>
 
 ## defaultConfig
 
-[electron/ai/llm-front-office/experiment-contracts.cjs:228](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L228>) · FunctionDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
+[electron/ai/llm-front-office/experiment-contracts.cjs:212](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L212>) · FunctionDeclaration · production · [Retained AI runtime](<../../../../../modules/ai-runtime.md>)
 
 Return a fresh safe starting configuration, never a mutable shared object.
 
@@ -858,28 +820,26 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [validateConfig](<experiment-contracts.cjs.md#s-3012ca16a371ad08>) — [electron/ai/llm-front-office/experiment-contracts.cjs:229](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L229>)
+- [validateConfig](<experiment-contracts.cjs.md#s-ba8deea41288e5d6>) — [electron/ai/llm-front-office/experiment-contracts.cjs:213](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L213>)
 
 **Called by (statically resolved):**
 
 - [config](<../front-office-engine.test.cjs.md#s-6ca7b90fa0653f39>) — [electron/ai/front-office-engine.test.cjs:65](<../../../../../../../electron/ai/front-office-engine.test.cjs#L65>)
-- [&lt;anonymous@332:98&gt;](<../front-office-engine.test.cjs.md#s-402722bc650a89b7>) — [electron/ai/front-office-engine.test.cjs:348](<../../../../../../../electron/ai/front-office-engine.test.cjs#L348>)
-- [&lt;anonymous@332:98&gt;](<../front-office-engine.test.cjs.md#s-402722bc650a89b7>) — [electron/ai/front-office-engine.test.cjs:350](<../../../../../../../electron/ai/front-office-engine.test.cjs#L350>)
-- [&lt;anonymous@183:111&gt;](<../front-office-evaluation.test.cjs.md#s-17e1bbffa0618973>) — [electron/ai/front-office-evaluation.test.cjs:185](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L185>)
-- [&lt;anonymous@237:5&gt;](<../front-office-evaluation.test.cjs.md#s-ef8fa49271a8596e>) — [electron/ai/front-office-evaluation.test.cjs:247](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L247>)
+- [&lt;anonymous@332:98&gt;](<../front-office-engine.test.cjs.md#s-402722bc650a89b7>) — [electron/ai/front-office-engine.test.cjs:345](<../../../../../../../electron/ai/front-office-engine.test.cjs#L345>)
+- [&lt;anonymous@332:98&gt;](<../front-office-engine.test.cjs.md#s-402722bc650a89b7>) — [electron/ai/front-office-engine.test.cjs:347](<../../../../../../../electron/ai/front-office-engine.test.cjs#L347>)
+- [&lt;anonymous@196:5&gt;](<../front-office-evaluation.test.cjs.md#s-af53a2d3ea01a8d7>) — [electron/ai/front-office-evaluation.test.cjs:206](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L206>)
 - [FrontOfficeService.config](<service.cjs.md#s-95e5d1f18e4f39b6>) — [electron/ai/llm-front-office/service.cjs:57](<../../../../../../../electron/ai/llm-front-office/service.cjs#L57>)
-- [main](<../../../scripts/front-office-benchmark.cjs.md#s-8f8223991922089c>) — [scripts/front-office-benchmark.cjs:72](<../../../../../../../scripts/front-office-benchmark.cjs#L72>)
+- [main](<../../../scripts/front-office-benchmark.cjs.md#s-d442b73ca4bde2b7>) — [scripts/front-office-benchmark.cjs:69](<../../../../../../../scripts/front-office-benchmark.cjs#L69>)
 
 Unresolved / external call sites: 1.
 
-- structuredClone — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:229](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L229>)
+- structuredClone — external-or-dynamic-dispatch; [electron/ai/llm-front-office/experiment-contracts.cjs:213](<../../../../../../../electron/ai/llm-front-office/experiment-contracts.cjs#L213>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/front-office-engine.test.cjs:65](<../../../../../../../electron/ai/front-office-engine.test.cjs#L65>) — static-call-site; coverage not established.
-- [electron/ai/front-office-engine.test.cjs:348](<../../../../../../../electron/ai/front-office-engine.test.cjs#L348>) — static-call-site; coverage not established.
-- [electron/ai/front-office-engine.test.cjs:350](<../../../../../../../electron/ai/front-office-engine.test.cjs#L350>) — static-call-site; coverage not established.
-- [electron/ai/front-office-evaluation.test.cjs:185](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L185>) — static-call-site; coverage not established.
-- [electron/ai/front-office-evaluation.test.cjs:247](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L247>) — static-call-site; coverage not established.
+- [electron/ai/front-office-engine.test.cjs:345](<../../../../../../../electron/ai/front-office-engine.test.cjs#L345>) — static-call-site; coverage not established.
+- [electron/ai/front-office-engine.test.cjs:347](<../../../../../../../electron/ai/front-office-engine.test.cjs#L347>) — static-call-site; coverage not established.
+- [electron/ai/front-office-evaluation.test.cjs:206](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L206>) — static-call-site; coverage not established.
 - [electron/ai/front-office-engine.test.cjs:10](<../../../../../../../electron/ai/front-office-engine.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/ai/front-office-evaluation.test.cjs:16](<../../../../../../../electron/ai/front-office-evaluation.test.cjs#L16>) — file-import-only; coverage not established.

@@ -71,8 +71,8 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@952:91&gt;](<../front-office-engine.test.cjs.md#s-d79d5fd0efe45e42>) — [electron/ai/front-office-engine.test.cjs:964](<../../../../../../../electron/ai/front-office-engine.test.cjs#L964>)
-- [FrontOfficeService.export](<service.cjs.md#s-679bfddf6b227794>) — [electron/ai/llm-front-office/service.cjs:152](<../../../../../../../electron/ai/llm-front-office/service.cjs#L152>)
+- [&lt;anonymous@954:91&gt;](<../front-office-engine.test.cjs.md#s-96048672659a98cc>) — [electron/ai/front-office-engine.test.cjs:966](<../../../../../../../electron/ai/front-office-engine.test.cjs#L966>)
+- [FrontOfficeService.export](<service.cjs.md#s-a3bd5746c5880796>) — [electron/ai/llm-front-office/service.cjs:150](<../../../../../../../electron/ai/llm-front-office/service.cjs#L150>)
 - [recordTrace](<telemetry-store.cjs.md#s-42b043391a6c38c4>) — [electron/ai/llm-front-office/telemetry-store.cjs:45](<../../../../../../../electron/ai/llm-front-office/telemetry-store.cjs#L45>)
 
 Unresolved / external call sites: 13.
@@ -89,7 +89,7 @@ Unresolved / external call sites: 13.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/front-office-engine.test.cjs:964](<../../../../../../../electron/ai/front-office-engine.test.cjs#L964>) — static-call-site; coverage not established.
+- [electron/ai/front-office-engine.test.cjs:966](<../../../../../../../electron/ai/front-office-engine.test.cjs#L966>) — static-call-site; coverage not established.
 - [electron/ai/front-office-engine.test.cjs:36](<../../../../../../../electron/ai/front-office-engine.test.cjs#L36>) — file-import-only; coverage not established.
 
 <a id="s-d75a76b933c694b0"></a>
@@ -191,8 +191,8 @@ Returns: any (compiler-inferred). Implementation present.
 **Called by (statically resolved):**
 
 - [runAssignedTurn.retainMetrics](<../agents/assigned-chat.cjs.md#s-1304f01b7bfbf52d>) — [electron/ai/agents/assigned-chat.cjs:157](<../../../../../../../electron/ai/agents/assigned-chat.cjs#L157>)
-- [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>) — [electron/ai/llm-front-office/service.cjs:571](<../../../../../../../electron/ai/llm-front-office/service.cjs#L571>)
-- [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>) — [electron/ai/llm-front-office/service.cjs:683](<../../../../../../../electron/ai/llm-front-office/service.cjs#L683>)
+- [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>) — [electron/ai/llm-front-office/service.cjs:569](<../../../../../../../electron/ai/llm-front-office/service.cjs#L569>)
+- [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>) — [electron/ai/llm-front-office/service.cjs:681](<../../../../../../../electron/ai/llm-front-office/service.cjs#L681>)
 
 Unresolved / external call sites: 1.
 

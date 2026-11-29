@@ -1,180 +1,25 @@
 # electron/engines/backend-identity/capability-registry.cjs: symbols
 
-[Atlas](<../../../../../README.md>) / [Backend Identity Engine](<../../../../../modules/identity.md>) / [electron/engines/backend-identity/capability-registry.cjs:1](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L1>)
+[Atlas](<../../../../../README.md>) / [Backend Identity](<../../../../../modules/identity.md>) / [electron/engines/backend-identity/capability-registry.cjs:1](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L1>)
 
 Compiler-inferred contracts exclude external/global types. No static relationship establishes execution, authorization or coverage.
 
 ## Declarations
 
 - [electron/engines/backend-identity/capability-registry.cjs](<capability-registry.cjs.md#s-3dcb3c4a4fe5fe21>) (Module)
-- [argumentsSchema](<capability-registry.cjs.md#s-651cffb34db0ad94>) (SchemaBinding)
-- [isReadOnlyOperation](<capability-registry.cjs.md#s-2c8e0b5c5514fd41>) (FunctionDeclaration)
-- [discoverCapabilities](<capability-registry.cjs.md#s-98fed9e53769111a>) (FunctionDeclaration)
-- [discoverCapabilities.&lt;anonymous@20:34&gt;](<capability-registry.cjs.md#s-2806764217d1b68e>) (ArrowFunction)
-- [executeCapability](<capability-registry.cjs.md#s-701c955440e5983d>) (FunctionDeclaration)
+- [discoverCapabilities](<capability-registry.cjs.md#s-68c0a769302d6068>) (FunctionDeclaration)
+- [executeCapability](<capability-registry.cjs.md#s-2c8e0b5c5514fd41>) (FunctionDeclaration)
+- [isReadOnlyOperation](<capability-registry.cjs.md#s-c06d3614cc2ff2dc>) (FunctionDeclaration)
 
 <a id="s-3dcb3c4a4fe5fe21"></a>
 
 ## electron/engines/backend-identity/capability-registry.cjs
 
-[electron/engines/backend-identity/capability-registry.cjs:1](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L1>) · Module · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/capability-registry.cjs:1](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L1>) · Module · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Source-file initialization scope; call edges here describe top-level expressions.
 
 Purpose evidence: structural.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 2.
-
-- require — module-loader; [electron/engines/backend-identity/capability-registry.cjs:1](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L1>)
-- require — module-loader; [electron/engines/backend-identity/capability-registry.cjs:2](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L2>)
-
-**Related tests / acceptance harnesses:**
-
-- [electron/ai/agents/entity-agents.test.cjs:20](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L20>) — file-import-only; coverage not established.
-
-<a id="s-651cffb34db0ad94"></a>
-
-## argumentsSchema
-
-[electron/engines/backend-identity/capability-registry.cjs:3](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L3>) · SchemaBinding · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/engines/backend-identity/capability-registry.cjs](<capability-registry.cjs.md#s-3dcb3c4a4fe5fe21>).
-
-Contract evidence: zod-syntax-candidate. [Full declaration index](<../../../../../contracts/contract-index.json>).
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 4.
-
-- z.object({ force: z.boolean().optional() }).strict — external-or-dynamic-dispatch; [electron/engines/backend-identity/capability-registry.cjs:3](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L3>)
-- z.object — external-or-dynamic-dispatch; [electron/engines/backend-identity/capability-registry.cjs:3](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L3>)
-- z.boolean().optional — external-or-dynamic-dispatch; [electron/engines/backend-identity/capability-registry.cjs:3](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L3>)
-- z.boolean — external-or-dynamic-dispatch; [electron/engines/backend-identity/capability-registry.cjs:3](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L3>)
-
-**Related tests / acceptance harnesses:**
-
-- [electron/ai/agents/entity-agents.test.cjs:20](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L20>) — file-import-only; coverage not established.
-
-<a id="s-2c8e0b5c5514fd41"></a>
-
-## isReadOnlyOperation
-
-[electron/engines/backend-identity/capability-registry.cjs:6](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L6>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
-
-Identifies only implemented read-only adapters. Standing permission never extends to arbitrary registered code or write operations.
-
-Purpose evidence: jsdoc.
-
-Exported as: isReadOnlyOperation ([electron/engines/backend-identity/capability-registry.cjs:1](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L1>)).
-
-Lexical owner: [electron/engines/backend-identity/capability-registry.cjs](<capability-registry.cjs.md#s-3dcb3c4a4fe5fe21>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| engineId | any | compiler-inferred | required |
-| operation | any | compiler-inferred | required |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-- [withReadOnlyAccess](<../../ai/agents/entity-agent-access.cjs.md#s-380698e47cd9410a>) — [electron/ai/agents/entity-agent-access.cjs:12](<../../../../../../../electron/ai/agents/entity-agent-access.cjs#L12>)
-- [EntityAgentService.runtime.authorize.&lt;anonymous@514:13&gt;](<../../ai/agents/entity-agents.cjs.md#s-243ea832d5a73adc>) — [electron/ai/agents/entity-agents.cjs:518](<../../../../../../../electron/ai/agents/entity-agents.cjs#L518>)
-- [EntityAgentService.context.&lt;anonymous@590:31&gt;](<../../ai/agents/entity-agents.cjs.md#s-220521fd0017f458>) — [electron/ai/agents/entity-agents.cjs:671](<../../../../../../../electron/ai/agents/entity-agents.cjs#L671>)
-- [EntityAgentService.executeBound](<../../ai/agents/entity-agents.cjs.md#s-23dd00b1b12e2790>) — [electron/ai/agents/entity-agents.cjs:1963](<../../../../../../../electron/ai/agents/entity-agents.cjs#L1963>)
-
-Unresolved / external call sites: 1.
-
-- &#91;"financials", "earnings"&#93;.includes — external-or-dynamic-dispatch; [electron/engines/backend-identity/capability-registry.cjs:10](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L10>)
-
-**Related tests / acceptance harnesses:**
-
-- [electron/ai/agents/entity-agents.test.cjs:20](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L20>) — file-import-only; coverage not established.
-
-<a id="s-98fed9e53769111a"></a>
-
-## discoverCapabilities
-
-[electron/engines/backend-identity/capability-registry.cjs:15](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L15>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
-
-Registers validated literal Yahoo declarations through shared Engine definitions, without bootstrapping the AI registry. Returns data-only contracts; never probes a provider or loads indexed code.
-
-Purpose evidence: jsdoc.
-
-Exported as: discoverCapabilities ([electron/engines/backend-identity/capability-registry.cjs:1](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L1>)).
-
-Lexical owner: [electron/engines/backend-identity/capability-registry.cjs](<capability-registry.cjs.md#s-3dcb3c4a4fe5fe21>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| entityId | any | compiler-inferred | required |
-| index | any | compiler-inferred | required |
-
-Returns: {} (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-- [capture](<identity-compiler.cjs.md#s-1f99e7da5df73158>) — [electron/engines/backend-identity/identity-compiler.cjs:219](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L219>)
-
-Unresolved / external call sites: 11.
-
-- require — module-loader; [electron/engines/backend-identity/capability-registry.cjs:16](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L16>)
-- (menu.prices ?? &#91;&#93;).map — external-or-dynamic-dispatch; [electron/engines/backend-identity/capability-registry.cjs:20](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L20>)
-- definition?.operations.includes — external-or-dynamic-dispatch; [electron/engines/backend-identity/capability-registry.cjs:26](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L26>)
-- Error — external-or-dynamic-dispatch; [electron/engines/backend-identity/capability-registry.cjs:27](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L27>)
-- require — module-loader; [electron/engines/backend-identity/capability-registry.cjs:33](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L33>)
-- require — module-loader; [electron/engines/backend-identity/capability-registry.cjs:34](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L34>)
-- capabilities.push — external-or-dynamic-dispatch; [electron/engines/backend-identity/capability-registry.cjs:35](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L35>)
-- capabilitySchema.parse — external-or-dynamic-dispatch; [electron/engines/backend-identity/capability-registry.cjs:36](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L36>)
-- 3 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
-
-**Related tests / acceptance harnesses:**
-
-- [electron/ai/agents/entity-agents.test.cjs:20](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L20>) — file-import-only; coverage not established.
-
-<a id="s-2806764217d1b68e"></a>
-
-## discoverCapabilities.&lt;anonymous@20:34&gt;
-
-[electron/engines/backend-identity/capability-registry.cjs:20](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L20>) · ArrowFunction · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [discoverCapabilities](<capability-registry.cjs.md#s-98fed9e53769111a>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| item | any | compiler-inferred | required |
-
-Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
@@ -189,17 +34,52 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:20](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L20>) — file-import-only; coverage not established.
+No direct static call/import association found; coverage unknown.
 
-<a id="s-701c955440e5983d"></a>
+<a id="s-68c0a769302d6068"></a>
+
+## discoverCapabilities
+
+[electron/engines/backend-identity/capability-registry.cjs:2](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L2>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
+
+Backend Identity is read-only and compiles only human-authored source references.
+
+Purpose evidence: jsdoc.
+
+Exported as: discoverCapabilities ([electron/engines/backend-identity/capability-registry.cjs:1](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L1>)).
+
+Lexical owner: [electron/engines/backend-identity/capability-registry.cjs](<capability-registry.cjs.md#s-3dcb3c4a4fe5fe21>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| (none) | — | source syntax | — |
+
+Returns: {} (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+**Called by (statically resolved):**
+
+- [capture](<identity-compiler.cjs.md#s-1f99e7da5df73158>) — [electron/engines/backend-identity/identity-compiler.cjs:219](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L219>)
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-2c8e0b5c5514fd41"></a>
 
 ## executeCapability
 
-[electron/engines/backend-identity/capability-registry.cjs:73](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L73>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/capability-registry.cjs:6](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L6>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
-Routes a currently revalidated declaration to the existing authorized service; callers cannot substitute ticker, root, module, script or operation.
+No purpose documentation on this declaration; inspect the linked implementation.
 
-Purpose evidence: jsdoc.
+Purpose evidence: undocumented.
 
 Exported as: executeCapability ([electron/engines/backend-identity/capability-registry.cjs:1](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L1>)).
 
@@ -207,31 +87,57 @@ Lexical owner: [electron/engines/backend-identity/capability-registry.cjs](<capa
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| root | any | compiler-inferred | required |
-| entityId | any | compiler-inferred | required |
-| capability | any | compiler-inferred | required |
-| raw | any | compiler-inferred | required |
+| (none) | — | source syntax | — |
 
-Returns: unknown (compiler-inferred). Implementation present.
+Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [getIndexedPrice](<../../daily-price-service.cjs.md#s-7b912d435b7535f2>) — [electron/engines/backend-identity/capability-registry.cjs:81](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L81>)
-- [getIndexedFinance](<../../financial-service.cjs.md#s-5cdbc96d6a69cfe2>) — [electron/engines/backend-identity/capability-registry.cjs:92](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L92>)
+No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
 - [createIdentityRuntime.executeCapability](<identity-runtime.cjs.md#s-35ccbce8833db04a>) — [electron/engines/backend-identity/identity-runtime.cjs:217](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L217>)
 
-Unresolved / external call sites: 6.
+Unresolved / external call sites: 1.
 
-- argumentsSchema.parse — external-or-dynamic-dispatch; [electron/engines/backend-identity/capability-registry.cjs:74](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L74>)
-- Error — external-or-dynamic-dispatch; [electron/engines/backend-identity/capability-registry.cjs:79](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L79>)
-- require — module-loader; [electron/engines/backend-identity/capability-registry.cjs:81](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L81>)
-- &#91;"financials", "earnings"&#93;.includes — external-or-dynamic-dispatch; [electron/engines/backend-identity/capability-registry.cjs:90](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L90>)
-- require — module-loader; [electron/engines/backend-identity/capability-registry.cjs:92](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L92>)
-- Error — external-or-dynamic-dispatch; [electron/engines/backend-identity/capability-registry.cjs:99](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L99>)
+- Error — external-or-dynamic-dispatch; [electron/engines/backend-identity/capability-registry.cjs:7](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L7>)
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:20](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L20>) — file-import-only; coverage not established.
+No direct static call/import association found; coverage unknown.
+
+<a id="s-c06d3614cc2ff2dc"></a>
+
+## isReadOnlyOperation
+
+[electron/engines/backend-identity/capability-registry.cjs:10](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L10>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Exported as: isReadOnlyOperation ([electron/engines/backend-identity/capability-registry.cjs:1](<../../../../../../../electron/engines/backend-identity/capability-registry.cjs#L1>)).
+
+Lexical owner: [electron/engines/backend-identity/capability-registry.cjs](<capability-registry.cjs.md#s-3dcb3c4a4fe5fe21>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| (none) | — | source syntax | — |
+
+Returns: boolean (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.

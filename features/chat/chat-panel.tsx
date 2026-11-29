@@ -15,7 +15,6 @@ import { AgentAvatar } from "../agents/agent-avatar";
 import { ChatMarkdown } from "./chat-markdown";
 import { bannerStyle, wallpaperStyle } from "./chat-presentation";
 import { KnowledgeProposal } from "../agents/knowledge-proposal";
-import { EngineReportAttachment } from "./engine-report-attachment";
 
 export type { ChatMessage } from "../../types/ai";
 export type ChatPanelProps = {
@@ -594,9 +593,7 @@ export function ChatPanel({
               {chat.agent.description || "Universe observer"}
             </p>
             <p className="chat-profile-context">
-              {chat.conversation?.engineOnly
-                ? "Engine report retrieval"
-                : chat.runtime.state === "CONTEXT_TOO_LARGE"
+              {chat.runtime.state === "CONTEXT_TOO_LARGE"
                   ? "Over Budget"
                   : chat.unavailableReason
                     ? "Missing Sources"
@@ -642,9 +639,7 @@ export function ChatPanel({
       >
         {!!chat.conversation && !messages.length && (
           <p className="chat-message-system">
-            {chat.conversation?.engineOnly
-              ? "Ask about your Universe or its assigned agents."
-              : "Ask a question to begin the conversation."}
+            "Ask a question to begin the conversation."
           </p>
         )}
         {transcript.map(({ message, modelChanged, attempt }) => (
@@ -707,13 +702,6 @@ export function ChatPanel({
                       : "Response failed"}
                 </span>
               )}
-            {message.engineReports?.map((report) => (
-              <EngineReportAttachment
-                key={report.runId}
-                report={report}
-                agentId={chat.conversation?.agentId ?? chat.activeAgentId}
-              />
-            ))}
             {message.contextBox && (
               <small className="chat-context-provenance">
                 Context: {message.contextBox.name}
@@ -752,7 +740,6 @@ export function ChatPanel({
               </span>
             )}
             {message.role === "assistant" &&
-              !message.engineToolTurn &&
               message.runId &&
               chat.conversation?.agentId === "wonnyy-agent" &&
               chat.agent?.skills.includes("knowledge-consolidation") && (
@@ -883,9 +870,7 @@ export function ChatPanel({
           placeholder={
             chat.retryOnSubmit
               ? "Press Enter to retry the last message…"
-              : chat.conversation?.engineOnly
-                ? "Get my October 2026 macro report…"
-                : "Ask about the attached Context Box…"
+              : "Ask about the attached Context Box…"
           }
           aria-label="Chat question"
         />

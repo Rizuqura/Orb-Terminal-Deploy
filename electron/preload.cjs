@@ -37,15 +37,6 @@ contextBridge.exposeInMainWorld("orbistryDesktop", {
         ![
           "load",
           "knowledge-note",
-          "image-preview",
-          "image-knowledge",
-          "image-parse",
-          "image-status",
-          "image-cancel",
-          "tag-search",
-          "tag-index",
-          "tag-associations",
-          "tag-rebuild",
           "connector-create",
           "connector-update",
           "connector-delete",
@@ -65,15 +56,6 @@ contextBridge.exposeInMainWorld("orbistryDesktop", {
           "knowledge-validate",
           "knowledge-apply",
           "knowledge-preview",
-          "price-symbol",
-          "price-get",
-          "price-index",
-          "package-source-status",
-          "package-source-run",
-          "price-history",
-          "finance-index",
-          "knowledge-excel",
-          "knowledge-excel-copy",
           "knowledge-reveal",
         ].includes(operation)
       )
@@ -99,9 +81,6 @@ contextBridge.exposeInMainWorld("orbistryDesktop", {
     deleteAgent: (input) => invokeModel("ai:deleteAgent", input),
     clearEntityAgentChat: (input) =>
       invokeModel("ai:clearEntityAgentChat", input),
-    engineDefinitions: () => invokeModel("ai:engineDefinitions"),
-    enginePackageCatalog: (input) =>
-      invokeModel("ai:enginePackageCatalog", input),
     listEntityAgents: (input) => invokeModel("ai:listEntityAgents", input),
     assignEntityAgent: (input) => invokeModel("ai:assignEntityAgent", input),
     removeEntityAgent: (input) => invokeModel("ai:removeEntityAgent", input),
@@ -109,16 +88,6 @@ contextBridge.exposeInMainWorld("orbistryDesktop", {
     retrieveEntityAgentKnowledge: (input) =>
       invokeModel("ai:retrieveEntityAgentKnowledge", input),
     sendEntityAgent: (input) => invokeModel("ai:sendEntityAgent", input),
-    executeEntityAgent: (input) => invokeModel("ai:executeEntityAgent", input),
-    proposeEntityAgent: (input) => invokeModel("ai:proposeEntityAgent", input),
-    decideEntityAgentRequest: (input) =>
-      invokeModel("ai:decideEntityAgentRequest", input),
-    engineState: () => invokeModel("ai:engineState"),
-    chooseEngineFolder: () => invokeModel("ai:chooseEngineFolder"),
-    probeEngine: () => invokeModel("ai:probeEngine"),
-    executeEngine: (input) => invokeModel("ai:executeEngine", input),
-    cancelEngine: () => invokeModel("ai:cancelEngine"),
-    openEngineReport: (input) => invokeModel("ai:openEngineReport", input),
     connectCredential: (input) => invokeModel("ai:connectCredential", input),
     providedModels: () => invokeModel("ai:providedModels"),
     modelFavorites: () => invokeModel("ai:modelFavorites"),

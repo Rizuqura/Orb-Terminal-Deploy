@@ -128,8 +128,8 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [readIndexedPdfText](<../domains/universe/vault-service.cjs.md#s-af94c3891425ab49>) — [electron/ai/research-knowledge.cjs:38](<../../../../../../electron/ai/research-knowledge.cjs#L38>)
-- [readVaultFile](<../domains/universe/vault-service.cjs.md#s-9d052ebb9a7eb12e>) — [electron/ai/research-knowledge.cjs:39](<../../../../../../electron/ai/research-knowledge.cjs#L39>)
+- [readIndexedPdfText](<../domains/universe/vault-service.cjs.md#s-b57d369d8538573b>) — [electron/ai/research-knowledge.cjs:38](<../../../../../../electron/ai/research-knowledge.cjs#L38>)
+- [readVaultFile](<../domains/universe/vault-service.cjs.md#s-fa33d262474b556f>) — [electron/ai/research-knowledge.cjs:39](<../../../../../../electron/ai/research-knowledge.cjs#L39>)
 
 **Called by (statically resolved):**
 
@@ -202,7 +202,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 **Called by (statically resolved):**
 
 - [&lt;anonymous@420:98&gt;](<knowledge-store.test.cjs.md#s-3ae3f4d1568a7dfe>) — [electron/ai/knowledge-store.test.cjs:440](<../../../../../../electron/ai/knowledge-store.test.cjs#L440>)
-- [&lt;anonymous@163:22&gt;](<../main.cjs.md#s-2232a6bfcb723f81>) — [electron/main.cjs:282](<../../../../../../electron/main.cjs#L282>)
+- [&lt;anonymous@163:22&gt;](<../main.cjs.md#s-2232a6bfcb723f81>) — [electron/main.cjs:266](<../../../../../../electron/main.cjs#L266>)
 
 Unresolved / external call sites: 0.
 

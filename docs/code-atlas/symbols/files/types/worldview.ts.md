@@ -12,28 +12,17 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 - [UniverseEntry](<worldview.ts.md#s-d9b233e4d5232411>) (TypeAliasDeclaration)
 - [UniverseListing](<worldview.ts.md#s-0a3b919df9182e13>) (TypeAliasDeclaration)
 - [WorldViewOperation](<worldview.ts.md#s-6854f2a83cb58d60>) (TypeAliasDeclaration)
-- [WorldViewRequest](<worldview.ts.md#s-f5b12a95902deb76>) (TypeAliasDeclaration)
-- [WorldTagSearchResult](<worldview.ts.md#s-c935416bb9c57909>) (TypeAliasDeclaration)
-- [WorldTagSearchResponse](<worldview.ts.md#s-80f74e55daee9ccf>) (TypeAliasDeclaration)
-- [IndexedKnowledgeMenu](<worldview.ts.md#s-5524a4061d71be3c>) (TypeAliasDeclaration)
-- [IndexedPriceSource](<worldview.ts.md#s-b86489f0c1d69e32>) (TypeAliasDeclaration)
-- [IndexedFinanceSource](<worldview.ts.md#s-ce65a90339108413>) (TypeAliasDeclaration)
-- [FinancialSnapshot](<worldview.ts.md#s-6c71238f0ff8c25c>) (TypeAliasDeclaration)
-- [FinancialResponse](<worldview.ts.md#s-3feafe7f8e755115>) (TypeAliasDeclaration)
-- [KnowledgeCarousel](<worldview.ts.md#s-105b5fde2b3b09fe>) (TypeAliasDeclaration)
-- [CarouselObservation](<worldview.ts.md#s-a8b13a6301d0ae11>) (TypeAliasDeclaration)
-- [ImageKnowledgeResult](<worldview.ts.md#s-81c9097a6afcb2ea>) (TypeAliasDeclaration)
-- [ImageParseJob](<worldview.ts.md#s-df10a522399561b0>) (TypeAliasDeclaration)
-- [IndexValidation](<worldview.ts.md#s-2fa48bba2d96da48>) (TypeAliasDeclaration)
-- [KnowledgeIndexState](<worldview.ts.md#s-49327a9b59357064>) (TypeAliasDeclaration)
-- [DailyPriceResponse](<worldview.ts.md#s-1915b9e77edea1a8>) (TypeAliasDeclaration)
-- [MarketHistoryResponse](<worldview.ts.md#s-0f332e94c6e5fdda>) (TypeAliasDeclaration)
-- [KnowledgeIndexSave](<worldview.ts.md#s-ad926f804294df1a>) (TypeAliasDeclaration)
-- [PreviewMetadata](<worldview.ts.md#s-a7db14037a5ab2d1>) (TypeAliasDeclaration)
-- [ExcelSourcePreview](<worldview.ts.md#s-f489700739fde3a2>) (TypeAliasDeclaration)
-- [KnowledgeSourcePreview](<worldview.ts.md#s-9bb384ef0ce4238c>) (TypeAliasDeclaration)
-- [WorldViewBridge](<worldview.ts.md#s-d07368615aba6e20>) (TypeAliasDeclaration)
-- [WorldViewBridge.&lt;anonymous@378:12&gt;](<worldview.ts.md#s-91146972ed3d7323>) (FunctionType)
+- [WorldViewRequest](<worldview.ts.md#s-da0f446f684bc7f2>) (TypeAliasDeclaration)
+- [IndexedKnowledgeMenu](<worldview.ts.md#s-ffc7ae0fc53610ee>) (TypeAliasDeclaration)
+- [KnowledgeCarousel](<worldview.ts.md#s-54fdcbada8704106>) (TypeAliasDeclaration)
+- [CarouselObservation](<worldview.ts.md#s-10d7a56ae020b570>) (TypeAliasDeclaration)
+- [IndexValidation](<worldview.ts.md#s-5a77bef040168123>) (TypeAliasDeclaration)
+- [KnowledgeIndexState](<worldview.ts.md#s-631e6a4e950c8fc5>) (TypeAliasDeclaration)
+- [KnowledgeIndexSave](<worldview.ts.md#s-9f04d09ee2613135>) (TypeAliasDeclaration)
+- [PreviewMetadata](<worldview.ts.md#s-58e72e71d4fcda60>) (TypeAliasDeclaration)
+- [KnowledgeSourcePreview](<worldview.ts.md#s-80f74e55daee9ccf>) (TypeAliasDeclaration)
+- [WorldViewBridge](<worldview.ts.md#s-d2d30f2f23ee785f>) (TypeAliasDeclaration)
+- [WorldViewBridge.&lt;anonymous@129:12&gt;](<worldview.ts.md#s-4762f0e02d08b3a9>) (FunctionType)
 
 <a id="s-5181c1b29df2a715"></a>
 
@@ -215,11 +204,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-f5b12a95902deb76"></a>
+<a id="s-da0f446f684bc7f2"></a>
 
 ## WorldViewRequest
 
-[types/worldview.ts:77](<../../../../../types/worldview.ts#L77>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
+[types/worldview.ts:59](<../../../../../types/worldview.ts#L59>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -246,73 +235,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-c935416bb9c57909"></a>
-
-## WorldTagSearchResult
-
-[types/worldview.ts:110](<../../../../../types/worldview.ts#L110>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Exported as: WorldTagSearchResult ([types/worldview.ts:1](<../../../../../types/worldview.ts#L1>)).
-
-Lexical owner: [types/worldview.ts](<worldview.ts.md#s-5181c1b29df2a715>).
-
-Contract evidence: typescript-declaration. [Full declaration index](<../../../contracts/contract-index.json>).
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-80f74e55daee9ccf"></a>
-
-## WorldTagSearchResponse
-
-[types/worldview.ts:121](<../../../../../types/worldview.ts#L121>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Exported as: WorldTagSearchResponse ([types/worldview.ts:1](<../../../../../types/worldview.ts#L1>)).
-
-Lexical owner: [types/worldview.ts](<worldview.ts.md#s-5181c1b29df2a715>).
-
-Contract evidence: typescript-declaration. [Full declaration index](<../../../contracts/contract-index.json>).
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-5524a4061d71be3c"></a>
+<a id="s-ffc7ae0fc53610ee"></a>
 
 ## IndexedKnowledgeMenu
 
-[types/worldview.ts:138](<../../../../../types/worldview.ts#L138>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
+[types/worldview.ts:80](<../../../../../types/worldview.ts#L80>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -339,135 +266,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-b86489f0c1d69e32"></a>
-
-## IndexedPriceSource
-
-[types/worldview.ts:154](<../../../../../types/worldview.ts#L154>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Exported as: IndexedPriceSource ([types/worldview.ts:1](<../../../../../types/worldview.ts#L1>)).
-
-Lexical owner: [types/worldview.ts](<worldview.ts.md#s-5181c1b29df2a715>).
-
-Contract evidence: typescript-declaration. [Full declaration index](<../../../contracts/contract-index.json>).
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-ce65a90339108413"></a>
-
-## IndexedFinanceSource
-
-[types/worldview.ts:159](<../../../../../types/worldview.ts#L159>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Exported as: IndexedFinanceSource ([types/worldview.ts:1](<../../../../../types/worldview.ts#L1>)).
-
-Lexical owner: [types/worldview.ts](<worldview.ts.md#s-5181c1b29df2a715>).
-
-Contract evidence: typescript-declaration. [Full declaration index](<../../../contracts/contract-index.json>).
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-6c71238f0ff8c25c"></a>
-
-## FinancialSnapshot
-
-[types/worldview.ts:165](<../../../../../types/worldview.ts#L165>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Exported as: FinancialSnapshot ([types/worldview.ts:1](<../../../../../types/worldview.ts#L1>)).
-
-Lexical owner: [types/worldview.ts](<worldview.ts.md#s-5181c1b29df2a715>).
-
-Contract evidence: typescript-declaration. [Full declaration index](<../../../contracts/contract-index.json>).
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-3feafe7f8e755115"></a>
-
-## FinancialResponse
-
-[types/worldview.ts:196](<../../../../../types/worldview.ts#L196>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Exported as: FinancialResponse ([types/worldview.ts:1](<../../../../../types/worldview.ts#L1>)).
-
-Lexical owner: [types/worldview.ts](<worldview.ts.md#s-5181c1b29df2a715>).
-
-Contract evidence: typescript-declaration. [Full declaration index](<../../../contracts/contract-index.json>).
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-105b5fde2b3b09fe"></a>
+<a id="s-54fdcbada8704106"></a>
 
 ## KnowledgeCarousel
 
-[types/worldview.ts:202](<../../../../../types/worldview.ts#L202>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
+[types/worldview.ts:87](<../../../../../types/worldview.ts#L87>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -494,11 +297,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-a8b13a6301d0ae11"></a>
+<a id="s-10d7a56ae020b570"></a>
 
 ## CarouselObservation
 
-[types/worldview.ts:210](<../../../../../types/worldview.ts#L210>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
+[types/worldview.ts:95](<../../../../../types/worldview.ts#L95>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -525,73 +328,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-81c9097a6afcb2ea"></a>
-
-## ImageKnowledgeResult
-
-[types/worldview.ts:218](<../../../../../types/worldview.ts#L218>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Exported as: ImageKnowledgeResult ([types/worldview.ts:1](<../../../../../types/worldview.ts#L1>)).
-
-Lexical owner: [types/worldview.ts](<worldview.ts.md#s-5181c1b29df2a715>).
-
-Contract evidence: typescript-declaration. [Full declaration index](<../../../contracts/contract-index.json>).
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-df10a522399561b0"></a>
-
-## ImageParseJob
-
-[types/worldview.ts:249](<../../../../../types/worldview.ts#L249>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Exported as: ImageParseJob ([types/worldview.ts:1](<../../../../../types/worldview.ts#L1>)).
-
-Lexical owner: [types/worldview.ts](<worldview.ts.md#s-5181c1b29df2a715>).
-
-Contract evidence: typescript-declaration. [Full declaration index](<../../../contracts/contract-index.json>).
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-2fa48bba2d96da48"></a>
+<a id="s-5a77bef040168123"></a>
 
 ## IndexValidation
 
-[types/worldview.ts:261](<../../../../../types/worldview.ts#L261>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
+[types/worldview.ts:102](<../../../../../types/worldview.ts#L102>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -618,11 +359,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-49327a9b59357064"></a>
+<a id="s-631e6a4e950c8fc5"></a>
 
 ## KnowledgeIndexState
 
-[types/worldview.ts:265](<../../../../../types/worldview.ts#L265>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
+[types/worldview.ts:106](<../../../../../types/worldview.ts#L106>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -649,73 +390,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-1915b9e77edea1a8"></a>
-
-## DailyPriceResponse
-
-[types/worldview.ts:273](<../../../../../types/worldview.ts#L273>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Exported as: DailyPriceResponse ([types/worldview.ts:1](<../../../../../types/worldview.ts#L1>)).
-
-Lexical owner: [types/worldview.ts](<worldview.ts.md#s-5181c1b29df2a715>).
-
-Contract evidence: typescript-declaration. [Full declaration index](<../../../contracts/contract-index.json>).
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-0f332e94c6e5fdda"></a>
-
-## MarketHistoryResponse
-
-[types/worldview.ts:299](<../../../../../types/worldview.ts#L299>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Exported as: MarketHistoryResponse ([types/worldview.ts:1](<../../../../../types/worldview.ts#L1>)).
-
-Lexical owner: [types/worldview.ts](<worldview.ts.md#s-5181c1b29df2a715>).
-
-Contract evidence: typescript-declaration. [Full declaration index](<../../../contracts/contract-index.json>).
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-ad926f804294df1a"></a>
+<a id="s-9f04d09ee2613135"></a>
 
 ## KnowledgeIndexSave
 
-[types/worldview.ts:326](<../../../../../types/worldview.ts#L326>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
+[types/worldview.ts:113](<../../../../../types/worldview.ts#L113>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -742,11 +421,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-a7db14037a5ab2d1"></a>
+<a id="s-58e72e71d4fcda60"></a>
 
 ## PreviewMetadata
 
-[types/worldview.ts:328](<../../../../../types/worldview.ts#L328>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
+[types/worldview.ts:115](<../../../../../types/worldview.ts#L115>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -771,42 +450,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-f489700739fde3a2"></a>
-
-## ExcelSourcePreview
-
-[types/worldview.ts:334](<../../../../../types/worldview.ts#L334>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Exported as: ExcelSourcePreview ([types/worldview.ts:1](<../../../../../types/worldview.ts#L1>)).
-
-Lexical owner: [types/worldview.ts](<worldview.ts.md#s-5181c1b29df2a715>).
-
-Contract evidence: typescript-declaration. [Full declaration index](<../../../contracts/contract-index.json>).
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-9bb384ef0ce4238c"></a>
+<a id="s-80f74e55daee9ccf"></a>
 
 ## KnowledgeSourcePreview
 
-[types/worldview.ts:369](<../../../../../types/worldview.ts#L369>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
+[types/worldview.ts:121](<../../../../../types/worldview.ts#L121>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -833,11 +481,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-d07368615aba6e20"></a>
+<a id="s-d2d30f2f23ee785f"></a>
 
 ## WorldViewBridge
 
-[types/worldview.ts:377](<../../../../../types/worldview.ts#L377>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
+[types/worldview.ts:128](<../../../../../types/worldview.ts#L128>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -864,17 +512,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-91146972ed3d7323"></a>
+<a id="s-4762f0e02d08b3a9"></a>
 
-## WorldViewBridge.&lt;anonymous@378:12&gt;
+## WorldViewBridge.&lt;anonymous@129:12&gt;
 
-[types/worldview.ts:378](<../../../../../types/worldview.ts#L378>) · FunctionType · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
+[types/worldview.ts:129](<../../../../../types/worldview.ts#L129>) · FunctionType · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [WorldViewBridge](<worldview.ts.md#s-d07368615aba6e20>).
+Lexical owner: [WorldViewBridge](<worldview.ts.md#s-d2d30f2f23ee785f>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |

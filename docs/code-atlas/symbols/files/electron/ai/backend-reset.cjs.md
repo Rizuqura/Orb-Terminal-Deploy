@@ -14,8 +14,7 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 - [resetBackend](<backend-reset.cjs.md#s-8923e8f07754093d>) (FunctionDeclaration)
 - [resetBackend.&lt;anonymous@82:17&gt;](<backend-reset.cjs.md#s-6cc5479a97cee9c9>) (ArrowFunction)
 - [resetBackend.&lt;anonymous@90:20&gt;](<backend-reset.cjs.md#s-a696be752b17d272>) (ArrowFunction)
-- [resetBackend.&lt;anonymous@144:9&gt;](<backend-reset.cjs.md#s-337eda88e331f03f>) (ArrowFunction)
-- [resetBackend.&lt;anonymous@157:7&gt;](<backend-reset.cjs.md#s-132f47a8a0c39a26>) (ArrowFunction)
+- [resetBackend.&lt;anonymous@141:7&gt;](<backend-reset.cjs.md#s-dc0d48249cb93198>) (ArrowFunction)
 
 <a id="s-8a7b8700411de35c"></a>
 
@@ -47,7 +46,7 @@ Unresolved / external call sites: 7.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:167](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L167>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:138](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L138>) — file-import-only; coverage not established.
 - [electron/ai/backend-audit.test.cjs:10](<../../../../../../electron/ai/backend-audit.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:6](<../../../../../../electron/ai/backend-reset.test.cjs#L6>) — file-import-only; coverage not established.
 
@@ -82,9 +81,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 - [resetBackend](<backend-reset.cjs.md#s-8923e8f07754093d>) — [electron/ai/backend-reset.cjs:103](<../../../../../../electron/ai/backend-reset.cjs#L103>)
 - [resetBackend](<backend-reset.cjs.md#s-8923e8f07754093d>) — [electron/ai/backend-reset.cjs:109](<../../../../../../electron/ai/backend-reset.cjs#L109>)
 - [resetBackend](<backend-reset.cjs.md#s-8923e8f07754093d>) — [electron/ai/backend-reset.cjs:110](<../../../../../../electron/ai/backend-reset.cjs#L110>)
-- [resetBackend](<backend-reset.cjs.md#s-8923e8f07754093d>) — [electron/ai/backend-reset.cjs:111](<../../../../../../electron/ai/backend-reset.cjs#L111>)
-- [resetBackend](<backend-reset.cjs.md#s-8923e8f07754093d>) — [electron/ai/backend-reset.cjs:119](<../../../../../../electron/ai/backend-reset.cjs#L119>)
-- [resetBackend](<backend-reset.cjs.md#s-8923e8f07754093d>) — [electron/ai/backend-reset.cjs:129](<../../../../../../electron/ai/backend-reset.cjs#L129>)
+- [resetBackend](<backend-reset.cjs.md#s-8923e8f07754093d>) — [electron/ai/backend-reset.cjs:121](<../../../../../../electron/ai/backend-reset.cjs#L121>)
 
 Unresolved / external call sites: 9.
 
@@ -100,7 +97,7 @@ Unresolved / external call sites: 9.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:167](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L167>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:138](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L138>) — file-import-only; coverage not established.
 - [electron/ai/backend-audit.test.cjs:10](<../../../../../../electron/ai/backend-audit.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:6](<../../../../../../electron/ai/backend-reset.test.cjs#L6>) — file-import-only; coverage not established.
 
@@ -129,8 +126,7 @@ Returns: any (compiler-inferred). Implementation present.
 **Called by (statically resolved):**
 
 - [inventory](<backend-reset.cjs.md#s-2b14d7e14d8a506d>) — [electron/ai/backend-reset.cjs:41](<../../../../../../electron/ai/backend-reset.cjs#L41>)
-- [resetBackend](<backend-reset.cjs.md#s-8923e8f07754093d>) — [electron/ai/backend-reset.cjs:119](<../../../../../../electron/ai/backend-reset.cjs#L119>)
-- [resetBackend](<backend-reset.cjs.md#s-8923e8f07754093d>) — [electron/ai/backend-reset.cjs:134](<../../../../../../electron/ai/backend-reset.cjs#L134>)
+- [resetBackend](<backend-reset.cjs.md#s-8923e8f07754093d>) — [electron/ai/backend-reset.cjs:126](<../../../../../../electron/ai/backend-reset.cjs#L126>)
 
 Unresolved / external call sites: 9.
 
@@ -146,7 +142,7 @@ Unresolved / external call sites: 9.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:167](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L167>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:138](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L138>) — file-import-only; coverage not established.
 - [electron/ai/backend-audit.test.cjs:10](<../../../../../../electron/ai/backend-audit.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:6](<../../../../../../electron/ai/backend-reset.test.cjs#L6>) — file-import-only; coverage not established.
 
@@ -176,8 +172,8 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 - [resetBackend](<backend-reset.cjs.md#s-8923e8f07754093d>) — [electron/ai/backend-reset.cjs:104](<../../../../../../electron/ai/backend-reset.cjs#L104>)
 - [resetBackend](<backend-reset.cjs.md#s-8923e8f07754093d>) — [electron/ai/backend-reset.cjs:105](<../../../../../../electron/ai/backend-reset.cjs#L105>)
-- [resetBackend](<backend-reset.cjs.md#s-8923e8f07754093d>) — [electron/ai/backend-reset.cjs:137](<../../../../../../electron/ai/backend-reset.cjs#L137>)
-- [resetBackend](<backend-reset.cjs.md#s-8923e8f07754093d>) — [electron/ai/backend-reset.cjs:192](<../../../../../../electron/ai/backend-reset.cjs#L192>)
+- [resetBackend](<backend-reset.cjs.md#s-8923e8f07754093d>) — [electron/ai/backend-reset.cjs:129](<../../../../../../electron/ai/backend-reset.cjs#L129>)
+- [resetBackend](<backend-reset.cjs.md#s-8923e8f07754093d>) — [electron/ai/backend-reset.cjs:174](<../../../../../../electron/ai/backend-reset.cjs#L174>)
 
 Unresolved / external call sites: 2.
 
@@ -186,7 +182,7 @@ Unresolved / external call sites: 2.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:167](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L167>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:138](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L138>) — file-import-only; coverage not established.
 - [electron/ai/backend-audit.test.cjs:10](<../../../../../../electron/ai/backend-audit.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:6](<../../../../../../electron/ai/backend-reset.test.cjs#L6>) — file-import-only; coverage not established.
 
@@ -196,7 +192,7 @@ Unresolved / external call sites: 2.
 
 [electron/ai/backend-reset.cjs:59](<../../../../../../electron/ai/backend-reset.cjs#L59>) · FunctionDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
-Hashes a retained file in bounded stream chunks instead of loading its entire Engine result into memory. Read errors abort reset verification.
+Hashes retained state in bounded stream chunks. Read errors abort reset verification.
 
 Purpose evidence: jsdoc.
 
@@ -214,8 +210,8 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [resetBackend](<backend-reset.cjs.md#s-8923e8f07754093d>) — [electron/ai/backend-reset.cjs:123](<../../../../../../electron/ai/backend-reset.cjs#L123>)
-- [resetBackend](<backend-reset.cjs.md#s-8923e8f07754093d>) — [electron/ai/backend-reset.cjs:189](<../../../../../../electron/ai/backend-reset.cjs#L189>)
+- [resetBackend](<backend-reset.cjs.md#s-8923e8f07754093d>) — [electron/ai/backend-reset.cjs:115](<../../../../../../electron/ai/backend-reset.cjs#L115>)
+- [resetBackend](<backend-reset.cjs.md#s-8923e8f07754093d>) — [electron/ai/backend-reset.cjs:171](<../../../../../../electron/ai/backend-reset.cjs#L171>)
 
 Unresolved / external call sites: 4.
 
@@ -226,7 +222,7 @@ Unresolved / external call sites: 4.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:167](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L167>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:138](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L138>) — file-import-only; coverage not established.
 - [electron/ai/backend-audit.test.cjs:10](<../../../../../../electron/ai/backend-audit.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:6](<../../../../../../electron/ai/backend-reset.test.cjs#L6>) — file-import-only; coverage not established.
 
@@ -236,7 +232,7 @@ Unresolved / external call sites: 4.
 
 [electron/ai/backend-reset.cjs:66](<../../../../../../electron/ai/backend-reset.cjs#L66>) · FunctionDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
-Plans or applies the explicitly requested history/provider reset. Preserves definitions, construction, assignments, source/index/Identity data and Engine execution/results; never decrypts credentials or calls a provider.
+Plans or applies the explicitly requested history/provider reset. Preserves definitions, construction, assignments and source/index/Identity data; never decrypts credentials or calls a provider.
 
 Purpose evidence: jsdoc.
 
@@ -256,38 +252,35 @@ Returns: unknown (compiler-inferred). Implementation present.
 - [target](<backend-reset.cjs.md#s-95401917ec5cb0ce>) — [electron/ai/backend-reset.cjs:103](<../../../../../../electron/ai/backend-reset.cjs#L103>)
 - [optional](<backend-reset.cjs.md#s-b24bb203220cfac5>) — [electron/ai/backend-reset.cjs:104](<../../../../../../electron/ai/backend-reset.cjs#L104>)
 - [optional](<backend-reset.cjs.md#s-b24bb203220cfac5>) — [electron/ai/backend-reset.cjs:105](<../../../../../../electron/ai/backend-reset.cjs#L105>)
-- [validateCredentialState](<credential-store.cjs.md#s-f2db6513cc372f52>) — [electron/ai/backend-reset.cjs:106](<../../../../../../electron/ai/backend-reset.cjs#L106>)
+- [validateCredentialState](<credential-store.cjs.md#s-731a1033b83097a0>) — [electron/ai/backend-reset.cjs:106](<../../../../../../electron/ai/backend-reset.cjs#L106>)
 - [validateSettings](<model-registry.cjs.md#s-f1f9d1092d51054a>) — [electron/ai/backend-reset.cjs:107](<../../../../../../electron/ai/backend-reset.cjs#L107>)
 - [target](<backend-reset.cjs.md#s-95401917ec5cb0ce>) — [electron/ai/backend-reset.cjs:109](<../../../../../../electron/ai/backend-reset.cjs#L109>)
 - [target](<backend-reset.cjs.md#s-95401917ec5cb0ce>) — [electron/ai/backend-reset.cjs:110](<../../../../../../electron/ai/backend-reset.cjs#L110>)
-- [target](<backend-reset.cjs.md#s-95401917ec5cb0ce>) — [electron/ai/backend-reset.cjs:111](<../../../../../../electron/ai/backend-reset.cjs#L111>)
-- [inventory](<backend-reset.cjs.md#s-2b14d7e14d8a506d>) — [electron/ai/backend-reset.cjs:119](<../../../../../../electron/ai/backend-reset.cjs#L119>)
-- [target](<backend-reset.cjs.md#s-95401917ec5cb0ce>) — [electron/ai/backend-reset.cjs:119](<../../../../../../electron/ai/backend-reset.cjs#L119>)
-- [hashFile](<backend-reset.cjs.md#s-9c8c4f992c4cadd8>) — [electron/ai/backend-reset.cjs:123](<../../../../../../electron/ai/backend-reset.cjs#L123>)
-- [target](<backend-reset.cjs.md#s-95401917ec5cb0ce>) — [electron/ai/backend-reset.cjs:129](<../../../../../../electron/ai/backend-reset.cjs#L129>)
-- [inventory](<backend-reset.cjs.md#s-2b14d7e14d8a506d>) — [electron/ai/backend-reset.cjs:134](<../../../../../../electron/ai/backend-reset.cjs#L134>)
-- [optional](<backend-reset.cjs.md#s-b24bb203220cfac5>) — [electron/ai/backend-reset.cjs:137](<../../../../../../electron/ai/backend-reset.cjs#L137>)
-- [writeJson](<../core/persistence/json-store.cjs.md#s-5030c6156f98dba1>) — [electron/ai/backend-reset.cjs:170](<../../../../../../electron/ai/backend-reset.cjs#L170>)
-- [writeJson](<../core/persistence/json-store.cjs.md#s-5030c6156f98dba1>) — [electron/ai/backend-reset.cjs:175](<../../../../../../electron/ai/backend-reset.cjs#L175>)
-- [writeJson](<../core/persistence/json-store.cjs.md#s-5030c6156f98dba1>) — [electron/ai/backend-reset.cjs:186](<../../../../../../electron/ai/backend-reset.cjs#L186>)
-- [hashFile](<backend-reset.cjs.md#s-9c8c4f992c4cadd8>) — [electron/ai/backend-reset.cjs:189](<../../../../../../electron/ai/backend-reset.cjs#L189>)
-- [optional](<backend-reset.cjs.md#s-b24bb203220cfac5>) — [electron/ai/backend-reset.cjs:192](<../../../../../../electron/ai/backend-reset.cjs#L192>)
+- [hashFile](<backend-reset.cjs.md#s-9c8c4f992c4cadd8>) — [electron/ai/backend-reset.cjs:115](<../../../../../../electron/ai/backend-reset.cjs#L115>)
+- [target](<backend-reset.cjs.md#s-95401917ec5cb0ce>) — [electron/ai/backend-reset.cjs:121](<../../../../../../electron/ai/backend-reset.cjs#L121>)
+- [inventory](<backend-reset.cjs.md#s-2b14d7e14d8a506d>) — [electron/ai/backend-reset.cjs:126](<../../../../../../electron/ai/backend-reset.cjs#L126>)
+- [optional](<backend-reset.cjs.md#s-b24bb203220cfac5>) — [electron/ai/backend-reset.cjs:129](<../../../../../../electron/ai/backend-reset.cjs#L129>)
+- [writeJson](<../core/persistence/json-store.cjs.md#s-5030c6156f98dba1>) — [electron/ai/backend-reset.cjs:154](<../../../../../../electron/ai/backend-reset.cjs#L154>)
+- [writeJson](<../core/persistence/json-store.cjs.md#s-5030c6156f98dba1>) — [electron/ai/backend-reset.cjs:159](<../../../../../../electron/ai/backend-reset.cjs#L159>)
+- [writeJson](<../core/persistence/json-store.cjs.md#s-5030c6156f98dba1>) — [electron/ai/backend-reset.cjs:168](<../../../../../../electron/ai/backend-reset.cjs#L168>)
+- [hashFile](<backend-reset.cjs.md#s-9c8c4f992c4cadd8>) — [electron/ai/backend-reset.cjs:171](<../../../../../../electron/ai/backend-reset.cjs#L171>)
+- [optional](<backend-reset.cjs.md#s-b24bb203220cfac5>) — [electron/ai/backend-reset.cjs:174](<../../../../../../electron/ai/backend-reset.cjs#L174>)
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@158:89&gt;](<agents/entity-agents.test.cjs.md#s-21024ee92564c8ac>) — [electron/ai/agents/entity-agents.test.cjs:167](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L167>)
+- [&lt;anonymous@129:89&gt;](<agents/entity-agents.test.cjs.md#s-00d7fc9177096664>) — [electron/ai/agents/entity-agents.test.cjs:138](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L138>)
 - [&lt;anonymous@77:89&gt;](<backend-audit.test.cjs.md#s-2b329a7382c5a6fb>) — [electron/ai/backend-audit.test.cjs:87](<../../../../../../electron/ai/backend-audit.test.cjs#L87>)
 - [&lt;anonymous@96:65&gt;](<backend-audit.test.cjs.md#s-a94d01819c5fe5a5>) — [electron/ai/backend-audit.test.cjs:99](<../../../../../../electron/ai/backend-audit.test.cjs#L99>)
 - [&lt;anonymous@109:67&gt;](<backend-audit.test.cjs.md#s-2ed6410f2f314d5d>) — [electron/ai/backend-audit.test.cjs:121](<../../../../../../electron/ai/backend-audit.test.cjs#L121>)
-- [&lt;anonymous@126:108&gt;](<backend-audit.test.cjs.md#s-5998d09002d1b3c8>) — [electron/ai/backend-audit.test.cjs:132](<../../../../../../electron/ai/backend-audit.test.cjs#L132>)
-- [&lt;anonymous@126:108&gt;](<backend-audit.test.cjs.md#s-5998d09002d1b3c8>) — [electron/ai/backend-audit.test.cjs:150](<../../../../../../electron/ai/backend-audit.test.cjs#L150>)
-- [&lt;anonymous@99:108&gt;](<backend-reset.test.cjs.md#s-5d70af605cec54b0>) — [electron/ai/backend-reset.test.cjs:104](<../../../../../../electron/ai/backend-reset.test.cjs#L104>)
-- [&lt;anonymous@99:108&gt;](<backend-reset.test.cjs.md#s-5d70af605cec54b0>) — [electron/ai/backend-reset.test.cjs:110](<../../../../../../electron/ai/backend-reset.test.cjs#L110>)
-- [&lt;anonymous@99:108&gt;](<backend-reset.test.cjs.md#s-5d70af605cec54b0>) — [electron/ai/backend-reset.test.cjs:131](<../../../../../../electron/ai/backend-reset.test.cjs#L131>)
-- [&lt;anonymous@138:76&gt;](<backend-reset.test.cjs.md#s-73e38c9bbdc70544>) — [electron/ai/backend-reset.test.cjs:148](<../../../../../../electron/ai/backend-reset.test.cjs#L148>)
+- [&lt;anonymous@126:117&gt;](<backend-audit.test.cjs.md#s-fca752fd38ef2937>) — [electron/ai/backend-audit.test.cjs:132](<../../../../../../electron/ai/backend-audit.test.cjs#L132>)
+- [&lt;anonymous@126:117&gt;](<backend-audit.test.cjs.md#s-fca752fd38ef2937>) — [electron/ai/backend-audit.test.cjs:147](<../../../../../../electron/ai/backend-audit.test.cjs#L147>)
+- [&lt;anonymous@97:109&gt;](<backend-reset.test.cjs.md#s-fc5c0b337a4cef11>) — [electron/ai/backend-reset.test.cjs:102](<../../../../../../electron/ai/backend-reset.test.cjs#L102>)
+- [&lt;anonymous@97:109&gt;](<backend-reset.test.cjs.md#s-fc5c0b337a4cef11>) — [electron/ai/backend-reset.test.cjs:108](<../../../../../../electron/ai/backend-reset.test.cjs#L108>)
+- [&lt;anonymous@97:109&gt;](<backend-reset.test.cjs.md#s-fc5c0b337a4cef11>) — [electron/ai/backend-reset.test.cjs:128](<../../../../../../electron/ai/backend-reset.test.cjs#L128>)
+- [&lt;anonymous@135:76&gt;](<backend-reset.test.cjs.md#s-152da6e8efa3d154>) — [electron/ai/backend-reset.test.cjs:145](<../../../../../../electron/ai/backend-reset.test.cjs#L145>)
 - [main](<../../scripts/reset-universe-chat.cjs.md#s-ea0ee3a6ff715091>) — [scripts/reset-universe-chat.cjs:11](<../../../../../../scripts/reset-universe-chat.cjs#L11>)
 
-Unresolved / external call sites: 32.
+Unresolved / external call sites: 28.
 
 - fs.realpath — external-or-dynamic-dispatch; [electron/ai/backend-reset.cjs:67](<../../../../../../electron/ai/backend-reset.cjs#L67>)
 - fs.realpath — external-or-dynamic-dispatch; [electron/ai/backend-reset.cjs:68](<../../../../../../electron/ai/backend-reset.cjs#L68>)
@@ -297,21 +290,21 @@ Unresolved / external call sites: 32.
 - Promise.all — external-or-dynamic-dispatch; [electron/ai/backend-reset.cjs:81](<../../../../../../electron/ai/backend-reset.cjs#L81>)
 - history.map — external-or-dynamic-dispatch; [electron/ai/backend-reset.cjs:82](<../../../../../../electron/ai/backend-reset.cjs#L82>)
 - Promise.all — external-or-dynamic-dispatch; [electron/ai/backend-reset.cjs:89](<../../../../../../electron/ai/backend-reset.cjs#L89>)
-- 24 additional sites in [symbol-index.json](<../../../symbol-index.json>).
+- 20 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:167](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L167>) — static-call-site; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:138](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L138>) — static-call-site; coverage not established.
 - [electron/ai/backend-audit.test.cjs:87](<../../../../../../electron/ai/backend-audit.test.cjs#L87>) — static-call-site; coverage not established.
 - [electron/ai/backend-audit.test.cjs:99](<../../../../../../electron/ai/backend-audit.test.cjs#L99>) — static-call-site; coverage not established.
 - [electron/ai/backend-audit.test.cjs:121](<../../../../../../electron/ai/backend-audit.test.cjs#L121>) — static-call-site; coverage not established.
 - [electron/ai/backend-audit.test.cjs:132](<../../../../../../electron/ai/backend-audit.test.cjs#L132>) — static-call-site; coverage not established.
-- [electron/ai/backend-audit.test.cjs:150](<../../../../../../electron/ai/backend-audit.test.cjs#L150>) — static-call-site; coverage not established.
-- [electron/ai/backend-reset.test.cjs:104](<../../../../../../electron/ai/backend-reset.test.cjs#L104>) — static-call-site; coverage not established.
-- [electron/ai/backend-reset.test.cjs:110](<../../../../../../electron/ai/backend-reset.test.cjs#L110>) — static-call-site; coverage not established.
-- [electron/ai/backend-reset.test.cjs:131](<../../../../../../electron/ai/backend-reset.test.cjs#L131>) — static-call-site; coverage not established.
-- [electron/ai/backend-reset.test.cjs:148](<../../../../../../electron/ai/backend-reset.test.cjs#L148>) — static-call-site; coverage not established.
-- [electron/ai/agents/entity-agents.test.cjs:167](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L167>) — file-import-only; coverage not established.
+- [electron/ai/backend-audit.test.cjs:147](<../../../../../../electron/ai/backend-audit.test.cjs#L147>) — static-call-site; coverage not established.
+- [electron/ai/backend-reset.test.cjs:102](<../../../../../../electron/ai/backend-reset.test.cjs#L102>) — static-call-site; coverage not established.
+- [electron/ai/backend-reset.test.cjs:108](<../../../../../../electron/ai/backend-reset.test.cjs#L108>) — static-call-site; coverage not established.
+- [electron/ai/backend-reset.test.cjs:128](<../../../../../../electron/ai/backend-reset.test.cjs#L128>) — static-call-site; coverage not established.
+- [electron/ai/backend-reset.test.cjs:145](<../../../../../../electron/ai/backend-reset.test.cjs#L145>) — static-call-site; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:138](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L138>) — file-import-only; coverage not established.
 - [electron/ai/backend-audit.test.cjs:10](<../../../../../../electron/ai/backend-audit.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:6](<../../../../../../electron/ai/backend-reset.test.cjs#L6>) — file-import-only; coverage not established.
 
@@ -346,7 +339,7 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:167](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L167>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:138](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L138>) — file-import-only; coverage not established.
 - [electron/ai/backend-audit.test.cjs:10](<../../../../../../electron/ai/backend-audit.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:6](<../../../../../../electron/ai/backend-reset.test.cjs#L6>) — file-import-only; coverage not established.
 
@@ -381,50 +374,15 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:167](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L167>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:138](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L138>) — file-import-only; coverage not established.
 - [electron/ai/backend-audit.test.cjs:10](<../../../../../../electron/ai/backend-audit.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:6](<../../../../../../electron/ai/backend-reset.test.cjs#L6>) — file-import-only; coverage not established.
 
-<a id="s-337eda88e331f03f"></a>
+<a id="s-dc0d48249cb93198"></a>
 
-## resetBackend.&lt;anonymous@144:9&gt;
+## resetBackend.&lt;anonymous@141:7&gt;
 
-[electron/ai/backend-reset.cjs:144](<../../../../../../electron/ai/backend-reset.cjs#L144>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [resetBackend](<backend-reset.cjs.md#s-8923e8f07754093d>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| request | any | compiler-inferred | required |
-
-Returns: boolean (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-- [electron/ai/agents/entity-agents.test.cjs:167](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L167>) — file-import-only; coverage not established.
-- [electron/ai/backend-audit.test.cjs:10](<../../../../../../electron/ai/backend-audit.test.cjs#L10>) — file-import-only; coverage not established.
-- [electron/ai/backend-reset.test.cjs:6](<../../../../../../electron/ai/backend-reset.test.cjs#L6>) — file-import-only; coverage not established.
-
-<a id="s-132f47a8a0c39a26"></a>
-
-## resetBackend.&lt;anonymous@157:7&gt;
-
-[electron/ai/backend-reset.cjs:157](<../../../../../../electron/ai/backend-reset.cjs#L157>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/backend-reset.cjs:141](<../../../../../../electron/ai/backend-reset.cjs#L141>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -452,6 +410,6 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:167](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L167>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:138](<../../../../../../electron/ai/agents/entity-agents.test.cjs#L138>) — file-import-only; coverage not established.
 - [electron/ai/backend-audit.test.cjs:10](<../../../../../../electron/ai/backend-audit.test.cjs#L10>) — file-import-only; coverage not established.
 - [electron/ai/backend-reset.test.cjs:6](<../../../../../../electron/ai/backend-reset.test.cjs#L6>) — file-import-only; coverage not established.

@@ -1,6 +1,6 @@
 # electron/engines/backend-identity/identity-compiler.cjs: symbols
 
-[Atlas](<../../../../../README.md>) / [Backend Identity Engine](<../../../../../modules/identity.md>) / [electron/engines/backend-identity/identity-compiler.cjs:1](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L1>)
+[Atlas](<../../../../../README.md>) / [Backend Identity](<../../../../../modules/identity.md>) / [electron/engines/backend-identity/identity-compiler.cjs:1](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L1>)
 
 Compiler-inferred contracts exclude external/global types. No static relationship establishes execution, authorization or coverage.
 
@@ -32,7 +32,7 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 
 ## electron/engines/backend-identity/identity-compiler.cjs
 
-[electron/engines/backend-identity/identity-compiler.cjs:1](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L1>) · Module · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-compiler.cjs:1](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L1>) · Module · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Source-file initialization scope; call edges here describe top-level expressions.
 
@@ -60,15 +60,14 @@ Unresolved / external call sites: 16.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:19](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L19>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:17](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:23](<../../../../../../../electron/backend-identity.test.cjs#L23>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:77](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L77>) — file-import-only; coverage not established.
 
 <a id="s-49d86be5913cd54a"></a>
 
 ## restricted
 
-[electron/engines/backend-identity/identity-compiler.cjs:29](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L29>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-compiler.cjs:29](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L29>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Restricts compilation to assigned knowledge documents, excluding credential/config filenames and private-key material by file type.
 
@@ -98,15 +97,14 @@ Unresolved / external call sites: 3.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:19](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L19>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:17](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:23](<../../../../../../../electron/backend-identity.test.cjs#L23>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:77](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L77>) — file-import-only; coverage not established.
 
 <a id="s-065e4854c7871d2f"></a>
 
 ## restricted.&lt;anonymous@34:9&gt;
 
-[electron/engines/backend-identity/identity-compiler.cjs:34](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L34>) · ArrowFunction · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-compiler.cjs:34](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L34>) · ArrowFunction · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -135,15 +133,14 @@ Unresolved / external call sites: 2.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:19](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L19>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:17](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:23](<../../../../../../../electron/backend-identity.test.cjs#L23>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:77](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L77>) — file-import-only; coverage not established.
 
 <a id="s-93b9911298f38ef7"></a>
 
 ## inspectSource
 
-[electron/engines/backend-identity/identity-compiler.cjs:43](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L43>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-compiler.cjs:43](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L43>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Hashes one authorized source in bounded blocks; only basic text is retained temporarily for chunking. Changes during reads reject rather than publishing mixed versions.
 
@@ -162,8 +159,8 @@ Returns: unknown (compiler-inferred). Implementation present.
 **Calls (statically resolved):**
 
 - [restricted](<identity-compiler.cjs.md#s-49d86be5913cd54a>) — [electron/engines/backend-identity/identity-compiler.cjs:55](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L55>)
-- [statVaultSource](<../../domains/universe/vault-service.cjs.md#s-11f97228db17e5f8>) — [electron/engines/backend-identity/identity-compiler.cjs:65](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L65>)
-- [statVaultSource](<../../domains/universe/vault-service.cjs.md#s-11f97228db17e5f8>) — [electron/engines/backend-identity/identity-compiler.cjs:120](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L120>)
+- [statVaultSource](<../../domains/universe/vault-service.cjs.md#s-714a6e51f635952a>) — [electron/engines/backend-identity/identity-compiler.cjs:65](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L65>)
+- [statVaultSource](<../../domains/universe/vault-service.cjs.md#s-714a6e51f635952a>) — [electron/engines/backend-identity/identity-compiler.cjs:120](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L120>)
 
 **Called by (statically resolved):**
 
@@ -183,15 +180,14 @@ Unresolved / external call sites: 23.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:19](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L19>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:17](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:23](<../../../../../../../electron/backend-identity.test.cjs#L23>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:77](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L77>) — file-import-only; coverage not established.
 
 <a id="s-1f99e7da5df73158"></a>
 
 ## capture
 
-[electron/engines/backend-identity/identity-compiler.cjs:150](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L150>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-compiler.cjs:150](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L150>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Captures existing applied-index declarations and canonical entity metadata without creating a parallel indexing system. Source bodies are read sequentially, not accumulated as a collection.
 
@@ -211,12 +207,12 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [readKnowledgeIndex](<../../domains/knowledge/knowledge-store.cjs.md#s-c0c55e94f399d0ad>) — [electron/engines/backend-identity/identity-compiler.cjs:153](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L153>)
+- [readKnowledgeIndex](<../../domains/knowledge/knowledge-store.cjs.md#s-4c0c3edfce30b184>) — [electron/engines/backend-identity/identity-compiler.cjs:153](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L153>)
 - [inspectSource](<identity-compiler.cjs.md#s-93b9911298f38ef7>) — [electron/engines/backend-identity/identity-compiler.cjs:181](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L181>)
-- [discoverCapabilities](<capability-registry.cjs.md#s-98fed9e53769111a>) — [electron/engines/backend-identity/identity-compiler.cjs:219](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L219>)
+- [discoverCapabilities](<capability-registry.cjs.md#s-68c0a769302d6068>) — [electron/engines/backend-identity/identity-compiler.cjs:219](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L219>)
 - [loadConnectors](<../../domains/worldview/repositories/legacy-connection-store.cjs.md#s-2937b562dd1ce8b4>) — [electron/engines/backend-identity/identity-compiler.cjs:220](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L220>)
 - [encodeConnections](<connector-encoder.cjs.md#s-4cb717248b131954>) — [electron/engines/backend-identity/identity-compiler.cjs:221](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L221>)
-- [describePackageSources](<package-sources.cjs.md#s-94666ad1ea56bbdc>) — [electron/engines/backend-identity/identity-compiler.cjs:227](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L227>)
+- [describePackageSources](<package-sources.cjs.md#s-c0728523774959cf>) — [electron/engines/backend-identity/identity-compiler.cjs:227](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L227>)
 
 **Called by (statically resolved):**
 
@@ -239,15 +235,14 @@ Unresolved / external call sites: 24.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:19](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L19>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:17](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:23](<../../../../../../../electron/backend-identity.test.cjs#L23>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:77](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L77>) — file-import-only; coverage not established.
 
 <a id="s-5a8578d766197172"></a>
 
 ## capture.&lt;anonymous@163:27&gt;
 
-[electron/engines/backend-identity/identity-compiler.cjs:163](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L163>) · ArrowFunction · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-compiler.cjs:163](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L163>) · ArrowFunction · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -275,15 +270,14 @@ Unresolved / external call sites: 1.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:19](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L19>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:17](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:23](<../../../../../../../electron/backend-identity.test.cjs#L23>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:77](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L77>) — file-import-only; coverage not established.
 
 <a id="s-d35a069d459d50cc"></a>
 
 ## capture.&lt;anonymous@163:27&gt;.&lt;anonymous@165:43&gt;
 
-[electron/engines/backend-identity/identity-compiler.cjs:165](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L165>) · ArrowFunction · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-compiler.cjs:165](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L165>) · ArrowFunction · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -310,15 +304,14 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:19](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L19>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:17](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:23](<../../../../../../../electron/backend-identity.test.cjs#L23>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:77](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L77>) — file-import-only; coverage not established.
 
 <a id="s-203b2820a5cb6c95"></a>
 
 ## capture.&lt;anonymous@174:22&gt;
 
-[electron/engines/backend-identity/identity-compiler.cjs:174](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L174>) · ArrowFunction · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-compiler.cjs:174](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L174>) · ArrowFunction · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -345,15 +338,14 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:19](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L19>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:17](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:23](<../../../../../../../electron/backend-identity.test.cjs#L23>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:77](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L77>) — file-import-only; coverage not established.
 
 <a id="s-9d5cdad9aa957ea4"></a>
 
 ## capture.&lt;anonymous@198:7&gt;
 
-[electron/engines/backend-identity/identity-compiler.cjs:198](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L198>) · ArrowFunction · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-compiler.cjs:198](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L198>) · ArrowFunction · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -380,15 +372,14 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:19](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L19>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:17](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:23](<../../../../../../../electron/backend-identity.test.cjs#L23>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:77](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L77>) — file-import-only; coverage not established.
 
 <a id="s-c25c586f94ed50b2"></a>
 
 ## capture.&lt;anonymous@203:9&gt;
 
-[electron/engines/backend-identity/identity-compiler.cjs:203](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L203>) · ArrowFunction · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-compiler.cjs:203](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L203>) · ArrowFunction · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -416,15 +407,14 @@ Unresolved / external call sites: 1.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:19](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L19>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:17](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:23](<../../../../../../../electron/backend-identity.test.cjs#L23>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:77](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L77>) — file-import-only; coverage not established.
 
 <a id="s-30f8bf2a18c4f7ad"></a>
 
 ## capture.&lt;anonymous@239:26&gt;
 
-[electron/engines/backend-identity/identity-compiler.cjs:239](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L239>) · ArrowFunction · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-compiler.cjs:239](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L239>) · ArrowFunction · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -451,15 +441,14 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:19](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L19>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:17](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:23](<../../../../../../../electron/backend-identity.test.cjs#L23>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:77](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L77>) — file-import-only; coverage not established.
 
 <a id="s-f539d3e969846edf"></a>
 
 ## generate
 
-[electron/engines/backend-identity/identity-compiler.cjs:254](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L254>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-compiler.cjs:254](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L254>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Compiles only on explicit invocation. Identical inputs reuse immutable versions and unchanged chunks; concurrent changes leave the current snapshot intact.
 
@@ -482,12 +471,8 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [fixture](<../../ai/agents/entity-agents.test.cjs.md#s-9ad48d6b7854c1ed>) — [electron/ai/agents/entity-agents.test.cjs:110](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L110>)
-- [&lt;anonymous@1366:119&gt;](<../../ai/agents/entity-agents.test.cjs.md#s-58653e683a59839a>) — [electron/ai/agents/entity-agents.test.cjs:1394](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L1394>)
-- [&lt;anonymous@1366:119&gt;](<../../ai/agents/entity-agents.test.cjs.md#s-58653e683a59839a>) — [electron/ai/agents/entity-agents.test.cjs:1434](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L1434>)
+- [fixture](<../../ai/agents/entity-agents.test.cjs.md#s-39743f661bbe6aa8>) — [electron/ai/agents/entity-agents.test.cjs:81](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L81>)
 - [createIdentityRuntime.generate](<identity-runtime.cjs.md#s-00ca52391aa334d7>) — [electron/engines/backend-identity/identity-runtime.cjs:65](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L65>)
-- [main.verifyAll](<../../../scripts/acceptance/yahoo-package-lifecycle.cjs.md#s-53e46664c77822ce>) — [scripts/acceptance/yahoo-package-lifecycle.cjs:79](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L79>)
-- [main](<../../../scripts/acceptance/yahoo-package-lifecycle.cjs.md#s-a519dde3e44c97fd>) — [scripts/acceptance/yahoo-package-lifecycle.cjs:130](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L130>)
 
 Unresolved / external call sites: 7.
 
@@ -501,20 +486,15 @@ Unresolved / external call sites: 7.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:110](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L110>) — static-call-site; coverage not established.
-- [electron/ai/agents/entity-agents.test.cjs:1394](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L1394>) — static-call-site; coverage not established.
-- [electron/ai/agents/entity-agents.test.cjs:1434](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L1434>) — static-call-site; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:79](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L79>) — static-call-site; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:130](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L130>) — static-call-site; coverage not established.
-- [electron/ai/agents/entity-agents.test.cjs:19](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L19>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:81](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L81>) — static-call-site; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:17](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:23](<../../../../../../../electron/backend-identity.test.cjs#L23>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:77](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L77>) — file-import-only; coverage not established.
 
 <a id="s-06dcf38dc3b100c8"></a>
 
 ## generate.compileIdentity
 
-[electron/engines/backend-identity/identity-compiler.cjs:261](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L261>) · FunctionExpression · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-compiler.cjs:261](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L261>) · FunctionExpression · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -555,15 +535,14 @@ Unresolved / external call sites: 22.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:19](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L19>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:17](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:23](<../../../../../../../electron/backend-identity.test.cjs#L23>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:77](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L77>) — file-import-only; coverage not established.
 
 <a id="s-80e161a08d14a00f"></a>
 
 ## generate.compileIdentity.encodeSource
 
-[electron/engines/backend-identity/identity-compiler.cjs:268](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L268>) · FunctionExpression · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-compiler.cjs:268](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L268>) · FunctionExpression · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -596,15 +575,14 @@ Unresolved / external call sites: 5.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:19](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L19>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:17](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:23](<../../../../../../../electron/backend-identity.test.cjs#L23>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:77](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L77>) — file-import-only; coverage not established.
 
 <a id="s-aa5e0250436b7322"></a>
 
 ## generate.compileIdentity.&lt;anonymous@355:30&gt;
 
-[electron/engines/backend-identity/identity-compiler.cjs:355](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L355>) · ArrowFunction · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-compiler.cjs:355](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L355>) · ArrowFunction · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -631,15 +609,14 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:19](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L19>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:17](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:23](<../../../../../../../electron/backend-identity.test.cjs#L23>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:77](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L77>) — file-import-only; coverage not established.
 
 <a id="s-3628458db7af53af"></a>
 
 ## generate.compileIdentity.&lt;anonymous@359:49&gt;
 
-[electron/engines/backend-identity/identity-compiler.cjs:359](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L359>) · ArrowFunction · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-compiler.cjs:359](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L359>) · ArrowFunction · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -667,15 +644,14 @@ Unresolved / external call sites: 1.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:19](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L19>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:17](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:23](<../../../../../../../electron/backend-identity.test.cjs#L23>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:77](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L77>) — file-import-only; coverage not established.
 
 <a id="s-0c372b653e00c0c4"></a>
 
 ## generate.compileIdentity.&lt;anonymous@359:49&gt;.&lt;anonymous@364:51&gt;
 
-[electron/engines/backend-identity/identity-compiler.cjs:364](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L364>) · ArrowFunction · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-compiler.cjs:364](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L364>) · ArrowFunction · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -702,15 +678,14 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:19](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L19>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:17](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:23](<../../../../../../../electron/backend-identity.test.cjs#L23>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:77](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L77>) — file-import-only; coverage not established.
 
 <a id="s-d8663191e4e2af6b"></a>
 
 ## generate.compileIdentity.&lt;anonymous@372:17&gt;
 
-[electron/engines/backend-identity/identity-compiler.cjs:372](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L372>) · ArrowFunction · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-compiler.cjs:372](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L372>) · ArrowFunction · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -738,15 +713,14 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:19](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L19>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:17](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:23](<../../../../../../../electron/backend-identity.test.cjs#L23>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:77](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L77>) — file-import-only; coverage not established.
 
 <a id="s-2724ba741050c554"></a>
 
 ## generate.compileIdentity.&lt;anonymous@382:15&gt;
 
-[electron/engines/backend-identity/identity-compiler.cjs:382](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L382>) · ArrowFunction · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-compiler.cjs:382](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L382>) · ArrowFunction · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -773,15 +747,14 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:19](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L19>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:17](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:23](<../../../../../../../electron/backend-identity.test.cjs#L23>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:77](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L77>) — file-import-only; coverage not established.
 
 <a id="s-8c69fb095bc472fd"></a>
 
 ## generate.releaseCompilerQueue
 
-[electron/engines/backend-identity/identity-compiler.cjs:437](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L437>) · FunctionExpression · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-compiler.cjs:437](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L437>) · FunctionExpression · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -809,15 +782,14 @@ Unresolved / external call sites: 1.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:19](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L19>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:17](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:23](<../../../../../../../electron/backend-identity.test.cjs#L23>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:77](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L77>) — file-import-only; coverage not established.
 
 <a id="s-1d61d04d4313288f"></a>
 
 ## status
 
-[electron/engines/backend-identity/identity-compiler.cjs:442](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L442>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-compiler.cjs:442](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L442>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Inspects freshness on demand using current metadata and source fingerprints; it never regenerates or executes capabilities.
 
@@ -842,30 +814,17 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@1045:121&gt;](<../../ai/agents/entity-agents.test.cjs.md#s-f3ff7eaef7d019ef>) — [electron/ai/agents/entity-agents.test.cjs:1056](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L1056>)
-- [&lt;anonymous@1045:121&gt;](<../../ai/agents/entity-agents.test.cjs.md#s-f3ff7eaef7d019ef>) — [electron/ai/agents/entity-agents.test.cjs:1148](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L1148>)
-- [&lt;anonymous@1045:121&gt;](<../../ai/agents/entity-agents.test.cjs.md#s-f3ff7eaef7d019ef>) — [electron/ai/agents/entity-agents.test.cjs:1155](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L1155>)
-- [&lt;anonymous@1339:104&gt;](<../../ai/agents/entity-agents.test.cjs.md#s-d28c5458a7a05b60>) — [electron/ai/agents/entity-agents.test.cjs:1341](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L1341>)
-- [&lt;anonymous@1339:104&gt;](<../../ai/agents/entity-agents.test.cjs.md#s-d28c5458a7a05b60>) — [electron/ai/agents/entity-agents.test.cjs:1359](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L1359>)
+- [&lt;anonymous@476:104&gt;](<../../ai/agents/entity-agents.test.cjs.md#s-f10ebacac3f7af10>) — [electron/ai/agents/entity-agents.test.cjs:478](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L478>)
+- [&lt;anonymous@476:104&gt;](<../../ai/agents/entity-agents.test.cjs.md#s-f10ebacac3f7af10>) — [electron/ai/agents/entity-agents.test.cjs:496](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L496>)
 - [createIdentityRuntime.fresh](<identity-runtime.cjs.md#s-49e3b9293e066309>) — [electron/engines/backend-identity/identity-runtime.cjs:35](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L35>)
 - [createIdentityRuntime.getIdentity](<identity-runtime.cjs.md#s-61b9d91ded30579c>) — [electron/engines/backend-identity/identity-runtime.cjs:58](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L58>)
-- [main.verifyAll](<../../../scripts/acceptance/yahoo-package-lifecycle.cjs.md#s-53e46664c77822ce>) — [scripts/acceptance/yahoo-package-lifecycle.cjs:80](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L80>)
-- [main](<../../../scripts/acceptance/yahoo-package-lifecycle.cjs.md#s-a519dde3e44c97fd>) — [scripts/acceptance/yahoo-package-lifecycle.cjs:129](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L129>)
-- [main](<../../../scripts/acceptance/yahoo-package-lifecycle.cjs.md#s-a519dde3e44c97fd>) — [scripts/acceptance/yahoo-package-lifecycle.cjs:132](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L132>)
 
 Unresolved / external call sites: 0.
 
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/agents/entity-agents.test.cjs:1056](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L1056>) — static-call-site; coverage not established.
-- [electron/ai/agents/entity-agents.test.cjs:1148](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L1148>) — static-call-site; coverage not established.
-- [electron/ai/agents/entity-agents.test.cjs:1155](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L1155>) — static-call-site; coverage not established.
-- [electron/ai/agents/entity-agents.test.cjs:1341](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L1341>) — static-call-site; coverage not established.
-- [electron/ai/agents/entity-agents.test.cjs:1359](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L1359>) — static-call-site; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:80](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L80>) — static-call-site; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:129](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L129>) — static-call-site; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:132](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L132>) — static-call-site; coverage not established.
-- [electron/ai/agents/entity-agents.test.cjs:19](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L19>) — file-import-only; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:478](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L478>) — static-call-site; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:496](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L496>) — static-call-site; coverage not established.
+- [electron/ai/agents/entity-agents.test.cjs:17](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L17>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:23](<../../../../../../../electron/backend-identity.test.cjs#L23>) — file-import-only; coverage not established.
-- [scripts/acceptance/yahoo-package-lifecycle.cjs:77](<../../../../../../../scripts/acceptance/yahoo-package-lifecycle.cjs#L77>) — file-import-only; coverage not established.

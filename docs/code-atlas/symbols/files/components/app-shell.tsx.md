@@ -923,7 +923,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [useChatRuntime.reportInactiveIntegration](<../features/chat/use-chat-runtime.ts.md#s-c4a07971861c1840>) — [components/app-shell.tsx:328](<../../../../../components/app-shell.tsx#L328>)
+- [useChatRuntime.reportInactiveIntegration](<../features/chat/use-chat-runtime.ts.md#s-35fd3ab8cec91785>) — [components/app-shell.tsx:328](<../../../../../components/app-shell.tsx#L328>)
 
 **Called by (statically resolved):**
 
@@ -956,7 +956,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [useChatRuntime.reportInactiveIntegration](<../features/chat/use-chat-runtime.ts.md#s-c4a07971861c1840>) — [components/app-shell.tsx:340](<../../../../../components/app-shell.tsx#L340>)
+- [useChatRuntime.reportInactiveIntegration](<../features/chat/use-chat-runtime.ts.md#s-35fd3ab8cec91785>) — [components/app-shell.tsx:340](<../../../../../components/app-shell.tsx#L340>)
 
 **Called by (statically resolved):**
 
@@ -1058,7 +1058,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [useChatRuntime.reportInactiveIntegration](<../features/chat/use-chat-runtime.ts.md#s-c4a07971861c1840>) — [components/app-shell.tsx:353](<../../../../../components/app-shell.tsx#L353>)
+- [useChatRuntime.reportInactiveIntegration](<../features/chat/use-chat-runtime.ts.md#s-35fd3ab8cec91785>) — [components/app-shell.tsx:353](<../../../../../components/app-shell.tsx#L353>)
 
 **Called by (statically resolved):**
 
@@ -1091,7 +1091,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [useChatRuntime.reportInactiveIntegration](<../features/chat/use-chat-runtime.ts.md#s-c4a07971861c1840>) — [components/app-shell.tsx:354](<../../../../../components/app-shell.tsx#L354>)
+- [useChatRuntime.reportInactiveIntegration](<../features/chat/use-chat-runtime.ts.md#s-35fd3ab8cec91785>) — [components/app-shell.tsx:354](<../../../../../components/app-shell.tsx#L354>)
 
 **Called by (statically resolved):**
 
@@ -1748,7 +1748,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [useChatRuntime.cancelPull](<../features/chat/use-chat-runtime.ts.md#s-479c8d2df25d14ca>) — [components/app-shell.tsx:538](<../../../../../components/app-shell.tsx#L538>)
+- [useChatRuntime.cancelPull](<../features/chat/use-chat-runtime.ts.md#s-87ec5ad5b0318144>) — [components/app-shell.tsx:538](<../../../../../components/app-shell.tsx#L538>)
 
 **Called by (statically resolved):**
 
@@ -1781,7 +1781,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [useChatRuntime.downloadModel](<../features/chat/use-chat-runtime.ts.md#s-ddedb601f1200a73>) — [components/app-shell.tsx:544](<../../../../../components/app-shell.tsx#L544>)
+- [useChatRuntime.downloadModel](<../features/chat/use-chat-runtime.ts.md#s-7991dec87bfe2f49>) — [components/app-shell.tsx:544](<../../../../../components/app-shell.tsx#L544>)
 
 **Called by (statically resolved):**
 

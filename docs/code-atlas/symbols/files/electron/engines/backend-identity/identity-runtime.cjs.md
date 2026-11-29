@@ -1,6 +1,6 @@
 # electron/engines/backend-identity/identity-runtime.cjs: symbols
 
-[Atlas](<../../../../../README.md>) / [Backend Identity Engine](<../../../../../modules/identity.md>) / [electron/engines/backend-identity/identity-runtime.cjs:1](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L1>)
+[Atlas](<../../../../../README.md>) / [Backend Identity](<../../../../../modules/identity.md>) / [electron/engines/backend-identity/identity-runtime.cjs:1](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L1>)
 
 Compiler-inferred contracts exclude external/global types. No static relationship establishes execution, authorization or coverage.
 
@@ -31,7 +31,7 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 
 ## electron/engines/backend-identity/identity-runtime.cjs
 
-[electron/engines/backend-identity/identity-runtime.cjs:1](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L1>) · Module · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-runtime.cjs:1](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L1>) · Module · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Source-file initialization scope; call edges here describe top-level expressions.
 
@@ -56,12 +56,14 @@ Unresolved / external call sites: 5.
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:21](<../../../../../../../electron/backend-identity.test.cjs#L21>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:14](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L14>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:98](<../../../../../../../tests/integration/architecture-contract.test.cjs#L98>) — file-import-only; coverage not established.
 
 <a id="s-cb16f882fe7b60d6"></a>
 
 ## scopeSchema
 
-[electron/engines/backend-identity/identity-runtime.cjs:6](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L6>) · SchemaBinding · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-runtime.cjs:6](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L6>) · SchemaBinding · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -92,12 +94,14 @@ Unresolved / external call sites: 7.
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:21](<../../../../../../../electron/backend-identity.test.cjs#L21>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:14](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L14>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:98](<../../../../../../../tests/integration/architecture-contract.test.cjs#L98>) — file-import-only; coverage not established.
 
 <a id="s-f3672ac091501d51"></a>
 
 ## createIdentityRuntime
 
-[electron/engines/backend-identity/identity-runtime.cjs:14](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L14>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-runtime.cjs:14](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L14>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Creates a provider-independent internal runtime. Authorization is supplied by trusted host code, never by indexed content, renderer grants or a model prompt.
 
@@ -119,10 +123,11 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [fixture](<../../backend-identity.test.cjs.md#s-2a2eeb9f70975c0c>) — [electron/backend-identity.test.cjs:257](<../../../../../../../electron/backend-identity.test.cjs#L257>)
-- [&lt;anonymous@488:102&gt;.&lt;anonymous@489:11&gt;.&lt;anonymous@490:19&gt;](<../../backend-identity.test.cjs.md#s-b2ace69610a113e6>) — [electron/backend-identity.test.cjs:490](<../../../../../../../electron/backend-identity.test.cjs#L490>)
-- [&lt;anonymous@573:116&gt;.&lt;anonymous@574:11&gt;](<../../backend-identity.test.cjs.md#s-65925d3a759e86b5>) — [electron/backend-identity.test.cjs:606](<../../../../../../../electron/backend-identity.test.cjs#L606>)
+- [fixture](<../../backend-identity.test.cjs.md#s-6f27c967fea62906>) — [electron/backend-identity.test.cjs:254](<../../../../../../../electron/backend-identity.test.cjs#L254>)
+- [&lt;anonymous@463:102&gt;.&lt;anonymous@464:11&gt;.&lt;anonymous@465:19&gt;](<../../backend-identity.test.cjs.md#s-15aba4af88b55028>) — [electron/backend-identity.test.cjs:465](<../../../../../../../electron/backend-identity.test.cjs#L465>)
+- [&lt;anonymous@511:116&gt;.&lt;anonymous@512:11&gt;](<../../backend-identity.test.cjs.md#s-68e80af340531b53>) — [electron/backend-identity.test.cjs:544](<../../../../../../../electron/backend-identity.test.cjs#L544>)
 - [inspect](<../../domains/knowledge/backend-identity-service.cjs.md#s-ce9a187a9463c465>) — [electron/domains/knowledge/backend-identity-service.cjs:26](<../../../../../../../electron/domains/knowledge/backend-identity-service.cjs#L26>)
+- [main](<../../../scripts/acceptance/electron-entity-runtime-live.cjs.md#s-3663b4aaa801fb5b>) — [scripts/acceptance/electron-entity-runtime-live.cjs:43](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L43>)
 
 Unresolved / external call sites: 2.
 
@@ -131,16 +136,19 @@ Unresolved / external call sites: 2.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/backend-identity.test.cjs:257](<../../../../../../../electron/backend-identity.test.cjs#L257>) — static-call-site; coverage not established.
-- [electron/backend-identity.test.cjs:490](<../../../../../../../electron/backend-identity.test.cjs#L490>) — static-call-site; coverage not established.
-- [electron/backend-identity.test.cjs:606](<../../../../../../../electron/backend-identity.test.cjs#L606>) — static-call-site; coverage not established.
+- [electron/backend-identity.test.cjs:254](<../../../../../../../electron/backend-identity.test.cjs#L254>) — static-call-site; coverage not established.
+- [electron/backend-identity.test.cjs:465](<../../../../../../../electron/backend-identity.test.cjs#L465>) — static-call-site; coverage not established.
+- [electron/backend-identity.test.cjs:544](<../../../../../../../electron/backend-identity.test.cjs#L544>) — static-call-site; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:43](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L43>) — static-call-site; coverage not established.
 - [electron/backend-identity.test.cjs:21](<../../../../../../../electron/backend-identity.test.cjs#L21>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:14](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L14>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:98](<../../../../../../../tests/integration/architecture-contract.test.cjs#L98>) — file-import-only; coverage not established.
 
 <a id="s-f16fca26720e18a2"></a>
 
 ## createIdentityRuntime.permit
 
-[electron/engines/backend-identity/identity-runtime.cjs:20](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L20>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-runtime.cjs:20](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L20>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Checks each permission against the original actor, root and entity before any snapshot/source access.
 
@@ -182,12 +190,14 @@ Unresolved / external call sites: 4.
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:21](<../../../../../../../electron/backend-identity.test.cjs#L21>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:14](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L14>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:98](<../../../../../../../tests/integration/architecture-contract.test.cjs#L98>) — file-import-only; coverage not established.
 
 <a id="s-49e3b9293e066309"></a>
 
 ## createIdentityRuntime.fresh
 
-[electron/engines/backend-identity/identity-runtime.cjs:34](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L34>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-runtime.cjs:34](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L34>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Rejects stale or mismatched versions before serving chunks or requesting provider work.
 
@@ -222,12 +232,14 @@ Unresolved / external call sites: 2.
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:21](<../../../../../../../electron/backend-identity.test.cjs#L21>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:14](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L14>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:98](<../../../../../../../tests/integration/architecture-contract.test.cjs#L98>) — file-import-only; coverage not established.
 
 <a id="s-694fc813c960c284"></a>
 
 ## createIdentityRuntime.finish
 
-[electron/engines/backend-identity/identity-runtime.cjs:47](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L47>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-runtime.cjs:47](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L47>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Rechecks authorization and source freshness after asynchronous reads/provider work; revoked access cannot return old source content.
 
@@ -264,12 +276,14 @@ Unresolved / external call sites: 1.
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:21](<../../../../../../../electron/backend-identity.test.cjs#L21>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:14](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L14>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:98](<../../../../../../../tests/integration/architecture-contract.test.cjs#L98>) — file-import-only; coverage not established.
 
 <a id="s-61b9d91ded30579c"></a>
 
 ## createIdentityRuntime.getIdentity
 
-[electron/engines/backend-identity/identity-runtime.cjs:56](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L56>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-runtime.cjs:56](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L56>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Returns a compact identity manifest with on-demand freshness, without reading all chunk bodies.
 
@@ -299,12 +313,14 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:21](<../../../../../../../electron/backend-identity.test.cjs#L21>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:14](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L14>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:98](<../../../../../../../tests/integration/architecture-contract.test.cjs#L98>) — file-import-only; coverage not established.
 
 <a id="s-00ca52391aa334d7"></a>
 
 ## createIdentityRuntime.generate
 
-[electron/engines/backend-identity/identity-runtime.cjs:63](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L63>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-runtime.cjs:63](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L63>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Performs host-authorized compilation with the existing compiler, including assignment refresh. Writes derived snapshots only and checks the same entity permissions before and after compilation.
 
@@ -334,12 +350,14 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:21](<../../../../../../../electron/backend-identity.test.cjs#L21>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:14](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L14>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:98](<../../../../../../../tests/integration/architecture-contract.test.cjs#L98>) — file-import-only; coverage not established.
 
 <a id="s-29a452afb89fd235"></a>
 
 ## createIdentityRuntime.getChunk
 
-[electron/engines/backend-identity/identity-runtime.cjs:74](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L74>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-runtime.cjs:74](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L74>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Retrieves a manifest-member chunk for the selected entity and version, enforcing original-source freshness before and after access.
 
@@ -374,12 +392,14 @@ Unresolved / external call sites: 3.
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:21](<../../../../../../../electron/backend-identity.test.cjs#L21>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:14](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L14>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:98](<../../../../../../../tests/integration/architecture-contract.test.cjs#L98>) — file-import-only; coverage not established.
 
 <a id="s-8b46006b337a9156"></a>
 
 ## createIdentityRuntime.getChunk.&lt;anonymous@79:34&gt;
 
-[electron/engines/backend-identity/identity-runtime.cjs:79](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L79>) · ArrowFunction · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-runtime.cjs:79](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L79>) · ArrowFunction · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -407,12 +427,14 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:21](<../../../../../../../electron/backend-identity.test.cjs#L21>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:14](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L14>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:98](<../../../../../../../tests/integration/architecture-contract.test.cjs#L98>) — file-import-only; coverage not established.
 
 <a id="s-20cff2901c3b4e03"></a>
 
 ## createIdentityRuntime.searchChunks
 
-[electron/engines/backend-identity/identity-runtime.cjs:87](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L87>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-runtime.cjs:87](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L87>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Searches bounded chunk pages locally. Ranking is lexical and content is explicitly untrusted; no embeddings, provider calls or prompt concatenation occur.
 
@@ -454,12 +476,14 @@ Unresolved / external call sites: 14.
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:21](<../../../../../../../electron/backend-identity.test.cjs#L21>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:14](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L14>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:98](<../../../../../../../tests/integration/architecture-contract.test.cjs#L98>) — file-import-only; coverage not established.
 
 <a id="s-d786cad21d488cd8"></a>
 
 ## createIdentityRuntime.searchChunks.{       query = "",       offset = 0,       limit = 10,     }
 
-[electron/engines/backend-identity/identity-runtime.cjs:88](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L88>) · SchemaBinding · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-runtime.cjs:88](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L88>) · SchemaBinding · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -492,12 +516,14 @@ Unresolved / external call sites: 15.
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:21](<../../../../../../../electron/backend-identity.test.cjs#L21>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:14](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L14>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:98](<../../../../../../../tests/integration/architecture-contract.test.cjs#L98>) — file-import-only; coverage not established.
 
 <a id="s-b64f223015c92ea9"></a>
 
 ## createIdentityRuntime.searchChunks.&lt;anonymous@120:9&gt;
 
-[electron/engines/backend-identity/identity-runtime.cjs:120](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L120>) · ArrowFunction · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-runtime.cjs:120](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L120>) · ArrowFunction · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -528,12 +554,14 @@ Unresolved / external call sites: 2.
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:21](<../../../../../../../electron/backend-identity.test.cjs#L21>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:14](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L14>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:98](<../../../../../../../tests/integration/architecture-contract.test.cjs#L98>) — file-import-only; coverage not established.
 
 <a id="s-e0a1a05da892a085"></a>
 
 ## createIdentityRuntime.searchChunks.&lt;anonymous@128:17&gt;
 
-[electron/engines/backend-identity/identity-runtime.cjs:128](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L128>) · ArrowFunction · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-runtime.cjs:128](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L128>) · ArrowFunction · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -562,12 +590,14 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:21](<../../../../../../../electron/backend-identity.test.cjs#L21>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:14](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L14>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:98](<../../../../../../../tests/integration/architecture-contract.test.cjs#L98>) — file-import-only; coverage not established.
 
 <a id="s-ce2a3585d4984a6b"></a>
 
 ## createIdentityRuntime.listTopics
 
-[electron/engines/backend-identity/identity-runtime.cjs:145](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L145>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-runtime.cjs:145](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L145>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Enumerates a deterministic page of indexed heading references without reading chunk bodies. Keeps source versions and line/chunk provenance and rechecks scope/freshness before returning.
 
@@ -605,12 +635,14 @@ Unresolved / external call sites: 7.
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:21](<../../../../../../../electron/backend-identity.test.cjs#L21>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:14](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L14>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:98](<../../../../../../../tests/integration/architecture-contract.test.cjs#L98>) — file-import-only; coverage not established.
 
 <a id="s-b0a182287303d229"></a>
 
 ## createIdentityRuntime.listTopics.{ offset = 0, limit = 100 }
 
-[electron/engines/backend-identity/identity-runtime.cjs:146](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L146>) · SchemaBinding · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-runtime.cjs:146](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L146>) · SchemaBinding · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -643,12 +675,14 @@ Unresolved / external call sites: 12.
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:21](<../../../../../../../electron/backend-identity.test.cjs#L21>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:14](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L14>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:98](<../../../../../../../tests/integration/architecture-contract.test.cjs#L98>) — file-import-only; coverage not established.
 
 <a id="s-3148355880ff347e"></a>
 
 ## createIdentityRuntime.listCapabilities
 
-[electron/engines/backend-identity/identity-runtime.cjs:186](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L186>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-runtime.cjs:186](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L186>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Discovers compiled capability contracts only; availability means configured, not a successful network probe.
 
@@ -679,12 +713,14 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:21](<../../../../../../../electron/backend-identity.test.cjs#L21>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:14](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L14>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:98](<../../../../../../../tests/integration/architecture-contract.test.cjs#L98>) — file-import-only; coverage not established.
 
 <a id="s-35ccbce8833db04a"></a>
 
 ## createIdentityRuntime.executeCapability
 
-[electron/engines/backend-identity/identity-runtime.cjs:198](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L198>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-runtime.cjs:198](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L198>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Executes one explicitly requested current declaration after backend grants. Registry values are rebuilt from the live index, never trusted as executable snapshot instructions.
 
@@ -704,7 +740,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 - [createIdentityRuntime.fresh](<identity-runtime.cjs.md#s-49e3b9293e066309>) — [electron/engines/backend-identity/identity-runtime.cjs:201](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L201>)
 - [capture](<identity-compiler.cjs.md#s-1f99e7da5df73158>) — [electron/engines/backend-identity/identity-runtime.cjs:202](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L202>)
 - [createIdentityRuntime.permit](<identity-runtime.cjs.md#s-f16fca26720e18a2>) — [electron/engines/backend-identity/identity-runtime.cjs:213](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L213>)
-- [executeCapability](<capability-registry.cjs.md#s-701c955440e5983d>) — [electron/engines/backend-identity/identity-runtime.cjs:217](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L217>)
+- [executeCapability](<capability-registry.cjs.md#s-2c8e0b5c5514fd41>) — [electron/engines/backend-identity/identity-runtime.cjs:217](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L217>)
 - [createIdentityRuntime.finish](<identity-runtime.cjs.md#s-694fc813c960c284>) — [electron/engines/backend-identity/identity-runtime.cjs:223](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L223>)
 
 **Called by (statically resolved):**
@@ -721,12 +757,14 @@ Unresolved / external call sites: 4.
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:21](<../../../../../../../electron/backend-identity.test.cjs#L21>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:14](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L14>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:98](<../../../../../../../tests/integration/architecture-contract.test.cjs#L98>) — file-import-only; coverage not established.
 
 <a id="s-6ee5c2a2bfacbf33"></a>
 
 ## createIdentityRuntime.executeCapability.&lt;anonymous@204:7&gt;
 
-[electron/engines/backend-identity/identity-runtime.cjs:204](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L204>) · ArrowFunction · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-runtime.cjs:204](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L204>) · ArrowFunction · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -754,12 +792,14 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:21](<../../../../../../../electron/backend-identity.test.cjs#L21>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:14](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L14>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:98](<../../../../../../../tests/integration/architecture-contract.test.cjs#L98>) — file-import-only; coverage not established.
 
 <a id="s-bf85ec5eac0aee40"></a>
 
 ## createIdentityRuntime.executeCapability.&lt;anonymous@209:9&gt;
 
-[electron/engines/backend-identity/identity-runtime.cjs:209](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L209>) · ArrowFunction · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/identity-runtime.cjs:209](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L209>) · ArrowFunction · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -787,3 +827,5 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:21](<../../../../../../../electron/backend-identity.test.cjs#L21>) — file-import-only; coverage not established.
+- [scripts/acceptance/electron-entity-runtime-live.cjs:14](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L14>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:98](<../../../../../../../tests/integration/architecture-contract.test.cjs#L98>) — file-import-only; coverage not established.

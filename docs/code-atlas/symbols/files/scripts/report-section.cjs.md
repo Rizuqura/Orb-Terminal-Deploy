@@ -42,7 +42,7 @@ No direct static call/import association found; coverage unknown.
 
 [scripts/report-section.cjs:5](<../../../../../scripts/report-section.cjs#L5>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
 
-Extracts optional historical documentation for an offline Engine package. An explicitly absent report is disclosed in the artifact and points to its bundled README; unreadable/malformed existing reports still abort packaging.
+Extracts one explicitly marked section from the consolidated historical reports.
 
 Purpose evidence: jsdoc.
 
@@ -63,8 +63,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [main](<build/build-excel-engine.cjs.md#s-c4423626340c2941>) — [scripts/build/build-excel-engine.cjs:106](<../../../../../scripts/build/build-excel-engine.cjs#L106>)
-- [main](<build/build-yahoo-financials-engine.cjs.md#s-226388a0515524ab>) — [scripts/build/build-yahoo-financials-engine.cjs:69](<../../../../../scripts/build/build-yahoo-financials-engine.cjs#L69>)
+No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 9.
 

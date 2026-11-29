@@ -211,11 +211,11 @@ Returns: any (compiler-inferred). Implementation present.
 
 - [successfulRecord](<run-store.test.cjs.md#s-8b357f40b7f73d28>) — [electron/ai/run-store.test.cjs:70](<../../../../../../electron/ai/run-store.test.cjs#L70>)
 - [successfulRecord](<run-store.test.cjs.md#s-8b357f40b7f73d28>) — [electron/ai/run-store.test.cjs:71](<../../../../../../electron/ai/run-store.test.cjs#L71>)
-- [createModelRun](<run-store.cjs.md#s-0abf05c0db6341b7>) — [electron/ai/run-store.test.cjs:77](<../../../../../../electron/ai/run-store.test.cjs#L77>)
-- [createModelRun](<run-store.cjs.md#s-0abf05c0db6341b7>) — [electron/ai/run-store.test.cjs:78](<../../../../../../electron/ai/run-store.test.cjs#L78>)
-- [readModelRun](<run-store.cjs.md#s-260afe334a71b9ae>) — [electron/ai/run-store.test.cjs:79](<../../../../../../electron/ai/run-store.test.cjs#L79>)
-- [listModelRuns](<run-store.cjs.md#s-4c5761eaea31276f>) — [electron/ai/run-store.test.cjs:81](<../../../../../../electron/ai/run-store.test.cjs#L81>)
-- [scanVault](<../domains/universe/vault-service.cjs.md#s-ad799bd82bfa8317>) — [electron/ai/run-store.test.cjs:85](<../../../../../../electron/ai/run-store.test.cjs#L85>)
+- [createModelRun](<run-store.cjs.md#s-a3b34d1f7c7ffa08>) — [electron/ai/run-store.test.cjs:77](<../../../../../../electron/ai/run-store.test.cjs#L77>)
+- [createModelRun](<run-store.cjs.md#s-a3b34d1f7c7ffa08>) — [electron/ai/run-store.test.cjs:78](<../../../../../../electron/ai/run-store.test.cjs#L78>)
+- [readModelRun](<run-store.cjs.md#s-75a890877dc85513>) — [electron/ai/run-store.test.cjs:79](<../../../../../../electron/ai/run-store.test.cjs#L79>)
+- [listModelRuns](<run-store.cjs.md#s-a86530240ff2b311>) — [electron/ai/run-store.test.cjs:81](<../../../../../../electron/ai/run-store.test.cjs#L81>)
+- [scanVault](<../domains/universe/vault-service.cjs.md#s-9cfd9918ff7b9ead>) — [electron/ai/run-store.test.cjs:85](<../../../../../../electron/ai/run-store.test.cjs#L85>)
 
 **Called by (statically resolved):**
 
@@ -358,10 +358,10 @@ Returns: any (compiler-inferred). Implementation present.
 
 - [successfulRecord](<run-store.test.cjs.md#s-8b357f40b7f73d28>) — [electron/ai/run-store.test.cjs:107](<../../../../../../electron/ai/run-store.test.cjs#L107>)
 - [successfulRecord](<run-store.test.cjs.md#s-8b357f40b7f73d28>) — [electron/ai/run-store.test.cjs:108](<../../../../../../electron/ai/run-store.test.cjs#L108>)
-- [createModelRun](<run-store.cjs.md#s-0abf05c0db6341b7>) — [electron/ai/run-store.test.cjs:110](<../../../../../../electron/ai/run-store.test.cjs#L110>)
-- [createModelRun](<run-store.cjs.md#s-0abf05c0db6341b7>) — [electron/ai/run-store.test.cjs:111](<../../../../../../electron/ai/run-store.test.cjs#L111>)
-- [readModelRun](<run-store.cjs.md#s-260afe334a71b9ae>) — [electron/ai/run-store.test.cjs:125](<../../../../../../electron/ai/run-store.test.cjs#L125>)
-- [readModelRun](<run-store.cjs.md#s-260afe334a71b9ae>) — [electron/ai/run-store.test.cjs:133](<../../../../../../electron/ai/run-store.test.cjs#L133>)
+- [createModelRun](<run-store.cjs.md#s-a3b34d1f7c7ffa08>) — [electron/ai/run-store.test.cjs:110](<../../../../../../electron/ai/run-store.test.cjs#L110>)
+- [createModelRun](<run-store.cjs.md#s-a3b34d1f7c7ffa08>) — [electron/ai/run-store.test.cjs:111](<../../../../../../electron/ai/run-store.test.cjs#L111>)
+- [readModelRun](<run-store.cjs.md#s-75a890877dc85513>) — [electron/ai/run-store.test.cjs:125](<../../../../../../electron/ai/run-store.test.cjs#L125>)
+- [readModelRun](<run-store.cjs.md#s-75a890877dc85513>) — [electron/ai/run-store.test.cjs:133](<../../../../../../electron/ai/run-store.test.cjs#L133>)
 
 **Called by (statically resolved):**
 
@@ -469,7 +469,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [createModelRun](<run-store.cjs.md#s-0abf05c0db6341b7>) — [electron/ai/run-store.test.cjs:129](<../../../../../../electron/ai/run-store.test.cjs#L129>)
+- [createModelRun](<run-store.cjs.md#s-a3b34d1f7c7ffa08>) — [electron/ai/run-store.test.cjs:129](<../../../../../../electron/ai/run-store.test.cjs#L129>)
 - [successfulRecord](<run-store.test.cjs.md#s-8b357f40b7f73d28>) — [electron/ai/run-store.test.cjs:129](<../../../../../../electron/ai/run-store.test.cjs#L129>)
 
 **Called by (statically resolved):**
@@ -779,7 +779,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [readModelRun](<run-store.cjs.md#s-260afe334a71b9ae>) — [electron/ai/run-store.test.cjs:167](<../../../../../../electron/ai/run-store.test.cjs#L167>)
+- [readModelRun](<run-store.cjs.md#s-75a890877dc85513>) — [electron/ai/run-store.test.cjs:167](<../../../../../../electron/ai/run-store.test.cjs#L167>)
 
 **Called by (statically resolved):**
 
@@ -845,7 +845,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [readModelRun](<run-store.cjs.md#s-260afe334a71b9ae>) — [electron/ai/run-store.test.cjs:174](<../../../../../../electron/ai/run-store.test.cjs#L174>)
+- [readModelRun](<run-store.cjs.md#s-75a890877dc85513>) — [electron/ai/run-store.test.cjs:174](<../../../../../../electron/ai/run-store.test.cjs#L174>)
 
 **Called by (statically resolved):**
 

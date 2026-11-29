@@ -34,7 +34,7 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [tests/integration/architecture-contract.test.cjs:225](<../../../../../../tests/integration/architecture-contract.test.cjs#L225>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:240](<../../../../../../tests/integration/architecture-contract.test.cjs#L240>) — file-import-only; coverage not established.
 
 <a id="s-4f6deada1204a415"></a>
 
@@ -63,7 +63,7 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [tests/integration/architecture-contract.test.cjs:225](<../../../../../../tests/integration/architecture-contract.test.cjs#L225>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:240](<../../../../../../tests/integration/architecture-contract.test.cjs#L240>) — file-import-only; coverage not established.
 
 <a id="s-d369839b8326cc56"></a>
 
@@ -92,7 +92,7 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [tests/integration/architecture-contract.test.cjs:225](<../../../../../../tests/integration/architecture-contract.test.cjs#L225>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:240](<../../../../../../tests/integration/architecture-contract.test.cjs#L240>) — file-import-only; coverage not established.
 
 <a id="s-cb06ea768ce0bca3"></a>
 
@@ -127,8 +127,8 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 - [&lt;anonymous@12:85&gt;](<../ai/context-limits.test.cjs.md#s-a5710e2b119edf12>) — [electron/ai/context-limits.test.cjs:17](<../../../../../../electron/ai/context-limits.test.cjs#L17>)
 - [&lt;anonymous@12:85&gt;](<../ai/context-limits.test.cjs.md#s-a5710e2b119edf12>) — [electron/ai/context-limits.test.cjs:18](<../../../../../../electron/ai/context-limits.test.cjs#L18>)
 - [ModelRegistry.validateSelection](<../ai/model-registry.cjs.md#s-125d10d68364d877>) — [electron/ai/model-registry.cjs:181](<../../../../../../electron/ai/model-registry.cjs#L181>)
-- [ModelSettings](<../../features/model-settings/model-settings.tsx.md#s-16039570502f8872>) — [features/model-settings/model-settings.tsx:103](<../../../../../../features/model-settings/model-settings.tsx#L103>)
-- [ModelSettings.useModel](<../../features/model-settings/model-settings.tsx.md#s-ef618ac89a30b727>) — [features/model-settings/model-settings.tsx:139](<../../../../../../features/model-settings/model-settings.tsx#L139>)
+- [ModelSettings](<../../features/model-settings/model-settings.tsx.md#s-d1d62d1d281332bd>) — [features/model-settings/model-settings.tsx:101](<../../../../../../features/model-settings/model-settings.tsx#L101>)
+- [ModelSettings.useModel](<../../features/model-settings/model-settings.tsx.md#s-82ea3c51ccc8a79e>) — [features/model-settings/model-settings.tsx:137](<../../../../../../features/model-settings/model-settings.tsx#L137>)
 
 Unresolved / external call sites: 2.
 
@@ -142,4 +142,4 @@ Unresolved / external call sites: 2.
 - [electron/ai/context-limits.test.cjs:15](<../../../../../../electron/ai/context-limits.test.cjs#L15>) — static-call-site; coverage not established.
 - [electron/ai/context-limits.test.cjs:17](<../../../../../../electron/ai/context-limits.test.cjs#L17>) — static-call-site; coverage not established.
 - [electron/ai/context-limits.test.cjs:18](<../../../../../../electron/ai/context-limits.test.cjs#L18>) — static-call-site; coverage not established.
-- [tests/integration/architecture-contract.test.cjs:225](<../../../../../../tests/integration/architecture-contract.test.cjs#L225>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:240](<../../../../../../tests/integration/architecture-contract.test.cjs#L240>) — file-import-only; coverage not established.

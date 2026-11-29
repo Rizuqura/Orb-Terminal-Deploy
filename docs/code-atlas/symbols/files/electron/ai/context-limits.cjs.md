@@ -33,4 +33,4 @@ Unresolved / external call sites: 1.
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/context-limits.test.cjs:3](<../../../../../../electron/ai/context-limits.test.cjs#L3>) — file-import-only; coverage not established.
-- [tests/integration/architecture-contract.test.cjs:224](<../../../../../../tests/integration/architecture-contract.test.cjs#L224>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:239](<../../../../../../tests/integration/architecture-contract.test.cjs#L239>) — file-import-only; coverage not established.

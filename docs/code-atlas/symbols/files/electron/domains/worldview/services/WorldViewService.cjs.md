@@ -57,7 +57,7 @@ No direct static call/import association found; coverage unknown.
 
 [electron/domains/worldview/services/WorldViewService.cjs:10](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L10>) · ClassDeclaration · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
-Coordinates WorldView invariants with trusted host authorization and compatible persistence. Never invokes knowledge readers, inference or Engines.
+Coordinates WorldView invariants with trusted host authorization and compatible persistence. Never invokes knowledge readers or inference.
 
 Purpose evidence: jsdoc.
 
@@ -104,7 +104,7 @@ Returns: WorldViewService (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [registerWorldViewIpc](<../../../core/ipc/worldview-ipc.cjs.md#s-a743a4d867b92345>) — [electron/core/ipc/worldview-ipc.cjs:23](<../../../../../../../../electron/core/ipc/worldview-ipc.cjs#L23>)
+- [registerWorldViewIpc](<../../../core/ipc/worldview-ipc.cjs.md#s-820a552f500a2bc1>) — [electron/core/ipc/worldview-ipc.cjs:10](<../../../../../../../../electron/core/ipc/worldview-ipc.cjs#L10>)
 - [&lt;anonymous@35:94&gt;](<../../entity/tests/entity-repository.test.cjs.md#s-f6295f2de7da93d4>) — [electron/domains/entity/tests/entity-repository.test.cjs:41](<../../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L41>)
 - [fixture](<../tests/worldview-domain.test.cjs.md#s-4337a6c8e6e4f156>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:61](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L61>)
 - [&lt;anonymous@186:97&gt;](<../tests/worldview-domain.test.cjs.md#s-4ddaa2cce846c1fa>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:200](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L200>)
@@ -232,7 +232,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [registerWorldViewIpc.load](<../../../core/ipc/worldview-ipc.cjs.md#s-d0cfa872371d4860>) — [electron/core/ipc/worldview-ipc.cjs:252](<../../../../../../../../electron/core/ipc/worldview-ipc.cjs#L252>)
+- [registerWorldViewIpc.load](<../../../core/ipc/worldview-ipc.cjs.md#s-162c399206d1a92a>) — [electron/core/ipc/worldview-ipc.cjs:43](<../../../../../../../../electron/core/ipc/worldview-ipc.cjs#L43>)
 - [&lt;anonymous@35:94&gt;](<../../entity/tests/entity-repository.test.cjs.md#s-f6295f2de7da93d4>) — [electron/domains/entity/tests/entity-repository.test.cjs:97](<../../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L97>)
 - [&lt;anonymous@186:97&gt;](<../tests/worldview-domain.test.cjs.md#s-4ddaa2cce846c1fa>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:202](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L202>)
 - [&lt;anonymous@314:75&gt;](<../tests/worldview-domain.test.cjs.md#s-03349abb7988ac1b>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:325](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L325>)
@@ -275,7 +275,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [registerWorldViewIpc.save](<../../../core/ipc/worldview-ipc.cjs.md#s-f650eb938c652013>) — [electron/core/ipc/worldview-ipc.cjs:254](<../../../../../../../../electron/core/ipc/worldview-ipc.cjs#L254>)
+- [registerWorldViewIpc.save](<../../../core/ipc/worldview-ipc.cjs.md#s-c6a9015516d56860>) — [electron/core/ipc/worldview-ipc.cjs:44](<../../../../../../../../electron/core/ipc/worldview-ipc.cjs#L44>)
 - [&lt;anonymous@35:94&gt;](<../../entity/tests/entity-repository.test.cjs.md#s-f6295f2de7da93d4>) — [electron/domains/entity/tests/entity-repository.test.cjs:44](<../../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L44>)
 - [&lt;anonymous@35:94&gt;](<../../entity/tests/entity-repository.test.cjs.md#s-f6295f2de7da93d4>) — [electron/domains/entity/tests/entity-repository.test.cjs:45](<../../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L45>)
 - [&lt;anonymous@35:94&gt;](<../../entity/tests/entity-repository.test.cjs.md#s-f6295f2de7da93d4>) — [electron/domains/entity/tests/entity-repository.test.cjs:99](<../../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L99>)
@@ -320,7 +320,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [registerWorldViewIpc.delete](<../../../core/ipc/worldview-ipc.cjs.md#s-135b8d862c7ba5c6>) — [electron/core/ipc/worldview-ipc.cjs:256](<../../../../../../../../electron/core/ipc/worldview-ipc.cjs#L256>)
+- [registerWorldViewIpc.delete](<../../../core/ipc/worldview-ipc.cjs.md#s-45e4902472925a66>) — [electron/core/ipc/worldview-ipc.cjs:45](<../../../../../../../../electron/core/ipc/worldview-ipc.cjs#L45>)
 
 Unresolved / external call sites: 2.
 
@@ -362,7 +362,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [registerWorldViewIpc."connector-create"](<../../../core/ipc/worldview-ipc.cjs.md#s-318d63dacd47aae1>) — [electron/core/ipc/worldview-ipc.cjs:203](<../../../../../../../../electron/core/ipc/worldview-ipc.cjs#L203>)
+- [registerWorldViewIpc."connector-create"](<../../../core/ipc/worldview-ipc.cjs.md#s-e0e88093d9e8f4f8>) — [electron/core/ipc/worldview-ipc.cjs:30](<../../../../../../../../electron/core/ipc/worldview-ipc.cjs#L30>)
 - [&lt;anonymous@35:94&gt;](<../../entity/tests/entity-repository.test.cjs.md#s-f6295f2de7da93d4>) — [electron/domains/entity/tests/entity-repository.test.cjs:56](<../../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L56>)
 - [&lt;anonymous@186:97&gt;](<../tests/worldview-domain.test.cjs.md#s-4ddaa2cce846c1fa>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:213](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L213>)
 
@@ -407,7 +407,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [registerWorldViewIpc."connector-update"](<../../../core/ipc/worldview-ipc.cjs.md#s-6b25495fb101391e>) — [electron/core/ipc/worldview-ipc.cjs:206](<../../../../../../../../electron/core/ipc/worldview-ipc.cjs#L206>)
+- [registerWorldViewIpc."connector-update"](<../../../core/ipc/worldview-ipc.cjs.md#s-49d7c075ffac1f77>) — [electron/core/ipc/worldview-ipc.cjs:31](<../../../../../../../../electron/core/ipc/worldview-ipc.cjs#L31>)
 
 Unresolved / external call sites: 3.
 
@@ -480,7 +480,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [registerWorldViewIpc."connector-delete"](<../../../core/ipc/worldview-ipc.cjs.md#s-aeee55f272f1e88c>) — [electron/core/ipc/worldview-ipc.cjs:213](<../../../../../../../../electron/core/ipc/worldview-ipc.cjs#L213>)
+- [registerWorldViewIpc."connector-delete"](<../../../core/ipc/worldview-ipc.cjs.md#s-05b9cf7a96296d47>) — [electron/core/ipc/worldview-ipc.cjs:32](<../../../../../../../../electron/core/ipc/worldview-ipc.cjs#L32>)
 - [&lt;anonymous@186:97&gt;](<../tests/worldview-domain.test.cjs.md#s-4ddaa2cce846c1fa>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:217](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L217>)
 - [&lt;anonymous@223:99&gt;](<../tests/worldview-domain.test.cjs.md#s-bbf315728a031ceb>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:253](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L253>)
 
@@ -499,7 +499,7 @@ Unresolved / external call sites: 1.
 
 [electron/domains/worldview/services/WorldViewService.cjs:106](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L106>) · MethodDeclaration · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
-Returns a one-hop metadata-only page for an admitted member. No neighbor knowledge, private Identity, engine work or onward traversal is requested.
+Returns a one-hop metadata-only page for an admitted member. No neighbor knowledge, private Identity or onward traversal is requested.
 
 Purpose evidence: jsdoc.
 

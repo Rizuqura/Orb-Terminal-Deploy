@@ -12,19 +12,19 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 - [safeId](<request-logger.cjs.md#s-7186209f4d812e5a>) (ArrowFunction)
 - [safeModel](<request-logger.cjs.md#s-e0eb5e0ffa043be6>) (ArrowFunction)
 - [safeMetadata](<request-logger.cjs.md#s-8937535c0ab1e096>) (FunctionDeclaration)
-- [safeMetadata.&lt;anonymous@199:46&gt;](<request-logger.cjs.md#s-2f147785b635f2cb>) (ArrowFunction)
-- [createRequestLogger](<request-logger.cjs.md#s-89285dde7beb1d3d>) (FunctionDeclaration)
+- [safeMetadata.&lt;anonymous@198:46&gt;](<request-logger.cjs.md#s-8a9eeeff0bd0e034>) (ArrowFunction)
+- [createRequestLogger](<request-logger.cjs.md#s-ca0d8e919fc5fc16>) (FunctionDeclaration)
+- [createRequestLogger.&lt;anonymous@219:11&gt;](<request-logger.cjs.md#s-bfbe19cdfac3da25>) (ArrowFunction)
 - [createRequestLogger.&lt;anonymous@220:11&gt;](<request-logger.cjs.md#s-d9da64cad70aa637>) (ArrowFunction)
-- [createRequestLogger.&lt;anonymous@221:11&gt;](<request-logger.cjs.md#s-64963e94ceeb7064>) (ArrowFunction)
-- [createRequestLogger.step](<request-logger.cjs.md#s-df941bb721a8b61b>) (ArrowFunction)
-- [createRequestLogger.update](<request-logger.cjs.md#s-41b77d43bf954fdc>) (MethodDeclaration)
-- [createRequestLogger.fail](<request-logger.cjs.md#s-e2946f01c8911e73>) (MethodDeclaration)
-- [createRequestLogger.waiting](<request-logger.cjs.md#s-653c2354d3068d1f>) (MethodDeclaration)
-- [createRequestLogger.waiting.&lt;anonymous@288:31&gt;](<request-logger.cjs.md#s-4ab52d5b20217be9>) (ArrowFunction)
-- [createRequestLogger.waiting.&lt;anonymous@289:38&gt;](<request-logger.cjs.md#s-5b96ab47a9f76428>) (ArrowFunction)
-- [createRequestLogger.waiting.&lt;anonymous@291:9&gt;](<request-logger.cjs.md#s-2e945bf2e1ee4428>) (ArrowFunction)
-- [createRequestLogger.waiting.&lt;anonymous@297:14&gt;](<request-logger.cjs.md#s-c2a94eb9b9d4e5ac>) (ArrowFunction)
-- [createRequestLogger.finish](<request-logger.cjs.md#s-031839477c1aee68>) (MethodDeclaration)
+- [createRequestLogger.step](<request-logger.cjs.md#s-3104f80455eed712>) (ArrowFunction)
+- [createRequestLogger.update](<request-logger.cjs.md#s-03c8e366b750b3fb>) (MethodDeclaration)
+- [createRequestLogger.fail](<request-logger.cjs.md#s-fbcdc5b58ef549a3>) (MethodDeclaration)
+- [createRequestLogger.waiting](<request-logger.cjs.md#s-fb456d58a2bfcf15>) (MethodDeclaration)
+- [createRequestLogger.waiting.&lt;anonymous@287:31&gt;](<request-logger.cjs.md#s-351671452bb1acf1>) (ArrowFunction)
+- [createRequestLogger.waiting.&lt;anonymous@288:38&gt;](<request-logger.cjs.md#s-ac2df446f8e45675>) (ArrowFunction)
+- [createRequestLogger.waiting.&lt;anonymous@290:9&gt;](<request-logger.cjs.md#s-b9bc99722e9eb8d6>) (ArrowFunction)
+- [createRequestLogger.waiting.&lt;anonymous@296:14&gt;](<request-logger.cjs.md#s-07f079d867c71014>) (ArrowFunction)
+- [createRequestLogger.finish](<request-logger.cjs.md#s-9abd1551bbd1c166>) (MethodDeclaration)
 
 <a id="s-dd0f270d673049dd"></a>
 
@@ -150,9 +150,9 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [createRequestLogger](<request-logger.cjs.md#s-89285dde7beb1d3d>) — [electron/ai/request-logger.cjs:227](<../../../../../../electron/ai/request-logger.cjs#L227>)
-- [createRequestLogger](<request-logger.cjs.md#s-89285dde7beb1d3d>) — [electron/ai/request-logger.cjs:228](<../../../../../../electron/ai/request-logger.cjs#L228>)
-- [createRequestLogger.update](<request-logger.cjs.md#s-41b77d43bf954fdc>) — [electron/ai/request-logger.cjs:277](<../../../../../../electron/ai/request-logger.cjs#L277>)
+- [createRequestLogger](<request-logger.cjs.md#s-ca0d8e919fc5fc16>) — [electron/ai/request-logger.cjs:226](<../../../../../../electron/ai/request-logger.cjs#L226>)
+- [createRequestLogger](<request-logger.cjs.md#s-ca0d8e919fc5fc16>) — [electron/ai/request-logger.cjs:227](<../../../../../../electron/ai/request-logger.cjs#L227>)
+- [createRequestLogger.update](<request-logger.cjs.md#s-03c8e366b750b3fb>) — [electron/ai/request-logger.cjs:276](<../../../../../../electron/ai/request-logger.cjs#L276>)
 
 Unresolved / external call sites: 2.
 
@@ -224,9 +224,9 @@ Returns: {} (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [createRequestLogger](<request-logger.cjs.md#s-89285dde7beb1d3d>) — [electron/ai/request-logger.cjs:230](<../../../../../../electron/ai/request-logger.cjs#L230>)
-- [createRequestLogger.step](<request-logger.cjs.md#s-df941bb721a8b61b>) — [electron/ai/request-logger.cjs:239](<../../../../../../electron/ai/request-logger.cjs#L239>)
-- [createRequestLogger.update](<request-logger.cjs.md#s-41b77d43bf954fdc>) — [electron/ai/request-logger.cjs:278](<../../../../../../electron/ai/request-logger.cjs#L278>)
+- [createRequestLogger](<request-logger.cjs.md#s-ca0d8e919fc5fc16>) — [electron/ai/request-logger.cjs:229](<../../../../../../electron/ai/request-logger.cjs#L229>)
+- [createRequestLogger.step](<request-logger.cjs.md#s-3104f80455eed712>) — [electron/ai/request-logger.cjs:238](<../../../../../../electron/ai/request-logger.cjs#L238>)
+- [createRequestLogger.update](<request-logger.cjs.md#s-03c8e366b750b3fb>) — [electron/ai/request-logger.cjs:277](<../../../../../../electron/ai/request-logger.cjs#L277>)
 
 Unresolved / external call sites: 16.
 
@@ -244,11 +244,11 @@ Unresolved / external call sites: 16.
 
 - [electron/ai/request-logger.test.cjs:3](<../../../../../../electron/ai/request-logger.test.cjs#L3>) — file-import-only; coverage not established.
 
-<a id="s-2f147785b635f2cb"></a>
+<a id="s-8a9eeeff0bd0e034"></a>
 
-## safeMetadata.&lt;anonymous@199:46&gt;
+## safeMetadata.&lt;anonymous@198:46&gt;
 
-[electron/ai/request-logger.cjs:199](<../../../../../../electron/ai/request-logger.cjs#L199>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/request-logger.cjs:198](<../../../../../../electron/ai/request-logger.cjs#L198>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -272,17 +272,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- categories.has — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:199](<../../../../../../electron/ai/request-logger.cjs#L199>)
+- categories.has — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:198](<../../../../../../electron/ai/request-logger.cjs#L198>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/request-logger.test.cjs:3](<../../../../../../electron/ai/request-logger.test.cjs#L3>) — file-import-only; coverage not established.
 
-<a id="s-89285dde7beb1d3d"></a>
+<a id="s-ca0d8e919fc5fc16"></a>
 
 ## createRequestLogger
 
-[electron/ai/request-logger.cjs:214](<../../../../../../electron/ai/request-logger.cjs#L214>) · FunctionDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/request-logger.cjs:213](<../../../../../../electron/ai/request-logger.cjs#L213>) · FunctionDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 One shared logger per IPC request, through admission, provider and dispatch. An injected writer/clock supports deterministic privacy and failure tests.
 
@@ -300,9 +300,9 @@ Returns: { step: (stage: any, metadata?: {}, status?: string) =&gt; void; update
 
 **Calls (statically resolved):**
 
+- [safeId](<request-logger.cjs.md#s-7186209f4d812e5a>) — [electron/ai/request-logger.cjs:226](<../../../../../../electron/ai/request-logger.cjs#L226>)
 - [safeId](<request-logger.cjs.md#s-7186209f4d812e5a>) — [electron/ai/request-logger.cjs:227](<../../../../../../electron/ai/request-logger.cjs#L227>)
-- [safeId](<request-logger.cjs.md#s-7186209f4d812e5a>) — [electron/ai/request-logger.cjs:228](<../../../../../../electron/ai/request-logger.cjs#L228>)
-- [safeMetadata](<request-logger.cjs.md#s-8937535c0ab1e096>) — [electron/ai/request-logger.cjs:230](<../../../../../../electron/ai/request-logger.cjs#L230>)
+- [safeMetadata](<request-logger.cjs.md#s-8937535c0ab1e096>) — [electron/ai/request-logger.cjs:229](<../../../../../../electron/ai/request-logger.cjs#L229>)
 
 **Called by (statically resolved):**
 
@@ -310,27 +310,27 @@ Returns: { step: (stage: any, metadata?: {}, status?: string) =&gt; void; update
 
 Unresolved / external call sites: 4.
 
-- clock — signature-only-candidate; [electron/ai/request-logger.cjs:225](<../../../../../../electron/ai/request-logger.cjs#L225>)
-- randomUUID — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:227](<../../../../../../electron/ai/request-logger.cjs#L227>)
+- clock — signature-only-candidate; [electron/ai/request-logger.cjs:224](<../../../../../../electron/ai/request-logger.cjs#L224>)
+- randomUUID — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:226](<../../../../../../electron/ai/request-logger.cjs#L226>)
+- Set — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:234](<../../../../../../electron/ai/request-logger.cjs#L234>)
 - Set — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:235](<../../../../../../electron/ai/request-logger.cjs#L235>)
-- Set — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:236](<../../../../../../electron/ai/request-logger.cjs#L236>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/request-logger.test.cjs:18](<../../../../../../electron/ai/request-logger.test.cjs#L18>) — static-call-site; coverage not established.
 - [electron/ai/request-logger.test.cjs:3](<../../../../../../electron/ai/request-logger.test.cjs#L3>) — file-import-only; coverage not established.
 
-<a id="s-d9da64cad70aa637"></a>
+<a id="s-bfbe19cdfac3da25"></a>
 
-## createRequestLogger.&lt;anonymous@220:11&gt;
+## createRequestLogger.&lt;anonymous@219:11&gt;
 
-[electron/ai/request-logger.cjs:220](<../../../../../../electron/ai/request-logger.cjs#L220>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/request-logger.cjs:219](<../../../../../../electron/ai/request-logger.cjs#L219>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [createRequestLogger](<request-logger.cjs.md#s-89285dde7beb1d3d>).
+Lexical owner: [createRequestLogger](<request-logger.cjs.md#s-ca0d8e919fc5fc16>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -348,23 +348,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- process.stdout?.write — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:220](<../../../../../../electron/ai/request-logger.cjs#L220>)
+- process.stdout?.write — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:219](<../../../../../../electron/ai/request-logger.cjs#L219>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/request-logger.test.cjs:3](<../../../../../../electron/ai/request-logger.test.cjs#L3>) — file-import-only; coverage not established.
 
-<a id="s-64963e94ceeb7064"></a>
+<a id="s-d9da64cad70aa637"></a>
 
-## createRequestLogger.&lt;anonymous@221:11&gt;
+## createRequestLogger.&lt;anonymous@220:11&gt;
 
-[electron/ai/request-logger.cjs:221](<../../../../../../electron/ai/request-logger.cjs#L221>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/request-logger.cjs:220](<../../../../../../electron/ai/request-logger.cjs#L220>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [createRequestLogger](<request-logger.cjs.md#s-89285dde7beb1d3d>).
+Lexical owner: [createRequestLogger](<request-logger.cjs.md#s-ca0d8e919fc5fc16>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -382,23 +382,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- performance.now — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:221](<../../../../../../electron/ai/request-logger.cjs#L221>)
+- performance.now — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:220](<../../../../../../electron/ai/request-logger.cjs#L220>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/request-logger.test.cjs:3](<../../../../../../electron/ai/request-logger.test.cjs#L3>) — file-import-only; coverage not established.
 
-<a id="s-df941bb721a8b61b"></a>
+<a id="s-3104f80455eed712"></a>
 
 ## createRequestLogger.step
 
-[electron/ai/request-logger.cjs:237](<../../../../../../electron/ai/request-logger.cjs#L237>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/request-logger.cjs:236](<../../../../../../electron/ai/request-logger.cjs#L236>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [createRequestLogger](<request-logger.cjs.md#s-89285dde7beb1d3d>).
+Lexical owner: [createRequestLogger](<request-logger.cjs.md#s-ca0d8e919fc5fc16>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -410,42 +410,42 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [safeMetadata](<request-logger.cjs.md#s-8937535c0ab1e096>) — [electron/ai/request-logger.cjs:239](<../../../../../../electron/ai/request-logger.cjs#L239>)
+- [safeMetadata](<request-logger.cjs.md#s-8937535c0ab1e096>) — [electron/ai/request-logger.cjs:238](<../../../../../../electron/ai/request-logger.cjs#L238>)
 
 **Called by (statically resolved):**
 
-- [createRequestLogger.fail](<request-logger.cjs.md#s-e2946f01c8911e73>) — [electron/ai/request-logger.cjs:282](<../../../../../../electron/ai/request-logger.cjs#L282>)
-- [createRequestLogger.waiting.&lt;anonymous@291:9&gt;](<request-logger.cjs.md#s-2e945bf2e1ee4428>) — [electron/ai/request-logger.cjs:292](<../../../../../../electron/ai/request-logger.cjs#L292>)
-- [createRequestLogger.finish](<request-logger.cjs.md#s-031839477c1aee68>) — [electron/ai/request-logger.cjs:304](<../../../../../../electron/ai/request-logger.cjs#L304>)
-- [createRequestLogger.finish](<request-logger.cjs.md#s-031839477c1aee68>) — [electron/ai/request-logger.cjs:305](<../../../../../../electron/ai/request-logger.cjs#L305>)
+- [createRequestLogger.fail](<request-logger.cjs.md#s-fbcdc5b58ef549a3>) — [electron/ai/request-logger.cjs:281](<../../../../../../electron/ai/request-logger.cjs#L281>)
+- [createRequestLogger.waiting.&lt;anonymous@290:9&gt;](<request-logger.cjs.md#s-b9bc99722e9eb8d6>) — [electron/ai/request-logger.cjs:291](<../../../../../../electron/ai/request-logger.cjs#L291>)
+- [createRequestLogger.finish](<request-logger.cjs.md#s-9abd1551bbd1c166>) — [electron/ai/request-logger.cjs:303](<../../../../../../electron/ai/request-logger.cjs#L303>)
+- [createRequestLogger.finish](<request-logger.cjs.md#s-9abd1551bbd1c166>) — [electron/ai/request-logger.cjs:304](<../../../../../../electron/ai/request-logger.cjs#L304>)
 
 Unresolved / external call sites: 15.
 
-- stages.has — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:238](<../../../../../../electron/ai/request-logger.cjs#L238>)
-- &#91;"FIRST_CONTENT_RECEIVED", "REASONING_STARTED"&#93;.includes — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:240](<../../../../../../electron/ai/request-logger.cjs#L240>)
-- firstEvents.has — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:242](<../../../../../../electron/ai/request-logger.cjs#L242>)
-- firstEvents.add — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:243](<../../../../../../electron/ai/request-logger.cjs#L243>)
-- &#91;"REQUEST_FAILED", "REQUEST_COMPLETED"&#93;.includes — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:245](<../../../../../../electron/ai/request-logger.cjs#L245>)
-- &#91;"ok", "error", "waiting", "cancelled", "skipped"&#93;.includes — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:247](<../../../../../../electron/ai/request-logger.cjs#L247>)
-- write — signature-only-candidate; [electron/ai/request-logger.cjs:257](<../../../../../../electron/ai/request-logger.cjs#L257>)
-- JSON.stringify — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:259](<../../../../../../electron/ai/request-logger.cjs#L259>)
+- stages.has — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:237](<../../../../../../electron/ai/request-logger.cjs#L237>)
+- &#91;"FIRST_CONTENT_RECEIVED", "REASONING_STARTED"&#93;.includes — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:239](<../../../../../../electron/ai/request-logger.cjs#L239>)
+- firstEvents.has — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:241](<../../../../../../electron/ai/request-logger.cjs#L241>)
+- firstEvents.add — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:242](<../../../../../../electron/ai/request-logger.cjs#L242>)
+- &#91;"REQUEST_FAILED", "REQUEST_COMPLETED"&#93;.includes — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:244](<../../../../../../electron/ai/request-logger.cjs#L244>)
+- &#91;"ok", "error", "waiting", "cancelled", "skipped"&#93;.includes — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:246](<../../../../../../electron/ai/request-logger.cjs#L246>)
+- write — signature-only-candidate; [electron/ai/request-logger.cjs:256](<../../../../../../electron/ai/request-logger.cjs#L256>)
+- JSON.stringify — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:258](<../../../../../../electron/ai/request-logger.cjs#L258>)
 - 7 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/request-logger.test.cjs:3](<../../../../../../electron/ai/request-logger.test.cjs#L3>) — file-import-only; coverage not established.
 
-<a id="s-41b77d43bf954fdc"></a>
+<a id="s-03c8e366b750b3fb"></a>
 
 ## createRequestLogger.update
 
-[electron/ai/request-logger.cjs:276](<../../../../../../electron/ai/request-logger.cjs#L276>) · MethodDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/request-logger.cjs:275](<../../../../../../electron/ai/request-logger.cjs#L275>) · MethodDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [createRequestLogger](<request-logger.cjs.md#s-89285dde7beb1d3d>).
+Lexical owner: [createRequestLogger](<request-logger.cjs.md#s-ca0d8e919fc5fc16>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -455,8 +455,8 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [safeId](<request-logger.cjs.md#s-7186209f4d812e5a>) — [electron/ai/request-logger.cjs:277](<../../../../../../electron/ai/request-logger.cjs#L277>)
-- [safeMetadata](<request-logger.cjs.md#s-8937535c0ab1e096>) — [electron/ai/request-logger.cjs:278](<../../../../../../electron/ai/request-logger.cjs#L278>)
+- [safeId](<request-logger.cjs.md#s-7186209f4d812e5a>) — [electron/ai/request-logger.cjs:276](<../../../../../../electron/ai/request-logger.cjs#L276>)
+- [safeMetadata](<request-logger.cjs.md#s-8937535c0ab1e096>) — [electron/ai/request-logger.cjs:277](<../../../../../../electron/ai/request-logger.cjs#L277>)
 
 **Called by (statically resolved):**
 
@@ -472,17 +472,17 @@ Unresolved / external call sites: 0.
 - [electron/ai/request-logger.test.cjs:164](<../../../../../../electron/ai/request-logger.test.cjs#L164>) — static-call-site; coverage not established.
 - [electron/ai/request-logger.test.cjs:3](<../../../../../../electron/ai/request-logger.test.cjs#L3>) — file-import-only; coverage not established.
 
-<a id="s-e2946f01c8911e73"></a>
+<a id="s-fbcdc5b58ef549a3"></a>
 
 ## createRequestLogger.fail
 
-[electron/ai/request-logger.cjs:280](<../../../../../../electron/ai/request-logger.cjs#L280>) · MethodDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/request-logger.cjs:279](<../../../../../../electron/ai/request-logger.cjs#L279>) · MethodDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [createRequestLogger](<request-logger.cjs.md#s-89285dde7beb1d3d>).
+Lexical owner: [createRequestLogger](<request-logger.cjs.md#s-ca0d8e919fc5fc16>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -493,11 +493,11 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [createRequestLogger.step](<request-logger.cjs.md#s-df941bb721a8b61b>) — [electron/ai/request-logger.cjs:282](<../../../../../../electron/ai/request-logger.cjs#L282>)
+- [createRequestLogger.step](<request-logger.cjs.md#s-3104f80455eed712>) — [electron/ai/request-logger.cjs:281](<../../../../../../electron/ai/request-logger.cjs#L281>)
 
 **Called by (statically resolved):**
 
-- [registerAiIpc.handle.&lt;anonymous@91:34&gt;](<ipc.cjs.md#s-06103fd7a645f420>) — [electron/ai/ipc.cjs:144](<../../../../../../electron/ai/ipc.cjs#L144>)
+- [registerAiIpc.handle.&lt;anonymous@89:34&gt;](<ipc.cjs.md#s-d7ec1927378eee90>) — [electron/ai/ipc.cjs:142](<../../../../../../electron/ai/ipc.cjs#L142>)
 - [&lt;anonymous@33:104&gt;](<request-logger.test.cjs.md#s-93f6c76d2b7b6b91>) — [electron/ai/request-logger.test.cjs:48](<../../../../../../electron/ai/request-logger.test.cjs#L48>)
 - [&lt;anonymous@92:99&gt;](<request-logger.test.cjs.md#s-c293f14357799987>) — [electron/ai/request-logger.test.cjs:101](<../../../../../../electron/ai/request-logger.test.cjs#L101>)
 
@@ -510,17 +510,17 @@ Unresolved / external call sites: 0.
 - [electron/ai/request-logger.test.cjs:101](<../../../../../../electron/ai/request-logger.test.cjs#L101>) — static-call-site; coverage not established.
 - [electron/ai/request-logger.test.cjs:3](<../../../../../../electron/ai/request-logger.test.cjs#L3>) — file-import-only; coverage not established.
 
-<a id="s-653c2354d3068d1f"></a>
+<a id="s-fb456d58a2bfcf15"></a>
 
 ## createRequestLogger.waiting
 
-[electron/ai/request-logger.cjs:288](<../../../../../../electron/ai/request-logger.cjs#L288>) · MethodDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/request-logger.cjs:287](<../../../../../../electron/ai/request-logger.cjs#L287>) · MethodDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [createRequestLogger](<request-logger.cjs.md#s-89285dde7beb1d3d>).
+Lexical owner: [createRequestLogger](<request-logger.cjs.md#s-ca0d8e919fc5fc16>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -539,25 +539,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 3.
 
-- setInterval — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:290](<../../../../../../electron/ai/request-logger.cjs#L290>)
-- timer.unref — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:295](<../../../../../../electron/ai/request-logger.cjs#L295>)
-- timers.add — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:296](<../../../../../../electron/ai/request-logger.cjs#L296>)
+- setInterval — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:289](<../../../../../../electron/ai/request-logger.cjs#L289>)
+- timer.unref — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:294](<../../../../../../electron/ai/request-logger.cjs#L294>)
+- timers.add — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:295](<../../../../../../electron/ai/request-logger.cjs#L295>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/request-logger.test.cjs:3](<../../../../../../electron/ai/request-logger.test.cjs#L3>) — file-import-only; coverage not established.
 
-<a id="s-4ab52d5b20217be9"></a>
+<a id="s-351671452bb1acf1"></a>
 
-## createRequestLogger.waiting.&lt;anonymous@288:31&gt;
+## createRequestLogger.waiting.&lt;anonymous@287:31&gt;
 
-[electron/ai/request-logger.cjs:288](<../../../../../../electron/ai/request-logger.cjs#L288>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/request-logger.cjs:287](<../../../../../../electron/ai/request-logger.cjs#L287>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [createRequestLogger.waiting](<request-logger.cjs.md#s-653c2354d3068d1f>).
+Lexical owner: [createRequestLogger.waiting](<request-logger.cjs.md#s-fb456d58a2bfcf15>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -580,17 +580,17 @@ Unresolved / external call sites: 0.
 
 - [electron/ai/request-logger.test.cjs:3](<../../../../../../electron/ai/request-logger.test.cjs#L3>) — file-import-only; coverage not established.
 
-<a id="s-5b96ab47a9f76428"></a>
+<a id="s-ac2df446f8e45675"></a>
 
-## createRequestLogger.waiting.&lt;anonymous@289:38&gt;
+## createRequestLogger.waiting.&lt;anonymous@288:38&gt;
 
-[electron/ai/request-logger.cjs:289](<../../../../../../electron/ai/request-logger.cjs#L289>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/request-logger.cjs:288](<../../../../../../electron/ai/request-logger.cjs#L288>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [createRequestLogger.waiting](<request-logger.cjs.md#s-653c2354d3068d1f>).
+Lexical owner: [createRequestLogger.waiting](<request-logger.cjs.md#s-fb456d58a2bfcf15>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -613,17 +613,17 @@ Unresolved / external call sites: 0.
 
 - [electron/ai/request-logger.test.cjs:3](<../../../../../../electron/ai/request-logger.test.cjs#L3>) — file-import-only; coverage not established.
 
-<a id="s-2e945bf2e1ee4428"></a>
+<a id="s-b9bc99722e9eb8d6"></a>
 
-## createRequestLogger.waiting.&lt;anonymous@291:9&gt;
+## createRequestLogger.waiting.&lt;anonymous@290:9&gt;
 
-[electron/ai/request-logger.cjs:291](<../../../../../../electron/ai/request-logger.cjs#L291>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/request-logger.cjs:290](<../../../../../../electron/ai/request-logger.cjs#L290>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [createRequestLogger.waiting](<request-logger.cjs.md#s-653c2354d3068d1f>).
+Lexical owner: [createRequestLogger.waiting](<request-logger.cjs.md#s-fb456d58a2bfcf15>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -633,7 +633,7 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [createRequestLogger.step](<request-logger.cjs.md#s-df941bb721a8b61b>) — [electron/ai/request-logger.cjs:292](<../../../../../../electron/ai/request-logger.cjs#L292>)
+- [createRequestLogger.step](<request-logger.cjs.md#s-3104f80455eed712>) — [electron/ai/request-logger.cjs:291](<../../../../../../electron/ai/request-logger.cjs#L291>)
 
 **Called by (statically resolved):**
 
@@ -641,23 +641,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- state — signature-only-candidate; [electron/ai/request-logger.cjs:292](<../../../../../../electron/ai/request-logger.cjs#L292>)
+- state — signature-only-candidate; [electron/ai/request-logger.cjs:291](<../../../../../../electron/ai/request-logger.cjs#L291>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/request-logger.test.cjs:3](<../../../../../../electron/ai/request-logger.test.cjs#L3>) — file-import-only; coverage not established.
 
-<a id="s-c2a94eb9b9d4e5ac"></a>
+<a id="s-07f079d867c71014"></a>
 
-## createRequestLogger.waiting.&lt;anonymous@297:14&gt;
+## createRequestLogger.waiting.&lt;anonymous@296:14&gt;
 
-[electron/ai/request-logger.cjs:297](<../../../../../../electron/ai/request-logger.cjs#L297>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/request-logger.cjs:296](<../../../../../../electron/ai/request-logger.cjs#L296>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [createRequestLogger.waiting](<request-logger.cjs.md#s-653c2354d3068d1f>).
+Lexical owner: [createRequestLogger.waiting](<request-logger.cjs.md#s-fb456d58a2bfcf15>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -675,24 +675,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- clearInterval — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:298](<../../../../../../electron/ai/request-logger.cjs#L298>)
-- timers.delete — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:299](<../../../../../../electron/ai/request-logger.cjs#L299>)
+- clearInterval — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:297](<../../../../../../electron/ai/request-logger.cjs#L297>)
+- timers.delete — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:298](<../../../../../../electron/ai/request-logger.cjs#L298>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/request-logger.test.cjs:3](<../../../../../../electron/ai/request-logger.test.cjs#L3>) — file-import-only; coverage not established.
 
-<a id="s-031839477c1aee68"></a>
+<a id="s-9abd1551bbd1c166"></a>
 
 ## createRequestLogger.finish
 
-[electron/ai/request-logger.cjs:302](<../../../../../../electron/ai/request-logger.cjs#L302>) · MethodDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/request-logger.cjs:301](<../../../../../../electron/ai/request-logger.cjs#L301>) · MethodDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [createRequestLogger](<request-logger.cjs.md#s-89285dde7beb1d3d>).
+Lexical owner: [createRequestLogger](<request-logger.cjs.md#s-ca0d8e919fc5fc16>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -703,13 +703,13 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [createRequestLogger.step](<request-logger.cjs.md#s-df941bb721a8b61b>) — [electron/ai/request-logger.cjs:304](<../../../../../../electron/ai/request-logger.cjs#L304>)
-- [createRequestLogger.step](<request-logger.cjs.md#s-df941bb721a8b61b>) — [electron/ai/request-logger.cjs:305](<../../../../../../electron/ai/request-logger.cjs#L305>)
+- [createRequestLogger.step](<request-logger.cjs.md#s-3104f80455eed712>) — [electron/ai/request-logger.cjs:303](<../../../../../../electron/ai/request-logger.cjs#L303>)
+- [createRequestLogger.step](<request-logger.cjs.md#s-3104f80455eed712>) — [electron/ai/request-logger.cjs:304](<../../../../../../electron/ai/request-logger.cjs#L304>)
 
 **Called by (statically resolved):**
 
-- [registerAiIpc.handle.&lt;anonymous@91:34&gt;](<ipc.cjs.md#s-06103fd7a645f420>) — [electron/ai/ipc.cjs:141](<../../../../../../electron/ai/ipc.cjs#L141>)
-- [registerAiIpc.handle.&lt;anonymous@91:34&gt;](<ipc.cjs.md#s-06103fd7a645f420>) — [electron/ai/ipc.cjs:145](<../../../../../../electron/ai/ipc.cjs#L145>)
+- [registerAiIpc.handle.&lt;anonymous@89:34&gt;](<ipc.cjs.md#s-d7ec1927378eee90>) — [electron/ai/ipc.cjs:139](<../../../../../../electron/ai/ipc.cjs#L139>)
+- [registerAiIpc.handle.&lt;anonymous@89:34&gt;](<ipc.cjs.md#s-d7ec1927378eee90>) — [electron/ai/ipc.cjs:143](<../../../../../../electron/ai/ipc.cjs#L143>)
 - [&lt;anonymous@33:104&gt;](<request-logger.test.cjs.md#s-93f6c76d2b7b6b91>) — [electron/ai/request-logger.test.cjs:51](<../../../../../../electron/ai/request-logger.test.cjs#L51>)
 - [&lt;anonymous@63:71&gt;](<request-logger.test.cjs.md#s-bdf938808bed6d11>) — [electron/ai/request-logger.test.cjs:66](<../../../../../../electron/ai/request-logger.test.cjs#L66>)
 - [&lt;anonymous@92:99&gt;](<request-logger.test.cjs.md#s-c293f14357799987>) — [electron/ai/request-logger.test.cjs:102](<../../../../../../electron/ai/request-logger.test.cjs#L102>)
@@ -717,8 +717,8 @@ Returns: void (compiler-inferred). Implementation present.
 
 Unresolved / external call sites: 2.
 
-- clearInterval — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:314](<../../../../../../electron/ai/request-logger.cjs#L314>)
-- timers.clear — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:315](<../../../../../../electron/ai/request-logger.cjs#L315>)
+- clearInterval — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:313](<../../../../../../electron/ai/request-logger.cjs#L313>)
+- timers.clear — external-or-dynamic-dispatch; [electron/ai/request-logger.cjs:314](<../../../../../../electron/ai/request-logger.cjs#L314>)
 
 **Related tests / acceptance harnesses:**
 

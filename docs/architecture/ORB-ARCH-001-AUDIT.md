@@ -1,5 +1,7 @@
 # ORB-ARCH-001 architecture audit
 
+> **Historical audit, superseded 29 November 2026:** this audit described the pre-retirement Engine package system. Its package-registry and provider execution findings no longer describe the current repository. See [the Engine retirement decision](../decisions/ORB-ENG-RETIREMENT-2026-11-29.md) and the current [architecture overview](README.md).
+
 **Date:** 23 November 2026, Asia/Jakarta
 
 **Contract:** `AGENTS.md`, ORB-ARCH-001 v0.1.0

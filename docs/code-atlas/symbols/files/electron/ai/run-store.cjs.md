@@ -14,18 +14,18 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 - [validateSource](<run-store.cjs.md#s-68ee11c53d343d45>) (FunctionDeclaration)
 - [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) (FunctionDeclaration)
 - [validateRunRecord.&lt;anonymous@102:45&gt;](<run-store.cjs.md#s-e733f47499a1357d>) (ArrowFunction)
-- [validateRunRecord.&lt;anonymous@225:7&gt;](<run-store.cjs.md#s-020e36d18ff224e2>) (ArrowFunction)
-- [validateRunRecord.&lt;anonymous@258:9&gt;](<run-store.cjs.md#s-68b1c0ae1b3c2b89>) (ArrowFunction)
-- [validateRunRecord.&lt;anonymous@298:50&gt;](<run-store.cjs.md#s-1f3851bb2ef435ea>) (ArrowFunction)
-- [validateRunRecord.&lt;anonymous@301:56&gt;](<run-store.cjs.md#s-0d7b06188ddbe91b>) (ArrowFunction)
-- [runPath](<run-store.cjs.md#s-0a5612351c581798>) (FunctionDeclaration)
-- [createModelRun](<run-store.cjs.md#s-0abf05c0db6341b7>) (FunctionDeclaration)
-- [createModelRun.&lt;anonymous@357:51&gt;](<run-store.cjs.md#s-36e2fea28364449a>) (ArrowFunction)
-- [readModelRun](<run-store.cjs.md#s-260afe334a71b9ae>) (FunctionDeclaration)
-- [listModelRuns](<run-store.cjs.md#s-4c5761eaea31276f>) (FunctionDeclaration)
-- [listModelRuns.&lt;anonymous@396:13&gt;](<run-store.cjs.md#s-800af755311f91de>) (ArrowFunction)
-- [listModelRuns.&lt;anonymous@397:11&gt;](<run-store.cjs.md#s-856b09de3d4b347b>) (ArrowFunction)
-- [listModelRuns.&lt;anonymous@400:5&gt;](<run-store.cjs.md#s-3ab831117a1d7b10>) (ArrowFunction)
+- [validateRunRecord.&lt;anonymous@192:7&gt;](<run-store.cjs.md#s-7b83c881bb4fcd4d>) (ArrowFunction)
+- [validateRunRecord.&lt;anonymous@225:9&gt;](<run-store.cjs.md#s-c576e7c42b04d343>) (ArrowFunction)
+- [validateRunRecord.&lt;anonymous@265:50&gt;](<run-store.cjs.md#s-7a529b2ed663a222>) (ArrowFunction)
+- [validateRunRecord.&lt;anonymous@268:56&gt;](<run-store.cjs.md#s-6906e998eda25deb>) (ArrowFunction)
+- [runPath](<run-store.cjs.md#s-120ed983b156fc87>) (FunctionDeclaration)
+- [createModelRun](<run-store.cjs.md#s-a3b34d1f7c7ffa08>) (FunctionDeclaration)
+- [createModelRun.&lt;anonymous@324:51&gt;](<run-store.cjs.md#s-e1d7a6fcf7f884f3>) (ArrowFunction)
+- [readModelRun](<run-store.cjs.md#s-75a890877dc85513>) (FunctionDeclaration)
+- [listModelRuns](<run-store.cjs.md#s-a86530240ff2b311>) (FunctionDeclaration)
+- [listModelRuns.&lt;anonymous@363:13&gt;](<run-store.cjs.md#s-a535d0c96def1be8>) (ArrowFunction)
+- [listModelRuns.&lt;anonymous@364:11&gt;](<run-store.cjs.md#s-3ae9c1243bb9f85a>) (ArrowFunction)
+- [listModelRuns.&lt;anonymous@367:5&gt;](<run-store.cjs.md#s-f97a6cc6a3487ecc>) (ArrowFunction)
 
 <a id="s-bb384cdf10526916"></a>
 
@@ -116,10 +116,10 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [runPath](<run-store.cjs.md#s-0a5612351c581798>) — [electron/ai/run-store.cjs:314](<../../../../../../electron/ai/run-store.cjs#L314>)
-- [createModelRun](<run-store.cjs.md#s-0abf05c0db6341b7>) — [electron/ai/run-store.cjs:319](<../../../../../../electron/ai/run-store.cjs#L319>)
-- [readModelRun](<run-store.cjs.md#s-260afe334a71b9ae>) — [electron/ai/run-store.cjs:363](<../../../../../../electron/ai/run-store.cjs#L363>)
-- [listModelRuns](<run-store.cjs.md#s-4c5761eaea31276f>) — [electron/ai/run-store.cjs:387](<../../../../../../electron/ai/run-store.cjs#L387>)
+- [runPath](<run-store.cjs.md#s-120ed983b156fc87>) — [electron/ai/run-store.cjs:281](<../../../../../../electron/ai/run-store.cjs#L281>)
+- [createModelRun](<run-store.cjs.md#s-a3b34d1f7c7ffa08>) — [electron/ai/run-store.cjs:286](<../../../../../../electron/ai/run-store.cjs#L286>)
+- [readModelRun](<run-store.cjs.md#s-75a890877dc85513>) — [electron/ai/run-store.cjs:330](<../../../../../../electron/ai/run-store.cjs#L330>)
+- [listModelRuns](<run-store.cjs.md#s-a86530240ff2b311>) — [electron/ai/run-store.cjs:354](<../../../../../../electron/ai/run-store.cjs#L354>)
 
 Unresolved / external call sites: 2.
 
@@ -163,23 +163,23 @@ Returns: void (compiler-inferred). Implementation present.
 - [validateSource](<run-store.cjs.md#s-68ee11c53d343d45>) — [electron/ai/run-store.cjs:59](<../../../../../../electron/ai/run-store.cjs#L59>)
 - [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:73](<../../../../../../electron/ai/run-store.cjs#L73>)
 - [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:104](<../../../../../../electron/ai/run-store.cjs#L104>)
+- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:131](<../../../../../../electron/ai/run-store.cjs#L131>)
+- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:137](<../../../../../../electron/ai/run-store.cjs#L137>)
+- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:146](<../../../../../../electron/ai/run-store.cjs#L146>)
+- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:148](<../../../../../../electron/ai/run-store.cjs#L148>)
+- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:156](<../../../../../../electron/ai/run-store.cjs#L156>)
 - [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:164](<../../../../../../electron/ai/run-store.cjs#L164>)
-- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:170](<../../../../../../electron/ai/run-store.cjs#L170>)
-- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:179](<../../../../../../electron/ai/run-store.cjs#L179>)
-- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:181](<../../../../../../electron/ai/run-store.cjs#L181>)
-- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:189](<../../../../../../electron/ai/run-store.cjs#L189>)
+- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:166](<../../../../../../electron/ai/run-store.cjs#L166>)
+- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:173](<../../../../../../electron/ai/run-store.cjs#L173>)
+- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:175](<../../../../../../electron/ai/run-store.cjs#L175>)
+- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:180](<../../../../../../electron/ai/run-store.cjs#L180>)
+- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:195](<../../../../../../electron/ai/run-store.cjs#L195>)
 - [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:197](<../../../../../../electron/ai/run-store.cjs#L197>)
-- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:199](<../../../../../../electron/ai/run-store.cjs#L199>)
-- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:206](<../../../../../../electron/ai/run-store.cjs#L206>)
-- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:208](<../../../../../../electron/ai/run-store.cjs#L208>)
-- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:213](<../../../../../../electron/ai/run-store.cjs#L213>)
-- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:228](<../../../../../../electron/ai/run-store.cjs#L228>)
-- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:230](<../../../../../../electron/ai/run-store.cjs#L230>)
-- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:243](<../../../../../../electron/ai/run-store.cjs#L243>)
-- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:250](<../../../../../../electron/ai/run-store.cjs#L250>)
-- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:264](<../../../../../../electron/ai/run-store.cjs#L264>)
-- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:270](<../../../../../../electron/ai/run-store.cjs#L270>)
-- [runPath](<run-store.cjs.md#s-0a5612351c581798>) — [electron/ai/run-store.cjs:313](<../../../../../../electron/ai/run-store.cjs#L313>)
+- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:210](<../../../../../../electron/ai/run-store.cjs#L210>)
+- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:217](<../../../../../../electron/ai/run-store.cjs#L217>)
+- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:231](<../../../../../../electron/ai/run-store.cjs#L231>)
+- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:237](<../../../../../../electron/ai/run-store.cjs#L237>)
+- [runPath](<run-store.cjs.md#s-120ed983b156fc87>) — [electron/ai/run-store.cjs:280](<../../../../../../electron/ai/run-store.cjs#L280>)
 
 Unresolved / external call sites: 0.
 
@@ -214,7 +214,7 @@ Returns: { code: any; message: any; details: any; } (compiler-inferred). Impleme
 
 **Called by (statically resolved):**
 
-- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:307](<../../../../../../electron/ai/run-store.cjs#L307>)
+- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:274](<../../../../../../electron/ai/run-store.cjs#L274>)
 
 Unresolved / external call sites: 3.
 
@@ -256,8 +256,8 @@ Returns: { sourceId: any; relativePath: any; contentHash: any; } (compiler-infer
 
 **Called by (statically resolved):**
 
-- [validateRunRecord.&lt;anonymous@298:50&gt;](<run-store.cjs.md#s-1f3851bb2ef435ea>) — [electron/ai/run-store.cjs:299](<../../../../../../electron/ai/run-store.cjs#L299>)
-- [validateRunRecord.&lt;anonymous@301:56&gt;](<run-store.cjs.md#s-0d7b06188ddbe91b>) — [electron/ai/run-store.cjs:302](<../../../../../../electron/ai/run-store.cjs#L302>)
+- [validateRunRecord.&lt;anonymous@265:50&gt;](<run-store.cjs.md#s-7a529b2ed663a222>) — [electron/ai/run-store.cjs:266](<../../../../../../electron/ai/run-store.cjs#L266>)
+- [validateRunRecord.&lt;anonymous@268:56&gt;](<run-store.cjs.md#s-6906e998eda25deb>) — [electron/ai/run-store.cjs:269](<../../../../../../electron/ai/run-store.cjs#L269>)
 
 Unresolved / external call sites: 3.
 
@@ -296,52 +296,48 @@ Returns: any (compiler-inferred). Implementation present.
 - [validateExperimentalRun](<llm-front-office/conversation-manager.cjs.md#s-ffc7705100d0fefb>) — [electron/ai/run-store.cjs:69](<../../../../../../electron/ai/run-store.cjs#L69>)
 - [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:73](<../../../../../../electron/ai/run-store.cjs#L73>)
 - [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:104](<../../../../../../electron/ai/run-store.cjs#L104>)
-- [parse](<../shared/validation.cjs.md#s-f29367528a73f24d>) — [electron/ai/run-store.cjs:115](<../../../../../../electron/ai/run-store.cjs#L115>)
-- [validateContextIdentity](<context-identity.cjs.md#s-074b8d05ecfc17f5>) — [electron/ai/run-store.cjs:134](<../../../../../../electron/ai/run-store.cjs#L134>)
-- [engineIdentity](<context-identity.cjs.md#s-aff379835792e773>) — [electron/ai/run-store.cjs:137](<../../../../../../electron/ai/run-store.cjs#L137>)
-- [validateEngineIdentity](<context-identity.cjs.md#s-711136150fa5d9a3>) — [electron/ai/run-store.cjs:141](<../../../../../../electron/ai/run-store.cjs#L141>)
-- [validateStandaloneIdentity](<context-identity.cjs.md#s-8a60b537748757f1>) — [electron/ai/run-store.cjs:146](<../../../../../../electron/ai/run-store.cjs#L146>)
-- [validateEngineIdentity](<context-identity.cjs.md#s-711136150fa5d9a3>) — [electron/ai/run-store.cjs:151](<../../../../../../electron/ai/run-store.cjs#L151>)
-- [validateContextIdentity](<context-identity.cjs.md#s-074b8d05ecfc17f5>) — [electron/ai/run-store.cjs:155](<../../../../../../electron/ai/run-store.cjs#L155>)
-- [validateSettings](<model-registry.cjs.md#s-f1f9d1092d51054a>) — [electron/ai/run-store.cjs:156](<../../../../../../electron/ai/run-store.cjs#L156>)
+- [validateContextIdentity](<context-identity.cjs.md#s-074b8d05ecfc17f5>) — [electron/ai/run-store.cjs:116](<../../../../../../electron/ai/run-store.cjs#L116>)
+- [validateStandaloneIdentity](<context-identity.cjs.md#s-44cfdee56f13e54c>) — [electron/ai/run-store.cjs:118](<../../../../../../electron/ai/run-store.cjs#L118>)
+- [validateContextIdentity](<context-identity.cjs.md#s-074b8d05ecfc17f5>) — [electron/ai/run-store.cjs:122](<../../../../../../electron/ai/run-store.cjs#L122>)
+- [validateSettings](<model-registry.cjs.md#s-f1f9d1092d51054a>) — [electron/ai/run-store.cjs:123](<../../../../../../electron/ai/run-store.cjs#L123>)
+- [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:131](<../../../../../../electron/ai/run-store.cjs#L131>)
+- [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:137](<../../../../../../electron/ai/run-store.cjs#L137>)
+- [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:146](<../../../../../../electron/ai/run-store.cjs#L146>)
+- [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:148](<../../../../../../electron/ai/run-store.cjs#L148>)
+- [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:156](<../../../../../../electron/ai/run-store.cjs#L156>)
 - [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:164](<../../../../../../electron/ai/run-store.cjs#L164>)
-- [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:170](<../../../../../../electron/ai/run-store.cjs#L170>)
-- [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:179](<../../../../../../electron/ai/run-store.cjs#L179>)
-- [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:181](<../../../../../../electron/ai/run-store.cjs#L181>)
-- [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:189](<../../../../../../electron/ai/run-store.cjs#L189>)
+- [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:166](<../../../../../../electron/ai/run-store.cjs#L166>)
+- [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:173](<../../../../../../electron/ai/run-store.cjs#L173>)
+- [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:175](<../../../../../../electron/ai/run-store.cjs#L175>)
+- [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:180](<../../../../../../electron/ai/run-store.cjs#L180>)
+- [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:195](<../../../../../../electron/ai/run-store.cjs#L195>)
 - [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:197](<../../../../../../electron/ai/run-store.cjs#L197>)
-- [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:199](<../../../../../../electron/ai/run-store.cjs#L199>)
-- [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:206](<../../../../../../electron/ai/run-store.cjs#L206>)
-- [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:208](<../../../../../../electron/ai/run-store.cjs#L208>)
-- [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:213](<../../../../../../electron/ai/run-store.cjs#L213>)
-- [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:228](<../../../../../../electron/ai/run-store.cjs#L228>)
-- [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:230](<../../../../../../electron/ai/run-store.cjs#L230>)
-- [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:243](<../../../../../../electron/ai/run-store.cjs#L243>)
-- [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:250](<../../../../../../electron/ai/run-store.cjs#L250>)
-- [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:264](<../../../../../../electron/ai/run-store.cjs#L264>)
-- [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:270](<../../../../../../electron/ai/run-store.cjs#L270>)
-- [validateError](<run-store.cjs.md#s-e6b14c2b196d5574>) — [electron/ai/run-store.cjs:307](<../../../../../../electron/ai/run-store.cjs#L307>)
+- [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:210](<../../../../../../electron/ai/run-store.cjs#L210>)
+- [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:217](<../../../../../../electron/ai/run-store.cjs#L217>)
+- [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:231](<../../../../../../electron/ai/run-store.cjs#L231>)
+- [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:237](<../../../../../../electron/ai/run-store.cjs#L237>)
+- [validateError](<run-store.cjs.md#s-e6b14c2b196d5574>) — [electron/ai/run-store.cjs:274](<../../../../../../electron/ai/run-store.cjs#L274>)
 
 **Called by (statically resolved):**
 
 - [readCompletedRun](<research-knowledge.cjs.md#s-ff24b848b76d8433>) — [electron/ai/research-knowledge.cjs:24](<../../../../../../electron/ai/research-knowledge.cjs#L24>)
-- [createModelRun](<run-store.cjs.md#s-0abf05c0db6341b7>) — [electron/ai/run-store.cjs:318](<../../../../../../electron/ai/run-store.cjs#L318>)
-- [readModelRun](<run-store.cjs.md#s-260afe334a71b9ae>) — [electron/ai/run-store.cjs:365](<../../../../../../electron/ai/run-store.cjs#L365>)
+- [createModelRun](<run-store.cjs.md#s-a3b34d1f7c7ffa08>) — [electron/ai/run-store.cjs:285](<../../../../../../electron/ai/run-store.cjs#L285>)
+- [readModelRun](<run-store.cjs.md#s-75a890877dc85513>) — [electron/ai/run-store.cjs:332](<../../../../../../electron/ai/run-store.cjs#L332>)
 - [&lt;anonymous@139:55&gt;.&lt;anonymous@141:5&gt;](<run-store.test.cjs.md#s-19801996160e59bd>) — [electron/ai/run-store.test.cjs:142](<../../../../../../electron/ai/run-store.test.cjs#L142>)
 - [&lt;anonymous@139:55&gt;.&lt;anonymous@146:5&gt;](<run-store.test.cjs.md#s-9dd78cd21486ead2>) — [electron/ai/run-store.test.cjs:146](<../../../../../../electron/ai/run-store.test.cjs#L146>)
 - [&lt;anonymous@139:55&gt;](<run-store.test.cjs.md#s-f63e55db0e0beef0>) — [electron/ai/run-store.test.cjs:149](<../../../../../../electron/ai/run-store.test.cjs#L149>)
 
-Unresolved / external call sites: 43.
+Unresolved / external call sites: 33.
 
 - require — module-loader; [electron/ai/run-store.cjs:69](<../../../../../../electron/ai/run-store.cjs#L69>)
 - Array.isArray — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:72](<../../../../../../electron/ai/run-store.cjs#L72>)
 - Set — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:74](<../../../../../../electron/ai/run-store.cjs#L74>)
 - Object.keys(value).filter — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:102](<../../../../../../electron/ai/run-store.cjs#L102>)
 - Object.keys — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:102](<../../../../../../electron/ai/run-store.cjs#L102>)
-- Error — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:113](<../../../../../../electron/ai/run-store.cjs#L113>)
-- require — module-loader; [electron/ai/run-store.cjs:115](<../../../../../../electron/ai/run-store.cjs#L115>)
-- require("./schemas.cjs") .z.array(require("./engine-chat.cjs").reportSchema) .max — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:116](<../../../../../../electron/ai/run-store.cjs#L116>)
-- 35 additional sites in [symbol-index.json](<../../../symbol-index.json>).
+- Error — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:114](<../../../../../../electron/ai/run-store.cjs#L114>)
+- require — module-loader; [electron/ai/run-store.cjs:118](<../../../../../../electron/ai/run-store.cjs#L118>)
+- Array.isArray — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:127](<../../../../../../electron/ai/run-store.cjs#L127>)
+- 25 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
@@ -388,11 +384,11 @@ Unresolved / external call sites: 1.
 - [electron/ai/run-store.test.cjs:13](<../../../../../../electron/ai/run-store.test.cjs#L13>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-runtime-kernel-smoke.cjs:149](<../../../../../../scripts/acceptance/electron-runtime-kernel-smoke.cjs#L149>) — file-import-only; coverage not established.
 
-<a id="s-020e36d18ff224e2"></a>
+<a id="s-7b83c881bb4fcd4d"></a>
 
-## validateRunRecord.&lt;anonymous@225:7&gt;
+## validateRunRecord.&lt;anonymous@192:7&gt;
 
-[electron/ai/run-store.cjs:225](<../../../../../../electron/ai/run-store.cjs#L225>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/run-store.cjs:192](<../../../../../../electron/ai/run-store.cjs#L192>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -423,11 +419,11 @@ Unresolved / external call sites: 0.
 - [electron/ai/run-store.test.cjs:13](<../../../../../../electron/ai/run-store.test.cjs#L13>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-runtime-kernel-smoke.cjs:149](<../../../../../../scripts/acceptance/electron-runtime-kernel-smoke.cjs#L149>) — file-import-only; coverage not established.
 
-<a id="s-68b1c0ae1b3c2b89"></a>
+<a id="s-c576e7c42b04d343"></a>
 
-## validateRunRecord.&lt;anonymous@258:9&gt;
+## validateRunRecord.&lt;anonymous@225:9&gt;
 
-[electron/ai/run-store.cjs:258](<../../../../../../electron/ai/run-store.cjs#L258>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/run-store.cjs:225](<../../../../../../electron/ai/run-store.cjs#L225>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -451,7 +447,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- &#91;"promptTokens", "completionTokens", "totalDurationNs"&#93;.includes — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:259](<../../../../../../electron/ai/run-store.cjs#L259>)
+- &#91;"promptTokens", "completionTokens", "totalDurationNs"&#93;.includes — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:226](<../../../../../../electron/ai/run-store.cjs#L226>)
 
 **Related tests / acceptance harnesses:**
 
@@ -459,11 +455,11 @@ Unresolved / external call sites: 1.
 - [electron/ai/run-store.test.cjs:13](<../../../../../../electron/ai/run-store.test.cjs#L13>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-runtime-kernel-smoke.cjs:149](<../../../../../../scripts/acceptance/electron-runtime-kernel-smoke.cjs#L149>) — file-import-only; coverage not established.
 
-<a id="s-1f3851bb2ef435ea"></a>
+<a id="s-7a529b2ed663a222"></a>
 
-## validateRunRecord.&lt;anonymous@298:50&gt;
+## validateRunRecord.&lt;anonymous@265:50&gt;
 
-[electron/ai/run-store.cjs:298](<../../../../../../electron/ai/run-store.cjs#L298>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/run-store.cjs:265](<../../../../../../electron/ai/run-store.cjs#L265>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -479,7 +475,7 @@ Returns: { sourceId: any; relativePath: any; contentHash: any; } (compiler-infer
 
 **Calls (statically resolved):**
 
-- [validateSource](<run-store.cjs.md#s-68ee11c53d343d45>) — [electron/ai/run-store.cjs:299](<../../../../../../electron/ai/run-store.cjs#L299>)
+- [validateSource](<run-store.cjs.md#s-68ee11c53d343d45>) — [electron/ai/run-store.cjs:266](<../../../../../../electron/ai/run-store.cjs#L266>)
 
 **Called by (statically resolved):**
 
@@ -494,11 +490,11 @@ Unresolved / external call sites: 0.
 - [electron/ai/run-store.test.cjs:13](<../../../../../../electron/ai/run-store.test.cjs#L13>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-runtime-kernel-smoke.cjs:149](<../../../../../../scripts/acceptance/electron-runtime-kernel-smoke.cjs#L149>) — file-import-only; coverage not established.
 
-<a id="s-0d7b06188ddbe91b"></a>
+<a id="s-6906e998eda25deb"></a>
 
-## validateRunRecord.&lt;anonymous@301:56&gt;
+## validateRunRecord.&lt;anonymous@268:56&gt;
 
-[electron/ai/run-store.cjs:301](<../../../../../../electron/ai/run-store.cjs#L301>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/run-store.cjs:268](<../../../../../../electron/ai/run-store.cjs#L268>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -514,7 +510,7 @@ Returns: { sourceId: any; relativePath: any; contentHash: any; } (compiler-infer
 
 **Calls (statically resolved):**
 
-- [validateSource](<run-store.cjs.md#s-68ee11c53d343d45>) — [electron/ai/run-store.cjs:302](<../../../../../../electron/ai/run-store.cjs#L302>)
+- [validateSource](<run-store.cjs.md#s-68ee11c53d343d45>) — [electron/ai/run-store.cjs:269](<../../../../../../electron/ai/run-store.cjs#L269>)
 
 **Called by (statically resolved):**
 
@@ -529,11 +525,11 @@ Unresolved / external call sites: 0.
 - [electron/ai/run-store.test.cjs:13](<../../../../../../electron/ai/run-store.test.cjs#L13>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-runtime-kernel-smoke.cjs:149](<../../../../../../scripts/acceptance/electron-runtime-kernel-smoke.cjs#L149>) — file-import-only; coverage not established.
 
-<a id="s-0a5612351c581798"></a>
+<a id="s-120ed983b156fc87"></a>
 
 ## runPath
 
-[electron/ai/run-store.cjs:311](<../../../../../../electron/ai/run-store.cjs#L311>) · FunctionDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/run-store.cjs:278](<../../../../../../electron/ai/run-store.cjs#L278>) · FunctionDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -550,19 +546,19 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:313](<../../../../../../electron/ai/run-store.cjs#L313>)
-- [runsDirectory](<run-store.cjs.md#s-690bb4b0ae786720>) — [electron/ai/run-store.cjs:314](<../../../../../../electron/ai/run-store.cjs#L314>)
+- [invalidRecord](<run-store.cjs.md#s-036013bb7de226bd>) — [electron/ai/run-store.cjs:280](<../../../../../../electron/ai/run-store.cjs#L280>)
+- [runsDirectory](<run-store.cjs.md#s-690bb4b0ae786720>) — [electron/ai/run-store.cjs:281](<../../../../../../electron/ai/run-store.cjs#L281>)
 
 **Called by (statically resolved):**
 
-- [createModelRun](<run-store.cjs.md#s-0abf05c0db6341b7>) — [electron/ai/run-store.cjs:321](<../../../../../../electron/ai/run-store.cjs#L321>)
-- [readModelRun](<run-store.cjs.md#s-260afe334a71b9ae>) — [electron/ai/run-store.cjs:364](<../../../../../../electron/ai/run-store.cjs#L364>)
-- [readModelRun](<run-store.cjs.md#s-260afe334a71b9ae>) — [electron/ai/run-store.cjs:366](<../../../../../../electron/ai/run-store.cjs#L366>)
+- [createModelRun](<run-store.cjs.md#s-a3b34d1f7c7ffa08>) — [electron/ai/run-store.cjs:288](<../../../../../../electron/ai/run-store.cjs#L288>)
+- [readModelRun](<run-store.cjs.md#s-75a890877dc85513>) — [electron/ai/run-store.cjs:331](<../../../../../../electron/ai/run-store.cjs#L331>)
+- [readModelRun](<run-store.cjs.md#s-75a890877dc85513>) — [electron/ai/run-store.cjs:333](<../../../../../../electron/ai/run-store.cjs#L333>)
 
 Unresolved / external call sites: 2.
 
-- RUN_ID_PATTERN.test — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:312](<../../../../../../electron/ai/run-store.cjs#L312>)
-- path.join — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:314](<../../../../../../electron/ai/run-store.cjs#L314>)
+- RUN_ID_PATTERN.test — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:279](<../../../../../../electron/ai/run-store.cjs#L279>)
+- path.join — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:281](<../../../../../../electron/ai/run-store.cjs#L281>)
 
 **Related tests / acceptance harnesses:**
 
@@ -570,11 +566,11 @@ Unresolved / external call sites: 2.
 - [electron/ai/run-store.test.cjs:13](<../../../../../../electron/ai/run-store.test.cjs#L13>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-runtime-kernel-smoke.cjs:149](<../../../../../../scripts/acceptance/electron-runtime-kernel-smoke.cjs#L149>) — file-import-only; coverage not established.
 
-<a id="s-0abf05c0db6341b7"></a>
+<a id="s-a3b34d1f7c7ffa08"></a>
 
 ## createModelRun
 
-[electron/ai/run-store.cjs:317](<../../../../../../electron/ai/run-store.cjs#L317>) · FunctionDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/run-store.cjs:284](<../../../../../../electron/ai/run-store.cjs#L284>) · FunctionDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -593,17 +589,17 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:318](<../../../../../../electron/ai/run-store.cjs#L318>)
-- [runsDirectory](<run-store.cjs.md#s-690bb4b0ae786720>) — [electron/ai/run-store.cjs:319](<../../../../../../electron/ai/run-store.cjs#L319>)
-- [safeDirectory](<../core/persistence/json-store.cjs.md#s-429fa54bc1a890a0>) — [electron/ai/run-store.cjs:320](<../../../../../../electron/ai/run-store.cjs#L320>)
-- [runPath](<run-store.cjs.md#s-0a5612351c581798>) — [electron/ai/run-store.cjs:321](<../../../../../../electron/ai/run-store.cjs#L321>)
-- [ModelRuntimeError.constructor](<../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/run-store.cjs:338](<../../../../../../electron/ai/run-store.cjs#L338>)
-- [ModelRuntimeError.constructor](<../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/run-store.cjs:348](<../../../../../../electron/ai/run-store.cjs#L348>)
+- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:285](<../../../../../../electron/ai/run-store.cjs#L285>)
+- [runsDirectory](<run-store.cjs.md#s-690bb4b0ae786720>) — [electron/ai/run-store.cjs:286](<../../../../../../electron/ai/run-store.cjs#L286>)
+- [safeDirectory](<../core/persistence/json-store.cjs.md#s-429fa54bc1a890a0>) — [electron/ai/run-store.cjs:287](<../../../../../../electron/ai/run-store.cjs#L287>)
+- [runPath](<run-store.cjs.md#s-120ed983b156fc87>) — [electron/ai/run-store.cjs:288](<../../../../../../electron/ai/run-store.cjs#L288>)
+- [ModelRuntimeError.constructor](<../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/run-store.cjs:305](<../../../../../../electron/ai/run-store.cjs#L305>)
+- [ModelRuntimeError.constructor](<../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/run-store.cjs:315](<../../../../../../electron/ai/run-store.cjs#L315>)
 
 **Called by (statically resolved):**
 
-- [FrontOfficeService.run](<llm-front-office/service.cjs.md#s-3bd2f92cf25a76d2>) — [electron/ai/llm-front-office/service.cjs:558](<../../../../../../electron/ai/llm-front-office/service.cjs#L558>)
-- [FrontOfficeService.run](<llm-front-office/service.cjs.md#s-3bd2f92cf25a76d2>) — [electron/ai/llm-front-office/service.cjs:674](<../../../../../../electron/ai/llm-front-office/service.cjs#L674>)
+- [FrontOfficeService.run](<llm-front-office/service.cjs.md#s-35fb4862e76d752b>) — [electron/ai/llm-front-office/service.cjs:556](<../../../../../../electron/ai/llm-front-office/service.cjs#L556>)
+- [FrontOfficeService.run](<llm-front-office/service.cjs.md#s-35fb4862e76d752b>) — [electron/ai/llm-front-office/service.cjs:672](<../../../../../../electron/ai/llm-front-office/service.cjs#L672>)
 - [&lt;anonymous@67:90&gt;.&lt;anonymous@68:19&gt;](<run-store.test.cjs.md#s-5d6ef5752ae8c7f2>) — [electron/ai/run-store.test.cjs:77](<../../../../../../electron/ai/run-store.test.cjs#L77>)
 - [&lt;anonymous@67:90&gt;.&lt;anonymous@68:19&gt;](<run-store.test.cjs.md#s-5d6ef5752ae8c7f2>) — [electron/ai/run-store.test.cjs:78](<../../../../../../electron/ai/run-store.test.cjs#L78>)
 - [&lt;anonymous@105:78&gt;.&lt;anonymous@106:19&gt;](<run-store.test.cjs.md#s-f7325814822f8385>) — [electron/ai/run-store.test.cjs:110](<../../../../../../electron/ai/run-store.test.cjs#L110>)
@@ -613,14 +609,14 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 Unresolved / external call sites: 12.
 
-- path.join — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:322](<../../../../../../electron/ai/run-store.cjs#L322>)
-- crypto.randomUUID — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:324](<../../../../../../electron/ai/run-store.cjs#L324>)
-- fs.open — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:327](<../../../../../../electron/ai/run-store.cjs#L327>)
-- file.writeFile — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:329](<../../../../../../electron/ai/run-store.cjs#L329>)
-- JSON.stringify — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:329](<../../../../../../electron/ai/run-store.cjs#L329>)
-- file.sync — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:330](<../../../../../../electron/ai/run-store.cjs#L330>)
-- file.close — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:332](<../../../../../../electron/ai/run-store.cjs#L332>)
-- fs.link — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:335](<../../../../../../electron/ai/run-store.cjs#L335>)
+- path.join — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:289](<../../../../../../electron/ai/run-store.cjs#L289>)
+- crypto.randomUUID — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:291](<../../../../../../electron/ai/run-store.cjs#L291>)
+- fs.open — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:294](<../../../../../../electron/ai/run-store.cjs#L294>)
+- file.writeFile — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:296](<../../../../../../electron/ai/run-store.cjs#L296>)
+- JSON.stringify — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:296](<../../../../../../electron/ai/run-store.cjs#L296>)
+- file.sync — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:297](<../../../../../../electron/ai/run-store.cjs#L297>)
+- file.close — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:299](<../../../../../../electron/ai/run-store.cjs#L299>)
+- fs.link — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:302](<../../../../../../electron/ai/run-store.cjs#L302>)
 - 4 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
@@ -634,17 +630,17 @@ Unresolved / external call sites: 12.
 - [electron/ai/run-store.test.cjs:13](<../../../../../../electron/ai/run-store.test.cjs#L13>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-runtime-kernel-smoke.cjs:149](<../../../../../../scripts/acceptance/electron-runtime-kernel-smoke.cjs#L149>) — file-import-only; coverage not established.
 
-<a id="s-36e2fea28364449a"></a>
+<a id="s-e1d7a6fcf7f884f3"></a>
 
-## createModelRun.&lt;anonymous@357:51&gt;
+## createModelRun.&lt;anonymous@324:51&gt;
 
-[electron/ai/run-store.cjs:357](<../../../../../../electron/ai/run-store.cjs#L357>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/run-store.cjs:324](<../../../../../../electron/ai/run-store.cjs#L324>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [createModelRun](<run-store.cjs.md#s-0abf05c0db6341b7>).
+Lexical owner: [createModelRun](<run-store.cjs.md#s-a3b34d1f7c7ffa08>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -669,11 +665,11 @@ Unresolved / external call sites: 0.
 - [electron/ai/run-store.test.cjs:13](<../../../../../../electron/ai/run-store.test.cjs#L13>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-runtime-kernel-smoke.cjs:149](<../../../../../../scripts/acceptance/electron-runtime-kernel-smoke.cjs#L149>) — file-import-only; coverage not established.
 
-<a id="s-260afe334a71b9ae"></a>
+<a id="s-75a890877dc85513"></a>
 
 ## readModelRun
 
-[electron/ai/run-store.cjs:361](<../../../../../../electron/ai/run-store.cjs#L361>) · FunctionDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/run-store.cjs:328](<../../../../../../electron/ai/run-store.cjs#L328>) · FunctionDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -692,22 +688,22 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [safeDirectory](<../core/persistence/json-store.cjs.md#s-429fa54bc1a890a0>) — [electron/ai/run-store.cjs:363](<../../../../../../electron/ai/run-store.cjs#L363>)
-- [runsDirectory](<run-store.cjs.md#s-690bb4b0ae786720>) — [electron/ai/run-store.cjs:363](<../../../../../../electron/ai/run-store.cjs#L363>)
-- [rejectSymlink](<../core/persistence/json-store.cjs.md#s-aaddc8aab5c0d073>) — [electron/ai/run-store.cjs:364](<../../../../../../electron/ai/run-store.cjs#L364>)
-- [runPath](<run-store.cjs.md#s-0a5612351c581798>) — [electron/ai/run-store.cjs:364](<../../../../../../electron/ai/run-store.cjs#L364>)
-- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:365](<../../../../../../electron/ai/run-store.cjs#L365>)
-- [runPath](<run-store.cjs.md#s-0a5612351c581798>) — [electron/ai/run-store.cjs:366](<../../../../../../electron/ai/run-store.cjs#L366>)
-- [ModelRuntimeError.constructor](<../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/run-store.cjs:371](<../../../../../../electron/ai/run-store.cjs#L371>)
-- [ModelRuntimeError.constructor](<../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/run-store.cjs:376](<../../../../../../electron/ai/run-store.cjs#L376>)
+- [safeDirectory](<../core/persistence/json-store.cjs.md#s-429fa54bc1a890a0>) — [electron/ai/run-store.cjs:330](<../../../../../../electron/ai/run-store.cjs#L330>)
+- [runsDirectory](<run-store.cjs.md#s-690bb4b0ae786720>) — [electron/ai/run-store.cjs:330](<../../../../../../electron/ai/run-store.cjs#L330>)
+- [rejectSymlink](<../core/persistence/json-store.cjs.md#s-aaddc8aab5c0d073>) — [electron/ai/run-store.cjs:331](<../../../../../../electron/ai/run-store.cjs#L331>)
+- [runPath](<run-store.cjs.md#s-120ed983b156fc87>) — [electron/ai/run-store.cjs:331](<../../../../../../electron/ai/run-store.cjs#L331>)
+- [validateRunRecord](<run-store.cjs.md#s-bbbf0871f6631831>) — [electron/ai/run-store.cjs:332](<../../../../../../electron/ai/run-store.cjs#L332>)
+- [runPath](<run-store.cjs.md#s-120ed983b156fc87>) — [electron/ai/run-store.cjs:333](<../../../../../../electron/ai/run-store.cjs#L333>)
+- [ModelRuntimeError.constructor](<../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/run-store.cjs:338](<../../../../../../electron/ai/run-store.cjs#L338>)
+- [ModelRuntimeError.constructor](<../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/run-store.cjs:343](<../../../../../../electron/ai/run-store.cjs#L343>)
 
 **Called by (statically resolved):**
 
 - [ChatService.store.&lt;anonymous@38:24&gt;.&lt;anonymous@39:51&gt;](<chat/chat-service.cjs.md#s-0e2f5a89fe0c69df>) — [electron/ai/chat/chat-service.cjs:40](<../../../../../../electron/ai/chat/chat-service.cjs#L40>)
-- [&lt;anonymous@771:94&gt;](<front-office-engine.test.cjs.md#s-db12cb58f6c5d9ba>) — [electron/ai/front-office-engine.test.cjs:785](<../../../../../../electron/ai/front-office-engine.test.cjs#L785>)
-- [&lt;anonymous@952:91&gt;](<front-office-engine.test.cjs.md#s-d79d5fd0efe45e42>) — [electron/ai/front-office-engine.test.cjs:966](<../../../../../../electron/ai/front-office-engine.test.cjs#L966>)
-- [FrontOfficeService.run](<llm-front-office/service.cjs.md#s-3bd2f92cf25a76d2>) — [electron/ai/llm-front-office/service.cjs:384](<../../../../../../electron/ai/llm-front-office/service.cjs#L384>)
-- [listModelRuns](<run-store.cjs.md#s-4c5761eaea31276f>) — [electron/ai/run-store.cjs:398](<../../../../../../electron/ai/run-store.cjs#L398>)
+- [&lt;anonymous@773:94&gt;](<front-office-engine.test.cjs.md#s-2fe8ae6b7ced9636>) — [electron/ai/front-office-engine.test.cjs:787](<../../../../../../electron/ai/front-office-engine.test.cjs#L787>)
+- [&lt;anonymous@954:91&gt;](<front-office-engine.test.cjs.md#s-96048672659a98cc>) — [electron/ai/front-office-engine.test.cjs:968](<../../../../../../electron/ai/front-office-engine.test.cjs#L968>)
+- [FrontOfficeService.run](<llm-front-office/service.cjs.md#s-35fb4862e76d752b>) — [electron/ai/llm-front-office/service.cjs:382](<../../../../../../electron/ai/llm-front-office/service.cjs#L382>)
+- [listModelRuns](<run-store.cjs.md#s-a86530240ff2b311>) — [electron/ai/run-store.cjs:365](<../../../../../../electron/ai/run-store.cjs#L365>)
 - [&lt;anonymous@67:90&gt;.&lt;anonymous@68:19&gt;](<run-store.test.cjs.md#s-5d6ef5752ae8c7f2>) — [electron/ai/run-store.test.cjs:79](<../../../../../../electron/ai/run-store.test.cjs#L79>)
 - [&lt;anonymous@105:78&gt;.&lt;anonymous@106:19&gt;](<run-store.test.cjs.md#s-f7325814822f8385>) — [electron/ai/run-store.test.cjs:125](<../../../../../../electron/ai/run-store.test.cjs#L125>)
 - [&lt;anonymous@105:78&gt;.&lt;anonymous@106:19&gt;](<run-store.test.cjs.md#s-f7325814822f8385>) — [electron/ai/run-store.test.cjs:133](<../../../../../../electron/ai/run-store.test.cjs#L133>)
@@ -718,13 +714,13 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 Unresolved / external call sites: 2.
 
-- JSON.parse — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:366](<../../../../../../electron/ai/run-store.cjs#L366>)
-- fs.readFile — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:366](<../../../../../../electron/ai/run-store.cjs#L366>)
+- JSON.parse — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:333](<../../../../../../electron/ai/run-store.cjs#L333>)
+- fs.readFile — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:333](<../../../../../../electron/ai/run-store.cjs#L333>)
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/front-office-engine.test.cjs:785](<../../../../../../electron/ai/front-office-engine.test.cjs#L785>) — static-call-site; coverage not established.
-- [electron/ai/front-office-engine.test.cjs:966](<../../../../../../electron/ai/front-office-engine.test.cjs#L966>) — static-call-site; coverage not established.
+- [electron/ai/front-office-engine.test.cjs:787](<../../../../../../electron/ai/front-office-engine.test.cjs#L787>) — static-call-site; coverage not established.
+- [electron/ai/front-office-engine.test.cjs:968](<../../../../../../electron/ai/front-office-engine.test.cjs#L968>) — static-call-site; coverage not established.
 - [electron/ai/run-store.test.cjs:79](<../../../../../../electron/ai/run-store.test.cjs#L79>) — static-call-site; coverage not established.
 - [electron/ai/run-store.test.cjs:125](<../../../../../../electron/ai/run-store.test.cjs#L125>) — static-call-site; coverage not established.
 - [electron/ai/run-store.test.cjs:133](<../../../../../../electron/ai/run-store.test.cjs#L133>) — static-call-site; coverage not established.
@@ -735,11 +731,11 @@ Unresolved / external call sites: 2.
 - [electron/ai/run-store.test.cjs:13](<../../../../../../electron/ai/run-store.test.cjs#L13>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-runtime-kernel-smoke.cjs:149](<../../../../../../scripts/acceptance/electron-runtime-kernel-smoke.cjs#L149>) — file-import-only; coverage not established.
 
-<a id="s-4c5761eaea31276f"></a>
+<a id="s-a86530240ff2b311"></a>
 
 ## listModelRuns
 
-[electron/ai/run-store.cjs:384](<../../../../../../electron/ai/run-store.cjs#L384>) · FunctionDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/run-store.cjs:351](<../../../../../../electron/ai/run-store.cjs#L351>) · FunctionDeclaration · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -757,8 +753,8 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [runsDirectory](<run-store.cjs.md#s-690bb4b0ae786720>) — [electron/ai/run-store.cjs:387](<../../../../../../electron/ai/run-store.cjs#L387>)
-- [readModelRun](<run-store.cjs.md#s-260afe334a71b9ae>) — [electron/ai/run-store.cjs:398](<../../../../../../electron/ai/run-store.cjs#L398>)
+- [runsDirectory](<run-store.cjs.md#s-690bb4b0ae786720>) — [electron/ai/run-store.cjs:354](<../../../../../../electron/ai/run-store.cjs#L354>)
+- [readModelRun](<run-store.cjs.md#s-75a890877dc85513>) — [electron/ai/run-store.cjs:365](<../../../../../../electron/ai/run-store.cjs#L365>)
 
 **Called by (statically resolved):**
 
@@ -767,12 +763,12 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 Unresolved / external call sites: 6.
 
-- fs.readdir — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:387](<../../../../../../electron/ai/run-store.cjs#L387>)
-- entries .filter((item) =&gt; item.isFile() && item.name.endsWith(".json")) .sort — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:395](<../../../../../../electron/ai/run-store.cjs#L395>)
-- entries .filter — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:395](<../../../../../../electron/ai/run-store.cjs#L395>)
-- records.push — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:398](<../../../../../../electron/ai/run-store.cjs#L398>)
-- entry.name.slice — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:398](<../../../../../../electron/ai/run-store.cjs#L398>)
-- records.sort — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:399](<../../../../../../electron/ai/run-store.cjs#L399>)
+- fs.readdir — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:354](<../../../../../../electron/ai/run-store.cjs#L354>)
+- entries .filter((item) =&gt; item.isFile() && item.name.endsWith(".json")) .sort — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:362](<../../../../../../electron/ai/run-store.cjs#L362>)
+- entries .filter — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:362](<../../../../../../electron/ai/run-store.cjs#L362>)
+- records.push — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:365](<../../../../../../electron/ai/run-store.cjs#L365>)
+- entry.name.slice — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:365](<../../../../../../electron/ai/run-store.cjs#L365>)
+- records.sort — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:366](<../../../../../../electron/ai/run-store.cjs#L366>)
 
 **Related tests / acceptance harnesses:**
 
@@ -781,17 +777,17 @@ Unresolved / external call sites: 6.
 - [electron/ai/run-store.test.cjs:13](<../../../../../../electron/ai/run-store.test.cjs#L13>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-runtime-kernel-smoke.cjs:149](<../../../../../../scripts/acceptance/electron-runtime-kernel-smoke.cjs#L149>) — file-import-only; coverage not established.
 
-<a id="s-800af755311f91de"></a>
+<a id="s-a535d0c96def1be8"></a>
 
-## listModelRuns.&lt;anonymous@396:13&gt;
+## listModelRuns.&lt;anonymous@363:13&gt;
 
-[electron/ai/run-store.cjs:396](<../../../../../../electron/ai/run-store.cjs#L396>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/run-store.cjs:363](<../../../../../../electron/ai/run-store.cjs#L363>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [listModelRuns](<run-store.cjs.md#s-4c5761eaea31276f>).
+Lexical owner: [listModelRuns](<run-store.cjs.md#s-a86530240ff2b311>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -809,8 +805,8 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- item.isFile — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:396](<../../../../../../electron/ai/run-store.cjs#L396>)
-- item.name.endsWith — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:396](<../../../../../../electron/ai/run-store.cjs#L396>)
+- item.isFile — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:363](<../../../../../../electron/ai/run-store.cjs#L363>)
+- item.name.endsWith — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:363](<../../../../../../electron/ai/run-store.cjs#L363>)
 
 **Related tests / acceptance harnesses:**
 
@@ -818,17 +814,17 @@ Unresolved / external call sites: 2.
 - [electron/ai/run-store.test.cjs:13](<../../../../../../electron/ai/run-store.test.cjs#L13>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-runtime-kernel-smoke.cjs:149](<../../../../../../scripts/acceptance/electron-runtime-kernel-smoke.cjs#L149>) — file-import-only; coverage not established.
 
-<a id="s-856b09de3d4b347b"></a>
+<a id="s-3ae9c1243bb9f85a"></a>
 
-## listModelRuns.&lt;anonymous@397:11&gt;
+## listModelRuns.&lt;anonymous@364:11&gt;
 
-[electron/ai/run-store.cjs:397](<../../../../../../electron/ai/run-store.cjs#L397>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/run-store.cjs:364](<../../../../../../electron/ai/run-store.cjs#L364>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [listModelRuns](<run-store.cjs.md#s-4c5761eaea31276f>).
+Lexical owner: [listModelRuns](<run-store.cjs.md#s-a86530240ff2b311>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -847,7 +843,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- a.name.localeCompare — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:397](<../../../../../../electron/ai/run-store.cjs#L397>)
+- a.name.localeCompare — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:364](<../../../../../../electron/ai/run-store.cjs#L364>)
 
 **Related tests / acceptance harnesses:**
 
@@ -855,17 +851,17 @@ Unresolved / external call sites: 1.
 - [electron/ai/run-store.test.cjs:13](<../../../../../../electron/ai/run-store.test.cjs#L13>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-runtime-kernel-smoke.cjs:149](<../../../../../../scripts/acceptance/electron-runtime-kernel-smoke.cjs#L149>) — file-import-only; coverage not established.
 
-<a id="s-3ab831117a1d7b10"></a>
+<a id="s-f97a6cc6a3487ecc"></a>
 
-## listModelRuns.&lt;anonymous@400:5&gt;
+## listModelRuns.&lt;anonymous@367:5&gt;
 
-[electron/ai/run-store.cjs:400](<../../../../../../electron/ai/run-store.cjs#L400>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/run-store.cjs:367](<../../../../../../electron/ai/run-store.cjs#L367>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [listModelRuns](<run-store.cjs.md#s-4c5761eaea31276f>).
+Lexical owner: [listModelRuns](<run-store.cjs.md#s-a86530240ff2b311>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -884,8 +880,8 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- b.startedAt.localeCompare — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:401](<../../../../../../electron/ai/run-store.cjs#L401>)
-- a.runId.localeCompare — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:401](<../../../../../../electron/ai/run-store.cjs#L401>)
+- b.startedAt.localeCompare — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:368](<../../../../../../electron/ai/run-store.cjs#L368>)
+- a.runId.localeCompare — external-or-dynamic-dispatch; [electron/ai/run-store.cjs:368](<../../../../../../electron/ai/run-store.cjs#L368>)
 
 **Related tests / acceptance harnesses:**
 

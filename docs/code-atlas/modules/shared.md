@@ -44,12 +44,10 @@ Literal runtime production-file imports only; lazy imports are included. Type, t
 
 - [Retained AI runtime](<ai-runtime.md>): 5 import sites; example [electron/ai/context-limits.cjs:2](<../../../electron/ai/context-limits.cjs#L2>).
 - [Electron composition and IPC security](<desktop.md>): 1 import sites; example [electron/core/security/desktop-security.cjs:1](<../../../electron/core/security/desktop-security.cjs#L1>).
-- [Engine package registry](<engine-registry.md>): 4 import sites; example [electron/engines/registry/authoring.cjs:6](<../../../electron/engines/registry/authoring.cjs#L6>).
-- [Built-in Engines and data adapters](<engines.md>): 4 import sites; example [electron/daily-price-service.cjs:7](<../../../electron/daily-price-service.cjs#L7>).
 - [Entity domain](<entity-domain.md>): 1 import sites; example [electron/domains/entity/worldview-store.cjs:9](<../../../electron/domains/entity/worldview-store.cjs#L9>).
-- [Backend Identity Engine](<identity.md>): 3 import sites; example [electron/engines/backend-identity/identity-compiler.cjs:5](<../../../electron/engines/backend-identity/identity-compiler.cjs#L5>).
-- [Knowledge indexing and source access](<knowledge.md>): 3 import sites; example [electron/domains/indexing/tag-association-service.cjs:7](<../../../electron/domains/indexing/tag-association-service.cjs#L7>).
-- [Settings and Engine list](<portal-settings.md>): 1 import sites; example [features/model-settings/model-settings.tsx:7](<../../../features/model-settings/model-settings.tsx#L7>).
+- [Backend Identity](<identity.md>): 3 import sites; example [electron/engines/backend-identity/identity-compiler.cjs:5](<../../../electron/engines/backend-identity/identity-compiler.cjs#L5>).
+- [Knowledge indexing and source access](<knowledge.md>): 2 import sites; example [electron/domains/knowledge/knowledge-source-access.cjs:5](<../../../electron/domains/knowledge/knowledge-source-access.cjs#L5>).
+- [Model settings](<portal-settings.md>): 1 import sites; example [features/model-settings/model-settings.tsx:6](<../../../features/model-settings/model-settings.tsx#L6>).
 - [Vault and stations](<vault.md>): 2 import sites; example [electron/domains/universe/vault-settings.cjs:7](<../../../electron/domains/universe/vault-settings.cjs#L7>).
 - [WorldView domain aggregate](<worldview-domain.md>): 1 import sites; example [electron/domains/worldview/repositories/legacy-connection-store.cjs:6](<../../../electron/domains/worldview/repositories/legacy-connection-store.cjs#L6>).
 

@@ -185,7 +185,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [discover](<provider-rca-main.cjs.md#s-e8bb39151ce98975>) — [scripts/provider-rca.cjs:34](<../../../../../scripts/provider-rca.cjs#L34>)
+- [discover](<provider-rca-main.cjs.md#s-3166c7d528e2e375>) — [scripts/provider-rca.cjs:34](<../../../../../scripts/provider-rca.cjs#L34>)
 
 **Called by (statically resolved):**
 
@@ -219,7 +219,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [direct](<provider-rca-main.cjs.md#s-b48a92274fff0066>) — [scripts/provider-rca.cjs:42](<../../../../../scripts/provider-rca.cjs#L42>)
+- [direct](<provider-rca-main.cjs.md#s-9ddf54828d5f0b82>) — [scripts/provider-rca.cjs:42](<../../../../../scripts/provider-rca.cjs#L42>)
 
 **Called by (statically resolved):**
 
@@ -1226,7 +1226,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [direct](<provider-rca-main.cjs.md#s-b48a92274fff0066>) — [scripts/provider-rca.cjs:354](<../../../../../scripts/provider-rca.cjs#L354>)
+- [direct](<provider-rca-main.cjs.md#s-9ddf54828d5f0b82>) — [scripts/provider-rca.cjs:354](<../../../../../scripts/provider-rca.cjs#L354>)
 
 **Called by (statically resolved):**
 
@@ -1259,7 +1259,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [direct](<provider-rca-main.cjs.md#s-b48a92274fff0066>) — [scripts/provider-rca.cjs:367](<../../../../../scripts/provider-rca.cjs#L367>)
+- [direct](<provider-rca-main.cjs.md#s-9ddf54828d5f0b82>) — [scripts/provider-rca.cjs:367](<../../../../../scripts/provider-rca.cjs#L367>)
 
 **Called by (statically resolved):**
 

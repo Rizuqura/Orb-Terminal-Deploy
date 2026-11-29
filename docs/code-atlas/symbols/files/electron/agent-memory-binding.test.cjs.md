@@ -202,7 +202,7 @@ Returns: any (compiler-inferred). Implementation present.
 **Calls (statically resolved):**
 
 - [fixture](<agent-memory-binding.test.cjs.md#s-4063ccb1e5d84541>) — [electron/agent-memory-binding.test.cjs:31](<../../../../../electron/agent-memory-binding.test.cjs#L31>)
-- [scanVault](<domains/universe/vault-service.cjs.md#s-ad799bd82bfa8317>) — [electron/agent-memory-binding.test.cjs:32](<../../../../../electron/agent-memory-binding.test.cjs#L32>)
+- [scanVault](<domains/universe/vault-service.cjs.md#s-9cfd9918ff7b9ead>) — [electron/agent-memory-binding.test.cjs:32](<../../../../../electron/agent-memory-binding.test.cjs#L32>)
 - [listMemoryFiles](<agent-memory-source.cjs.md#s-41b6f35aa9c9f9f9>) — [electron/agent-memory-binding.test.cjs:37](<../../../../../electron/agent-memory-binding.test.cjs#L37>)
 - [readFile](<ai/agents/construction-context.cjs.md#s-92e0b43be6c8bdfa>) — [electron/agent-memory-binding.test.cjs:38](<../../../../../electron/agent-memory-binding.test.cjs#L38>)
 - [readBinding](<ai/agents/construction-context.cjs.md#s-54e70a99495cef66>) — [electron/agent-memory-binding.test.cjs:45](<../../../../../electron/agent-memory-binding.test.cjs#L45>)

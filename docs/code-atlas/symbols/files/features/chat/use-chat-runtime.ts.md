@@ -56,109 +56,108 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 - [useChatRuntime.retry.&lt;anonymous@535:7&gt;](<use-chat-runtime.ts.md#s-4e64a56ac5c189a2>) (ArrowFunction)
 - [useChatRuntime.newChat](<use-chat-runtime.ts.md#s-a1ce264ecedf059a>) (ArrowFunction)
 - [useChatRuntime.createChat](<use-chat-runtime.ts.md#s-df0bd7b848e8d0a0>) (ArrowFunction)
-- [useChatRuntime.createChat.&lt;anonymous@549:13&gt;](<use-chat-runtime.ts.md#s-9b2a9da6850ce027>) (ArrowFunction)
-- [useChatRuntime.saveContextBox](<use-chat-runtime.ts.md#s-ee79842a87c2f88c>) (ArrowFunction)
-- [useChatRuntime.saveContextBox.&lt;anonymous@571:13&gt;](<use-chat-runtime.ts.md#s-5a87860486fe3d2c>) (ArrowFunction)
-- [useChatRuntime.renameContextBox](<use-chat-runtime.ts.md#s-867cde90525974f6>) (ArrowFunction)
-- [useChatRuntime.renameContextBox.&lt;anonymous@577:13&gt;](<use-chat-runtime.ts.md#s-563aaa0ee6a3806f>) (ArrowFunction)
-- [useChatRuntime.editContextBox](<use-chat-runtime.ts.md#s-952b83fd86bc108f>) (ArrowFunction)
-- [useChatRuntime.editContextBox.&lt;anonymous@586:13&gt;](<use-chat-runtime.ts.md#s-5b94a602f3ddb5a4>) (ArrowFunction)
-- [useChatRuntime.editContextBox.&lt;anonymous@586:13&gt;.&lt;anonymous@593:25&gt;](<use-chat-runtime.ts.md#s-fca48f306e307bdf>) (ArrowFunction)
-- [useChatRuntime.switchContextBox](<use-chat-runtime.ts.md#s-f72fa8b976dd3cb7>) (ArrowFunction)
-- [useChatRuntime.switchContextBox.&lt;anonymous@598:13&gt;](<use-chat-runtime.ts.md#s-0156ceb68fe9ae33>) (ArrowFunction)
-- [useChatRuntime.switchContextBox.&lt;anonymous@598:13&gt;.&lt;anonymous@608:25&gt;](<use-chat-runtime.ts.md#s-9606a55766a5c125>) (ArrowFunction)
-- [useChatRuntime.selectAgent](<use-chat-runtime.ts.md#s-019d61853aa52dba>) (ArrowFunction)
-- [useChatRuntime.selectAgent.&lt;anonymous@619:24&gt;](<use-chat-runtime.ts.md#s-26ab080e2b7a9e90>) (ArrowFunction)
-- [useChatRuntime.selectAgent.&lt;anonymous@624:20&gt;](<use-chat-runtime.ts.md#s-e0e0ba08cfc5d968>) (ArrowFunction)
-- [useChatRuntime.selectAgent.&lt;anonymous@624:20&gt;.&lt;anonymous@638:28&gt;](<use-chat-runtime.ts.md#s-d61411c936f4799b>) (ArrowFunction)
-- [useChatRuntime.selectAgent.&lt;anonymous@624:20&gt;.&lt;anonymous@639:28&gt;](<use-chat-runtime.ts.md#s-35246a698c495693>) (ArrowFunction)
-- [useChatRuntime.selectAgent.&lt;anonymous@624:20&gt;.&lt;anonymous@642:17&gt;](<use-chat-runtime.ts.md#s-3a08c4405cf1f04c>) (ArrowFunction)
-- [useChatRuntime.selectAgent.&lt;anonymous@624:20&gt;.&lt;anonymous@642:17&gt;.&lt;anonymous@642:44&gt;](<use-chat-runtime.ts.md#s-6a2acf9c3b1a3e3b>) (ArrowFunction)
-- [useChatRuntime.selectAgent.&lt;anonymous@651:16&gt;](<use-chat-runtime.ts.md#s-f8e176336096701e>) (ArrowFunction)
-- [useChatRuntime.selectChat](<use-chat-runtime.ts.md#s-c1c3f12930a064b1>) (ArrowFunction)
-- [useChatRuntime.selectChat.&lt;anonymous@658:38&gt;](<use-chat-runtime.ts.md#s-0f578db88ae613f6>) (ArrowFunction)
-- [useChatRuntime.resume](<use-chat-runtime.ts.md#s-19943627772c68a1>) (ArrowFunction)
-- [useChatRuntime.resume.&lt;anonymous@669:18&gt;](<use-chat-runtime.ts.md#s-e29b36841bcfc69e>) (ArrowFunction)
-- [useChatRuntime.refreshSource](<use-chat-runtime.ts.md#s-525d441d57ca055f>) (ArrowFunction)
-- [useChatRuntime.refreshSource.&lt;anonymous@678:18&gt;](<use-chat-runtime.ts.md#s-f06c13f17a98ee71>) (ArrowFunction)
-- [useChatRuntime.rename](<use-chat-runtime.ts.md#s-01b0ebcd6c54c399>) (ArrowFunction)
-- [useChatRuntime.rename.&lt;anonymous@683:13&gt;](<use-chat-runtime.ts.md#s-785119584e33f5a1>) (ArrowFunction)
-- [useChatRuntime.rename.&lt;anonymous@683:13&gt;.&lt;anonymous@690:28&gt;](<use-chat-runtime.ts.md#s-f13f19a95a7f3fe8>) (ArrowFunction)
-- [useChatRuntime.rename.&lt;anonymous@683:13&gt;.&lt;anonymous@690:28&gt;.&lt;anonymous@691:22&gt;](<use-chat-runtime.ts.md#s-dab0a65937e2b8cc>) (ArrowFunction)
-- [useChatRuntime.remove](<use-chat-runtime.ts.md#s-34888a889639e5bc>) (ArrowFunction)
-- [useChatRuntime.remove.&lt;anonymous@698:13&gt;](<use-chat-runtime.ts.md#s-db101adb4b06d75a>) (ArrowFunction)
-- [useChatRuntime.remove.&lt;anonymous@698:13&gt;.&lt;anonymous@701:11&gt;](<use-chat-runtime.ts.md#s-b7b1748db44a0b93>) (ArrowFunction)
-- [useChatRuntime.deleteMessage](<use-chat-runtime.ts.md#s-40ec38bfc40992b2>) (ArrowFunction)
-- [useChatRuntime.deleteMessage.&lt;anonymous@715:48&gt;](<use-chat-runtime.ts.md#s-b9960b4c3cd26acb>) (ArrowFunction)
-- [useChatRuntime.deleteMessage.&lt;anonymous@716:18&gt;](<use-chat-runtime.ts.md#s-65beb65d853ae5ce>) (ArrowFunction)
-- [useChatRuntime.deleteMessage.&lt;anonymous@716:18&gt;.&lt;anonymous@726:18&gt;](<use-chat-runtime.ts.md#s-2e98ae1220875bc1>) (ArrowFunction)
-- [useChatRuntime.refreshModels](<use-chat-runtime.ts.md#s-fefc9e4df390097c>) (ArrowFunction)
-- [useChatRuntime.refreshModels.&lt;anonymous@733:18&gt;](<use-chat-runtime.ts.md#s-99a2febb6d7ec6b7>) (ArrowFunction)
-- [useChatRuntime.saveSettings](<use-chat-runtime.ts.md#s-1f05725cef56d3c5>) (ArrowFunction)
-- [useChatRuntime.saveSettings.&lt;anonymous@741:18&gt;](<use-chat-runtime.ts.md#s-ad35a66d22ceaf10>) (ArrowFunction)
-- [useChatRuntime.clearChecks](<use-chat-runtime.ts.md#s-63e2ef6c0e4e2b04>) (ArrowFunction)
-- [useChatRuntime.clearChecks.&lt;anonymous@762:20&gt;](<use-chat-runtime.ts.md#s-b40acda05fc4289e>) (ArrowFunction)
-- [useChatRuntime.clearChecks.&lt;anonymous@762:20&gt;.&lt;anonymous@765:11&gt;](<use-chat-runtime.ts.md#s-895b4481d1be1383>) (ArrowFunction)
-- [useChatRuntime.scanModels](<use-chat-runtime.ts.md#s-15e52b98df3a4361>) (ArrowFunction)
-- [useChatRuntime.scanModels.&lt;anonymous@771:14&gt;](<use-chat-runtime.ts.md#s-5c961aad1c4b962f>) (FunctionType)
-- [useChatRuntime.scanModels.&lt;anonymous@804:24&gt;](<use-chat-runtime.ts.md#s-8b8322994879d2f8>) (ArrowFunction)
-- [useChatRuntime.scanModels.&lt;anonymous@817:29&gt;](<use-chat-runtime.ts.md#s-b221b3dc6d6cfdc2>) (ArrowFunction)
-- [useChatRuntime.stopModelChecks](<use-chat-runtime.ts.md#s-6f4c681cec52656b>) (ArrowFunction)
-- [useChatRuntime.stopModelChecks.&lt;anonymous@838:33&gt;](<use-chat-runtime.ts.md#s-24c63b93872dba07>) (ArrowFunction)
-- [useChatRuntime.recheckModels](<use-chat-runtime.ts.md#s-fedf5b9cf58555ae>) (ArrowFunction)
-- [useChatRuntime.recheckModels.&lt;anonymous@844:13&gt;](<use-chat-runtime.ts.md#s-906e42a61058f678>) (ArrowFunction)
-- [useChatRuntime.recheckModels.&lt;anonymous@844:13&gt;.&lt;anonymous@854:19&gt;](<use-chat-runtime.ts.md#s-a23867ad31e71460>) (ArrowFunction)
-- [useChatRuntime.recheckModels.&lt;anonymous@844:13&gt;.&lt;anonymous@855:16&gt;](<use-chat-runtime.ts.md#s-bf9ae6d79c71ba65>) (ArrowFunction)
-- [useChatRuntime.checkModel](<use-chat-runtime.ts.md#s-68a17cd84b415f2b>) (ArrowFunction)
-- [useChatRuntime.checkModel.&lt;anonymous@862:13&gt;](<use-chat-runtime.ts.md#s-c486e851600986ce>) (ArrowFunction)
-- [useChatRuntime.saveCredential](<use-chat-runtime.ts.md#s-50267802879351c6>) (ArrowFunction)
-- [useChatRuntime.saveCredential.&lt;anonymous@868:15&gt;](<use-chat-runtime.ts.md#s-6cb5ddc7d764798e>) (FunctionType)
-- [useChatRuntime.saveCredential.&lt;anonymous@870:13&gt;](<use-chat-runtime.ts.md#s-d266a18974cb6365>) (ArrowFunction)
-- [useChatRuntime.saveCredential.&lt;anonymous@870:13&gt;.&lt;anonymous@879:9&gt;](<use-chat-runtime.ts.md#s-22fabfe3ea0e32d4>) (ArrowFunction)
-- [useChatRuntime.saveCredential.&lt;anonymous@870:13&gt;.&lt;anonymous@879:9&gt;.&lt;anonymous@886:47&gt;](<use-chat-runtime.ts.md#s-4fd5f43e3ccd23f0>) (ArrowFunction)
-- [useChatRuntime.saveCredential.&lt;anonymous@870:13&gt;.&lt;anonymous@879:9&gt;.&lt;anonymous@898:15&gt;](<use-chat-runtime.ts.md#s-dce710d80673df9a>) (ArrowFunction)
-- [useChatRuntime.removeCredential](<use-chat-runtime.ts.md#s-40888c21bf9198c1>) (ArrowFunction)
-- [useChatRuntime.removeCredential.&lt;anonymous@916:13&gt;](<use-chat-runtime.ts.md#s-894a6774d5d086ce>) (ArrowFunction)
-- [useChatRuntime.connectCredential](<use-chat-runtime.ts.md#s-c2da3c1a4185cc56>) (ArrowFunction)
-- [useChatRuntime.connectCredential.&lt;anonymous@934:19&gt;](<use-chat-runtime.ts.md#s-9b1dad2ee8c9aeb5>) (ArrowFunction)
-- [useChatRuntime.&lt;anonymous@968:7&gt;](<use-chat-runtime.ts.md#s-cca5faf696c03fac>) (ArrowFunction)
-- [useChatRuntime.&lt;anonymous@971:5&gt;](<use-chat-runtime.ts.md#s-59324443687252df>) (ArrowFunction)
-- [useChatRuntime.deleteAgent](<use-chat-runtime.ts.md#s-6b908f3cc3e2373c>) (ArrowFunction)
-- [useChatRuntime.deleteAgent.&lt;anonymous@985:15&gt;](<use-chat-runtime.ts.md#s-9e2a9b1cd3f4169f>) (ArrowFunction)
-- [useChatRuntime.createAgent](<use-chat-runtime.ts.md#s-780db4a13885f025>) (ArrowFunction)
-- [useChatRuntime.createAgent.&lt;anonymous@1005:15&gt;](<use-chat-runtime.ts.md#s-7c0897d78b8505f4>) (ArrowFunction)
-- [useChatRuntime.createAgent.&lt;anonymous@1005:15&gt;.&lt;anonymous@1011:19&gt;](<use-chat-runtime.ts.md#s-d5e2887e997fa9ec>) (ArrowFunction)
-- [useChatRuntime.createAgent.&lt;anonymous@1005:15&gt;.&lt;anonymous@1011:19&gt;.&lt;anonymous@1012:30&gt;](<use-chat-runtime.ts.md#s-14bbf8ed8f1e6659>) (ArrowFunction)
-- [useChatRuntime.previewConstructionBox](<use-chat-runtime.ts.md#s-63f57a253a391ae1>) (ArrowFunction)
-- [useChatRuntime.listConstructionFiles](<use-chat-runtime.ts.md#s-e5f681b699ad49e8>) (ArrowFunction)
-- [useChatRuntime.previewConstructionFile](<use-chat-runtime.ts.md#s-e0575e698c205925>) (ArrowFunction)
-- [useChatRuntime.saveConstruction](<use-chat-runtime.ts.md#s-cbacc0c16758914c>) (ArrowFunction)
-- [useChatRuntime.saveConstruction.&lt;anonymous@1081:17&gt;](<use-chat-runtime.ts.md#s-13bcf695a88c47bd>) (ArrowFunction)
-- [useChatRuntime.saveConstruction.&lt;anonymous@1081:17&gt;.&lt;anonymous@1082:22&gt;](<use-chat-runtime.ts.md#s-f56de7fa6980eb4b>) (ArrowFunction)
-- [useChatRuntime.reportInactiveIntegration](<use-chat-runtime.ts.md#s-c4a07971861c1840>) (ArrowFunction)
-- [useChatRuntime.proposeKnowledge](<use-chat-runtime.ts.md#s-4f799bfb00f15755>) (ArrowFunction)
-- [useChatRuntime.retrieveKnowledge](<use-chat-runtime.ts.md#s-9387ec75040a5a47>) (ArrowFunction)
-- [useChatRuntime.downloadModel](<use-chat-runtime.ts.md#s-ddedb601f1200a73>) (ArrowFunction)
-- [useChatRuntime.cancelPull](<use-chat-runtime.ts.md#s-479c8d2df25d14ca>) (ArrowFunction)
-- [useChatRuntime.chooseAgentAvatar](<use-chat-runtime.ts.md#s-b6c5a1a0520b8658>) (ArrowFunction)
-- [useChatRuntime.changeAgentAvatar](<use-chat-runtime.ts.md#s-9034d3b17a052d9f>) (ArrowFunction)
-- [useChatRuntime.changeAgentAvatar.&lt;anonymous@1171:15&gt;](<use-chat-runtime.ts.md#s-15257572b677df66>) (ArrowFunction)
-- [useChatRuntime.changeAgentAvatar.&lt;anonymous@1171:15&gt;.&lt;anonymous@1181:19&gt;](<use-chat-runtime.ts.md#s-328835f750a456c4>) (ArrowFunction)
-- [useChatRuntime.changeAgentAvatar.&lt;anonymous@1171:15&gt;.&lt;anonymous@1181:19&gt;.&lt;anonymous@1182:24&gt;](<use-chat-runtime.ts.md#s-8375923dea231d07>) (ArrowFunction)
-- [useChatRuntime.chooseAgentBackdrop](<use-chat-runtime.ts.md#s-fd1e50d076245d4a>) (ArrowFunction)
-- [useChatRuntime.saveAgent](<use-chat-runtime.ts.md#s-b07ae108077c200d>) (ArrowFunction)
-- [useChatRuntime.saveAgent.&lt;anonymous@1205:17&gt;](<use-chat-runtime.ts.md#s-8257bbec33f947dc>) (ArrowFunction)
-- [useChatRuntime.saveAgent.&lt;anonymous@1205:17&gt;.&lt;anonymous@1206:22&gt;](<use-chat-runtime.ts.md#s-066d183cdca226ae>) (ArrowFunction)
-- [useChatRuntime.preselectBox](<use-chat-runtime.ts.md#s-dd904828d74c9694>) (ArrowFunction)
-- [useChatRuntime.preselectBox.&lt;anonymous@1222:27&gt;](<use-chat-runtime.ts.md#s-94b405894b232d5e>) (ArrowFunction)
-- [useChatRuntime.previewBoxSelection](<use-chat-runtime.ts.md#s-cc5092590bad2f81>) (ArrowFunction)
-- [useChatRuntime.inspectContextBox](<use-chat-runtime.ts.md#s-62033090a61e3621>) (ArrowFunction)
-- [useChatRuntime.&lt;anonymous@1238:7&gt;](<use-chat-runtime.ts.md#s-04f1e8586aa04ca8>) (ArrowFunction)
-- [useChatRuntime.cancelCreation](<use-chat-runtime.ts.md#s-6060fb4e85e67608>) (ArrowFunction)
-- [useChatRuntime.submit](<use-chat-runtime.ts.md#s-4d82a09ed8a40092>) (ArrowFunction)
-- [useChatRuntime.refreshConversations](<use-chat-runtime.ts.md#s-077c1e4a2b0e7a3f>) (ArrowFunction)
-- [useChatRuntime.refreshConversations.&lt;anonymous@1257:15&gt;](<use-chat-runtime.ts.md#s-d4080f14c75a5ff6>) (ArrowFunction)
-- [ChatController](<use-chat-runtime.ts.md#s-a6d260a9225f7fe9>) (TypeAliasDeclaration)
+- [useChatRuntime.createChat.&lt;anonymous@548:13&gt;](<use-chat-runtime.ts.md#s-230c1c4e24818cd6>) (ArrowFunction)
+- [useChatRuntime.saveContextBox](<use-chat-runtime.ts.md#s-ad0a393fb26fb76e>) (ArrowFunction)
+- [useChatRuntime.saveContextBox.&lt;anonymous@566:13&gt;](<use-chat-runtime.ts.md#s-70a80b3c4384c028>) (ArrowFunction)
+- [useChatRuntime.renameContextBox](<use-chat-runtime.ts.md#s-96845f95bf127a33>) (ArrowFunction)
+- [useChatRuntime.renameContextBox.&lt;anonymous@572:13&gt;](<use-chat-runtime.ts.md#s-5aba0be46de04128>) (ArrowFunction)
+- [useChatRuntime.editContextBox](<use-chat-runtime.ts.md#s-fa51a6bceb76b6d2>) (ArrowFunction)
+- [useChatRuntime.editContextBox.&lt;anonymous@581:13&gt;](<use-chat-runtime.ts.md#s-4bb69fb930431ef7>) (ArrowFunction)
+- [useChatRuntime.editContextBox.&lt;anonymous@581:13&gt;.&lt;anonymous@588:25&gt;](<use-chat-runtime.ts.md#s-185545de1f20a869>) (ArrowFunction)
+- [useChatRuntime.switchContextBox](<use-chat-runtime.ts.md#s-3ee8621a8a6c4284>) (ArrowFunction)
+- [useChatRuntime.switchContextBox.&lt;anonymous@593:13&gt;](<use-chat-runtime.ts.md#s-d37b85127b0a84ae>) (ArrowFunction)
+- [useChatRuntime.switchContextBox.&lt;anonymous@593:13&gt;.&lt;anonymous@603:25&gt;](<use-chat-runtime.ts.md#s-5a10fd68ee820c70>) (ArrowFunction)
+- [useChatRuntime.selectAgent](<use-chat-runtime.ts.md#s-54b08d41d4cd1e16>) (ArrowFunction)
+- [useChatRuntime.selectAgent.&lt;anonymous@614:24&gt;](<use-chat-runtime.ts.md#s-88f59c7c0535e74a>) (ArrowFunction)
+- [useChatRuntime.selectAgent.&lt;anonymous@619:20&gt;](<use-chat-runtime.ts.md#s-85115f516c3533fa>) (ArrowFunction)
+- [useChatRuntime.selectAgent.&lt;anonymous@619:20&gt;.&lt;anonymous@633:28&gt;](<use-chat-runtime.ts.md#s-3b7d10b19abfee50>) (ArrowFunction)
+- [useChatRuntime.selectAgent.&lt;anonymous@619:20&gt;.&lt;anonymous@634:28&gt;](<use-chat-runtime.ts.md#s-c21e18f324fac38d>) (ArrowFunction)
+- [useChatRuntime.selectAgent.&lt;anonymous@619:20&gt;.&lt;anonymous@637:17&gt;](<use-chat-runtime.ts.md#s-2df240773e0e00ec>) (ArrowFunction)
+- [useChatRuntime.selectAgent.&lt;anonymous@619:20&gt;.&lt;anonymous@637:17&gt;.&lt;anonymous@637:44&gt;](<use-chat-runtime.ts.md#s-457d226fd3d6cbb6>) (ArrowFunction)
+- [useChatRuntime.selectAgent.&lt;anonymous@646:16&gt;](<use-chat-runtime.ts.md#s-226631e0929f2117>) (ArrowFunction)
+- [useChatRuntime.selectChat](<use-chat-runtime.ts.md#s-be7b59997f21e966>) (ArrowFunction)
+- [useChatRuntime.selectChat.&lt;anonymous@653:38&gt;](<use-chat-runtime.ts.md#s-31690a21f45a8739>) (ArrowFunction)
+- [useChatRuntime.resume](<use-chat-runtime.ts.md#s-7b13e147c47076d9>) (ArrowFunction)
+- [useChatRuntime.resume.&lt;anonymous@664:18&gt;](<use-chat-runtime.ts.md#s-202588eed6cc0ff2>) (ArrowFunction)
+- [useChatRuntime.refreshSource](<use-chat-runtime.ts.md#s-10b9c8d450db8220>) (ArrowFunction)
+- [useChatRuntime.refreshSource.&lt;anonymous@673:18&gt;](<use-chat-runtime.ts.md#s-62a0c3a4365ecc0d>) (ArrowFunction)
+- [useChatRuntime.rename](<use-chat-runtime.ts.md#s-2abc4afa16d86e07>) (ArrowFunction)
+- [useChatRuntime.rename.&lt;anonymous@678:13&gt;](<use-chat-runtime.ts.md#s-62fd6824965aef75>) (ArrowFunction)
+- [useChatRuntime.rename.&lt;anonymous@678:13&gt;.&lt;anonymous@685:28&gt;](<use-chat-runtime.ts.md#s-701f9521af595d96>) (ArrowFunction)
+- [useChatRuntime.rename.&lt;anonymous@678:13&gt;.&lt;anonymous@685:28&gt;.&lt;anonymous@686:22&gt;](<use-chat-runtime.ts.md#s-7e5a4a4993ba7875>) (ArrowFunction)
+- [useChatRuntime.remove](<use-chat-runtime.ts.md#s-eb6102da04bf42e2>) (ArrowFunction)
+- [useChatRuntime.remove.&lt;anonymous@693:13&gt;](<use-chat-runtime.ts.md#s-1c2b355960749667>) (ArrowFunction)
+- [useChatRuntime.remove.&lt;anonymous@693:13&gt;.&lt;anonymous@696:11&gt;](<use-chat-runtime.ts.md#s-2e3503c5f49b92c7>) (ArrowFunction)
+- [useChatRuntime.deleteMessage](<use-chat-runtime.ts.md#s-184ac024097b28ee>) (ArrowFunction)
+- [useChatRuntime.deleteMessage.&lt;anonymous@710:48&gt;](<use-chat-runtime.ts.md#s-0c377b1371f8ae2c>) (ArrowFunction)
+- [useChatRuntime.deleteMessage.&lt;anonymous@711:18&gt;](<use-chat-runtime.ts.md#s-e2ce18f336e47e48>) (ArrowFunction)
+- [useChatRuntime.deleteMessage.&lt;anonymous@711:18&gt;.&lt;anonymous@721:18&gt;](<use-chat-runtime.ts.md#s-5b74634884fcaa35>) (ArrowFunction)
+- [useChatRuntime.refreshModels](<use-chat-runtime.ts.md#s-dff9000b3936ec36>) (ArrowFunction)
+- [useChatRuntime.refreshModels.&lt;anonymous@728:18&gt;](<use-chat-runtime.ts.md#s-40181830b2942db1>) (ArrowFunction)
+- [useChatRuntime.saveSettings](<use-chat-runtime.ts.md#s-e2d685c13c07f700>) (ArrowFunction)
+- [useChatRuntime.saveSettings.&lt;anonymous@736:18&gt;](<use-chat-runtime.ts.md#s-0c6fe1e42d67f6d5>) (ArrowFunction)
+- [useChatRuntime.clearChecks](<use-chat-runtime.ts.md#s-d91b2f8447c3ab38>) (ArrowFunction)
+- [useChatRuntime.clearChecks.&lt;anonymous@757:20&gt;](<use-chat-runtime.ts.md#s-b29e3c8e544d2f6e>) (ArrowFunction)
+- [useChatRuntime.clearChecks.&lt;anonymous@757:20&gt;.&lt;anonymous@760:11&gt;](<use-chat-runtime.ts.md#s-4b4c1d13a46e1953>) (ArrowFunction)
+- [useChatRuntime.scanModels](<use-chat-runtime.ts.md#s-0fdde31e41ab27c2>) (ArrowFunction)
+- [useChatRuntime.scanModels.&lt;anonymous@766:14&gt;](<use-chat-runtime.ts.md#s-0f8ff44e7c8f0c73>) (FunctionType)
+- [useChatRuntime.scanModels.&lt;anonymous@799:24&gt;](<use-chat-runtime.ts.md#s-d6de431b8ecd3789>) (ArrowFunction)
+- [useChatRuntime.scanModels.&lt;anonymous@812:29&gt;](<use-chat-runtime.ts.md#s-e5be669d4f5040e2>) (ArrowFunction)
+- [useChatRuntime.stopModelChecks](<use-chat-runtime.ts.md#s-15ab0356ff53ce35>) (ArrowFunction)
+- [useChatRuntime.stopModelChecks.&lt;anonymous@833:33&gt;](<use-chat-runtime.ts.md#s-42b38120f6a739da>) (ArrowFunction)
+- [useChatRuntime.recheckModels](<use-chat-runtime.ts.md#s-ba855b9affbe7192>) (ArrowFunction)
+- [useChatRuntime.recheckModels.&lt;anonymous@839:13&gt;](<use-chat-runtime.ts.md#s-637b14a8a3214c82>) (ArrowFunction)
+- [useChatRuntime.recheckModels.&lt;anonymous@839:13&gt;.&lt;anonymous@849:19&gt;](<use-chat-runtime.ts.md#s-135ffe5d3e6129c2>) (ArrowFunction)
+- [useChatRuntime.recheckModels.&lt;anonymous@839:13&gt;.&lt;anonymous@850:16&gt;](<use-chat-runtime.ts.md#s-4fbac5382075a797>) (ArrowFunction)
+- [useChatRuntime.checkModel](<use-chat-runtime.ts.md#s-73d4146a5644e75e>) (ArrowFunction)
+- [useChatRuntime.checkModel.&lt;anonymous@857:13&gt;](<use-chat-runtime.ts.md#s-f6d8530637717ac4>) (ArrowFunction)
+- [useChatRuntime.saveCredential](<use-chat-runtime.ts.md#s-724a1e6ed26b4667>) (ArrowFunction)
+- [useChatRuntime.saveCredential.&lt;anonymous@863:15&gt;](<use-chat-runtime.ts.md#s-5e1aeed01c059ebc>) (FunctionType)
+- [useChatRuntime.saveCredential.&lt;anonymous@865:13&gt;](<use-chat-runtime.ts.md#s-72efb1a278dae5a8>) (ArrowFunction)
+- [useChatRuntime.saveCredential.&lt;anonymous@865:13&gt;.&lt;anonymous@874:9&gt;](<use-chat-runtime.ts.md#s-5c2d7bb1973ab949>) (ArrowFunction)
+- [useChatRuntime.saveCredential.&lt;anonymous@865:13&gt;.&lt;anonymous@874:9&gt;.&lt;anonymous@881:47&gt;](<use-chat-runtime.ts.md#s-2f85fcc898eacdd7>) (ArrowFunction)
+- [useChatRuntime.saveCredential.&lt;anonymous@865:13&gt;.&lt;anonymous@874:9&gt;.&lt;anonymous@893:15&gt;](<use-chat-runtime.ts.md#s-3949903aa5224feb>) (ArrowFunction)
+- [useChatRuntime.removeCredential](<use-chat-runtime.ts.md#s-a661082651e0994a>) (ArrowFunction)
+- [useChatRuntime.removeCredential.&lt;anonymous@911:13&gt;](<use-chat-runtime.ts.md#s-0328f424b2f4dd81>) (ArrowFunction)
+- [useChatRuntime.connectCredential](<use-chat-runtime.ts.md#s-d30561d2f439c774>) (ArrowFunction)
+- [useChatRuntime.connectCredential.&lt;anonymous@929:19&gt;](<use-chat-runtime.ts.md#s-d81077ff43cc750b>) (ArrowFunction)
+- [useChatRuntime.&lt;anonymous@963:7&gt;](<use-chat-runtime.ts.md#s-dbd0ad02f24b14d2>) (ArrowFunction)
+- [useChatRuntime.&lt;anonymous@966:5&gt;](<use-chat-runtime.ts.md#s-9952c631d721d925>) (ArrowFunction)
+- [useChatRuntime.deleteAgent](<use-chat-runtime.ts.md#s-903679b190359fd7>) (ArrowFunction)
+- [useChatRuntime.deleteAgent.&lt;anonymous@980:15&gt;](<use-chat-runtime.ts.md#s-add4028a86b2f645>) (ArrowFunction)
+- [useChatRuntime.createAgent](<use-chat-runtime.ts.md#s-0849ab219f103e40>) (ArrowFunction)
+- [useChatRuntime.createAgent.&lt;anonymous@1000:15&gt;](<use-chat-runtime.ts.md#s-7692b7817e0eccb4>) (ArrowFunction)
+- [useChatRuntime.createAgent.&lt;anonymous@1000:15&gt;.&lt;anonymous@1006:19&gt;](<use-chat-runtime.ts.md#s-5970a1099cbf729e>) (ArrowFunction)
+- [useChatRuntime.createAgent.&lt;anonymous@1000:15&gt;.&lt;anonymous@1006:19&gt;.&lt;anonymous@1007:30&gt;](<use-chat-runtime.ts.md#s-fa39fbd036f0e6ca>) (ArrowFunction)
+- [useChatRuntime.previewConstructionBox](<use-chat-runtime.ts.md#s-5fafd1a3202e68b8>) (ArrowFunction)
+- [useChatRuntime.listConstructionFiles](<use-chat-runtime.ts.md#s-68ce1e270ac2f440>) (ArrowFunction)
+- [useChatRuntime.previewConstructionFile](<use-chat-runtime.ts.md#s-7b2b8c5cb4664743>) (ArrowFunction)
+- [useChatRuntime.saveConstruction](<use-chat-runtime.ts.md#s-10f692a014eeb127>) (ArrowFunction)
+- [useChatRuntime.saveConstruction.&lt;anonymous@1076:17&gt;](<use-chat-runtime.ts.md#s-d9078f6976a52f4f>) (ArrowFunction)
+- [useChatRuntime.saveConstruction.&lt;anonymous@1076:17&gt;.&lt;anonymous@1077:22&gt;](<use-chat-runtime.ts.md#s-4d50bdd9947612f0>) (ArrowFunction)
+- [useChatRuntime.reportInactiveIntegration](<use-chat-runtime.ts.md#s-35fd3ab8cec91785>) (ArrowFunction)
+- [useChatRuntime.proposeKnowledge](<use-chat-runtime.ts.md#s-6c351c2d27fe36ba>) (ArrowFunction)
+- [useChatRuntime.retrieveKnowledge](<use-chat-runtime.ts.md#s-1083612b5ad40081>) (ArrowFunction)
+- [useChatRuntime.downloadModel](<use-chat-runtime.ts.md#s-7991dec87bfe2f49>) (ArrowFunction)
+- [useChatRuntime.cancelPull](<use-chat-runtime.ts.md#s-87ec5ad5b0318144>) (ArrowFunction)
+- [useChatRuntime.chooseAgentAvatar](<use-chat-runtime.ts.md#s-2e4fd5ba7d8e7b94>) (ArrowFunction)
+- [useChatRuntime.changeAgentAvatar](<use-chat-runtime.ts.md#s-e235d56510c66153>) (ArrowFunction)
+- [useChatRuntime.changeAgentAvatar.&lt;anonymous@1166:15&gt;](<use-chat-runtime.ts.md#s-c27d23e109aea0be>) (ArrowFunction)
+- [useChatRuntime.changeAgentAvatar.&lt;anonymous@1166:15&gt;.&lt;anonymous@1176:19&gt;](<use-chat-runtime.ts.md#s-301d2bdb310c9d73>) (ArrowFunction)
+- [useChatRuntime.changeAgentAvatar.&lt;anonymous@1166:15&gt;.&lt;anonymous@1176:19&gt;.&lt;anonymous@1177:24&gt;](<use-chat-runtime.ts.md#s-c46a965fc5a83a3c>) (ArrowFunction)
+- [useChatRuntime.chooseAgentBackdrop](<use-chat-runtime.ts.md#s-8ce68eabb618338b>) (ArrowFunction)
+- [useChatRuntime.saveAgent](<use-chat-runtime.ts.md#s-32d4bb4563e52b71>) (ArrowFunction)
+- [useChatRuntime.saveAgent.&lt;anonymous@1200:17&gt;](<use-chat-runtime.ts.md#s-7cffbfb2de68f966>) (ArrowFunction)
+- [useChatRuntime.saveAgent.&lt;anonymous@1200:17&gt;.&lt;anonymous@1201:22&gt;](<use-chat-runtime.ts.md#s-9181bdf1f0e133b4>) (ArrowFunction)
+- [useChatRuntime.preselectBox](<use-chat-runtime.ts.md#s-77ca6ceaedc03a0f>) (ArrowFunction)
+- [useChatRuntime.preselectBox.&lt;anonymous@1217:27&gt;](<use-chat-runtime.ts.md#s-e25eb5a64e08545d>) (ArrowFunction)
+- [useChatRuntime.previewBoxSelection](<use-chat-runtime.ts.md#s-970dd4cf93a33c4f>) (ArrowFunction)
+- [useChatRuntime.inspectContextBox](<use-chat-runtime.ts.md#s-86c1d778cfccf906>) (ArrowFunction)
+- [useChatRuntime.cancelCreation](<use-chat-runtime.ts.md#s-d82d6766c1711496>) (ArrowFunction)
+- [useChatRuntime.submit](<use-chat-runtime.ts.md#s-f40819837135b83c>) (ArrowFunction)
+- [useChatRuntime.refreshConversations](<use-chat-runtime.ts.md#s-757c978c048e7550>) (ArrowFunction)
+- [useChatRuntime.refreshConversations.&lt;anonymous@1249:15&gt;](<use-chat-runtime.ts.md#s-9eed831a22fb408c>) (ArrowFunction)
+- [ChatController](<use-chat-runtime.ts.md#s-8af1d2c04bc3e39d>) (TypeAliasDeclaration)
 
 <a id="s-2f3830dbac9cbcd6"></a>
 
@@ -274,9 +273,9 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 **Called by (statically resolved):**
 
 - [AppShell](<../../components/app-shell.tsx.md#s-2ea33cd617f6000a>) — [components/app-shell.tsx:275](<../../../../../../components/app-shell.tsx#L275>)
-- [AgentWorkspace](<../agents/agent-workspace.tsx.md#s-370d4fa7b9e322b3>) — [features/agents/agent-workspace.tsx:64](<../../../../../../features/agents/agent-workspace.tsx#L64>)
+- [AgentWorkspace](<../agents/agent-workspace.tsx.md#s-8f9158359b7a94cc>) — [features/agents/agent-workspace.tsx:63](<../../../../../../features/agents/agent-workspace.tsx#L63>)
 
-Unresolved / external call sites: 61.
+Unresolved / external call sites: 60.
 
 - useReducer — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:55](<../../../../../../features/chat/use-chat-runtime.ts#L55>)
 - useState — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:56](<../../../../../../features/chat/use-chat-runtime.ts#L56>)
@@ -286,7 +285,7 @@ Unresolved / external call sites: 61.
 - useState — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:60](<../../../../../../features/chat/use-chat-runtime.ts#L60>)
 - useState — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:61](<../../../../../../features/chat/use-chat-runtime.ts#L61>)
 - useState — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:62](<../../../../../../features/chat/use-chat-runtime.ts#L62>)
-- 53 additional sites in [symbol-index.json](<../../../symbol-index.json>).
+- 52 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
@@ -1788,7 +1787,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [useChatRuntime.submit](<use-chat-runtime.ts.md#s-4d82a09ed8a40092>) — [features/chat/use-chat-runtime.ts:1250](<../../../../../../features/chat/use-chat-runtime.ts#L1250>)
+- [useChatRuntime.submit](<use-chat-runtime.ts.md#s-f40819837135b83c>) — [features/chat/use-chat-runtime.ts:1242](<../../../../../../features/chat/use-chat-runtime.ts#L1242>)
 
 Unresolved / external call sites: 3.
 
@@ -1885,7 +1884,6 @@ Lexical owner: [useChatRuntime](<use-chat-runtime.ts.md#s-d4d4ff115586ac58>).
 | creationId | string | annotation | required |
 | includeAgentKnowledge | boolean | compiler-inferred | optional, default present |
 | contextFile | ConstructionFileBinding | annotation | optional |
-| engineOnly | boolean | compiler-inferred | optional, default present |
 
 Returns: any (compiler-inferred). Implementation present.
 
@@ -1899,17 +1897,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:549](<../../../../../../features/chat/use-chat-runtime.ts#L549>)
+- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:548](<../../../../../../features/chat/use-chat-runtime.ts#L548>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-9b2a9da6850ce027"></a>
+<a id="s-230c1c4e24818cd6"></a>
 
-## useChatRuntime.createChat.&lt;anonymous@549:13&gt;
+## useChatRuntime.createChat.&lt;anonymous@548:13&gt;
 
-[features/chat/use-chat-runtime.ts:549](<../../../../../../features/chat/use-chat-runtime.ts#L549>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:548](<../../../../../../features/chat/use-chat-runtime.ts#L548>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1934,24 +1932,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 8.
 
-- client.createConversation — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:550](<../../../../../../features/chat/use-chat-runtime.ts#L550>)
-- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:562](<../../../../../../features/chat/use-chat-runtime.ts#L562>)
-- setContext — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:563](<../../../../../../features/chat/use-chat-runtime.ts#L563>)
-- setContextError — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:564](<../../../../../../features/chat/use-chat-runtime.ts#L564>)
-- accept — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:565](<../../../../../../features/chat/use-chat-runtime.ts#L565>)
-- setCreatingChat — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:566](<../../../../../../features/chat/use-chat-runtime.ts#L566>)
-- setDraft — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:567](<../../../../../../features/chat/use-chat-runtime.ts#L567>)
-- dispatch — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:568](<../../../../../../features/chat/use-chat-runtime.ts#L568>)
+- client.createConversation — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:549](<../../../../../../features/chat/use-chat-runtime.ts#L549>)
+- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:557](<../../../../../../features/chat/use-chat-runtime.ts#L557>)
+- setContext — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:558](<../../../../../../features/chat/use-chat-runtime.ts#L558>)
+- setContextError — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:559](<../../../../../../features/chat/use-chat-runtime.ts#L559>)
+- accept — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:560](<../../../../../../features/chat/use-chat-runtime.ts#L560>)
+- setCreatingChat — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:561](<../../../../../../features/chat/use-chat-runtime.ts#L561>)
+- setDraft — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:562](<../../../../../../features/chat/use-chat-runtime.ts#L562>)
+- dispatch — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:563](<../../../../../../features/chat/use-chat-runtime.ts#L563>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-ee79842a87c2f88c"></a>
+<a id="s-ad0a393fb26fb76e"></a>
 
 ## useChatRuntime.saveContextBox
 
-[features/chat/use-chat-runtime.ts:570](<../../../../../../features/chat/use-chat-runtime.ts#L570>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:565](<../../../../../../features/chat/use-chat-runtime.ts#L565>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1975,23 +1973,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:571](<../../../../../../features/chat/use-chat-runtime.ts#L571>)
+- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:566](<../../../../../../features/chat/use-chat-runtime.ts#L566>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-5a87860486fe3d2c"></a>
+<a id="s-70a80b3c4384c028"></a>
 
-## useChatRuntime.saveContextBox.&lt;anonymous@571:13&gt;
+## useChatRuntime.saveContextBox.&lt;anonymous@566:13&gt;
 
-[features/chat/use-chat-runtime.ts:571](<../../../../../../features/chat/use-chat-runtime.ts#L571>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:566](<../../../../../../features/chat/use-chat-runtime.ts#L566>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.saveContextBox](<use-chat-runtime.ts.md#s-ee79842a87c2f88c>).
+Lexical owner: [useChatRuntime.saveContextBox](<use-chat-runtime.ts.md#s-ad0a393fb26fb76e>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2010,20 +2008,20 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 4.
 
-- client.saveContextBox — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:572](<../../../../../../features/chat/use-chat-runtime.ts#L572>)
-- client.listContextBoxes — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:573](<../../../../../../features/chat/use-chat-runtime.ts#L573>)
-- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:574](<../../../../../../features/chat/use-chat-runtime.ts#L574>)
-- setContextBoxes — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:574](<../../../../../../features/chat/use-chat-runtime.ts#L574>)
+- client.saveContextBox — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:567](<../../../../../../features/chat/use-chat-runtime.ts#L567>)
+- client.listContextBoxes — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:568](<../../../../../../features/chat/use-chat-runtime.ts#L568>)
+- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:569](<../../../../../../features/chat/use-chat-runtime.ts#L569>)
+- setContextBoxes — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:569](<../../../../../../features/chat/use-chat-runtime.ts#L569>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-867cde90525974f6"></a>
+<a id="s-96845f95bf127a33"></a>
 
 ## useChatRuntime.renameContextBox
 
-[features/chat/use-chat-runtime.ts:576](<../../../../../../features/chat/use-chat-runtime.ts#L576>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:571](<../../../../../../features/chat/use-chat-runtime.ts#L571>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -2048,23 +2046,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:577](<../../../../../../features/chat/use-chat-runtime.ts#L577>)
+- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:572](<../../../../../../features/chat/use-chat-runtime.ts#L572>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-563aaa0ee6a3806f"></a>
+<a id="s-5aba0be46de04128"></a>
 
-## useChatRuntime.renameContextBox.&lt;anonymous@577:13&gt;
+## useChatRuntime.renameContextBox.&lt;anonymous@572:13&gt;
 
-[features/chat/use-chat-runtime.ts:577](<../../../../../../features/chat/use-chat-runtime.ts#L577>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:572](<../../../../../../features/chat/use-chat-runtime.ts#L572>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.renameContextBox](<use-chat-runtime.ts.md#s-867cde90525974f6>).
+Lexical owner: [useChatRuntime.renameContextBox](<use-chat-runtime.ts.md#s-96845f95bf127a33>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2083,21 +2081,21 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 5.
 
-- client.renameContextBox — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:578](<../../../../../../features/chat/use-chat-runtime.ts#L578>)
-- client.listContextBoxes — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:579](<../../../../../../features/chat/use-chat-runtime.ts#L579>)
-- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:580](<../../../../../../features/chat/use-chat-runtime.ts#L580>)
-- setContextBoxes — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:581](<../../../../../../features/chat/use-chat-runtime.ts#L581>)
-- dispatch — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:582](<../../../../../../features/chat/use-chat-runtime.ts#L582>)
+- client.renameContextBox — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:573](<../../../../../../features/chat/use-chat-runtime.ts#L573>)
+- client.listContextBoxes — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:574](<../../../../../../features/chat/use-chat-runtime.ts#L574>)
+- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:575](<../../../../../../features/chat/use-chat-runtime.ts#L575>)
+- setContextBoxes — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:576](<../../../../../../features/chat/use-chat-runtime.ts#L576>)
+- dispatch — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:577](<../../../../../../features/chat/use-chat-runtime.ts#L577>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-952b83fd86bc108f"></a>
+<a id="s-fa51a6bceb76b6d2"></a>
 
 ## useChatRuntime.editContextBox
 
-[features/chat/use-chat-runtime.ts:585](<../../../../../../features/chat/use-chat-runtime.ts#L585>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:580](<../../../../../../features/chat/use-chat-runtime.ts#L580>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -2121,23 +2119,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:586](<../../../../../../features/chat/use-chat-runtime.ts#L586>)
+- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:581](<../../../../../../features/chat/use-chat-runtime.ts#L581>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-5b94a602f3ddb5a4"></a>
+<a id="s-4bb69fb930431ef7"></a>
 
-## useChatRuntime.editContextBox.&lt;anonymous@586:13&gt;
+## useChatRuntime.editContextBox.&lt;anonymous@581:13&gt;
 
-[features/chat/use-chat-runtime.ts:586](<../../../../../../features/chat/use-chat-runtime.ts#L586>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:581](<../../../../../../features/chat/use-chat-runtime.ts#L581>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.editContextBox](<use-chat-runtime.ts.md#s-952b83fd86bc108f>).
+Lexical owner: [useChatRuntime.editContextBox](<use-chat-runtime.ts.md#s-fa51a6bceb76b6d2>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2156,29 +2154,29 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 7.
 
-- client.editContextBox — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:587](<../../../../../../features/chat/use-chat-runtime.ts#L587>)
-- client.listContextBoxes — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:588](<../../../../../../features/chat/use-chat-runtime.ts#L588>)
-- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:589](<../../../../../../features/chat/use-chat-runtime.ts#L589>)
-- setContextBoxes — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:590](<../../../../../../features/chat/use-chat-runtime.ts#L590>)
-- setPreselectedBoxId — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:592](<../../../../../../features/chat/use-chat-runtime.ts#L592>)
-- setBoxesVersion — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:593](<../../../../../../features/chat/use-chat-runtime.ts#L593>)
-- dispatch — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:594](<../../../../../../features/chat/use-chat-runtime.ts#L594>)
+- client.editContextBox — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:582](<../../../../../../features/chat/use-chat-runtime.ts#L582>)
+- client.listContextBoxes — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:583](<../../../../../../features/chat/use-chat-runtime.ts#L583>)
+- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:584](<../../../../../../features/chat/use-chat-runtime.ts#L584>)
+- setContextBoxes — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:585](<../../../../../../features/chat/use-chat-runtime.ts#L585>)
+- setPreselectedBoxId — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:587](<../../../../../../features/chat/use-chat-runtime.ts#L587>)
+- setBoxesVersion — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:588](<../../../../../../features/chat/use-chat-runtime.ts#L588>)
+- dispatch — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:589](<../../../../../../features/chat/use-chat-runtime.ts#L589>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-fca48f306e307bdf"></a>
+<a id="s-185545de1f20a869"></a>
 
-## useChatRuntime.editContextBox.&lt;anonymous@586:13&gt;.&lt;anonymous@593:25&gt;
+## useChatRuntime.editContextBox.&lt;anonymous@581:13&gt;.&lt;anonymous@588:25&gt;
 
-[features/chat/use-chat-runtime.ts:593](<../../../../../../features/chat/use-chat-runtime.ts#L593>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:588](<../../../../../../features/chat/use-chat-runtime.ts#L588>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.editContextBox.&lt;anonymous@586:13&gt;](<use-chat-runtime.ts.md#s-5b94a602f3ddb5a4>).
+Lexical owner: [useChatRuntime.editContextBox.&lt;anonymous@581:13&gt;](<use-chat-runtime.ts.md#s-4bb69fb930431ef7>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2201,11 +2199,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-f72fa8b976dd3cb7"></a>
+<a id="s-3ee8621a8a6c4284"></a>
 
 ## useChatRuntime.switchContextBox
 
-[features/chat/use-chat-runtime.ts:597](<../../../../../../features/chat/use-chat-runtime.ts#L597>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:592](<../../../../../../features/chat/use-chat-runtime.ts#L592>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -2229,23 +2227,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:598](<../../../../../../features/chat/use-chat-runtime.ts#L598>)
+- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:593](<../../../../../../features/chat/use-chat-runtime.ts#L593>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-0156ceb68fe9ae33"></a>
+<a id="s-d37b85127b0a84ae"></a>
 
-## useChatRuntime.switchContextBox.&lt;anonymous@598:13&gt;
+## useChatRuntime.switchContextBox.&lt;anonymous@593:13&gt;
 
-[features/chat/use-chat-runtime.ts:598](<../../../../../../features/chat/use-chat-runtime.ts#L598>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:593](<../../../../../../features/chat/use-chat-runtime.ts#L593>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.switchContextBox](<use-chat-runtime.ts.md#s-f72fa8b976dd3cb7>).
+Lexical owner: [useChatRuntime.switchContextBox](<use-chat-runtime.ts.md#s-3ee8621a8a6c4284>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2264,29 +2262,29 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 7.
 
-- client.switchContextBox — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:600](<../../../../../../features/chat/use-chat-runtime.ts#L600>)
-- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:604](<../../../../../../features/chat/use-chat-runtime.ts#L604>)
-- accept — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:605](<../../../../../../features/chat/use-chat-runtime.ts#L605>)
-- setContext — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:606](<../../../../../../features/chat/use-chat-runtime.ts#L606>)
-- setContextError — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:607](<../../../../../../features/chat/use-chat-runtime.ts#L607>)
-- setBoxesVersion — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:608](<../../../../../../features/chat/use-chat-runtime.ts#L608>)
-- dispatch — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:609](<../../../../../../features/chat/use-chat-runtime.ts#L609>)
+- client.switchContextBox — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:595](<../../../../../../features/chat/use-chat-runtime.ts#L595>)
+- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:599](<../../../../../../features/chat/use-chat-runtime.ts#L599>)
+- accept — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:600](<../../../../../../features/chat/use-chat-runtime.ts#L600>)
+- setContext — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:601](<../../../../../../features/chat/use-chat-runtime.ts#L601>)
+- setContextError — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:602](<../../../../../../features/chat/use-chat-runtime.ts#L602>)
+- setBoxesVersion — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:603](<../../../../../../features/chat/use-chat-runtime.ts#L603>)
+- dispatch — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:604](<../../../../../../features/chat/use-chat-runtime.ts#L604>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-9606a55766a5c125"></a>
+<a id="s-5a10fd68ee820c70"></a>
 
-## useChatRuntime.switchContextBox.&lt;anonymous@598:13&gt;.&lt;anonymous@608:25&gt;
+## useChatRuntime.switchContextBox.&lt;anonymous@593:13&gt;.&lt;anonymous@603:25&gt;
 
-[features/chat/use-chat-runtime.ts:608](<../../../../../../features/chat/use-chat-runtime.ts#L608>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:603](<../../../../../../features/chat/use-chat-runtime.ts#L603>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.switchContextBox.&lt;anonymous@598:13&gt;](<use-chat-runtime.ts.md#s-0156ceb68fe9ae33>).
+Lexical owner: [useChatRuntime.switchContextBox.&lt;anonymous@593:13&gt;](<use-chat-runtime.ts.md#s-d37b85127b0a84ae>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2309,11 +2307,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-019d61853aa52dba"></a>
+<a id="s-54b08d41d4cd1e16"></a>
 
 ## useChatRuntime.selectAgent
 
-[features/chat/use-chat-runtime.ts:612](<../../../../../../features/chat/use-chat-runtime.ts#L612>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:607](<../../../../../../features/chat/use-chat-runtime.ts#L607>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -2334,31 +2332,31 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [useChatRuntime.selectChat](<use-chat-runtime.ts.md#s-c1c3f12930a064b1>) — [features/chat/use-chat-runtime.ts:661](<../../../../../../features/chat/use-chat-runtime.ts#L661>)
+- [useChatRuntime.selectChat](<use-chat-runtime.ts.md#s-be7b59997f21e966>) — [features/chat/use-chat-runtime.ts:656](<../../../../../../features/chat/use-chat-runtime.ts#L656>)
 
 Unresolved / external call sites: 5.
 
-- agents.some — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:619](<../../../../../../features/chat/use-chat-runtime.ts#L619>)
-- Promise.resolve — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:621](<../../../../../../features/chat/use-chat-runtime.ts#L621>)
-- setSwitchingAgent — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:623](<../../../../../../features/chat/use-chat-runtime.ts#L623>)
-- operate(async (client, current) =&gt; { const profile = await client.getAgent(id); if (!current()) return; if (agentRef.current !== id) agentDrafts.current.set(agentRef.current, draft — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:624](<../../../../../../features/chat/use-chat-runtime.ts#L624>)
-- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:624](<../../../../../../features/chat/use-chat-runtime.ts#L624>)
+- agents.some — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:614](<../../../../../../features/chat/use-chat-runtime.ts#L614>)
+- Promise.resolve — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:616](<../../../../../../features/chat/use-chat-runtime.ts#L616>)
+- setSwitchingAgent — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:618](<../../../../../../features/chat/use-chat-runtime.ts#L618>)
+- operate(async (client, current) =&gt; { const profile = await client.getAgent(id); if (!current()) return; if (agentRef.current !== id) agentDrafts.current.set(agentRef.current, draft — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:619](<../../../../../../features/chat/use-chat-runtime.ts#L619>)
+- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:619](<../../../../../../features/chat/use-chat-runtime.ts#L619>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-26ab080e2b7a9e90"></a>
+<a id="s-88f59c7c0535e74a"></a>
 
-## useChatRuntime.selectAgent.&lt;anonymous@619:24&gt;
+## useChatRuntime.selectAgent.&lt;anonymous@614:24&gt;
 
-[features/chat/use-chat-runtime.ts:619](<../../../../../../features/chat/use-chat-runtime.ts#L619>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:614](<../../../../../../features/chat/use-chat-runtime.ts#L614>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.selectAgent](<use-chat-runtime.ts.md#s-019d61853aa52dba>).
+Lexical owner: [useChatRuntime.selectAgent](<use-chat-runtime.ts.md#s-54b08d41d4cd1e16>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2381,17 +2379,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-e0e0ba08cfc5d968"></a>
+<a id="s-85115f516c3533fa"></a>
 
-## useChatRuntime.selectAgent.&lt;anonymous@624:20&gt;
+## useChatRuntime.selectAgent.&lt;anonymous@619:20&gt;
 
-[features/chat/use-chat-runtime.ts:624](<../../../../../../features/chat/use-chat-runtime.ts#L624>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:619](<../../../../../../features/chat/use-chat-runtime.ts#L619>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.selectAgent](<use-chat-runtime.ts.md#s-019d61853aa52dba>).
+Lexical owner: [useChatRuntime.selectAgent](<use-chat-runtime.ts.md#s-54b08d41d4cd1e16>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2410,31 +2408,31 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 16.
 
-- client.getAgent — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:625](<../../../../../../features/chat/use-chat-runtime.ts#L625>)
-- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:626](<../../../../../../features/chat/use-chat-runtime.ts#L626>)
-- agentDrafts.current.set — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:628](<../../../../../../features/chat/use-chat-runtime.ts#L628>)
-- localStorage.getItem — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:633](<../../../../../../features/chat/use-chat-runtime.ts#L633>)
-- conversations.find — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:638](<../../../../../../features/chat/use-chat-runtime.ts#L638>)
-- conversations.find — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:639](<../../../../../../features/chat/use-chat-runtime.ts#L639>)
-- setAgent — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:641](<../../../../../../features/chat/use-chat-runtime.ts#L641>)
-- setAgents — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:642](<../../../../../../features/chat/use-chat-runtime.ts#L642>)
+- client.getAgent — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:620](<../../../../../../features/chat/use-chat-runtime.ts#L620>)
+- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:621](<../../../../../../features/chat/use-chat-runtime.ts#L621>)
+- agentDrafts.current.set — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:623](<../../../../../../features/chat/use-chat-runtime.ts#L623>)
+- localStorage.getItem — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:628](<../../../../../../features/chat/use-chat-runtime.ts#L628>)
+- conversations.find — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:633](<../../../../../../features/chat/use-chat-runtime.ts#L633>)
+- conversations.find — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:634](<../../../../../../features/chat/use-chat-runtime.ts#L634>)
+- setAgent — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:636](<../../../../../../features/chat/use-chat-runtime.ts#L636>)
+- setAgents — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:637](<../../../../../../features/chat/use-chat-runtime.ts#L637>)
 - 8 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-d61411c936f4799b"></a>
+<a id="s-3b7d10b19abfee50"></a>
 
-## useChatRuntime.selectAgent.&lt;anonymous@624:20&gt;.&lt;anonymous@638:28&gt;
+## useChatRuntime.selectAgent.&lt;anonymous@619:20&gt;.&lt;anonymous@633:28&gt;
 
-[features/chat/use-chat-runtime.ts:638](<../../../../../../features/chat/use-chat-runtime.ts#L638>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:633](<../../../../../../features/chat/use-chat-runtime.ts#L633>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.selectAgent.&lt;anonymous@624:20&gt;](<use-chat-runtime.ts.md#s-e0e0ba08cfc5d968>).
+Lexical owner: [useChatRuntime.selectAgent.&lt;anonymous@619:20&gt;](<use-chat-runtime.ts.md#s-85115f516c3533fa>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2457,17 +2455,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-35246a698c495693"></a>
+<a id="s-c21e18f324fac38d"></a>
 
-## useChatRuntime.selectAgent.&lt;anonymous@624:20&gt;.&lt;anonymous@639:28&gt;
+## useChatRuntime.selectAgent.&lt;anonymous@619:20&gt;.&lt;anonymous@634:28&gt;
 
-[features/chat/use-chat-runtime.ts:639](<../../../../../../features/chat/use-chat-runtime.ts#L639>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:634](<../../../../../../features/chat/use-chat-runtime.ts#L634>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.selectAgent.&lt;anonymous@624:20&gt;](<use-chat-runtime.ts.md#s-e0e0ba08cfc5d968>).
+Lexical owner: [useChatRuntime.selectAgent.&lt;anonymous@619:20&gt;](<use-chat-runtime.ts.md#s-85115f516c3533fa>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2490,17 +2488,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-3a08c4405cf1f04c"></a>
+<a id="s-2df240773e0e00ec"></a>
 
-## useChatRuntime.selectAgent.&lt;anonymous@624:20&gt;.&lt;anonymous@642:17&gt;
+## useChatRuntime.selectAgent.&lt;anonymous@619:20&gt;.&lt;anonymous@637:17&gt;
 
-[features/chat/use-chat-runtime.ts:642](<../../../../../../features/chat/use-chat-runtime.ts#L642>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:637](<../../../../../../features/chat/use-chat-runtime.ts#L637>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.selectAgent.&lt;anonymous@624:20&gt;](<use-chat-runtime.ts.md#s-e0e0ba08cfc5d968>).
+Lexical owner: [useChatRuntime.selectAgent.&lt;anonymous@619:20&gt;](<use-chat-runtime.ts.md#s-85115f516c3533fa>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2518,23 +2516,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- profiles.map — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:642](<../../../../../../features/chat/use-chat-runtime.ts#L642>)
+- profiles.map — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:637](<../../../../../../features/chat/use-chat-runtime.ts#L637>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-6a2acf9c3b1a3e3b"></a>
+<a id="s-457d226fd3d6cbb6"></a>
 
-## useChatRuntime.selectAgent.&lt;anonymous@624:20&gt;.&lt;anonymous@642:17&gt;.&lt;anonymous@642:44&gt;
+## useChatRuntime.selectAgent.&lt;anonymous@619:20&gt;.&lt;anonymous@637:17&gt;.&lt;anonymous@637:44&gt;
 
-[features/chat/use-chat-runtime.ts:642](<../../../../../../features/chat/use-chat-runtime.ts#L642>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:637](<../../../../../../features/chat/use-chat-runtime.ts#L637>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.selectAgent.&lt;anonymous@624:20&gt;.&lt;anonymous@642:17&gt;](<use-chat-runtime.ts.md#s-3a08c4405cf1f04c>).
+Lexical owner: [useChatRuntime.selectAgent.&lt;anonymous@619:20&gt;.&lt;anonymous@637:17&gt;](<use-chat-runtime.ts.md#s-2df240773e0e00ec>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2557,17 +2555,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-f8e176336096701e"></a>
+<a id="s-226631e0929f2117"></a>
 
-## useChatRuntime.selectAgent.&lt;anonymous@651:16&gt;
+## useChatRuntime.selectAgent.&lt;anonymous@646:16&gt;
 
-[features/chat/use-chat-runtime.ts:651](<../../../../../../features/chat/use-chat-runtime.ts#L651>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:646](<../../../../../../features/chat/use-chat-runtime.ts#L646>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.selectAgent](<use-chat-runtime.ts.md#s-019d61853aa52dba>).
+Lexical owner: [useChatRuntime.selectAgent](<use-chat-runtime.ts.md#s-54b08d41d4cd1e16>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2585,17 +2583,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setSwitchingAgent — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:653](<../../../../../../features/chat/use-chat-runtime.ts#L653>)
+- setSwitchingAgent — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:648](<../../../../../../features/chat/use-chat-runtime.ts#L648>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-c1c3f12930a064b1"></a>
+<a id="s-be7b59997f21e966"></a>
 
 ## useChatRuntime.selectChat
 
-[features/chat/use-chat-runtime.ts:656](<../../../../../../features/chat/use-chat-runtime.ts#L656>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:651](<../../../../../../features/chat/use-chat-runtime.ts#L651>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -2611,7 +2609,7 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [useChatRuntime.selectAgent](<use-chat-runtime.ts.md#s-019d61853aa52dba>) — [features/chat/use-chat-runtime.ts:661](<../../../../../../features/chat/use-chat-runtime.ts#L661>)
+- [useChatRuntime.selectAgent](<use-chat-runtime.ts.md#s-54b08d41d4cd1e16>) — [features/chat/use-chat-runtime.ts:656](<../../../../../../features/chat/use-chat-runtime.ts#L656>)
 
 **Called by (statically resolved):**
 
@@ -2619,25 +2617,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 3.
 
-- conversations.find — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:658](<../../../../../../features/chat/use-chat-runtime.ts#L658>)
-- setConversation — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:664](<../../../../../../features/chat/use-chat-runtime.ts#L664>)
-- dispatch — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:665](<../../../../../../features/chat/use-chat-runtime.ts#L665>)
+- conversations.find — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:653](<../../../../../../features/chat/use-chat-runtime.ts#L653>)
+- setConversation — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:659](<../../../../../../features/chat/use-chat-runtime.ts#L659>)
+- dispatch — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:660](<../../../../../../features/chat/use-chat-runtime.ts#L660>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-0f578db88ae613f6"></a>
+<a id="s-31690a21f45a8739"></a>
 
-## useChatRuntime.selectChat.&lt;anonymous@658:38&gt;
+## useChatRuntime.selectChat.&lt;anonymous@653:38&gt;
 
-[features/chat/use-chat-runtime.ts:658](<../../../../../../features/chat/use-chat-runtime.ts#L658>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:653](<../../../../../../features/chat/use-chat-runtime.ts#L653>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.selectChat](<use-chat-runtime.ts.md#s-c1c3f12930a064b1>).
+Lexical owner: [useChatRuntime.selectChat](<use-chat-runtime.ts.md#s-be7b59997f21e966>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2660,11 +2658,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-19943627772c68a1"></a>
+<a id="s-7b13e147c47076d9"></a>
 
 ## useChatRuntime.resume
 
-[features/chat/use-chat-runtime.ts:668](<../../../../../../features/chat/use-chat-runtime.ts#L668>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:663](<../../../../../../features/chat/use-chat-runtime.ts#L663>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -2688,23 +2686,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:669](<../../../../../../features/chat/use-chat-runtime.ts#L669>)
+- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:664](<../../../../../../features/chat/use-chat-runtime.ts#L664>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-e29b36841bcfc69e"></a>
+<a id="s-202588eed6cc0ff2"></a>
 
-## useChatRuntime.resume.&lt;anonymous@669:18&gt;
+## useChatRuntime.resume.&lt;anonymous@664:18&gt;
 
-[features/chat/use-chat-runtime.ts:669](<../../../../../../features/chat/use-chat-runtime.ts#L669>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:664](<../../../../../../features/chat/use-chat-runtime.ts#L664>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.resume](<use-chat-runtime.ts.md#s-19943627772c68a1>).
+Lexical owner: [useChatRuntime.resume](<use-chat-runtime.ts.md#s-7b13e147c47076d9>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2723,21 +2721,21 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 5.
 
-- client.resumeConversation — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:671](<../../../../../../features/chat/use-chat-runtime.ts#L671>)
-- client.checkConversation — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:672](<../../../../../../features/chat/use-chat-runtime.ts#L672>)
-- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:673](<../../../../../../features/chat/use-chat-runtime.ts#L673>)
-- accept — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:674](<../../../../../../features/chat/use-chat-runtime.ts#L674>)
-- setContext — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:675](<../../../../../../features/chat/use-chat-runtime.ts#L675>)
+- client.resumeConversation — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:666](<../../../../../../features/chat/use-chat-runtime.ts#L666>)
+- client.checkConversation — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:667](<../../../../../../features/chat/use-chat-runtime.ts#L667>)
+- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:668](<../../../../../../features/chat/use-chat-runtime.ts#L668>)
+- accept — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:669](<../../../../../../features/chat/use-chat-runtime.ts#L669>)
+- setContext — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:670](<../../../../../../features/chat/use-chat-runtime.ts#L670>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-525d441d57ca055f"></a>
+<a id="s-10b9c8d450db8220"></a>
 
 ## useChatRuntime.refreshSource
 
-[features/chat/use-chat-runtime.ts:677](<../../../../../../features/chat/use-chat-runtime.ts#L677>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:672](<../../../../../../features/chat/use-chat-runtime.ts#L672>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -2761,23 +2759,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:678](<../../../../../../features/chat/use-chat-runtime.ts#L678>)
+- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:673](<../../../../../../features/chat/use-chat-runtime.ts#L673>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-f06c13f17a98ee71"></a>
+<a id="s-62a0c3a4365ecc0d"></a>
 
-## useChatRuntime.refreshSource.&lt;anonymous@678:18&gt;
+## useChatRuntime.refreshSource.&lt;anonymous@673:18&gt;
 
-[features/chat/use-chat-runtime.ts:678](<../../../../../../features/chat/use-chat-runtime.ts#L678>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:673](<../../../../../../features/chat/use-chat-runtime.ts#L673>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.refreshSource](<use-chat-runtime.ts.md#s-525d441d57ca055f>).
+Lexical owner: [useChatRuntime.refreshSource](<use-chat-runtime.ts.md#s-10b9c8d450db8220>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2796,18 +2794,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- client.refreshSource — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:679](<../../../../../../features/chat/use-chat-runtime.ts#L679>)
-- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:680](<../../../../../../features/chat/use-chat-runtime.ts#L680>)
+- client.refreshSource — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:674](<../../../../../../features/chat/use-chat-runtime.ts#L674>)
+- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:675](<../../../../../../features/chat/use-chat-runtime.ts#L675>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-01b0ebcd6c54c399"></a>
+<a id="s-2abc4afa16d86e07"></a>
 
 ## useChatRuntime.rename
 
-[features/chat/use-chat-runtime.ts:682](<../../../../../../features/chat/use-chat-runtime.ts#L682>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:677](<../../../../../../features/chat/use-chat-runtime.ts#L677>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -2832,23 +2830,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:683](<../../../../../../features/chat/use-chat-runtime.ts#L683>)
+- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:678](<../../../../../../features/chat/use-chat-runtime.ts#L678>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-785119584e33f5a1"></a>
+<a id="s-62fd6824965aef75"></a>
 
-## useChatRuntime.rename.&lt;anonymous@683:13&gt;
+## useChatRuntime.rename.&lt;anonymous@678:13&gt;
 
-[features/chat/use-chat-runtime.ts:683](<../../../../../../features/chat/use-chat-runtime.ts#L683>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:678](<../../../../../../features/chat/use-chat-runtime.ts#L678>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.rename](<use-chat-runtime.ts.md#s-01b0ebcd6c54c399>).
+Lexical owner: [useChatRuntime.rename](<use-chat-runtime.ts.md#s-2abc4afa16d86e07>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2867,26 +2865,26 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 4.
 
-- client.renameConversation — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:685](<../../../../../../features/chat/use-chat-runtime.ts#L685>)
-- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:689](<../../../../../../features/chat/use-chat-runtime.ts#L689>)
-- setConversations — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:690](<../../../../../../features/chat/use-chat-runtime.ts#L690>)
-- accept — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:693](<../../../../../../features/chat/use-chat-runtime.ts#L693>)
+- client.renameConversation — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:680](<../../../../../../features/chat/use-chat-runtime.ts#L680>)
+- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:684](<../../../../../../features/chat/use-chat-runtime.ts#L684>)
+- setConversations — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:685](<../../../../../../features/chat/use-chat-runtime.ts#L685>)
+- accept — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:688](<../../../../../../features/chat/use-chat-runtime.ts#L688>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-f13f19a95a7f3fe8"></a>
+<a id="s-701f9521af595d96"></a>
 
-## useChatRuntime.rename.&lt;anonymous@683:13&gt;.&lt;anonymous@690:28&gt;
+## useChatRuntime.rename.&lt;anonymous@678:13&gt;.&lt;anonymous@685:28&gt;
 
-[features/chat/use-chat-runtime.ts:690](<../../../../../../features/chat/use-chat-runtime.ts#L690>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:685](<../../../../../../features/chat/use-chat-runtime.ts#L685>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.rename.&lt;anonymous@683:13&gt;](<use-chat-runtime.ts.md#s-785119584e33f5a1>).
+Lexical owner: [useChatRuntime.rename.&lt;anonymous@678:13&gt;](<use-chat-runtime.ts.md#s-62fd6824965aef75>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2904,23 +2902,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- list.map — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:691](<../../../../../../features/chat/use-chat-runtime.ts#L691>)
+- list.map — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:686](<../../../../../../features/chat/use-chat-runtime.ts#L686>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-dab0a65937e2b8cc"></a>
+<a id="s-7e5a4a4993ba7875"></a>
 
-## useChatRuntime.rename.&lt;anonymous@683:13&gt;.&lt;anonymous@690:28&gt;.&lt;anonymous@691:22&gt;
+## useChatRuntime.rename.&lt;anonymous@678:13&gt;.&lt;anonymous@685:28&gt;.&lt;anonymous@686:22&gt;
 
-[features/chat/use-chat-runtime.ts:691](<../../../../../../features/chat/use-chat-runtime.ts#L691>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:686](<../../../../../../features/chat/use-chat-runtime.ts#L686>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.rename.&lt;anonymous@683:13&gt;.&lt;anonymous@690:28&gt;](<use-chat-runtime.ts.md#s-f13f19a95a7f3fe8>).
+Lexical owner: [useChatRuntime.rename.&lt;anonymous@678:13&gt;.&lt;anonymous@685:28&gt;](<use-chat-runtime.ts.md#s-701f9521af595d96>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2943,11 +2941,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-34888a889639e5bc"></a>
+<a id="s-eb6102da04bf42e2"></a>
 
 ## useChatRuntime.remove
 
-[features/chat/use-chat-runtime.ts:697](<../../../../../../features/chat/use-chat-runtime.ts#L697>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:692](<../../../../../../features/chat/use-chat-runtime.ts#L692>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -2972,23 +2970,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:698](<../../../../../../features/chat/use-chat-runtime.ts#L698>)
+- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:693](<../../../../../../features/chat/use-chat-runtime.ts#L693>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-db101adb4b06d75a"></a>
+<a id="s-1c2b355960749667"></a>
 
-## useChatRuntime.remove.&lt;anonymous@698:13&gt;
+## useChatRuntime.remove.&lt;anonymous@693:13&gt;
 
-[features/chat/use-chat-runtime.ts:698](<../../../../../../features/chat/use-chat-runtime.ts#L698>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:693](<../../../../../../features/chat/use-chat-runtime.ts#L693>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.remove](<use-chat-runtime.ts.md#s-34888a889639e5bc>).
+Lexical owner: [useChatRuntime.remove](<use-chat-runtime.ts.md#s-eb6102da04bf42e2>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3007,31 +3005,31 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 9.
 
-- conversations.filter — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:700](<../../../../../../features/chat/use-chat-runtime.ts#L700>)
-- client.deleteConversation — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:703](<../../../../../../features/chat/use-chat-runtime.ts#L703>)
-- client.deleteConversation — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:704](<../../../../../../features/chat/use-chat-runtime.ts#L704>)
-- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:705](<../../../../../../features/chat/use-chat-runtime.ts#L705>)
-- client.listConversations — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:706](<../../../../../../features/chat/use-chat-runtime.ts#L706>)
-- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:707](<../../../../../../features/chat/use-chat-runtime.ts#L707>)
-- setConversations — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:708](<../../../../../../features/chat/use-chat-runtime.ts#L708>)
-- setConversation — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:709](<../../../../../../features/chat/use-chat-runtime.ts#L709>)
+- conversations.filter — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:695](<../../../../../../features/chat/use-chat-runtime.ts#L695>)
+- client.deleteConversation — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:698](<../../../../../../features/chat/use-chat-runtime.ts#L698>)
+- client.deleteConversation — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:699](<../../../../../../features/chat/use-chat-runtime.ts#L699>)
+- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:700](<../../../../../../features/chat/use-chat-runtime.ts#L700>)
+- client.listConversations — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:701](<../../../../../../features/chat/use-chat-runtime.ts#L701>)
+- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:702](<../../../../../../features/chat/use-chat-runtime.ts#L702>)
+- setConversations — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:703](<../../../../../../features/chat/use-chat-runtime.ts#L703>)
+- setConversation — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:704](<../../../../../../features/chat/use-chat-runtime.ts#L704>)
 - 1 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-b7b1748db44a0b93"></a>
+<a id="s-2e3503c5f49b92c7"></a>
 
-## useChatRuntime.remove.&lt;anonymous@698:13&gt;.&lt;anonymous@701:11&gt;
+## useChatRuntime.remove.&lt;anonymous@693:13&gt;.&lt;anonymous@696:11&gt;
 
-[features/chat/use-chat-runtime.ts:701](<../../../../../../features/chat/use-chat-runtime.ts#L701>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:696](<../../../../../../features/chat/use-chat-runtime.ts#L696>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.remove.&lt;anonymous@698:13&gt;](<use-chat-runtime.ts.md#s-db101adb4b06d75a>).
+Lexical owner: [useChatRuntime.remove.&lt;anonymous@693:13&gt;](<use-chat-runtime.ts.md#s-1c2b355960749667>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3054,11 +3052,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-40ec38bfc40992b2"></a>
+<a id="s-184ac024097b28ee"></a>
 
 ## useChatRuntime.deleteMessage
 
-[features/chat/use-chat-runtime.ts:712](<../../../../../../features/chat/use-chat-runtime.ts#L712>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:707](<../../../../../../features/chat/use-chat-runtime.ts#L707>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -3082,24 +3080,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- conversation.messages.find — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:715](<../../../../../../features/chat/use-chat-runtime.ts#L715>)
-- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:716](<../../../../../../features/chat/use-chat-runtime.ts#L716>)
+- conversation.messages.find — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:710](<../../../../../../features/chat/use-chat-runtime.ts#L710>)
+- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:711](<../../../../../../features/chat/use-chat-runtime.ts#L711>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-b9960b4c3cd26acb"></a>
+<a id="s-0c377b1371f8ae2c"></a>
 
-## useChatRuntime.deleteMessage.&lt;anonymous@715:48&gt;
+## useChatRuntime.deleteMessage.&lt;anonymous@710:48&gt;
 
-[features/chat/use-chat-runtime.ts:715](<../../../../../../features/chat/use-chat-runtime.ts#L715>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:710](<../../../../../../features/chat/use-chat-runtime.ts#L710>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.deleteMessage](<use-chat-runtime.ts.md#s-40ec38bfc40992b2>).
+Lexical owner: [useChatRuntime.deleteMessage](<use-chat-runtime.ts.md#s-184ac024097b28ee>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3122,17 +3120,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-65beb65d853ae5ce"></a>
+<a id="s-e2ce18f336e47e48"></a>
 
-## useChatRuntime.deleteMessage.&lt;anonymous@716:18&gt;
+## useChatRuntime.deleteMessage.&lt;anonymous@711:18&gt;
 
-[features/chat/use-chat-runtime.ts:716](<../../../../../../features/chat/use-chat-runtime.ts#L716>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:711](<../../../../../../features/chat/use-chat-runtime.ts#L711>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.deleteMessage](<use-chat-runtime.ts.md#s-40ec38bfc40992b2>).
+Lexical owner: [useChatRuntime.deleteMessage](<use-chat-runtime.ts.md#s-184ac024097b28ee>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3151,28 +3149,28 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 6.
 
-- Error — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:718](<../../../../../../features/chat/use-chat-runtime.ts#L718>)
-- client.deleteMessage — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:719](<../../../../../../features/chat/use-chat-runtime.ts#L719>)
-- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:723](<../../../../../../features/chat/use-chat-runtime.ts#L723>)
-- accept — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:724](<../../../../../../features/chat/use-chat-runtime.ts#L724>)
-- setDraft — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:726](<../../../../../../features/chat/use-chat-runtime.ts#L726>)
-- dispatch — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:729](<../../../../../../features/chat/use-chat-runtime.ts#L729>)
+- Error — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:713](<../../../../../../features/chat/use-chat-runtime.ts#L713>)
+- client.deleteMessage — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:714](<../../../../../../features/chat/use-chat-runtime.ts#L714>)
+- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:718](<../../../../../../features/chat/use-chat-runtime.ts#L718>)
+- accept — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:719](<../../../../../../features/chat/use-chat-runtime.ts#L719>)
+- setDraft — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:721](<../../../../../../features/chat/use-chat-runtime.ts#L721>)
+- dispatch — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:724](<../../../../../../features/chat/use-chat-runtime.ts#L724>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-2e98ae1220875bc1"></a>
+<a id="s-5b74634884fcaa35"></a>
 
-## useChatRuntime.deleteMessage.&lt;anonymous@716:18&gt;.&lt;anonymous@726:18&gt;
+## useChatRuntime.deleteMessage.&lt;anonymous@711:18&gt;.&lt;anonymous@721:18&gt;
 
-[features/chat/use-chat-runtime.ts:726](<../../../../../../features/chat/use-chat-runtime.ts#L726>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:721](<../../../../../../features/chat/use-chat-runtime.ts#L721>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.deleteMessage.&lt;anonymous@716:18&gt;](<use-chat-runtime.ts.md#s-65beb65d853ae5ce>).
+Lexical owner: [useChatRuntime.deleteMessage.&lt;anonymous@711:18&gt;](<use-chat-runtime.ts.md#s-e2ce18f336e47e48>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3190,18 +3188,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- currentDraft.trim — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:727](<../../../../../../features/chat/use-chat-runtime.ts#L727>)
-- message.content.trim — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:727](<../../../../../../features/chat/use-chat-runtime.ts#L727>)
+- currentDraft.trim — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:722](<../../../../../../features/chat/use-chat-runtime.ts#L722>)
+- message.content.trim — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:722](<../../../../../../features/chat/use-chat-runtime.ts#L722>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-fefc9e4df390097c"></a>
+<a id="s-dff9000b3936ec36"></a>
 
 ## useChatRuntime.refreshModels
 
-[features/chat/use-chat-runtime.ts:732](<../../../../../../features/chat/use-chat-runtime.ts#L732>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:727](<../../../../../../features/chat/use-chat-runtime.ts#L727>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -3225,23 +3223,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:733](<../../../../../../features/chat/use-chat-runtime.ts#L733>)
+- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:728](<../../../../../../features/chat/use-chat-runtime.ts#L728>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-99a2febb6d7ec6b7"></a>
+<a id="s-40181830b2942db1"></a>
 
-## useChatRuntime.refreshModels.&lt;anonymous@733:18&gt;
+## useChatRuntime.refreshModels.&lt;anonymous@728:18&gt;
 
-[features/chat/use-chat-runtime.ts:733](<../../../../../../features/chat/use-chat-runtime.ts#L733>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:728](<../../../../../../features/chat/use-chat-runtime.ts#L728>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.refreshModels](<use-chat-runtime.ts.md#s-fefc9e4df390097c>).
+Lexical owner: [useChatRuntime.refreshModels](<use-chat-runtime.ts.md#s-dff9000b3936ec36>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3260,20 +3258,20 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 4.
 
-- client.models — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:734](<../../../../../../features/chat/use-chat-runtime.ts#L734>)
-- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:735](<../../../../../../features/chat/use-chat-runtime.ts#L735>)
-- setRegistry — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:736](<../../../../../../features/chat/use-chat-runtime.ts#L736>)
-- dispatch — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:737](<../../../../../../features/chat/use-chat-runtime.ts#L737>)
+- client.models — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:729](<../../../../../../features/chat/use-chat-runtime.ts#L729>)
+- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:730](<../../../../../../features/chat/use-chat-runtime.ts#L730>)
+- setRegistry — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:731](<../../../../../../features/chat/use-chat-runtime.ts#L731>)
+- dispatch — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:732](<../../../../../../features/chat/use-chat-runtime.ts#L732>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-1f05725cef56d3c5"></a>
+<a id="s-e2d685c13c07f700"></a>
 
 ## useChatRuntime.saveSettings
 
-[features/chat/use-chat-runtime.ts:740](<../../../../../../features/chat/use-chat-runtime.ts#L740>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:735](<../../../../../../features/chat/use-chat-runtime.ts#L735>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -3297,23 +3295,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:741](<../../../../../../features/chat/use-chat-runtime.ts#L741>)
+- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:736](<../../../../../../features/chat/use-chat-runtime.ts#L736>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-ad35a66d22ceaf10"></a>
+<a id="s-0c6fe1e42d67f6d5"></a>
 
-## useChatRuntime.saveSettings.&lt;anonymous@741:18&gt;
+## useChatRuntime.saveSettings.&lt;anonymous@736:18&gt;
 
-[features/chat/use-chat-runtime.ts:741](<../../../../../../features/chat/use-chat-runtime.ts#L741>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:736](<../../../../../../features/chat/use-chat-runtime.ts#L736>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.saveSettings](<use-chat-runtime.ts.md#s-1f05725cef56d3c5>).
+Lexical owner: [useChatRuntime.saveSettings](<use-chat-runtime.ts.md#s-e2d685c13c07f700>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3332,22 +3330,22 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 6.
 
-- client.settings — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:742](<../../../../../../features/chat/use-chat-runtime.ts#L742>)
-- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:743](<../../../../../../features/chat/use-chat-runtime.ts#L743>)
-- client.models — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:744](<../../../../../../features/chat/use-chat-runtime.ts#L744>)
-- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:745](<../../../../../../features/chat/use-chat-runtime.ts#L745>)
-- setRegistry — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:746](<../../../../../../features/chat/use-chat-runtime.ts#L746>)
-- dispatch — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:747](<../../../../../../features/chat/use-chat-runtime.ts#L747>)
+- client.settings — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:737](<../../../../../../features/chat/use-chat-runtime.ts#L737>)
+- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:738](<../../../../../../features/chat/use-chat-runtime.ts#L738>)
+- client.models — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:739](<../../../../../../features/chat/use-chat-runtime.ts#L739>)
+- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:740](<../../../../../../features/chat/use-chat-runtime.ts#L740>)
+- setRegistry — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:741](<../../../../../../features/chat/use-chat-runtime.ts#L741>)
+- dispatch — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:742](<../../../../../../features/chat/use-chat-runtime.ts#L742>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-63e2ef6c0e4e2b04"></a>
+<a id="s-d91b2f8447c3ab38"></a>
 
 ## useChatRuntime.clearChecks
 
-[features/chat/use-chat-runtime.ts:761](<../../../../../../features/chat/use-chat-runtime.ts#L761>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:756](<../../../../../../features/chat/use-chat-runtime.ts#L756>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -3367,30 +3365,30 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [useChatRuntime.scanModels](<use-chat-runtime.ts.md#s-15e52b98df3a4361>) — [features/chat/use-chat-runtime.ts:778](<../../../../../../features/chat/use-chat-runtime.ts#L778>)
-- [useChatRuntime.saveCredential.&lt;anonymous@870:13&gt;](<use-chat-runtime.ts.md#s-d266a18974cb6365>) — [features/chat/use-chat-runtime.ts:875](<../../../../../../features/chat/use-chat-runtime.ts#L875>)
-- [useChatRuntime.removeCredential.&lt;anonymous@916:13&gt;](<use-chat-runtime.ts.md#s-894a6774d5d086ce>) — [features/chat/use-chat-runtime.ts:920](<../../../../../../features/chat/use-chat-runtime.ts#L920>)
-- [useChatRuntime.connectCredential.&lt;anonymous@934:19&gt;](<use-chat-runtime.ts.md#s-9b1dad2ee8c9aeb5>) — [features/chat/use-chat-runtime.ts:938](<../../../../../../features/chat/use-chat-runtime.ts#L938>)
+- [useChatRuntime.scanModels](<use-chat-runtime.ts.md#s-0fdde31e41ab27c2>) — [features/chat/use-chat-runtime.ts:773](<../../../../../../features/chat/use-chat-runtime.ts#L773>)
+- [useChatRuntime.saveCredential.&lt;anonymous@865:13&gt;](<use-chat-runtime.ts.md#s-72efb1a278dae5a8>) — [features/chat/use-chat-runtime.ts:870](<../../../../../../features/chat/use-chat-runtime.ts#L870>)
+- [useChatRuntime.removeCredential.&lt;anonymous@911:13&gt;](<use-chat-runtime.ts.md#s-0328f424b2f4dd81>) — [features/chat/use-chat-runtime.ts:915](<../../../../../../features/chat/use-chat-runtime.ts#L915>)
+- [useChatRuntime.connectCredential.&lt;anonymous@929:19&gt;](<use-chat-runtime.ts.md#s-d81077ff43cc750b>) — [features/chat/use-chat-runtime.ts:933](<../../../../../../features/chat/use-chat-runtime.ts#L933>)
 
 Unresolved / external call sites: 1.
 
-- setModelChecks — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:762](<../../../../../../features/chat/use-chat-runtime.ts#L762>)
+- setModelChecks — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:757](<../../../../../../features/chat/use-chat-runtime.ts#L757>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-b40acda05fc4289e"></a>
+<a id="s-b29e3c8e544d2f6e"></a>
 
-## useChatRuntime.clearChecks.&lt;anonymous@762:20&gt;
+## useChatRuntime.clearChecks.&lt;anonymous@757:20&gt;
 
-[features/chat/use-chat-runtime.ts:762](<../../../../../../features/chat/use-chat-runtime.ts#L762>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:757](<../../../../../../features/chat/use-chat-runtime.ts#L757>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.clearChecks](<use-chat-runtime.ts.md#s-63e2ef6c0e4e2b04>).
+Lexical owner: [useChatRuntime.clearChecks](<use-chat-runtime.ts.md#s-d91b2f8447c3ab38>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3408,25 +3406,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 3.
 
-- Object.fromEntries — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:763](<../../../../../../features/chat/use-chat-runtime.ts#L763>)
-- Object.entries(checks).filter — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:764](<../../../../../../features/chat/use-chat-runtime.ts#L764>)
-- Object.entries — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:764](<../../../../../../features/chat/use-chat-runtime.ts#L764>)
+- Object.fromEntries — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:758](<../../../../../../features/chat/use-chat-runtime.ts#L758>)
+- Object.entries(checks).filter — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:759](<../../../../../../features/chat/use-chat-runtime.ts#L759>)
+- Object.entries — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:759](<../../../../../../features/chat/use-chat-runtime.ts#L759>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-895b4481d1be1383"></a>
+<a id="s-4b4c1d13a46e1953"></a>
 
-## useChatRuntime.clearChecks.&lt;anonymous@762:20&gt;.&lt;anonymous@765:11&gt;
+## useChatRuntime.clearChecks.&lt;anonymous@757:20&gt;.&lt;anonymous@760:11&gt;
 
-[features/chat/use-chat-runtime.ts:765](<../../../../../../features/chat/use-chat-runtime.ts#L765>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:760](<../../../../../../features/chat/use-chat-runtime.ts#L760>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.clearChecks.&lt;anonymous@762:20&gt;](<use-chat-runtime.ts.md#s-b40acda05fc4289e>).
+Lexical owner: [useChatRuntime.clearChecks.&lt;anonymous@757:20&gt;](<use-chat-runtime.ts.md#s-b29e3c8e544d2f6e>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3449,11 +3447,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-15e52b98df3a4361"></a>
+<a id="s-0fdde31e41ab27c2"></a>
 
 ## useChatRuntime.scanModels
 
-[features/chat/use-chat-runtime.ts:769](<../../../../../../features/chat/use-chat-runtime.ts#L769>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:764](<../../../../../../features/chat/use-chat-runtime.ts#L764>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -3473,40 +3471,40 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [useChatRuntime.clearChecks](<use-chat-runtime.ts.md#s-63e2ef6c0e4e2b04>) — [features/chat/use-chat-runtime.ts:778](<../../../../../../features/chat/use-chat-runtime.ts#L778>)
+- [useChatRuntime.clearChecks](<use-chat-runtime.ts.md#s-d91b2f8447c3ab38>) — [features/chat/use-chat-runtime.ts:773](<../../../../../../features/chat/use-chat-runtime.ts#L773>)
 
 **Called by (statically resolved):**
 
-- [useChatRuntime.recheckModels.&lt;anonymous@844:13&gt;](<use-chat-runtime.ts.md#s-906e42a61058f678>) — [features/chat/use-chat-runtime.ts:849](<../../../../../../features/chat/use-chat-runtime.ts#L849>)
-- [useChatRuntime.checkModel.&lt;anonymous@862:13&gt;](<use-chat-runtime.ts.md#s-c486e851600986ce>) — [features/chat/use-chat-runtime.ts:863](<../../../../../../features/chat/use-chat-runtime.ts#L863>)
+- [useChatRuntime.recheckModels.&lt;anonymous@839:13&gt;](<use-chat-runtime.ts.md#s-637b14a8a3214c82>) — [features/chat/use-chat-runtime.ts:844](<../../../../../../features/chat/use-chat-runtime.ts#L844>)
+- [useChatRuntime.checkModel.&lt;anonymous@857:13&gt;](<use-chat-runtime.ts.md#s-f6d8530637717ac4>) — [features/chat/use-chat-runtime.ts:858](<../../../../../../features/chat/use-chat-runtime.ts#L858>)
 
 Unresolved / external call sites: 9.
 
-- setModelScan — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:782](<../../../../../../features/chat/use-chat-runtime.ts#L782>)
-- current — declaration-without-runtime-body; [features/chat/use-chat-runtime.ts:792](<../../../../../../features/chat/use-chat-runtime.ts#L792>)
-- setModelScan — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:793](<../../../../../../features/chat/use-chat-runtime.ts#L793>)
-- client.checkRemoteModel — declaration-without-runtime-body; [features/chat/use-chat-runtime.ts:801](<../../../../../../features/chat/use-chat-runtime.ts#L801>)
-- current — declaration-without-runtime-body; [features/chat/use-chat-runtime.ts:802](<../../../../../../features/chat/use-chat-runtime.ts#L802>)
-- setModelChecks — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:804](<../../../../../../features/chat/use-chat-runtime.ts#L804>)
-- &#91;"RATE_LIMITED", "AUTH_INVALID", "AUTH_REQUIRED"&#93;.includes — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:809](<../../../../../../features/chat/use-chat-runtime.ts#L809>)
-- Promise — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:817](<../../../../../../features/chat/use-chat-runtime.ts#L817>)
+- setModelScan — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:777](<../../../../../../features/chat/use-chat-runtime.ts#L777>)
+- current — declaration-without-runtime-body; [features/chat/use-chat-runtime.ts:787](<../../../../../../features/chat/use-chat-runtime.ts#L787>)
+- setModelScan — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:788](<../../../../../../features/chat/use-chat-runtime.ts#L788>)
+- client.checkRemoteModel — declaration-without-runtime-body; [features/chat/use-chat-runtime.ts:796](<../../../../../../features/chat/use-chat-runtime.ts#L796>)
+- current — declaration-without-runtime-body; [features/chat/use-chat-runtime.ts:797](<../../../../../../features/chat/use-chat-runtime.ts#L797>)
+- setModelChecks — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:799](<../../../../../../features/chat/use-chat-runtime.ts#L799>)
+- &#91;"RATE_LIMITED", "AUTH_INVALID", "AUTH_REQUIRED"&#93;.includes — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:804](<../../../../../../features/chat/use-chat-runtime.ts#L804>)
+- Promise — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:812](<../../../../../../features/chat/use-chat-runtime.ts#L812>)
 - 1 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-5c961aad1c4b962f"></a>
+<a id="s-0f8ff44e7c8f0c73"></a>
 
-## useChatRuntime.scanModels.&lt;anonymous@771:14&gt;
+## useChatRuntime.scanModels.&lt;anonymous@766:14&gt;
 
-[features/chat/use-chat-runtime.ts:771](<../../../../../../features/chat/use-chat-runtime.ts#L771>) · FunctionType · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:766](<../../../../../../features/chat/use-chat-runtime.ts#L766>) · FunctionType · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.scanModels](<use-chat-runtime.ts.md#s-15e52b98df3a4361>).
+Lexical owner: [useChatRuntime.scanModels](<use-chat-runtime.ts.md#s-0fdde31e41ab27c2>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3529,17 +3527,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-8b8322994879d2f8"></a>
+<a id="s-d6de431b8ecd3789"></a>
 
-## useChatRuntime.scanModels.&lt;anonymous@804:24&gt;
+## useChatRuntime.scanModels.&lt;anonymous@799:24&gt;
 
-[features/chat/use-chat-runtime.ts:804](<../../../../../../features/chat/use-chat-runtime.ts#L804>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:799](<../../../../../../features/chat/use-chat-runtime.ts#L799>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.scanModels](<use-chat-runtime.ts.md#s-15e52b98df3a4361>).
+Lexical owner: [useChatRuntime.scanModels](<use-chat-runtime.ts.md#s-0fdde31e41ab27c2>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3562,17 +3560,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-b221b3dc6d6cfdc2"></a>
+<a id="s-e5be669d4f5040e2"></a>
 
-## useChatRuntime.scanModels.&lt;anonymous@817:29&gt;
+## useChatRuntime.scanModels.&lt;anonymous@812:29&gt;
 
-[features/chat/use-chat-runtime.ts:817](<../../../../../../features/chat/use-chat-runtime.ts#L817>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:812](<../../../../../../features/chat/use-chat-runtime.ts#L812>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.scanModels](<use-chat-runtime.ts.md#s-15e52b98df3a4361>).
+Lexical owner: [useChatRuntime.scanModels](<use-chat-runtime.ts.md#s-0fdde31e41ab27c2>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3590,17 +3588,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setTimeout — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:817](<../../../../../../features/chat/use-chat-runtime.ts#L817>)
+- setTimeout — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:812](<../../../../../../features/chat/use-chat-runtime.ts#L812>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-6f4c681cec52656b"></a>
+<a id="s-15ab0356ff53ce35"></a>
 
 ## useChatRuntime.stopModelChecks
 
-[features/chat/use-chat-runtime.ts:836](<../../../../../../features/chat/use-chat-runtime.ts#L836>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:831](<../../../../../../features/chat/use-chat-runtime.ts#L831>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -3624,25 +3622,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 3.
 
-- registry?.providers.forEach — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:838](<../../../../../../features/chat/use-chat-runtime.ts#L838>)
-- bridge.current?.stopModelChecks().catch — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:841](<../../../../../../features/chat/use-chat-runtime.ts#L841>)
-- bridge.current?.stopModelChecks — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:841](<../../../../../../features/chat/use-chat-runtime.ts#L841>)
+- registry?.providers.forEach — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:833](<../../../../../../features/chat/use-chat-runtime.ts#L833>)
+- bridge.current?.stopModelChecks().catch — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:836](<../../../../../../features/chat/use-chat-runtime.ts#L836>)
+- bridge.current?.stopModelChecks — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:836](<../../../../../../features/chat/use-chat-runtime.ts#L836>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-24c63b93872dba07"></a>
+<a id="s-42b38120f6a739da"></a>
 
-## useChatRuntime.stopModelChecks.&lt;anonymous@838:33&gt;
+## useChatRuntime.stopModelChecks.&lt;anonymous@833:33&gt;
 
-[features/chat/use-chat-runtime.ts:838](<../../../../../../features/chat/use-chat-runtime.ts#L838>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:833](<../../../../../../features/chat/use-chat-runtime.ts#L833>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.stopModelChecks](<use-chat-runtime.ts.md#s-6f4c681cec52656b>).
+Lexical owner: [useChatRuntime.stopModelChecks](<use-chat-runtime.ts.md#s-15ab0356ff53ce35>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3660,17 +3658,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- checkedLoadedKeys.current.add — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:839](<../../../../../../features/chat/use-chat-runtime.ts#L839>)
+- checkedLoadedKeys.current.add — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:834](<../../../../../../features/chat/use-chat-runtime.ts#L834>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-fedf5b9cf58555ae"></a>
+<a id="s-ba855b9affbe7192"></a>
 
 ## useChatRuntime.recheckModels
 
-[features/chat/use-chat-runtime.ts:843](<../../../../../../features/chat/use-chat-runtime.ts#L843>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:838](<../../../../../../features/chat/use-chat-runtime.ts#L838>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -3694,23 +3692,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:844](<../../../../../../features/chat/use-chat-runtime.ts#L844>)
+- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:839](<../../../../../../features/chat/use-chat-runtime.ts#L839>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-906e42a61058f678"></a>
+<a id="s-637b14a8a3214c82"></a>
 
-## useChatRuntime.recheckModels.&lt;anonymous@844:13&gt;
+## useChatRuntime.recheckModels.&lt;anonymous@839:13&gt;
 
-[features/chat/use-chat-runtime.ts:844](<../../../../../../features/chat/use-chat-runtime.ts#L844>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:839](<../../../../../../features/chat/use-chat-runtime.ts#L839>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.recheckModels](<use-chat-runtime.ts.md#s-fedf5b9cf58555ae>).
+Lexical owner: [useChatRuntime.recheckModels](<use-chat-runtime.ts.md#s-ba855b9affbe7192>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3721,7 +3719,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [useChatRuntime.scanModels](<use-chat-runtime.ts.md#s-15e52b98df3a4361>) — [features/chat/use-chat-runtime.ts:849](<../../../../../../features/chat/use-chat-runtime.ts#L849>)
+- [useChatRuntime.scanModels](<use-chat-runtime.ts.md#s-0fdde31e41ab27c2>) — [features/chat/use-chat-runtime.ts:844](<../../../../../../features/chat/use-chat-runtime.ts#L844>)
 
 **Called by (statically resolved):**
 
@@ -3729,28 +3727,28 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 6.
 
-- checkedLoadedKeys.current.add — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:845](<../../../../../../features/chat/use-chat-runtime.ts#L845>)
-- client.models — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:846](<../../../../../../features/chat/use-chat-runtime.ts#L846>)
-- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:847](<../../../../../../features/chat/use-chat-runtime.ts#L847>)
-- setRegistry — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:848](<../../../../../../features/chat/use-chat-runtime.ts#L848>)
-- value.models .filter((m) =&gt; m.providerId === providerId) .map — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:853](<../../../../../../features/chat/use-chat-runtime.ts#L853>)
-- value.models .filter — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:853](<../../../../../../features/chat/use-chat-runtime.ts#L853>)
+- checkedLoadedKeys.current.add — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:840](<../../../../../../features/chat/use-chat-runtime.ts#L840>)
+- client.models — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:841](<../../../../../../features/chat/use-chat-runtime.ts#L841>)
+- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:842](<../../../../../../features/chat/use-chat-runtime.ts#L842>)
+- setRegistry — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:843](<../../../../../../features/chat/use-chat-runtime.ts#L843>)
+- value.models .filter((m) =&gt; m.providerId === providerId) .map — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:848](<../../../../../../features/chat/use-chat-runtime.ts#L848>)
+- value.models .filter — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:848](<../../../../../../features/chat/use-chat-runtime.ts#L848>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-a23867ad31e71460"></a>
+<a id="s-135ffe5d3e6129c2"></a>
 
-## useChatRuntime.recheckModels.&lt;anonymous@844:13&gt;.&lt;anonymous@854:19&gt;
+## useChatRuntime.recheckModels.&lt;anonymous@839:13&gt;.&lt;anonymous@849:19&gt;
 
-[features/chat/use-chat-runtime.ts:854](<../../../../../../features/chat/use-chat-runtime.ts#L854>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:849](<../../../../../../features/chat/use-chat-runtime.ts#L849>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.recheckModels.&lt;anonymous@844:13&gt;](<use-chat-runtime.ts.md#s-906e42a61058f678>).
+Lexical owner: [useChatRuntime.recheckModels.&lt;anonymous@839:13&gt;](<use-chat-runtime.ts.md#s-637b14a8a3214c82>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3773,17 +3771,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-bf9ae6d79c71ba65"></a>
+<a id="s-4fbac5382075a797"></a>
 
-## useChatRuntime.recheckModels.&lt;anonymous@844:13&gt;.&lt;anonymous@855:16&gt;
+## useChatRuntime.recheckModels.&lt;anonymous@839:13&gt;.&lt;anonymous@850:16&gt;
 
-[features/chat/use-chat-runtime.ts:855](<../../../../../../features/chat/use-chat-runtime.ts#L855>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:850](<../../../../../../features/chat/use-chat-runtime.ts#L850>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.recheckModels.&lt;anonymous@844:13&gt;](<use-chat-runtime.ts.md#s-906e42a61058f678>).
+Lexical owner: [useChatRuntime.recheckModels.&lt;anonymous@839:13&gt;](<use-chat-runtime.ts.md#s-637b14a8a3214c82>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3806,11 +3804,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-68a17cd84b415f2b"></a>
+<a id="s-73d4146a5644e75e"></a>
 
 ## useChatRuntime.checkModel
 
-[features/chat/use-chat-runtime.ts:858](<../../../../../../features/chat/use-chat-runtime.ts#L858>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:853](<../../../../../../features/chat/use-chat-runtime.ts#L853>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -3835,23 +3833,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:862](<../../../../../../features/chat/use-chat-runtime.ts#L862>)
+- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:857](<../../../../../../features/chat/use-chat-runtime.ts#L857>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-c486e851600986ce"></a>
+<a id="s-f6d8530637717ac4"></a>
 
-## useChatRuntime.checkModel.&lt;anonymous@862:13&gt;
+## useChatRuntime.checkModel.&lt;anonymous@857:13&gt;
 
-[features/chat/use-chat-runtime.ts:862](<../../../../../../features/chat/use-chat-runtime.ts#L862>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:857](<../../../../../../features/chat/use-chat-runtime.ts#L857>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.checkModel](<use-chat-runtime.ts.md#s-68a17cd84b415f2b>).
+Lexical owner: [useChatRuntime.checkModel](<use-chat-runtime.ts.md#s-73d4146a5644e75e>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3862,7 +3860,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [useChatRuntime.scanModels](<use-chat-runtime.ts.md#s-15e52b98df3a4361>) — [features/chat/use-chat-runtime.ts:863](<../../../../../../features/chat/use-chat-runtime.ts#L863>)
+- [useChatRuntime.scanModels](<use-chat-runtime.ts.md#s-0fdde31e41ab27c2>) — [features/chat/use-chat-runtime.ts:858](<../../../../../../features/chat/use-chat-runtime.ts#L858>)
 
 **Called by (statically resolved):**
 
@@ -3875,11 +3873,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-50267802879351c6"></a>
+<a id="s-724a1e6ed26b4667"></a>
 
 ## useChatRuntime.saveCredential
 
-[features/chat/use-chat-runtime.ts:865](<../../../../../../features/chat/use-chat-runtime.ts#L865>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:860](<../../../../../../features/chat/use-chat-runtime.ts#L860>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -3905,23 +3903,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:870](<../../../../../../features/chat/use-chat-runtime.ts#L870>)
+- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:865](<../../../../../../features/chat/use-chat-runtime.ts#L865>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-6cb5ddc7d764798e"></a>
+<a id="s-5e1aeed01c059ebc"></a>
 
-## useChatRuntime.saveCredential.&lt;anonymous@868:15&gt;
+## useChatRuntime.saveCredential.&lt;anonymous@863:15&gt;
 
-[features/chat/use-chat-runtime.ts:868](<../../../../../../features/chat/use-chat-runtime.ts#L868>) · FunctionType · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:863](<../../../../../../features/chat/use-chat-runtime.ts#L863>) · FunctionType · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.saveCredential](<use-chat-runtime.ts.md#s-50267802879351c6>).
+Lexical owner: [useChatRuntime.saveCredential](<use-chat-runtime.ts.md#s-724a1e6ed26b4667>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3944,17 +3942,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-d266a18974cb6365"></a>
+<a id="s-72efb1a278dae5a8"></a>
 
-## useChatRuntime.saveCredential.&lt;anonymous@870:13&gt;
+## useChatRuntime.saveCredential.&lt;anonymous@865:13&gt;
 
-[features/chat/use-chat-runtime.ts:870](<../../../../../../features/chat/use-chat-runtime.ts#L870>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:865](<../../../../../../features/chat/use-chat-runtime.ts#L865>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.saveCredential](<use-chat-runtime.ts.md#s-50267802879351c6>).
+Lexical owner: [useChatRuntime.saveCredential](<use-chat-runtime.ts.md#s-724a1e6ed26b4667>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3965,7 +3963,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [useChatRuntime.clearChecks](<use-chat-runtime.ts.md#s-63e2ef6c0e4e2b04>) — [features/chat/use-chat-runtime.ts:875](<../../../../../../features/chat/use-chat-runtime.ts#L875>)
+- [useChatRuntime.clearChecks](<use-chat-runtime.ts.md#s-d91b2f8447c3ab38>) — [features/chat/use-chat-runtime.ts:870](<../../../../../../features/chat/use-chat-runtime.ts#L870>)
 
 **Called by (statically resolved):**
 
@@ -3973,31 +3971,31 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 11.
 
-- client.saveCredential — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:871](<../../../../../../features/chat/use-chat-runtime.ts#L871>)
-- checkedLoadedKeys.current.add — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:872](<../../../../../../features/chat/use-chat-runtime.ts#L872>)
-- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:873](<../../../../../../features/chat/use-chat-runtime.ts#L873>)
-- onSaved — declaration-without-runtime-body; [features/chat/use-chat-runtime.ts:874](<../../../../../../features/chat/use-chat-runtime.ts#L874>)
-- setRegistry — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:878](<../../../../../../features/chat/use-chat-runtime.ts#L878>)
-- client.models — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:904](<../../../../../../features/chat/use-chat-runtime.ts#L904>)
-- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:906](<../../../../../../features/chat/use-chat-runtime.ts#L906>)
-- fail — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:906](<../../../../../../features/chat/use-chat-runtime.ts#L906>)
+- client.saveCredential — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:866](<../../../../../../features/chat/use-chat-runtime.ts#L866>)
+- checkedLoadedKeys.current.add — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:867](<../../../../../../features/chat/use-chat-runtime.ts#L867>)
+- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:868](<../../../../../../features/chat/use-chat-runtime.ts#L868>)
+- onSaved — declaration-without-runtime-body; [features/chat/use-chat-runtime.ts:869](<../../../../../../features/chat/use-chat-runtime.ts#L869>)
+- setRegistry — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:873](<../../../../../../features/chat/use-chat-runtime.ts#L873>)
+- client.models — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:899](<../../../../../../features/chat/use-chat-runtime.ts#L899>)
+- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:901](<../../../../../../features/chat/use-chat-runtime.ts#L901>)
+- fail — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:901](<../../../../../../features/chat/use-chat-runtime.ts#L901>)
 - 3 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-22fabfe3ea0e32d4"></a>
+<a id="s-5c2d7bb1973ab949"></a>
 
-## useChatRuntime.saveCredential.&lt;anonymous@870:13&gt;.&lt;anonymous@879:9&gt;
+## useChatRuntime.saveCredential.&lt;anonymous@865:13&gt;.&lt;anonymous@874:9&gt;
 
-[features/chat/use-chat-runtime.ts:879](<../../../../../../features/chat/use-chat-runtime.ts#L879>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:874](<../../../../../../features/chat/use-chat-runtime.ts#L874>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.saveCredential.&lt;anonymous@870:13&gt;](<use-chat-runtime.ts.md#s-d266a18974cb6365>).
+Lexical owner: [useChatRuntime.saveCredential.&lt;anonymous@865:13&gt;](<use-chat-runtime.ts.md#s-72efb1a278dae5a8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -4015,24 +4013,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- previous.providers.map — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:886](<../../../../../../features/chat/use-chat-runtime.ts#L886>)
-- previous.models.filter — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:897](<../../../../../../features/chat/use-chat-runtime.ts#L897>)
+- previous.providers.map — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:881](<../../../../../../features/chat/use-chat-runtime.ts#L881>)
+- previous.models.filter — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:892](<../../../../../../features/chat/use-chat-runtime.ts#L892>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-4fd5f43e3ccd23f0"></a>
+<a id="s-2f85fcc898eacdd7"></a>
 
-## useChatRuntime.saveCredential.&lt;anonymous@870:13&gt;.&lt;anonymous@879:9&gt;.&lt;anonymous@886:47&gt;
+## useChatRuntime.saveCredential.&lt;anonymous@865:13&gt;.&lt;anonymous@874:9&gt;.&lt;anonymous@881:47&gt;
 
-[features/chat/use-chat-runtime.ts:886](<../../../../../../features/chat/use-chat-runtime.ts#L886>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:881](<../../../../../../features/chat/use-chat-runtime.ts#L881>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.saveCredential.&lt;anonymous@870:13&gt;.&lt;anonymous@879:9&gt;](<use-chat-runtime.ts.md#s-22fabfe3ea0e32d4>).
+Lexical owner: [useChatRuntime.saveCredential.&lt;anonymous@865:13&gt;.&lt;anonymous@874:9&gt;](<use-chat-runtime.ts.md#s-5c2d7bb1973ab949>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -4055,17 +4053,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-dce710d80673df9a"></a>
+<a id="s-3949903aa5224feb"></a>
 
-## useChatRuntime.saveCredential.&lt;anonymous@870:13&gt;.&lt;anonymous@879:9&gt;.&lt;anonymous@898:15&gt;
+## useChatRuntime.saveCredential.&lt;anonymous@865:13&gt;.&lt;anonymous@874:9&gt;.&lt;anonymous@893:15&gt;
 
-[features/chat/use-chat-runtime.ts:898](<../../../../../../features/chat/use-chat-runtime.ts#L898>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:893](<../../../../../../features/chat/use-chat-runtime.ts#L893>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.saveCredential.&lt;anonymous@870:13&gt;.&lt;anonymous@879:9&gt;](<use-chat-runtime.ts.md#s-22fabfe3ea0e32d4>).
+Lexical owner: [useChatRuntime.saveCredential.&lt;anonymous@865:13&gt;.&lt;anonymous@874:9&gt;](<use-chat-runtime.ts.md#s-5c2d7bb1973ab949>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -4088,11 +4086,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-40888c21bf9198c1"></a>
+<a id="s-a661082651e0994a"></a>
 
 ## useChatRuntime.removeCredential
 
-[features/chat/use-chat-runtime.ts:913](<../../../../../../features/chat/use-chat-runtime.ts#L913>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:908](<../../../../../../features/chat/use-chat-runtime.ts#L908>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -4116,23 +4114,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:916](<../../../../../../features/chat/use-chat-runtime.ts#L916>)
+- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:911](<../../../../../../features/chat/use-chat-runtime.ts#L911>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-894a6774d5d086ce"></a>
+<a id="s-0328f424b2f4dd81"></a>
 
-## useChatRuntime.removeCredential.&lt;anonymous@916:13&gt;
+## useChatRuntime.removeCredential.&lt;anonymous@911:13&gt;
 
-[features/chat/use-chat-runtime.ts:916](<../../../../../../features/chat/use-chat-runtime.ts#L916>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:911](<../../../../../../features/chat/use-chat-runtime.ts#L911>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.removeCredential](<use-chat-runtime.ts.md#s-40888c21bf9198c1>).
+Lexical owner: [useChatRuntime.removeCredential](<use-chat-runtime.ts.md#s-a661082651e0994a>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -4143,7 +4141,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [useChatRuntime.clearChecks](<use-chat-runtime.ts.md#s-63e2ef6c0e4e2b04>) — [features/chat/use-chat-runtime.ts:920](<../../../../../../features/chat/use-chat-runtime.ts#L920>)
+- [useChatRuntime.clearChecks](<use-chat-runtime.ts.md#s-d91b2f8447c3ab38>) — [features/chat/use-chat-runtime.ts:915](<../../../../../../features/chat/use-chat-runtime.ts#L915>)
 
 **Called by (statically resolved):**
 
@@ -4151,24 +4149,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 8.
 
-- client.removeCredential — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:917](<../../../../../../features/chat/use-chat-runtime.ts#L917>)
-- checkedLoadedKeys.current.delete — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:918](<../../../../../../features/chat/use-chat-runtime.ts#L918>)
-- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:919](<../../../../../../features/chat/use-chat-runtime.ts#L919>)
-- setModelScan — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:921](<../../../../../../features/chat/use-chat-runtime.ts#L921>)
-- client.models — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:922](<../../../../../../features/chat/use-chat-runtime.ts#L922>)
-- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:923](<../../../../../../features/chat/use-chat-runtime.ts#L923>)
-- setRegistry — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:924](<../../../../../../features/chat/use-chat-runtime.ts#L924>)
-- dispatch — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:925](<../../../../../../features/chat/use-chat-runtime.ts#L925>)
+- client.removeCredential — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:912](<../../../../../../features/chat/use-chat-runtime.ts#L912>)
+- checkedLoadedKeys.current.delete — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:913](<../../../../../../features/chat/use-chat-runtime.ts#L913>)
+- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:914](<../../../../../../features/chat/use-chat-runtime.ts#L914>)
+- setModelScan — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:916](<../../../../../../features/chat/use-chat-runtime.ts#L916>)
+- client.models — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:917](<../../../../../../features/chat/use-chat-runtime.ts#L917>)
+- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:918](<../../../../../../features/chat/use-chat-runtime.ts#L918>)
+- setRegistry — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:919](<../../../../../../features/chat/use-chat-runtime.ts#L919>)
+- dispatch — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:920](<../../../../../../features/chat/use-chat-runtime.ts#L920>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-c2da3c1a4185cc56"></a>
+<a id="s-d30561d2f439c774"></a>
 
 ## useChatRuntime.connectCredential
 
-[features/chat/use-chat-runtime.ts:930](<../../../../../../features/chat/use-chat-runtime.ts#L930>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:925](<../../../../../../features/chat/use-chat-runtime.ts#L925>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -4192,23 +4190,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:934](<../../../../../../features/chat/use-chat-runtime.ts#L934>)
+- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:929](<../../../../../../features/chat/use-chat-runtime.ts#L929>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-9b1dad2ee8c9aeb5"></a>
+<a id="s-d81077ff43cc750b"></a>
 
-## useChatRuntime.connectCredential.&lt;anonymous@934:19&gt;
+## useChatRuntime.connectCredential.&lt;anonymous@929:19&gt;
 
-[features/chat/use-chat-runtime.ts:934](<../../../../../../features/chat/use-chat-runtime.ts#L934>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:929](<../../../../../../features/chat/use-chat-runtime.ts#L929>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.connectCredential](<use-chat-runtime.ts.md#s-c2da3c1a4185cc56>).
+Lexical owner: [useChatRuntime.connectCredential](<use-chat-runtime.ts.md#s-d30561d2f439c774>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -4219,7 +4217,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [useChatRuntime.clearChecks](<use-chat-runtime.ts.md#s-63e2ef6c0e4e2b04>) — [features/chat/use-chat-runtime.ts:938](<../../../../../../features/chat/use-chat-runtime.ts#L938>)
+- [useChatRuntime.clearChecks](<use-chat-runtime.ts.md#s-d91b2f8447c3ab38>) — [features/chat/use-chat-runtime.ts:933](<../../../../../../features/chat/use-chat-runtime.ts#L933>)
 
 **Called by (statically resolved):**
 
@@ -4227,22 +4225,22 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 6.
 
-- client.connectCredential — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:935](<../../../../../../features/chat/use-chat-runtime.ts#L935>)
+- client.connectCredential — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:930](<../../../../../../features/chat/use-chat-runtime.ts#L930>)
+- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:932](<../../../../../../features/chat/use-chat-runtime.ts#L932>)
+- checkedLoadedKeys.current.add — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:934](<../../../../../../features/chat/use-chat-runtime.ts#L934>)
+- client.models — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:936](<../../../../../../features/chat/use-chat-runtime.ts#L936>)
 - current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:937](<../../../../../../features/chat/use-chat-runtime.ts#L937>)
-- checkedLoadedKeys.current.add — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:939](<../../../../../../features/chat/use-chat-runtime.ts#L939>)
-- client.models — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:941](<../../../../../../features/chat/use-chat-runtime.ts#L941>)
-- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:942](<../../../../../../features/chat/use-chat-runtime.ts#L942>)
-- setRegistry — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:942](<../../../../../../features/chat/use-chat-runtime.ts#L942>)
+- setRegistry — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:937](<../../../../../../features/chat/use-chat-runtime.ts#L937>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-cca5faf696c03fac"></a>
+<a id="s-dbd0ad02f24b14d2"></a>
 
-## useChatRuntime.&lt;anonymous@968:7&gt;
+## useChatRuntime.&lt;anonymous@963:7&gt;
 
-[features/chat/use-chat-runtime.ts:968](<../../../../../../features/chat/use-chat-runtime.ts#L968>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:963](<../../../../../../features/chat/use-chat-runtime.ts#L963>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -4271,11 +4269,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-59324443687252df"></a>
+<a id="s-9952c631d721d925"></a>
 
-## useChatRuntime.&lt;anonymous@971:5&gt;
+## useChatRuntime.&lt;anonymous@966:5&gt;
 
-[features/chat/use-chat-runtime.ts:971](<../../../../../../features/chat/use-chat-runtime.ts#L971>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:966](<../../../../../../features/chat/use-chat-runtime.ts#L966>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -4304,11 +4302,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-6b908f3cc3e2373c"></a>
+<a id="s-903679b190359fd7"></a>
 
 ## useChatRuntime.deleteAgent
 
-[features/chat/use-chat-runtime.ts:984](<../../../../../../features/chat/use-chat-runtime.ts#L984>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:979](<../../../../../../features/chat/use-chat-runtime.ts#L979>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 Archives a definition through trusted IPC while retaining its historical files and refreshing visible agent state.
 
@@ -4332,23 +4330,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:985](<../../../../../../features/chat/use-chat-runtime.ts#L985>)
+- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:980](<../../../../../../features/chat/use-chat-runtime.ts#L980>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-9e2a9b1cd3f4169f"></a>
+<a id="s-add4028a86b2f645"></a>
 
-## useChatRuntime.deleteAgent.&lt;anonymous@985:15&gt;
+## useChatRuntime.deleteAgent.&lt;anonymous@980:15&gt;
 
-[features/chat/use-chat-runtime.ts:985](<../../../../../../features/chat/use-chat-runtime.ts#L985>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:980](<../../../../../../features/chat/use-chat-runtime.ts#L980>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.deleteAgent](<use-chat-runtime.ts.md#s-6b908f3cc3e2373c>).
+Lexical owner: [useChatRuntime.deleteAgent](<use-chat-runtime.ts.md#s-903679b190359fd7>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -4367,25 +4365,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 13.
 
-- Error — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:987](<../../../../../../features/chat/use-chat-runtime.ts#L987>)
-- client.deleteAgent — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:988](<../../../../../../features/chat/use-chat-runtime.ts#L988>)
-- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:989](<../../../../../../features/chat/use-chat-runtime.ts#L989>)
-- client.listAgents! — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:990](<../../../../../../features/chat/use-chat-runtime.ts#L990>)
-- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:991](<../../../../../../features/chat/use-chat-runtime.ts#L991>)
-- setAgents — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:992](<../../../../../../features/chat/use-chat-runtime.ts#L992>)
-- setAgent — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:994](<../../../../../../features/chat/use-chat-runtime.ts#L994>)
-- setActiveAgentId — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:995](<../../../../../../features/chat/use-chat-runtime.ts#L995>)
+- Error — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:982](<../../../../../../features/chat/use-chat-runtime.ts#L982>)
+- client.deleteAgent — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:983](<../../../../../../features/chat/use-chat-runtime.ts#L983>)
+- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:984](<../../../../../../features/chat/use-chat-runtime.ts#L984>)
+- client.listAgents! — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:985](<../../../../../../features/chat/use-chat-runtime.ts#L985>)
+- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:986](<../../../../../../features/chat/use-chat-runtime.ts#L986>)
+- setAgents — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:987](<../../../../../../features/chat/use-chat-runtime.ts#L987>)
+- setAgent — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:989](<../../../../../../features/chat/use-chat-runtime.ts#L989>)
+- setActiveAgentId — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:990](<../../../../../../features/chat/use-chat-runtime.ts#L990>)
 - 5 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-780db4a13885f025"></a>
+<a id="s-0849ab219f103e40"></a>
 
 ## useChatRuntime.createAgent
 
-[features/chat/use-chat-runtime.ts:1004](<../../../../../../features/chat/use-chat-runtime.ts#L1004>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:999](<../../../../../../features/chat/use-chat-runtime.ts#L999>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -4410,23 +4408,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1005](<../../../../../../features/chat/use-chat-runtime.ts#L1005>)
+- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1000](<../../../../../../features/chat/use-chat-runtime.ts#L1000>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-7c0897d78b8505f4"></a>
+<a id="s-7692b7817e0eccb4"></a>
 
-## useChatRuntime.createAgent.&lt;anonymous@1005:15&gt;
+## useChatRuntime.createAgent.&lt;anonymous@1000:15&gt;
 
-[features/chat/use-chat-runtime.ts:1005](<../../../../../../features/chat/use-chat-runtime.ts#L1005>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:1000](<../../../../../../features/chat/use-chat-runtime.ts#L1000>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.createAgent](<use-chat-runtime.ts.md#s-780db4a13885f025>).
+Lexical owner: [useChatRuntime.createAgent](<use-chat-runtime.ts.md#s-0849ab219f103e40>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -4445,31 +4443,31 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 14.
 
-- Error — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1007](<../../../../../../features/chat/use-chat-runtime.ts#L1007>)
-- client.createAgent — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1008](<../../../../../../features/chat/use-chat-runtime.ts#L1008>)
-- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1009](<../../../../../../features/chat/use-chat-runtime.ts#L1009>)
-- agentDrafts.current.set — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1010](<../../../../../../features/chat/use-chat-runtime.ts#L1010>)
-- setAgents — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1011](<../../../../../../features/chat/use-chat-runtime.ts#L1011>)
-- setAgent — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1015](<../../../../../../features/chat/use-chat-runtime.ts#L1015>)
-- setActiveAgentId — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1017](<../../../../../../features/chat/use-chat-runtime.ts#L1017>)
-- setConversation — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1018](<../../../../../../features/chat/use-chat-runtime.ts#L1018>)
+- Error — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1002](<../../../../../../features/chat/use-chat-runtime.ts#L1002>)
+- client.createAgent — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1003](<../../../../../../features/chat/use-chat-runtime.ts#L1003>)
+- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1004](<../../../../../../features/chat/use-chat-runtime.ts#L1004>)
+- agentDrafts.current.set — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1005](<../../../../../../features/chat/use-chat-runtime.ts#L1005>)
+- setAgents — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1006](<../../../../../../features/chat/use-chat-runtime.ts#L1006>)
+- setAgent — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1010](<../../../../../../features/chat/use-chat-runtime.ts#L1010>)
+- setActiveAgentId — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1012](<../../../../../../features/chat/use-chat-runtime.ts#L1012>)
+- setConversation — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1013](<../../../../../../features/chat/use-chat-runtime.ts#L1013>)
 - 6 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-d5e2887e997fa9ec"></a>
+<a id="s-5970a1099cbf729e"></a>
 
-## useChatRuntime.createAgent.&lt;anonymous@1005:15&gt;.&lt;anonymous@1011:19&gt;
+## useChatRuntime.createAgent.&lt;anonymous@1000:15&gt;.&lt;anonymous@1006:19&gt;
 
-[features/chat/use-chat-runtime.ts:1011](<../../../../../../features/chat/use-chat-runtime.ts#L1011>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:1006](<../../../../../../features/chat/use-chat-runtime.ts#L1006>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.createAgent.&lt;anonymous@1005:15&gt;](<use-chat-runtime.ts.md#s-7c0897d78b8505f4>).
+Lexical owner: [useChatRuntime.createAgent.&lt;anonymous@1000:15&gt;](<use-chat-runtime.ts.md#s-7692b7817e0eccb4>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -4487,23 +4485,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- profiles.filter — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1012](<../../../../../../features/chat/use-chat-runtime.ts#L1012>)
+- profiles.filter — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1007](<../../../../../../features/chat/use-chat-runtime.ts#L1007>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-14bbf8ed8f1e6659"></a>
+<a id="s-fa39fbd036f0e6ca"></a>
 
-## useChatRuntime.createAgent.&lt;anonymous@1005:15&gt;.&lt;anonymous@1011:19&gt;.&lt;anonymous@1012:30&gt;
+## useChatRuntime.createAgent.&lt;anonymous@1000:15&gt;.&lt;anonymous@1006:19&gt;.&lt;anonymous@1007:30&gt;
 
-[features/chat/use-chat-runtime.ts:1012](<../../../../../../features/chat/use-chat-runtime.ts#L1012>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:1007](<../../../../../../features/chat/use-chat-runtime.ts#L1007>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.createAgent.&lt;anonymous@1005:15&gt;.&lt;anonymous@1011:19&gt;](<use-chat-runtime.ts.md#s-d5e2887e997fa9ec>).
+Lexical owner: [useChatRuntime.createAgent.&lt;anonymous@1000:15&gt;.&lt;anonymous@1006:19&gt;](<use-chat-runtime.ts.md#s-5970a1099cbf729e>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -4526,11 +4524,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-63f57a253a391ae1"></a>
+<a id="s-5fafd1a3202e68b8"></a>
 
 ## useChatRuntime.previewConstructionBox
 
-[features/chat/use-chat-runtime.ts:1031](<../../../../../../features/chat/use-chat-runtime.ts#L1031>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:1026](<../../../../../../features/chat/use-chat-runtime.ts#L1026>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -4554,19 +4552,19 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 3.
 
-- Error — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1033](<../../../../../../features/chat/use-chat-runtime.ts#L1033>)
-- interruptChecks — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1036](<../../../../../../features/chat/use-chat-runtime.ts#L1036>)
-- bridge.current.previewConstructionBox — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1037](<../../../../../../features/chat/use-chat-runtime.ts#L1037>)
+- Error — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1028](<../../../../../../features/chat/use-chat-runtime.ts#L1028>)
+- interruptChecks — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1031](<../../../../../../features/chat/use-chat-runtime.ts#L1031>)
+- bridge.current.previewConstructionBox — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1032](<../../../../../../features/chat/use-chat-runtime.ts#L1032>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-e5f681b699ad49e8"></a>
+<a id="s-68ce1e270ac2f440"></a>
 
 ## useChatRuntime.listConstructionFiles
 
-[features/chat/use-chat-runtime.ts:1039](<../../../../../../features/chat/use-chat-runtime.ts#L1039>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:1034](<../../../../../../features/chat/use-chat-runtime.ts#L1034>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -4590,19 +4588,19 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 3.
 
-- Error — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1041](<../../../../../../features/chat/use-chat-runtime.ts#L1041>)
-- interruptChecks — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1042](<../../../../../../features/chat/use-chat-runtime.ts#L1042>)
-- bridge.current.listConstructionFiles — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1043](<../../../../../../features/chat/use-chat-runtime.ts#L1043>)
+- Error — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1036](<../../../../../../features/chat/use-chat-runtime.ts#L1036>)
+- interruptChecks — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1037](<../../../../../../features/chat/use-chat-runtime.ts#L1037>)
+- bridge.current.listConstructionFiles — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1038](<../../../../../../features/chat/use-chat-runtime.ts#L1038>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-e0575e698c205925"></a>
+<a id="s-7b2b8c5cb4664743"></a>
 
 ## useChatRuntime.previewConstructionFile
 
-[features/chat/use-chat-runtime.ts:1045](<../../../../../../features/chat/use-chat-runtime.ts#L1045>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:1040](<../../../../../../features/chat/use-chat-runtime.ts#L1040>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -4626,19 +4624,19 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 3.
 
-- Error — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1047](<../../../../../../features/chat/use-chat-runtime.ts#L1047>)
-- interruptChecks — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1048](<../../../../../../features/chat/use-chat-runtime.ts#L1048>)
-- bridge.current.previewConstructionFile — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1049](<../../../../../../features/chat/use-chat-runtime.ts#L1049>)
+- Error — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1042](<../../../../../../features/chat/use-chat-runtime.ts#L1042>)
+- interruptChecks — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1043](<../../../../../../features/chat/use-chat-runtime.ts#L1043>)
+- bridge.current.previewConstructionFile — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1044](<../../../../../../features/chat/use-chat-runtime.ts#L1044>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-cbacc0c16758914c"></a>
+<a id="s-10f692a014eeb127"></a>
 
 ## useChatRuntime.saveConstruction
 
-[features/chat/use-chat-runtime.ts:1052](<../../../../../../features/chat/use-chat-runtime.ts#L1052>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:1047](<../../../../../../features/chat/use-chat-runtime.ts#L1047>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -4658,7 +4656,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [chatErrorMessage](<context-readiness.ts.md#s-379c9ad6215d15a7>) — [features/chat/use-chat-runtime.ts:1109](<../../../../../../features/chat/use-chat-runtime.ts#L1109>)
+- [chatErrorMessage](<context-readiness.ts.md#s-379c9ad6215d15a7>) — [features/chat/use-chat-runtime.ts:1104](<../../../../../../features/chat/use-chat-runtime.ts#L1104>)
 
 **Called by (statically resolved):**
 
@@ -4666,31 +4664,31 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 12.
 
+- Error — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1059](<../../../../../../features/chat/use-chat-runtime.ts#L1059>)
+- interruptChecks — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1062](<../../../../../../features/chat/use-chat-runtime.ts#L1062>)
 - Error — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1064](<../../../../../../features/chat/use-chat-runtime.ts#L1064>)
-- interruptChecks — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1067](<../../../../../../features/chat/use-chat-runtime.ts#L1067>)
-- Error — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1069](<../../../../../../features/chat/use-chat-runtime.ts#L1069>)
-- bridge.current.saveAgentConstruction — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1072](<../../../../../../features/chat/use-chat-runtime.ts#L1072>)
-- setAgent — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1080](<../../../../../../features/chat/use-chat-runtime.ts#L1080>)
-- setAgents — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1081](<../../../../../../features/chat/use-chat-runtime.ts#L1081>)
-- bridge.current.checkConversation — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1092](<../../../../../../features/chat/use-chat-runtime.ts#L1092>)
-- setContext — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1098](<../../../../../../features/chat/use-chat-runtime.ts#L1098>)
+- bridge.current.saveAgentConstruction — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1067](<../../../../../../features/chat/use-chat-runtime.ts#L1067>)
+- setAgent — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1075](<../../../../../../features/chat/use-chat-runtime.ts#L1075>)
+- setAgents — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1076](<../../../../../../features/chat/use-chat-runtime.ts#L1076>)
+- bridge.current.checkConversation — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1087](<../../../../../../features/chat/use-chat-runtime.ts#L1087>)
+- setContext — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1093](<../../../../../../features/chat/use-chat-runtime.ts#L1093>)
 - 4 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-13bcf695a88c47bd"></a>
+<a id="s-d9078f6976a52f4f"></a>
 
-## useChatRuntime.saveConstruction.&lt;anonymous@1081:17&gt;
+## useChatRuntime.saveConstruction.&lt;anonymous@1076:17&gt;
 
-[features/chat/use-chat-runtime.ts:1081](<../../../../../../features/chat/use-chat-runtime.ts#L1081>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:1076](<../../../../../../features/chat/use-chat-runtime.ts#L1076>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.saveConstruction](<use-chat-runtime.ts.md#s-cbacc0c16758914c>).
+Lexical owner: [useChatRuntime.saveConstruction](<use-chat-runtime.ts.md#s-10f692a014eeb127>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -4708,23 +4706,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- profiles.map — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1082](<../../../../../../features/chat/use-chat-runtime.ts#L1082>)
+- profiles.map — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1077](<../../../../../../features/chat/use-chat-runtime.ts#L1077>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-f56de7fa6980eb4b"></a>
+<a id="s-4d50bdd9947612f0"></a>
 
-## useChatRuntime.saveConstruction.&lt;anonymous@1081:17&gt;.&lt;anonymous@1082:22&gt;
+## useChatRuntime.saveConstruction.&lt;anonymous@1076:17&gt;.&lt;anonymous@1077:22&gt;
 
-[features/chat/use-chat-runtime.ts:1082](<../../../../../../features/chat/use-chat-runtime.ts#L1082>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:1077](<../../../../../../features/chat/use-chat-runtime.ts#L1077>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.saveConstruction.&lt;anonymous@1081:17&gt;](<use-chat-runtime.ts.md#s-13bcf695a88c47bd>).
+Lexical owner: [useChatRuntime.saveConstruction.&lt;anonymous@1076:17&gt;](<use-chat-runtime.ts.md#s-d9078f6976a52f4f>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -4747,11 +4745,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-c4a07971861c1840"></a>
+<a id="s-35fd3ab8cec91785"></a>
 
 ## useChatRuntime.reportInactiveIntegration
 
-[features/chat/use-chat-runtime.ts:1115](<../../../../../../features/chat/use-chat-runtime.ts#L1115>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:1110](<../../../../../../features/chat/use-chat-runtime.ts#L1110>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -4778,18 +4776,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- fail — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1116](<../../../../../../features/chat/use-chat-runtime.ts#L1116>)
-- Error — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1117](<../../../../../../features/chat/use-chat-runtime.ts#L1117>)
+- fail — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1111](<../../../../../../features/chat/use-chat-runtime.ts#L1111>)
+- Error — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1112](<../../../../../../features/chat/use-chat-runtime.ts#L1112>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-4f799bfb00f15755"></a>
+<a id="s-6c351c2d27fe36ba"></a>
 
 ## useChatRuntime.proposeKnowledge
 
-[features/chat/use-chat-runtime.ts:1122](<../../../../../../features/chat/use-chat-runtime.ts#L1122>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:1117](<../../../../../../features/chat/use-chat-runtime.ts#L1117>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -4814,18 +4812,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- Error — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1124](<../../../../../../features/chat/use-chat-runtime.ts#L1124>)
-- bridge.current.proposeKnowledge — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1125](<../../../../../../features/chat/use-chat-runtime.ts#L1125>)
+- Error — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1119](<../../../../../../features/chat/use-chat-runtime.ts#L1119>)
+- bridge.current.proposeKnowledge — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1120](<../../../../../../features/chat/use-chat-runtime.ts#L1120>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-9387ec75040a5a47"></a>
+<a id="s-1083612b5ad40081"></a>
 
 ## useChatRuntime.retrieveKnowledge
 
-[features/chat/use-chat-runtime.ts:1127](<../../../../../../features/chat/use-chat-runtime.ts#L1127>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:1122](<../../../../../../features/chat/use-chat-runtime.ts#L1122>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -4849,18 +4847,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- Error — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1134](<../../../../../../features/chat/use-chat-runtime.ts#L1134>)
-- bridge.current.retrieveKnowledge — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1137](<../../../../../../features/chat/use-chat-runtime.ts#L1137>)
+- Error — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1129](<../../../../../../features/chat/use-chat-runtime.ts#L1129>)
+- bridge.current.retrieveKnowledge — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1132](<../../../../../../features/chat/use-chat-runtime.ts#L1132>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-ddedb601f1200a73"></a>
+<a id="s-7991dec87bfe2f49"></a>
 
 ## useChatRuntime.downloadModel
 
-[features/chat/use-chat-runtime.ts:1143](<../../../../../../features/chat/use-chat-runtime.ts#L1143>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:1138](<../../../../../../features/chat/use-chat-runtime.ts#L1138>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -4884,19 +4882,19 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 3.
 
-- interruptChecks — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1145](<../../../../../../features/chat/use-chat-runtime.ts#L1145>)
-- bridge.current.pullModel — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1146](<../../../../../../features/chat/use-chat-runtime.ts#L1146>)
-- fail — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1148](<../../../../../../features/chat/use-chat-runtime.ts#L1148>)
+- interruptChecks — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1140](<../../../../../../features/chat/use-chat-runtime.ts#L1140>)
+- bridge.current.pullModel — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1141](<../../../../../../features/chat/use-chat-runtime.ts#L1141>)
+- fail — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1143](<../../../../../../features/chat/use-chat-runtime.ts#L1143>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-479c8d2df25d14ca"></a>
+<a id="s-87ec5ad5b0318144"></a>
 
 ## useChatRuntime.cancelPull
 
-[features/chat/use-chat-runtime.ts:1151](<../../../../../../features/chat/use-chat-runtime.ts#L1151>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:1146](<../../../../../../features/chat/use-chat-runtime.ts#L1146>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -4920,18 +4918,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- bridge.current?.cancelPull(model).catch — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1152](<../../../../../../features/chat/use-chat-runtime.ts#L1152>)
-- bridge.current?.cancelPull — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1152](<../../../../../../features/chat/use-chat-runtime.ts#L1152>)
+- bridge.current?.cancelPull(model).catch — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1147](<../../../../../../features/chat/use-chat-runtime.ts#L1147>)
+- bridge.current?.cancelPull — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1147](<../../../../../../features/chat/use-chat-runtime.ts#L1147>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-b6c5a1a0520b8658"></a>
+<a id="s-2e4fd5ba7d8e7b94"></a>
 
 ## useChatRuntime.chooseAgentAvatar
 
-[features/chat/use-chat-runtime.ts:1164](<../../../../../../features/chat/use-chat-runtime.ts#L1164>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:1159](<../../../../../../features/chat/use-chat-runtime.ts#L1159>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -4955,18 +4953,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- Error — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1166](<../../../../../../features/chat/use-chat-runtime.ts#L1166>)
-- bridge.current.chooseAgentAvatar — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1167](<../../../../../../features/chat/use-chat-runtime.ts#L1167>)
+- Error — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1161](<../../../../../../features/chat/use-chat-runtime.ts#L1161>)
+- bridge.current.chooseAgentAvatar — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1162](<../../../../../../features/chat/use-chat-runtime.ts#L1162>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-9034d3b17a052d9f"></a>
+<a id="s-e235d56510c66153"></a>
 
 ## useChatRuntime.changeAgentAvatar
 
-[features/chat/use-chat-runtime.ts:1170](<../../../../../../features/chat/use-chat-runtime.ts#L1170>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:1165](<../../../../../../features/chat/use-chat-runtime.ts#L1165>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 Updates the selected reusable profile's icon through the existing image picker and validated avatar store, preserving its latest instructions.
 
@@ -4990,23 +4988,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1171](<../../../../../../features/chat/use-chat-runtime.ts#L1171>)
+- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1166](<../../../../../../features/chat/use-chat-runtime.ts#L1166>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-15257572b677df66"></a>
+<a id="s-c27d23e109aea0be"></a>
 
-## useChatRuntime.changeAgentAvatar.&lt;anonymous@1171:15&gt;
+## useChatRuntime.changeAgentAvatar.&lt;anonymous@1166:15&gt;
 
-[features/chat/use-chat-runtime.ts:1171](<../../../../../../features/chat/use-chat-runtime.ts#L1171>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:1166](<../../../../../../features/chat/use-chat-runtime.ts#L1166>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.changeAgentAvatar](<use-chat-runtime.ts.md#s-9034d3b17a052d9f>).
+Lexical owner: [useChatRuntime.changeAgentAvatar](<use-chat-runtime.ts.md#s-e235d56510c66153>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -5025,29 +5023,29 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 7.
 
-- client.chooseAgentAvatar — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1172](<../../../../../../features/chat/use-chat-runtime.ts#L1172>)
-- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1173](<../../../../../../features/chat/use-chat-runtime.ts#L1173>)
-- client.getAgent! — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1174](<../../../../../../features/chat/use-chat-runtime.ts#L1174>)
-- client.saveAgent — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1175](<../../../../../../features/chat/use-chat-runtime.ts#L1175>)
-- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1180](<../../../../../../features/chat/use-chat-runtime.ts#L1180>)
-- setAgents — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1181](<../../../../../../features/chat/use-chat-runtime.ts#L1181>)
-- setAgent — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1184](<../../../../../../features/chat/use-chat-runtime.ts#L1184>)
+- client.chooseAgentAvatar — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1167](<../../../../../../features/chat/use-chat-runtime.ts#L1167>)
+- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1168](<../../../../../../features/chat/use-chat-runtime.ts#L1168>)
+- client.getAgent! — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1169](<../../../../../../features/chat/use-chat-runtime.ts#L1169>)
+- client.saveAgent — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1170](<../../../../../../features/chat/use-chat-runtime.ts#L1170>)
+- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1175](<../../../../../../features/chat/use-chat-runtime.ts#L1175>)
+- setAgents — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1176](<../../../../../../features/chat/use-chat-runtime.ts#L1176>)
+- setAgent — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1179](<../../../../../../features/chat/use-chat-runtime.ts#L1179>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-328835f750a456c4"></a>
+<a id="s-301d2bdb310c9d73"></a>
 
-## useChatRuntime.changeAgentAvatar.&lt;anonymous@1171:15&gt;.&lt;anonymous@1181:19&gt;
+## useChatRuntime.changeAgentAvatar.&lt;anonymous@1166:15&gt;.&lt;anonymous@1176:19&gt;
 
-[features/chat/use-chat-runtime.ts:1181](<../../../../../../features/chat/use-chat-runtime.ts#L1181>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:1176](<../../../../../../features/chat/use-chat-runtime.ts#L1176>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.changeAgentAvatar.&lt;anonymous@1171:15&gt;](<use-chat-runtime.ts.md#s-15257572b677df66>).
+Lexical owner: [useChatRuntime.changeAgentAvatar.&lt;anonymous@1166:15&gt;](<use-chat-runtime.ts.md#s-c27d23e109aea0be>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -5065,23 +5063,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- profiles.map — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1182](<../../../../../../features/chat/use-chat-runtime.ts#L1182>)
+- profiles.map — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1177](<../../../../../../features/chat/use-chat-runtime.ts#L1177>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-8375923dea231d07"></a>
+<a id="s-c46a965fc5a83a3c"></a>
 
-## useChatRuntime.changeAgentAvatar.&lt;anonymous@1171:15&gt;.&lt;anonymous@1181:19&gt;.&lt;anonymous@1182:24&gt;
+## useChatRuntime.changeAgentAvatar.&lt;anonymous@1166:15&gt;.&lt;anonymous@1176:19&gt;.&lt;anonymous@1177:24&gt;
 
-[features/chat/use-chat-runtime.ts:1182](<../../../../../../features/chat/use-chat-runtime.ts#L1182>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:1177](<../../../../../../features/chat/use-chat-runtime.ts#L1177>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.changeAgentAvatar.&lt;anonymous@1171:15&gt;.&lt;anonymous@1181:19&gt;](<use-chat-runtime.ts.md#s-328835f750a456c4>).
+Lexical owner: [useChatRuntime.changeAgentAvatar.&lt;anonymous@1166:15&gt;.&lt;anonymous@1176:19&gt;](<use-chat-runtime.ts.md#s-301d2bdb310c9d73>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -5104,11 +5102,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-fd1e50d076245d4a"></a>
+<a id="s-8ce68eabb618338b"></a>
 
 ## useChatRuntime.chooseAgentBackdrop
 
-[features/chat/use-chat-runtime.ts:1186](<../../../../../../features/chat/use-chat-runtime.ts#L1186>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:1181](<../../../../../../features/chat/use-chat-runtime.ts#L1181>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -5132,18 +5130,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- Error — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1188](<../../../../../../features/chat/use-chat-runtime.ts#L1188>)
-- bridge.current.chooseAgentBackdrop — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1191](<../../../../../../features/chat/use-chat-runtime.ts#L1191>)
+- Error — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1183](<../../../../../../features/chat/use-chat-runtime.ts#L1183>)
+- bridge.current.chooseAgentBackdrop — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1186](<../../../../../../features/chat/use-chat-runtime.ts#L1186>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-b07ae108077c200d"></a>
+<a id="s-32d4bb4563e52b71"></a>
 
 ## useChatRuntime.saveAgent
 
-[features/chat/use-chat-runtime.ts:1193](<../../../../../../features/chat/use-chat-runtime.ts#L1193>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:1188](<../../../../../../features/chat/use-chat-runtime.ts#L1188>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -5168,26 +5166,26 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 4.
 
-- Error — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1198](<../../../../../../features/chat/use-chat-runtime.ts#L1198>)
-- bridge.current.saveAgent — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1199](<../../../../../../features/chat/use-chat-runtime.ts#L1199>)
-- setAgent — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1204](<../../../../../../features/chat/use-chat-runtime.ts#L1204>)
-- setAgents — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1205](<../../../../../../features/chat/use-chat-runtime.ts#L1205>)
+- Error — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1193](<../../../../../../features/chat/use-chat-runtime.ts#L1193>)
+- bridge.current.saveAgent — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1194](<../../../../../../features/chat/use-chat-runtime.ts#L1194>)
+- setAgent — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1199](<../../../../../../features/chat/use-chat-runtime.ts#L1199>)
+- setAgents — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1200](<../../../../../../features/chat/use-chat-runtime.ts#L1200>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-8257bbec33f947dc"></a>
+<a id="s-7cffbfb2de68f966"></a>
 
-## useChatRuntime.saveAgent.&lt;anonymous@1205:17&gt;
+## useChatRuntime.saveAgent.&lt;anonymous@1200:17&gt;
 
-[features/chat/use-chat-runtime.ts:1205](<../../../../../../features/chat/use-chat-runtime.ts#L1205>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:1200](<../../../../../../features/chat/use-chat-runtime.ts#L1200>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.saveAgent](<use-chat-runtime.ts.md#s-b07ae108077c200d>).
+Lexical owner: [useChatRuntime.saveAgent](<use-chat-runtime.ts.md#s-32d4bb4563e52b71>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -5205,23 +5203,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- profiles.map — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1206](<../../../../../../features/chat/use-chat-runtime.ts#L1206>)
+- profiles.map — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1201](<../../../../../../features/chat/use-chat-runtime.ts#L1201>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-066d183cdca226ae"></a>
+<a id="s-9181bdf1f0e133b4"></a>
 
-## useChatRuntime.saveAgent.&lt;anonymous@1205:17&gt;.&lt;anonymous@1206:22&gt;
+## useChatRuntime.saveAgent.&lt;anonymous@1200:17&gt;.&lt;anonymous@1201:22&gt;
 
-[features/chat/use-chat-runtime.ts:1206](<../../../../../../features/chat/use-chat-runtime.ts#L1206>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:1201](<../../../../../../features/chat/use-chat-runtime.ts#L1201>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.saveAgent.&lt;anonymous@1205:17&gt;](<use-chat-runtime.ts.md#s-8257bbec33f947dc>).
+Lexical owner: [useChatRuntime.saveAgent.&lt;anonymous@1200:17&gt;](<use-chat-runtime.ts.md#s-7cffbfb2de68f966>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -5244,11 +5242,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-dd904828d74c9694"></a>
+<a id="s-77ca6ceaedc03a0f"></a>
 
 ## useChatRuntime.preselectBox
 
-[features/chat/use-chat-runtime.ts:1220](<../../../../../../features/chat/use-chat-runtime.ts#L1220>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:1215](<../../../../../../features/chat/use-chat-runtime.ts#L1215>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -5272,24 +5270,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- setPreselectedBoxId — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1221](<../../../../../../features/chat/use-chat-runtime.ts#L1221>)
-- setOpenAgentVersion — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1222](<../../../../../../features/chat/use-chat-runtime.ts#L1222>)
+- setPreselectedBoxId — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1216](<../../../../../../features/chat/use-chat-runtime.ts#L1216>)
+- setOpenAgentVersion — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1217](<../../../../../../features/chat/use-chat-runtime.ts#L1217>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-94b405894b232d5e"></a>
+<a id="s-e25eb5a64e08545d"></a>
 
-## useChatRuntime.preselectBox.&lt;anonymous@1222:27&gt;
+## useChatRuntime.preselectBox.&lt;anonymous@1217:27&gt;
 
-[features/chat/use-chat-runtime.ts:1222](<../../../../../../features/chat/use-chat-runtime.ts#L1222>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:1217](<../../../../../../features/chat/use-chat-runtime.ts#L1217>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.preselectBox](<use-chat-runtime.ts.md#s-dd904828d74c9694>).
+Lexical owner: [useChatRuntime.preselectBox](<use-chat-runtime.ts.md#s-77ca6ceaedc03a0f>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -5312,11 +5310,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-cc5092590bad2f81"></a>
+<a id="s-970dd4cf93a33c4f"></a>
 
 ## useChatRuntime.previewBoxSelection
 
-[features/chat/use-chat-runtime.ts:1224](<../../../../../../features/chat/use-chat-runtime.ts#L1224>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:1219](<../../../../../../features/chat/use-chat-runtime.ts#L1219>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -5340,18 +5338,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- Error — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1226](<../../../../../../features/chat/use-chat-runtime.ts#L1226>)
-- bridge.current.previewBoxSelection — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1227](<../../../../../../features/chat/use-chat-runtime.ts#L1227>)
+- Error — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1221](<../../../../../../features/chat/use-chat-runtime.ts#L1221>)
+- bridge.current.previewBoxSelection — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1222](<../../../../../../features/chat/use-chat-runtime.ts#L1222>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-62033090a61e3621"></a>
+<a id="s-86c1d778cfccf906"></a>
 
 ## useChatRuntime.inspectContextBox
 
-[features/chat/use-chat-runtime.ts:1229](<../../../../../../features/chat/use-chat-runtime.ts#L1229>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:1224](<../../../../../../features/chat/use-chat-runtime.ts#L1224>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -5375,51 +5373,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- Error — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1231](<../../../../../../features/chat/use-chat-runtime.ts#L1231>)
-- bridge.current.inspectContextBox — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1232](<../../../../../../features/chat/use-chat-runtime.ts#L1232>)
+- Error — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1226](<../../../../../../features/chat/use-chat-runtime.ts#L1226>)
+- bridge.current.inspectContextBox — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1227](<../../../../../../features/chat/use-chat-runtime.ts#L1227>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-04f1e8586aa04ca8"></a>
-
-## useChatRuntime.&lt;anonymous@1238:7&gt;
-
-[features/chat/use-chat-runtime.ts:1238](<../../../../../../features/chat/use-chat-runtime.ts#L1238>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [useChatRuntime](<use-chat-runtime.ts.md#s-d4d4ff115586ac58>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| n | any | compiler-inferred | required |
-
-Returns: boolean (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-6060fb4e85e67608"></a>
+<a id="s-d82d6766c1711496"></a>
 
 ## useChatRuntime.cancelCreation
 
-[features/chat/use-chat-runtime.ts:1243](<../../../../../../features/chat/use-chat-runtime.ts#L1243>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:1235](<../../../../../../features/chat/use-chat-runtime.ts#L1235>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -5443,17 +5408,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setCreatingChat — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1243](<../../../../../../features/chat/use-chat-runtime.ts#L1243>)
+- setCreatingChat — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1235](<../../../../../../features/chat/use-chat-runtime.ts#L1235>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-4d82a09ed8a40092"></a>
+<a id="s-f40819837135b83c"></a>
 
 ## useChatRuntime.submit
 
-[features/chat/use-chat-runtime.ts:1250](<../../../../../../features/chat/use-chat-runtime.ts#L1250>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:1242](<../../../../../../features/chat/use-chat-runtime.ts#L1242>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -5469,7 +5434,7 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [useChatRuntime.retry](<use-chat-runtime.ts.md#s-2a3cadd83d48b291>) — [features/chat/use-chat-runtime.ts:1250](<../../../../../../features/chat/use-chat-runtime.ts#L1250>)
+- [useChatRuntime.retry](<use-chat-runtime.ts.md#s-2a3cadd83d48b291>) — [features/chat/use-chat-runtime.ts:1242](<../../../../../../features/chat/use-chat-runtime.ts#L1242>)
 
 **Called by (statically resolved):**
 
@@ -5477,17 +5442,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- run — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1250](<../../../../../../features/chat/use-chat-runtime.ts#L1250>)
+- run — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1242](<../../../../../../features/chat/use-chat-runtime.ts#L1242>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-077c1e4a2b0e7a3f"></a>
+<a id="s-757c978c048e7550"></a>
 
 ## useChatRuntime.refreshConversations
 
-[features/chat/use-chat-runtime.ts:1256](<../../../../../../features/chat/use-chat-runtime.ts#L1256>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:1248](<../../../../../../features/chat/use-chat-runtime.ts#L1248>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -5507,27 +5472,27 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [AgentWorkspace.deleteChat.&lt;anonymous@319:19&gt;](<../agents/agent-workspace.tsx.md#s-73e22e012d360661>) — [features/agents/agent-workspace.tsx:327](<../../../../../../features/agents/agent-workspace.tsx#L327>)
+- [AgentWorkspace.deleteChat.&lt;anonymous@302:19&gt;](<../agents/agent-workspace.tsx.md#s-747f73ceb34ea852>) — [features/agents/agent-workspace.tsx:310](<../../../../../../features/agents/agent-workspace.tsx#L310>)
 
 Unresolved / external call sites: 1.
 
-- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1257](<../../../../../../features/chat/use-chat-runtime.ts#L1257>)
+- operate — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1249](<../../../../../../features/chat/use-chat-runtime.ts#L1249>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-d4080f14c75a5ff6"></a>
+<a id="s-9eed831a22fb408c"></a>
 
-## useChatRuntime.refreshConversations.&lt;anonymous@1257:15&gt;
+## useChatRuntime.refreshConversations.&lt;anonymous@1249:15&gt;
 
-[features/chat/use-chat-runtime.ts:1257](<../../../../../../features/chat/use-chat-runtime.ts#L1257>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:1249](<../../../../../../features/chat/use-chat-runtime.ts#L1249>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [useChatRuntime.refreshConversations](<use-chat-runtime.ts.md#s-077c1e4a2b0e7a3f>).
+Lexical owner: [useChatRuntime.refreshConversations](<use-chat-runtime.ts.md#s-757c978c048e7550>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -5546,19 +5511,19 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 3.
 
-- client.listConversations — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1258](<../../../../../../features/chat/use-chat-runtime.ts#L1258>)
-- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1259](<../../../../../../features/chat/use-chat-runtime.ts#L1259>)
-- setConversations — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1259](<../../../../../../features/chat/use-chat-runtime.ts#L1259>)
+- client.listConversations — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1250](<../../../../../../features/chat/use-chat-runtime.ts#L1250>)
+- current — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1251](<../../../../../../features/chat/use-chat-runtime.ts#L1251>)
+- setConversations — external-or-dynamic-dispatch; [features/chat/use-chat-runtime.ts:1251](<../../../../../../features/chat/use-chat-runtime.ts#L1251>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-a6d260a9225f7fe9"></a>
+<a id="s-8af1d2c04bc3e39d"></a>
 
 ## ChatController
 
-[features/chat/use-chat-runtime.ts:1280](<../../../../../../features/chat/use-chat-runtime.ts#L1280>) · TypeAliasDeclaration · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/use-chat-runtime.ts:1272](<../../../../../../features/chat/use-chat-runtime.ts#L1272>) · TypeAliasDeclaration · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 

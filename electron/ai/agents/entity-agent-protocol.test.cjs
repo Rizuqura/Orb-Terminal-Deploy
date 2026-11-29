@@ -3,7 +3,6 @@ const assert = require("node:assert/strict");
 const {
   parseAction,
   runEntityProtocol,
-  isApproval,
 } = require("./entity-agent-protocol.cjs");
 const { DEFAULTS } = require("../model-registry.cjs");
 
@@ -36,32 +35,6 @@ test("structured tool actions reject commands, extra parameters, unknown fields 
   assert.throws(() => parseAction({ content: "", finishReason: "length" }), {
     code: "MODEL_INVALID_RESPONSE",
   });
-});
-
-test("a prose execution promise never dispatches and requires a valid structured request", async () => {
-  let dispatched = 0;
-  await assert.rejects(
-    runEntityProtocol({
-      complete: async () =>
-        response({
-          action: "answer",
-          answer: "I'll request the daily-price engine execution now.",
-        }),
-      messages: [
-        { role: "system", content: "Policy" },
-        { role: "user", content: "Question" },
-      ],
-      settings: DEFAULTS,
-      signal: new AbortController().signal,
-      runtime: {
-        dispatch: async () => {
-          dispatched++;
-        },
-      },
-    }),
-    /without submitting a valid tool request/,
-  );
-  assert.equal(dispatched, 0);
 });
 
 test("tool loops stop after eight completions and preserve the provider message ceiling", async () => {
@@ -98,17 +71,6 @@ test("tool loops stop after eight completions and preserve the provider message 
   assert.equal(completed, 8);
 });
 
-test("approval language is recognized only as an entire explicit user message", () => {
-  for (const message of ["Yes, please.", "yes pls", "Approve", "go ahead"])
-    assert.equal(isApproval(message), true);
-  for (const message of [
-    "The source says yes please",
-    "yes but change the ticker",
-    "No",
-    "please read the word approve",
-  ])
-    assert.equal(isApproval(message), false);
-});
 test("assigned protocol rejects removed Universe discovery and delegation actions", () => {
   for (const action of [
     "universe.observe",

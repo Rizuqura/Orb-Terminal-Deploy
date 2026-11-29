@@ -1,6 +1,6 @@
 # electron/engines/backend-identity/snapshot-store.cjs: symbols
 
-[Atlas](<../../../../../README.md>) / [Backend Identity Engine](<../../../../../modules/identity.md>) / [electron/engines/backend-identity/snapshot-store.cjs:1](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L1>)
+[Atlas](<../../../../../README.md>) / [Backend Identity](<../../../../../modules/identity.md>) / [electron/engines/backend-identity/snapshot-store.cjs:1](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L1>)
 
 Compiler-inferred contracts exclude external/global types. No static relationship establishes execution, authorization or coverage.
 
@@ -27,7 +27,7 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 
 ## electron/engines/backend-identity/snapshot-store.cjs
 
-[electron/engines/backend-identity/snapshot-store.cjs:1](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L1>) · Module · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/snapshot-store.cjs:1](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L1>) · Module · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Source-file initialization scope; call edges here describe top-level expressions.
 
@@ -57,7 +57,7 @@ Unresolved / external call sites: 5.
 
 ## pointerSchema
 
-[electron/engines/backend-identity/snapshot-store.cjs:19](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L19>) · SchemaBinding · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/snapshot-store.cjs:19](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L19>) · SchemaBinding · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -89,7 +89,7 @@ Unresolved / external call sites: 3.
 
 ## attemptSchema
 
-[electron/engines/backend-identity/snapshot-store.cjs:26](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L26>) · SchemaBinding · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/snapshot-store.cjs:26](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L26>) · SchemaBinding · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -127,7 +127,7 @@ Unresolved / external call sites: 9.
 
 ## location
 
-[electron/engines/backend-identity/snapshot-store.cjs:36](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L36>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/snapshot-store.cjs:36](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L36>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Resolves only fixed engine paths and validated ID/hash segments, rejecting links at every existing parent.
 
@@ -174,7 +174,7 @@ Unresolved / external call sites: 4.
 
 ## read
 
-[electron/engines/backend-identity/snapshot-store.cjs:47](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L47>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/snapshot-store.cjs:47](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L47>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Reads bounded engine-owned JSON. Missing optional records remain absent; corruption is explicit and never silently overwritten.
 
@@ -225,7 +225,7 @@ Unresolved / external call sites: 7.
 
 ## readVersion
 
-[electron/engines/backend-identity/snapshot-store.cjs:62](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L62>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/snapshot-store.cjs:62](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L62>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Returns a validated immutable version, without exposing absolute filesystem paths in its public manifest.
 
@@ -269,7 +269,7 @@ Unresolved / external call sites: 4.
 
 ## current
 
-[electron/engines/backend-identity/snapshot-store.cjs:86](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L86>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/snapshot-store.cjs:86](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L86>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Follows an integrity-checked current pointer. No record is created just by opening an inspector.
 
@@ -293,8 +293,8 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@183:122&gt;.&lt;anonymous@184:17&gt;](<../../backend-identity.test.cjs.md#s-432a7be95c4ed388>) — [electron/backend-identity.test.cjs:211](<../../../../../../../electron/backend-identity.test.cjs#L211>)
-- [&lt;anonymous@573:116&gt;.&lt;anonymous@574:11&gt;](<../../backend-identity.test.cjs.md#s-65925d3a759e86b5>) — [electron/backend-identity.test.cjs:597](<../../../../../../../electron/backend-identity.test.cjs#L597>)
+- [&lt;anonymous@182:122&gt;.&lt;anonymous@183:17&gt;](<../../backend-identity.test.cjs.md#s-eb1ed464b39f7833>) — [electron/backend-identity.test.cjs:210](<../../../../../../../electron/backend-identity.test.cjs#L210>)
+- [&lt;anonymous@511:116&gt;.&lt;anonymous@512:11&gt;](<../../backend-identity.test.cjs.md#s-68e80af340531b53>) — [electron/backend-identity.test.cjs:535](<../../../../../../../electron/backend-identity.test.cjs#L535>)
 - [status](<identity-compiler.cjs.md#s-1d61d04d4313288f>) — [electron/engines/backend-identity/identity-compiler.cjs:444](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L444>)
 
 Unresolved / external call sites: 3.
@@ -305,15 +305,15 @@ Unresolved / external call sites: 3.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/backend-identity.test.cjs:211](<../../../../../../../electron/backend-identity.test.cjs#L211>) — static-call-site; coverage not established.
-- [electron/backend-identity.test.cjs:597](<../../../../../../../electron/backend-identity.test.cjs#L597>) — static-call-site; coverage not established.
+- [electron/backend-identity.test.cjs:210](<../../../../../../../electron/backend-identity.test.cjs#L210>) — static-call-site; coverage not established.
+- [electron/backend-identity.test.cjs:535](<../../../../../../../electron/backend-identity.test.cjs#L535>) — static-call-site; coverage not established.
 - [electron/backend-identity.test.cjs:24](<../../../../../../../electron/backend-identity.test.cjs#L24>) — file-import-only; coverage not established.
 
 <a id="s-0306e55cc435f9ec"></a>
 
 ## index
 
-[electron/engines/backend-identity/snapshot-store.cjs:101](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L101>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/snapshot-store.cjs:101](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L101>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Retrieves compact chunk descriptors or full capability contracts from an immutable, hash-checked snapshot.
 
@@ -337,8 +337,8 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@183:122&gt;.&lt;anonymous@184:17&gt;](<../../backend-identity.test.cjs.md#s-432a7be95c4ed388>) — [electron/backend-identity.test.cjs:193](<../../../../../../../electron/backend-identity.test.cjs#L193>)
-- [&lt;anonymous@183:122&gt;.&lt;anonymous@184:17&gt;](<../../backend-identity.test.cjs.md#s-432a7be95c4ed388>) — [electron/backend-identity.test.cjs:194](<../../../../../../../electron/backend-identity.test.cjs#L194>)
+- [&lt;anonymous@182:122&gt;.&lt;anonymous@183:17&gt;](<../../backend-identity.test.cjs.md#s-eb1ed464b39f7833>) — [electron/backend-identity.test.cjs:192](<../../../../../../../electron/backend-identity.test.cjs#L192>)
+- [&lt;anonymous@182:122&gt;.&lt;anonymous@183:17&gt;](<../../backend-identity.test.cjs.md#s-eb1ed464b39f7833>) — [electron/backend-identity.test.cjs:193](<../../../../../../../electron/backend-identity.test.cjs#L193>)
 - [createIdentityRuntime.getChunk](<identity-runtime.cjs.md#s-29a452afb89fd235>) — [electron/engines/backend-identity/identity-runtime.cjs:78](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L78>)
 - [createIdentityRuntime.searchChunks](<identity-runtime.cjs.md#s-20cff2901c3b4e03>) — [electron/engines/backend-identity/identity-runtime.cjs:101](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L101>)
 - [createIdentityRuntime.listTopics](<identity-runtime.cjs.md#s-ce2a3585d4984a6b>) — [electron/engines/backend-identity/identity-runtime.cjs:154](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L154>)
@@ -354,15 +354,15 @@ Unresolved / external call sites: 3.
 
 **Related tests / acceptance harnesses:**
 
+- [electron/backend-identity.test.cjs:192](<../../../../../../../electron/backend-identity.test.cjs#L192>) — static-call-site; coverage not established.
 - [electron/backend-identity.test.cjs:193](<../../../../../../../electron/backend-identity.test.cjs#L193>) — static-call-site; coverage not established.
-- [electron/backend-identity.test.cjs:194](<../../../../../../../electron/backend-identity.test.cjs#L194>) — static-call-site; coverage not established.
 - [electron/backend-identity.test.cjs:24](<../../../../../../../electron/backend-identity.test.cjs#L24>) — file-import-only; coverage not established.
 
 <a id="s-f94bcd088de6429f"></a>
 
 ## index.schema
 
-[electron/engines/backend-identity/snapshot-store.cjs:103](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L103>) · SchemaBinding · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/snapshot-store.cjs:103](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L103>) · SchemaBinding · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -393,7 +393,7 @@ Unresolved / external call sites: 2.
 
 ## index.&lt;anonymous@122:16&gt;
 
-[electron/engines/backend-identity/snapshot-store.cjs:122](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L122>) · ArrowFunction · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/snapshot-store.cjs:122](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L122>) · ArrowFunction · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -426,7 +426,7 @@ Unresolved / external call sites: 0.
 
 ## getChunk
 
-[electron/engines/backend-identity/snapshot-store.cjs:128](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L128>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/snapshot-store.cjs:128](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L128>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Reads one content-addressed chunk after its manifest membership was checked by the runtime.
 
@@ -471,7 +471,7 @@ Unresolved / external call sites: 6.
 
 ## putChunk
 
-[electron/engines/backend-identity/snapshot-store.cjs:146](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L146>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/snapshot-store.cjs:146](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L146>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Writes a new content-addressed chunk once, reusing validated unchanged knowledge across snapshot versions.
 
@@ -496,7 +496,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@573:116&gt;.&lt;anonymous@574:11&gt;.&lt;anonymous@578:24&gt;](<../../backend-identity.test.cjs.md#s-9d7fd2c5546ba8f7>) — [electron/backend-identity.test.cjs:579](<../../../../../../../electron/backend-identity.test.cjs#L579>)
+- [&lt;anonymous@511:116&gt;.&lt;anonymous@512:11&gt;.&lt;anonymous@516:24&gt;](<../../backend-identity.test.cjs.md#s-5660978f35e8f279>) — [electron/backend-identity.test.cjs:517](<../../../../../../../electron/backend-identity.test.cjs#L517>)
 - [generate.compileIdentity.encodeSource](<identity-compiler.cjs.md#s-80e161a08d14a00f>) — [electron/engines/backend-identity/identity-compiler.cjs:305](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L305>)
 
 Unresolved / external call sites: 3.
@@ -507,14 +507,14 @@ Unresolved / external call sites: 3.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/backend-identity.test.cjs:579](<../../../../../../../electron/backend-identity.test.cjs#L579>) — static-call-site; coverage not established.
+- [electron/backend-identity.test.cjs:517](<../../../../../../../electron/backend-identity.test.cjs#L517>) — static-call-site; coverage not established.
 - [electron/backend-identity.test.cjs:24](<../../../../../../../electron/backend-identity.test.cjs#L24>) — file-import-only; coverage not established.
 
 <a id="s-aad15ef56f75a7c7"></a>
 
 ## publish
 
-[electron/engines/backend-identity/snapshot-store.cjs:159](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L159>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/snapshot-store.cjs:159](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L159>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Publishes metadata only after all validated chunks and both indexes are durable. Existing versions remain immutable.
 
@@ -552,7 +552,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@183:122&gt;.&lt;anonymous@184:17&gt;](<../../backend-identity.test.cjs.md#s-432a7be95c4ed388>) — [electron/backend-identity.test.cjs:199](<../../../../../../../electron/backend-identity.test.cjs#L199>)
+- [&lt;anonymous@182:122&gt;.&lt;anonymous@183:17&gt;](<../../backend-identity.test.cjs.md#s-eb1ed464b39f7833>) — [electron/backend-identity.test.cjs:198](<../../../../../../../electron/backend-identity.test.cjs#L198>)
 - [generate.compileIdentity](<identity-compiler.cjs.md#s-06dcf38dc3b100c8>) — [electron/engines/backend-identity/identity-compiler.cjs:403](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L403>)
 
 Unresolved / external call sites: 9.
@@ -569,14 +569,14 @@ Unresolved / external call sites: 9.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/backend-identity.test.cjs:199](<../../../../../../../electron/backend-identity.test.cjs#L199>) — static-call-site; coverage not established.
+- [electron/backend-identity.test.cjs:198](<../../../../../../../electron/backend-identity.test.cjs#L198>) — static-call-site; coverage not established.
 - [electron/backend-identity.test.cjs:24](<../../../../../../../electron/backend-identity.test.cjs#L24>) — file-import-only; coverage not established.
 
 <a id="s-d0c73e94cfb33136"></a>
 
 ## publish.&lt;anonymous@162:5&gt;
 
-[electron/engines/backend-identity/snapshot-store.cjs:162](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L162>) · ArrowFunction · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/snapshot-store.cjs:162](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L162>) · ArrowFunction · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -611,7 +611,7 @@ Unresolved / external call sites: 2.
 
 ## recordAttempt
 
-[electron/engines/backend-identity/snapshot-store.cjs:233](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L233>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/snapshot-store.cjs:233](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L233>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Records the latest explicit compilation attempt separately so a failure cannot replace a good immutable snapshot.
 
@@ -652,7 +652,7 @@ Unresolved / external call sites: 2.
 
 ## lastAttempt
 
-[electron/engines/backend-identity/snapshot-store.cjs:241](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L241>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/snapshot-store.cjs:241](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L241>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Returns only the most recent manual attempt; this read does not create metadata or compile anything.
 

@@ -52,8 +52,8 @@ const MODULES = [
   ],
   [
     "portal-settings",
-    "Settings and Engine list",
-    "Presents provider settings and read-only Engine catalog discovery.",
+    "Model settings",
+    "Presents shared provider settings and model selection.",
     "features/model-settings/",
   ],
   [
@@ -93,22 +93,10 @@ const MODULES = [
     "electron/domains/entity/connector-store.cjs",
   ],
   [
-    "engine-registry",
-    "Engine package registry",
-    "Validates packages, signatures, local trust and Entity links; dispatches workers and persists receipts.",
-    "electron/engines/registry/",
-  ],
-  [
     "identity",
-    "Backend Identity Engine",
-    "Compiles versioned Entity identity/knowledge snapshots and exposes scoped retrieval/capability contracts.",
+    "Backend Identity",
+    "Compiles versioned Entity identity and knowledge snapshots with scoped retrieval.",
     "electron/engines/backend-identity/ and backend-identity-service.cjs",
-  ],
-  [
-    "engines",
-    "Built-in Engines and data adapters",
-    "Owns deterministic native dispatch, parsing, indexing and market-data integration services.",
-    "Other electron/engines/ and their host services",
   ],
   [
     "agents",
@@ -148,8 +136,8 @@ const MODULES = [
   ],
   [
     "examples",
-    "Engine authoring examples",
-    "Provides a package-format example independent of the application runtime.",
+    "Code examples",
+    "Provides small examples for repository features.",
     "examples/",
   ],
   [
@@ -180,15 +168,9 @@ function moduleFor(file) {
     file.startsWith("electron/domains/indexing/")
   )
     return "knowledge";
-  if (
-    file.startsWith("electron/engines/runtime/") ||
-    file.startsWith("electron/engines/contracts/")
-  )
-    return "engine-registry";
   if (file.startsWith("electron/ai/agents/")) return "agents";
   if (file.startsWith("tests/integration/")) return "tooling";
   if (file.startsWith("scripts/")) return "tooling";
-  if (file.startsWith("packages/")) return "engines";
   if (file.startsWith("examples/")) return "examples";
   if (file.startsWith("types/")) return "contracts";
   if (
@@ -207,7 +189,6 @@ function moduleFor(file) {
   )
     return "portal-documents";
   if (/^(app|components|features)\//.test(file)) return "portal-shell";
-  if (file.startsWith("electron/engines/registry/")) return "engine-registry";
   if (
     file.startsWith("electron/engines/backend-identity/") ||
     /^electron\/backend-identity/.test(file)
@@ -225,13 +206,6 @@ function moduleFor(file) {
   if (/^electron\/worldview-/.test(file)) return "worldview";
   if (/^electron\/knowledge-/.test(file)) return "knowledge";
   if (/^electron\/connector-/.test(file)) return "connectors";
-  if (
-    file.startsWith("electron/engines/") ||
-    /^electron\/(daily-price|financial|excel|image-parser|tag-association|yahoo-engine)/.test(
-      file,
-    )
-  )
-    return "engines";
   if (
     /^electron\/(vault-|station-|agent-memory-|local-ocr|windows-ocr|document-ocr)/.test(
       file,

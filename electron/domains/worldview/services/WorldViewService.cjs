@@ -6,7 +6,7 @@ const {
   WorldViewRepository,
 } = require("../repositories/WorldViewRepository.cjs");
 
-/** Coordinates WorldView invariants with trusted host authorization and compatible persistence. Never invokes knowledge readers, inference or Engines. */
+/** Coordinates WorldView invariants with trusted host authorization and compatible persistence. Never invokes knowledge readers or inference. */
 class WorldViewService {
   /** Host supplies authority; absent/false/truthy non-boolean admission denies. Context must be constructed by trusted backend code. */
   constructor({
@@ -102,7 +102,7 @@ class WorldViewService {
     await this.permit(context, "disconnect", entityIds);
     return this.repository.deleteConnection(context.root, connectionId);
   }
-  /** Returns a one-hop metadata-only page for an admitted member. No neighbor knowledge, private Identity, engine work or onward traversal is requested. */
+  /** Returns a one-hop metadata-only page for an admitted member. No neighbor knowledge, private Identity or onward traversal is requested. */
   async listDirectConnections(context, { entityId, direction = "both" }) {
     identifier.parse(entityId);
     await this.permit(context, "connections:read", [entityId]);

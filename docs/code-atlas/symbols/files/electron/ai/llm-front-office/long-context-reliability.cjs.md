@@ -72,11 +72,11 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@478:104&gt;](<../front-office-engine.test.cjs.md#s-936a641970c43a59>) — [electron/ai/front-office-engine.test.cjs:499](<../../../../../../../electron/ai/front-office-engine.test.cjs#L499>)
-- [&lt;anonymous@478:104&gt;](<../front-office-engine.test.cjs.md#s-936a641970c43a59>) — [electron/ai/front-office-engine.test.cjs:508](<../../../../../../../electron/ai/front-office-engine.test.cjs#L508>)
-- [&lt;anonymous@478:104&gt;](<../front-office-engine.test.cjs.md#s-936a641970c43a59>) — [electron/ai/front-office-engine.test.cjs:512](<../../../../../../../electron/ai/front-office-engine.test.cjs#L512>)
-- [&lt;anonymous@478:104&gt;](<../front-office-engine.test.cjs.md#s-936a641970c43a59>) — [electron/ai/front-office-engine.test.cjs:520](<../../../../../../../electron/ai/front-office-engine.test.cjs#L520>)
-- [&lt;anonymous@478:104&gt;](<../front-office-engine.test.cjs.md#s-936a641970c43a59>) — [electron/ai/front-office-engine.test.cjs:522](<../../../../../../../electron/ai/front-office-engine.test.cjs#L522>)
+- [&lt;anonymous@475:104&gt;](<../front-office-engine.test.cjs.md#s-5aff54acd30fcaf4>) — [electron/ai/front-office-engine.test.cjs:496](<../../../../../../../electron/ai/front-office-engine.test.cjs#L496>)
+- [&lt;anonymous@475:104&gt;](<../front-office-engine.test.cjs.md#s-5aff54acd30fcaf4>) — [electron/ai/front-office-engine.test.cjs:505](<../../../../../../../electron/ai/front-office-engine.test.cjs#L505>)
+- [&lt;anonymous@475:104&gt;](<../front-office-engine.test.cjs.md#s-5aff54acd30fcaf4>) — [electron/ai/front-office-engine.test.cjs:509](<../../../../../../../electron/ai/front-office-engine.test.cjs#L509>)
+- [&lt;anonymous@475:104&gt;](<../front-office-engine.test.cjs.md#s-5aff54acd30fcaf4>) — [electron/ai/front-office-engine.test.cjs:517](<../../../../../../../electron/ai/front-office-engine.test.cjs#L517>)
+- [&lt;anonymous@475:104&gt;](<../front-office-engine.test.cjs.md#s-5aff54acd30fcaf4>) — [electron/ai/front-office-engine.test.cjs:519](<../../../../../../../electron/ai/front-office-engine.test.cjs#L519>)
 - [routeModels.&lt;anonymous@20:29&gt;](<model-router.cjs.md#s-e9f25ac763c22e49>) — [electron/ai/llm-front-office/model-router.cjs:22](<../../../../../../../electron/ai/llm-front-office/model-router.cjs#L22>)
 - [FrontOfficeService.state.&lt;anonymous@90:38&gt;](<service.cjs.md#s-9912cf46430bf707>) — [electron/ai/llm-front-office/service.cjs:92](<../../../../../../../electron/ai/llm-front-office/service.cjs#L92>)
 
@@ -92,11 +92,11 @@ Unresolved / external call sites: 7.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/front-office-engine.test.cjs:499](<../../../../../../../electron/ai/front-office-engine.test.cjs#L499>) — static-call-site; coverage not established.
-- [electron/ai/front-office-engine.test.cjs:508](<../../../../../../../electron/ai/front-office-engine.test.cjs#L508>) — static-call-site; coverage not established.
-- [electron/ai/front-office-engine.test.cjs:512](<../../../../../../../electron/ai/front-office-engine.test.cjs#L512>) — static-call-site; coverage not established.
-- [electron/ai/front-office-engine.test.cjs:520](<../../../../../../../electron/ai/front-office-engine.test.cjs#L520>) — static-call-site; coverage not established.
-- [electron/ai/front-office-engine.test.cjs:522](<../../../../../../../electron/ai/front-office-engine.test.cjs#L522>) — static-call-site; coverage not established.
+- [electron/ai/front-office-engine.test.cjs:496](<../../../../../../../electron/ai/front-office-engine.test.cjs#L496>) — static-call-site; coverage not established.
+- [electron/ai/front-office-engine.test.cjs:505](<../../../../../../../electron/ai/front-office-engine.test.cjs#L505>) — static-call-site; coverage not established.
+- [electron/ai/front-office-engine.test.cjs:509](<../../../../../../../electron/ai/front-office-engine.test.cjs#L509>) — static-call-site; coverage not established.
+- [electron/ai/front-office-engine.test.cjs:517](<../../../../../../../electron/ai/front-office-engine.test.cjs#L517>) — static-call-site; coverage not established.
+- [electron/ai/front-office-engine.test.cjs:519](<../../../../../../../electron/ai/front-office-engine.test.cjs#L519>) — static-call-site; coverage not established.
 - [electron/ai/front-office-engine.test.cjs:21](<../../../../../../../electron/ai/front-office-engine.test.cjs#L21>) — file-import-only; coverage not established.
 
 <a id="s-7549190da0b0d2a6"></a>

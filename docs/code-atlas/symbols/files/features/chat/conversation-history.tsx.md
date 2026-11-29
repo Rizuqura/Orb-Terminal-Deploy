@@ -11,32 +11,32 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 - [ConversationHistory.&lt;anonymous@18:14&gt;](<conversation-history.tsx.md#s-38f3eacfa413035c>) (FunctionType)
 - [ConversationHistory.&lt;anonymous@20:21&gt;](<conversation-history.tsx.md#s-42d04192f2dccb14>) (FunctionType)
 - [ConversationHistory.&lt;anonymous@24:5&gt;](<conversation-history.tsx.md#s-7a7e3dddef1624bf>) (ArrowFunction)
-- [ConversationHistory.&lt;anonymous@42:13&gt;](<conversation-history.tsx.md#s-4dcd2f4bff718b71>) (ArrowFunction)
-- [ConversationHistory.boxName](<conversation-history.tsx.md#s-6cb906d401dd232c>) (ArrowFunction)
-- [ConversationHistory.boxName.&lt;anonymous@62:28&gt;](<conversation-history.tsx.md#s-c19a84251b318e7e>) (ArrowFunction)
-- [ConversationHistory.startRename](<conversation-history.tsx.md#s-0f3f5ae8974dde9a>) (ArrowFunction)
-- [ConversationHistory.&lt;anonymous@78:22&gt;](<conversation-history.tsx.md#s-7fb4e76380366d23>) (ArrowFunction)
-- [ConversationHistory.&lt;anonymous@95:52&gt;](<conversation-history.tsx.md#s-68273f9be8edf73d>) (ArrowFunction)
-- [ConversationHistory.&lt;anonymous@121:13&gt;](<conversation-history.tsx.md#s-26ff943df5f12c93>) (ArrowFunction)
-- [ConversationHistory.&lt;anonymous@125:24&gt;](<conversation-history.tsx.md#s-4943ad6e2ad05b41>) (ArrowFunction)
-- [ConversationHistory.&lt;anonymous@144:25&gt;](<conversation-history.tsx.md#s-dd56a4d2c53438cd>) (ArrowFunction)
-- [ConversationHistory.&lt;anonymous@161:19&gt;](<conversation-history.tsx.md#s-98731f3a64ddb64f>) (ArrowFunction)
-- [ConversationHistory.&lt;anonymous@167:38&gt;](<conversation-history.tsx.md#s-e7cdb84334923636>) (ArrowFunction)
-- [ConversationHistory.&lt;anonymous@176:22&gt;](<conversation-history.tsx.md#s-5aef22f496815211>) (ArrowFunction)
-- [ConversationHistory.&lt;anonymous@197:24&gt;](<conversation-history.tsx.md#s-0dd8346bc6335511>) (ArrowFunction)
-- [ConversationHistory.&lt;anonymous@223:21&gt;](<conversation-history.tsx.md#s-e0a46d5208370d79>) (ArrowFunction)
-- [ConversationHistory.&lt;anonymous@244:25&gt;](<conversation-history.tsx.md#s-2608c5db6b986699>) (ArrowFunction)
-- [ConversationHistory.&lt;anonymous@245:26&gt;](<conversation-history.tsx.md#s-22f57c9c5fcc926f>) (ArrowFunction)
-- [ConversationHistory.&lt;anonymous@254:42&gt;](<conversation-history.tsx.md#s-f996ba1fcfa9783b>) (ArrowFunction)
-- [ConversationHistory.&lt;anonymous@265:23&gt;](<conversation-history.tsx.md#s-e60fbb597144ba7d>) (ArrowFunction)
-- [ConversationHistory.&lt;anonymous@271:24&gt;](<conversation-history.tsx.md#s-5409742ae935f6d0>) (ArrowFunction)
-- [ConversationHistory.&lt;anonymous@285:21&gt;](<conversation-history.tsx.md#s-bb6ce5e0a12d7200>) (ArrowFunction)
-- [ConversationHistory.&lt;anonymous@286:18&gt;](<conversation-history.tsx.md#s-7de7de645db1402f>) (ArrowFunction)
-- [ConversationHistory.&lt;anonymous@286:18&gt;.&lt;anonymous@301:28&gt;](<conversation-history.tsx.md#s-b63895ac7724dcad>) (ArrowFunction)
-- [ConversationHistory.&lt;anonymous@286:18&gt;.&lt;anonymous@316:28&gt;](<conversation-history.tsx.md#s-61d0907a2238d18b>) (ArrowFunction)
-- [ConversationHistory.&lt;anonymous@286:18&gt;.&lt;anonymous@323:28&gt;](<conversation-history.tsx.md#s-1859bf9c111e839b>) (ArrowFunction)
-- [ConversationHistory.&lt;anonymous@343:19&gt;](<conversation-history.tsx.md#s-f6fd2be46e956c99>) (ArrowFunction)
-- [ConversationHistory.&lt;anonymous@357:22&gt;](<conversation-history.tsx.md#s-386f40fb45bd4c6b>) (ArrowFunction)
+- [ConversationHistory.&lt;anonymous@41:13&gt;](<conversation-history.tsx.md#s-3fcac5eb36b77ed5>) (ArrowFunction)
+- [ConversationHistory.boxName](<conversation-history.tsx.md#s-400845ddedc33501>) (ArrowFunction)
+- [ConversationHistory.boxName.&lt;anonymous@60:28&gt;](<conversation-history.tsx.md#s-3d465327ddf591d7>) (ArrowFunction)
+- [ConversationHistory.startRename](<conversation-history.tsx.md#s-d1853e5ba27fdfe7>) (ArrowFunction)
+- [ConversationHistory.&lt;anonymous@76:22&gt;](<conversation-history.tsx.md#s-bd46ea634e5af4cb>) (ArrowFunction)
+- [ConversationHistory.&lt;anonymous@93:52&gt;](<conversation-history.tsx.md#s-bffd44ba25a8add8>) (ArrowFunction)
+- [ConversationHistory.&lt;anonymous@119:13&gt;](<conversation-history.tsx.md#s-6d15898ab6a52406>) (ArrowFunction)
+- [ConversationHistory.&lt;anonymous@123:24&gt;](<conversation-history.tsx.md#s-b7abf2fb5db07072>) (ArrowFunction)
+- [ConversationHistory.&lt;anonymous@142:25&gt;](<conversation-history.tsx.md#s-cffcfe95e23b559a>) (ArrowFunction)
+- [ConversationHistory.&lt;anonymous@159:19&gt;](<conversation-history.tsx.md#s-586bd7e24389394e>) (ArrowFunction)
+- [ConversationHistory.&lt;anonymous@165:38&gt;](<conversation-history.tsx.md#s-3b77f5c4510105ef>) (ArrowFunction)
+- [ConversationHistory.&lt;anonymous@174:22&gt;](<conversation-history.tsx.md#s-30e793bf05f44676>) (ArrowFunction)
+- [ConversationHistory.&lt;anonymous@195:24&gt;](<conversation-history.tsx.md#s-7cfee55e8df22b14>) (ArrowFunction)
+- [ConversationHistory.&lt;anonymous@221:21&gt;](<conversation-history.tsx.md#s-ad4f49a9efdb7a93>) (ArrowFunction)
+- [ConversationHistory.&lt;anonymous@242:25&gt;](<conversation-history.tsx.md#s-de245e03795bf640>) (ArrowFunction)
+- [ConversationHistory.&lt;anonymous@243:26&gt;](<conversation-history.tsx.md#s-c71d828d61812797>) (ArrowFunction)
+- [ConversationHistory.&lt;anonymous@252:42&gt;](<conversation-history.tsx.md#s-56cae0794ed906ab>) (ArrowFunction)
+- [ConversationHistory.&lt;anonymous@263:23&gt;](<conversation-history.tsx.md#s-8b776e33d603db96>) (ArrowFunction)
+- [ConversationHistory.&lt;anonymous@269:24&gt;](<conversation-history.tsx.md#s-525f9cafd04241b2>) (ArrowFunction)
+- [ConversationHistory.&lt;anonymous@283:21&gt;](<conversation-history.tsx.md#s-155ac7f406e7968e>) (ArrowFunction)
+- [ConversationHistory.&lt;anonymous@284:18&gt;](<conversation-history.tsx.md#s-22e4ec87c2b4ee87>) (ArrowFunction)
+- [ConversationHistory.&lt;anonymous@284:18&gt;.&lt;anonymous@299:28&gt;](<conversation-history.tsx.md#s-9662a6e18ad855ef>) (ArrowFunction)
+- [ConversationHistory.&lt;anonymous@284:18&gt;.&lt;anonymous@314:28&gt;](<conversation-history.tsx.md#s-415b5fde40f92aaa>) (ArrowFunction)
+- [ConversationHistory.&lt;anonymous@284:18&gt;.&lt;anonymous@321:28&gt;](<conversation-history.tsx.md#s-f7dc29d82df57603>) (ArrowFunction)
+- [ConversationHistory.&lt;anonymous@341:19&gt;](<conversation-history.tsx.md#s-d944b7c29125f3a2>) (ArrowFunction)
+- [ConversationHistory.&lt;anonymous@355:22&gt;](<conversation-history.tsx.md#s-b5cba3f97a21fe21>) (ArrowFunction)
 
 <a id="s-cf5589fb4953d43a"></a>
 
@@ -85,16 +85,16 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [useConfirmation](<../dialogs/use-confirmation.tsx.md#s-68cb241f4bfc872f>) — [features/chat/conversation-history.tsx:41](<../../../../../../features/chat/conversation-history.tsx#L41>)
-- [conversationSourceLabel](<source-label.ts.md#s-af86551cff8d3283>) — [features/chat/conversation-history.tsx:108](<../../../../../../features/chat/conversation-history.tsx#L108>)
-- [constructionSourceLabel](<source-label.ts.md#s-b8706325f2eec869>) — [features/chat/conversation-history.tsx:116](<../../../../../../features/chat/conversation-history.tsx#L116>)
-- [ConversationHistory.boxName](<conversation-history.tsx.md#s-6cb906d401dd232c>) — [features/chat/conversation-history.tsx:194](<../../../../../../features/chat/conversation-history.tsx#L194>)
+- [useConfirmation](<../dialogs/use-confirmation.tsx.md#s-68cb241f4bfc872f>) — [features/chat/conversation-history.tsx:40](<../../../../../../features/chat/conversation-history.tsx#L40>)
+- [conversationSourceLabel](<source-label.ts.md#s-af86551cff8d3283>) — [features/chat/conversation-history.tsx:106](<../../../../../../features/chat/conversation-history.tsx#L106>)
+- [constructionSourceLabel](<source-label.ts.md#s-b8706325f2eec869>) — [features/chat/conversation-history.tsx:114](<../../../../../../features/chat/conversation-history.tsx#L114>)
+- [ConversationHistory.boxName](<conversation-history.tsx.md#s-400845ddedc33501>) — [features/chat/conversation-history.tsx:192](<../../../../../../features/chat/conversation-history.tsx#L192>)
 
 **Called by (statically resolved):**
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 20.
+Unresolved / external call sites: 19.
 
 - chat.conversations.filter — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:23](<../../../../../../features/chat/conversation-history.tsx#L23>)
 - useState — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:26](<../../../../../../features/chat/conversation-history.tsx#L26>)
@@ -104,7 +104,7 @@ Unresolved / external call sites: 20.
 - useState — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:31](<../../../../../../features/chat/conversation-history.tsx#L31>)
 - useState — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:34](<../../../../../../features/chat/conversation-history.tsx#L34>)
 - useState — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:35](<../../../../../../features/chat/conversation-history.tsx#L35>)
-- 12 additional sites in [symbol-index.json](<../../../symbol-index.json>).
+- 11 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
@@ -209,11 +209,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-4dcd2f4bff718b71"></a>
+<a id="s-3fcac5eb36b77ed5"></a>
 
-## ConversationHistory.&lt;anonymous@42:13&gt;
+## ConversationHistory.&lt;anonymous@41:13&gt;
 
-[features/chat/conversation-history.tsx:42](<../../../../../../features/chat/conversation-history.tsx#L42>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/conversation-history.tsx:41](<../../../../../../features/chat/conversation-history.tsx#L41>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -235,27 +235,26 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 9.
+Unresolved / external call sites: 8.
 
-- crypto.randomUUID — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:44](<../../../../../../features/chat/conversation-history.tsx#L44>)
-- setIncludeKnowledge — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:51](<../../../../../../features/chat/conversation-history.tsx#L51>)
-- Boolean — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:51](<../../../../../../features/chat/conversation-history.tsx#L51>)
-- setEngineOnly — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:52](<../../../../../../features/chat/conversation-history.tsx#L52>)
-- setBoxId — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:53](<../../../../../../features/chat/conversation-history.tsx#L53>)
-- setSelectedFile — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:54](<../../../../../../features/chat/conversation-history.tsx#L54>)
-- setBoxQuery — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:55](<../../../../../../features/chat/conversation-history.tsx#L55>)
-- dialog.current?.showModal — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:56](<../../../../../../features/chat/conversation-history.tsx#L56>)
-- 1 additional sites in [symbol-index.json](<../../../symbol-index.json>).
+- crypto.randomUUID — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:43](<../../../../../../features/chat/conversation-history.tsx#L43>)
+- setIncludeKnowledge — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:50](<../../../../../../features/chat/conversation-history.tsx#L50>)
+- Boolean — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:50](<../../../../../../features/chat/conversation-history.tsx#L50>)
+- setBoxId — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:51](<../../../../../../features/chat/conversation-history.tsx#L51>)
+- setSelectedFile — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:52](<../../../../../../features/chat/conversation-history.tsx#L52>)
+- setBoxQuery — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:53](<../../../../../../features/chat/conversation-history.tsx#L53>)
+- dialog.current?.showModal — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:54](<../../../../../../features/chat/conversation-history.tsx#L54>)
+- dialog.current?.close — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:56](<../../../../../../features/chat/conversation-history.tsx#L56>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-6cb906d401dd232c"></a>
+<a id="s-400845ddedc33501"></a>
 
 ## ConversationHistory.boxName
 
-[features/chat/conversation-history.tsx:61](<../../../../../../features/chat/conversation-history.tsx#L61>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/conversation-history.tsx:59](<../../../../../../features/chat/conversation-history.tsx#L59>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -275,28 +274,28 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [ConversationHistory.&lt;anonymous@125:24&gt;](<conversation-history.tsx.md#s-4943ad6e2ad05b41>) — [features/chat/conversation-history.tsx:128](<../../../../../../features/chat/conversation-history.tsx#L128>)
-- [ConversationHistory](<conversation-history.tsx.md#s-6d7ac1ac2fcf1950>) — [features/chat/conversation-history.tsx:194](<../../../../../../features/chat/conversation-history.tsx#L194>)
+- [ConversationHistory.&lt;anonymous@123:24&gt;](<conversation-history.tsx.md#s-b7abf2fb5db07072>) — [features/chat/conversation-history.tsx:126](<../../../../../../features/chat/conversation-history.tsx#L126>)
+- [ConversationHistory](<conversation-history.tsx.md#s-6d7ac1ac2fcf1950>) — [features/chat/conversation-history.tsx:192](<../../../../../../features/chat/conversation-history.tsx#L192>)
 
 Unresolved / external call sites: 1.
 
-- chat.contextBoxes.find — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:62](<../../../../../../features/chat/conversation-history.tsx#L62>)
+- chat.contextBoxes.find — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:60](<../../../../../../features/chat/conversation-history.tsx#L60>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-c19a84251b318e7e"></a>
+<a id="s-3d465327ddf591d7"></a>
 
-## ConversationHistory.boxName.&lt;anonymous@62:28&gt;
+## ConversationHistory.boxName.&lt;anonymous@60:28&gt;
 
-[features/chat/conversation-history.tsx:62](<../../../../../../features/chat/conversation-history.tsx#L62>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/conversation-history.tsx:60](<../../../../../../features/chat/conversation-history.tsx#L60>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ConversationHistory.boxName](<conversation-history.tsx.md#s-6cb906d401dd232c>).
+Lexical owner: [ConversationHistory.boxName](<conversation-history.tsx.md#s-400845ddedc33501>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -319,11 +318,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-0f3f5ae8974dde9a"></a>
+<a id="s-d1853e5ba27fdfe7"></a>
 
 ## ConversationHistory.startRename
 
-[features/chat/conversation-history.tsx:64](<../../../../../../features/chat/conversation-history.tsx#L64>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/conversation-history.tsx:62](<../../../../../../features/chat/conversation-history.tsx#L62>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -345,25 +344,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [ConversationHistory.&lt;anonymous@78:22&gt;](<conversation-history.tsx.md#s-7fb4e76380366d23>) — [features/chat/conversation-history.tsx:79](<../../../../../../features/chat/conversation-history.tsx#L79>)
-- [ConversationHistory.&lt;anonymous@125:24&gt;](<conversation-history.tsx.md#s-4943ad6e2ad05b41>) — [features/chat/conversation-history.tsx:126](<../../../../../../features/chat/conversation-history.tsx#L126>)
-- [ConversationHistory.&lt;anonymous@286:18&gt;.&lt;anonymous@316:28&gt;](<conversation-history.tsx.md#s-61d0907a2238d18b>) — [features/chat/conversation-history.tsx:316](<../../../../../../features/chat/conversation-history.tsx#L316>)
+- [ConversationHistory.&lt;anonymous@76:22&gt;](<conversation-history.tsx.md#s-bd46ea634e5af4cb>) — [features/chat/conversation-history.tsx:77](<../../../../../../features/chat/conversation-history.tsx#L77>)
+- [ConversationHistory.&lt;anonymous@123:24&gt;](<conversation-history.tsx.md#s-b7abf2fb5db07072>) — [features/chat/conversation-history.tsx:124](<../../../../../../features/chat/conversation-history.tsx#L124>)
+- [ConversationHistory.&lt;anonymous@284:18&gt;.&lt;anonymous@314:28&gt;](<conversation-history.tsx.md#s-415b5fde40f92aaa>) — [features/chat/conversation-history.tsx:314](<../../../../../../features/chat/conversation-history.tsx#L314>)
 
 Unresolved / external call sites: 3.
 
-- setEditId — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:65](<../../../../../../features/chat/conversation-history.tsx#L65>)
-- setName — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:66](<../../../../../../features/chat/conversation-history.tsx#L66>)
-- setEdit — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:67](<../../../../../../features/chat/conversation-history.tsx#L67>)
+- setEditId — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:63](<../../../../../../features/chat/conversation-history.tsx#L63>)
+- setName — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:64](<../../../../../../features/chat/conversation-history.tsx#L64>)
+- setEdit — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:65](<../../../../../../features/chat/conversation-history.tsx#L65>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-7fb4e76380366d23"></a>
+<a id="s-bd46ea634e5af4cb"></a>
 
-## ConversationHistory.&lt;anonymous@78:22&gt;
+## ConversationHistory.&lt;anonymous@76:22&gt;
 
-[features/chat/conversation-history.tsx:78](<../../../../../../features/chat/conversation-history.tsx#L78>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/conversation-history.tsx:76](<../../../../../../features/chat/conversation-history.tsx#L76>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -379,7 +378,7 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [ConversationHistory.startRename](<conversation-history.tsx.md#s-0f3f5ae8974dde9a>) — [features/chat/conversation-history.tsx:79](<../../../../../../features/chat/conversation-history.tsx#L79>)
+- [ConversationHistory.startRename](<conversation-history.tsx.md#s-d1853e5ba27fdfe7>) — [features/chat/conversation-history.tsx:77](<../../../../../../features/chat/conversation-history.tsx#L77>)
 
 **Called by (statically resolved):**
 
@@ -392,11 +391,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-68273f9be8edf73d"></a>
+<a id="s-bffd44ba25a8add8"></a>
 
-## ConversationHistory.&lt;anonymous@95:52&gt;
+## ConversationHistory.&lt;anonymous@93:52&gt;
 
-[features/chat/conversation-history.tsx:95](<../../../../../../features/chat/conversation-history.tsx#L95>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/conversation-history.tsx:93](<../../../../../../features/chat/conversation-history.tsx#L93>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -420,17 +419,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setHistory — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:95](<../../../../../../features/chat/conversation-history.tsx#L95>)
+- setHistory — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:93](<../../../../../../features/chat/conversation-history.tsx#L93>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-26ff943df5f12c93"></a>
+<a id="s-6d15898ab6a52406"></a>
 
-## ConversationHistory.&lt;anonymous@121:13&gt;
+## ConversationHistory.&lt;anonymous@119:13&gt;
 
-[features/chat/conversation-history.tsx:121](<../../../../../../features/chat/conversation-history.tsx#L121>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/conversation-history.tsx:119](<../../../../../../features/chat/conversation-history.tsx#L119>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -459,11 +458,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-4943ad6e2ad05b41"></a>
+<a id="s-b7abf2fb5db07072"></a>
 
-## ConversationHistory.&lt;anonymous@125:24&gt;
+## ConversationHistory.&lt;anonymous@123:24&gt;
 
-[features/chat/conversation-history.tsx:125](<../../../../../../features/chat/conversation-history.tsx#L125>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/conversation-history.tsx:123](<../../../../../../features/chat/conversation-history.tsx#L123>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -479,8 +478,8 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [ConversationHistory.startRename](<conversation-history.tsx.md#s-0f3f5ae8974dde9a>) — [features/chat/conversation-history.tsx:126](<../../../../../../features/chat/conversation-history.tsx#L126>)
-- [ConversationHistory.boxName](<conversation-history.tsx.md#s-6cb906d401dd232c>) — [features/chat/conversation-history.tsx:128](<../../../../../../features/chat/conversation-history.tsx#L128>)
+- [ConversationHistory.startRename](<conversation-history.tsx.md#s-d1853e5ba27fdfe7>) — [features/chat/conversation-history.tsx:124](<../../../../../../features/chat/conversation-history.tsx#L124>)
+- [ConversationHistory.boxName](<conversation-history.tsx.md#s-400845ddedc33501>) — [features/chat/conversation-history.tsx:126](<../../../../../../features/chat/conversation-history.tsx#L126>)
 
 **Called by (statically resolved):**
 
@@ -493,11 +492,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-dd56a4d2c53438cd"></a>
+<a id="s-cffcfe95e23b559a"></a>
 
-## ConversationHistory.&lt;anonymous@144:25&gt;
+## ConversationHistory.&lt;anonymous@142:25&gt;
 
-[features/chat/conversation-history.tsx:144](<../../../../../../features/chat/conversation-history.tsx#L144>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/conversation-history.tsx:142](<../../../../../../features/chat/conversation-history.tsx#L142>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -521,19 +520,19 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 3.
 
-- confirm — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:149](<../../../../../../features/chat/conversation-history.tsx#L149>)
-- chat.switchContextBox — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:154](<../../../../../../features/chat/conversation-history.tsx#L154>)
-- chat.preselectBox — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:155](<../../../../../../features/chat/conversation-history.tsx#L155>)
+- confirm — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:147](<../../../../../../features/chat/conversation-history.tsx#L147>)
+- chat.switchContextBox — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:152](<../../../../../../features/chat/conversation-history.tsx#L152>)
+- chat.preselectBox — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:153](<../../../../../../features/chat/conversation-history.tsx#L153>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-98731f3a64ddb64f"></a>
+<a id="s-586bd7e24389394e"></a>
 
-## ConversationHistory.&lt;anonymous@161:19&gt;
+## ConversationHistory.&lt;anonymous@159:19&gt;
 
-[features/chat/conversation-history.tsx:161](<../../../../../../features/chat/conversation-history.tsx#L161>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/conversation-history.tsx:159](<../../../../../../features/chat/conversation-history.tsx#L159>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -562,11 +561,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-e7cdb84334923636"></a>
+<a id="s-3b77f5c4510105ef"></a>
 
-## ConversationHistory.&lt;anonymous@167:38&gt;
+## ConversationHistory.&lt;anonymous@165:38&gt;
 
-[features/chat/conversation-history.tsx:167](<../../../../../../features/chat/conversation-history.tsx#L167>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/conversation-history.tsx:165](<../../../../../../features/chat/conversation-history.tsx#L165>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -595,11 +594,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-5aef22f496815211"></a>
+<a id="s-30e793bf05f44676"></a>
 
-## ConversationHistory.&lt;anonymous@176:22&gt;
+## ConversationHistory.&lt;anonymous@174:22&gt;
 
-[features/chat/conversation-history.tsx:176](<../../../../../../features/chat/conversation-history.tsx#L176>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/conversation-history.tsx:174](<../../../../../../features/chat/conversation-history.tsx#L174>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -623,18 +622,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- setName — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:177](<../../../../../../features/chat/conversation-history.tsx#L177>)
-- setEdit — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:178](<../../../../../../features/chat/conversation-history.tsx#L178>)
+- setName — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:175](<../../../../../../features/chat/conversation-history.tsx#L175>)
+- setEdit — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:176](<../../../../../../features/chat/conversation-history.tsx#L176>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-0dd8346bc6335511"></a>
+<a id="s-7cfee55e8df22b14"></a>
 
-## ConversationHistory.&lt;anonymous@197:24&gt;
+## ConversationHistory.&lt;anonymous@195:24&gt;
 
-[features/chat/conversation-history.tsx:197](<../../../../../../features/chat/conversation-history.tsx#L197>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/conversation-history.tsx:195](<../../../../../../features/chat/conversation-history.tsx#L195>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -658,18 +657,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- confirm — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:199](<../../../../../../features/chat/conversation-history.tsx#L199>)
-- chat.switchContextBox — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:204](<../../../../../../features/chat/conversation-history.tsx#L204>)
+- confirm — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:197](<../../../../../../features/chat/conversation-history.tsx#L197>)
+- chat.switchContextBox — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:202](<../../../../../../features/chat/conversation-history.tsx#L202>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-e0a46d5208370d79"></a>
+<a id="s-ad4f49a9efdb7a93"></a>
 
-## ConversationHistory.&lt;anonymous@223:21&gt;
+## ConversationHistory.&lt;anonymous@221:21&gt;
 
-[features/chat/conversation-history.tsx:223](<../../../../../../features/chat/conversation-history.tsx#L223>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/conversation-history.tsx:221](<../../../../../../features/chat/conversation-history.tsx#L221>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -693,21 +692,21 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 5.
 
-- e.preventDefault — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:224](<../../../../../../features/chat/conversation-history.tsx#L224>)
-- chat.rename — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:227](<../../../../../../features/chat/conversation-history.tsx#L227>)
-- chat.renameContextBox — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:229](<../../../../../../features/chat/conversation-history.tsx#L229>)
-- chat.saveContextBox — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:230](<../../../../../../features/chat/conversation-history.tsx#L230>)
-- setEdit — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:231](<../../../../../../features/chat/conversation-history.tsx#L231>)
+- e.preventDefault — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:222](<../../../../../../features/chat/conversation-history.tsx#L222>)
+- chat.rename — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:225](<../../../../../../features/chat/conversation-history.tsx#L225>)
+- chat.renameContextBox — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:227](<../../../../../../features/chat/conversation-history.tsx#L227>)
+- chat.saveContextBox — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:228](<../../../../../../features/chat/conversation-history.tsx#L228>)
+- setEdit — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:229](<../../../../../../features/chat/conversation-history.tsx#L229>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-2608c5db6b986699"></a>
+<a id="s-de245e03795bf640"></a>
 
-## ConversationHistory.&lt;anonymous@244:25&gt;
+## ConversationHistory.&lt;anonymous@242:25&gt;
 
-[features/chat/conversation-history.tsx:244](<../../../../../../features/chat/conversation-history.tsx#L244>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/conversation-history.tsx:242](<../../../../../../features/chat/conversation-history.tsx#L242>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -731,17 +730,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setName — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:244](<../../../../../../features/chat/conversation-history.tsx#L244>)
+- setName — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:242](<../../../../../../features/chat/conversation-history.tsx#L242>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-22f57c9c5fcc926f"></a>
+<a id="s-c71d828d61812797"></a>
 
-## ConversationHistory.&lt;anonymous@245:26&gt;
+## ConversationHistory.&lt;anonymous@243:26&gt;
 
-[features/chat/conversation-history.tsx:245](<../../../../../../features/chat/conversation-history.tsx#L245>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/conversation-history.tsx:243](<../../../../../../features/chat/conversation-history.tsx#L243>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -765,18 +764,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- e.preventDefault — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:247](<../../../../../../features/chat/conversation-history.tsx#L247>)
-- setEdit — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:248](<../../../../../../features/chat/conversation-history.tsx#L248>)
+- e.preventDefault — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:245](<../../../../../../features/chat/conversation-history.tsx#L245>)
+- setEdit — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:246](<../../../../../../features/chat/conversation-history.tsx#L246>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-f996ba1fcfa9783b"></a>
+<a id="s-56cae0794ed906ab"></a>
 
-## ConversationHistory.&lt;anonymous@254:42&gt;
+## ConversationHistory.&lt;anonymous@252:42&gt;
 
-[features/chat/conversation-history.tsx:254](<../../../../../../features/chat/conversation-history.tsx#L254>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/conversation-history.tsx:252](<../../../../../../features/chat/conversation-history.tsx#L252>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -800,17 +799,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setEdit — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:254](<../../../../../../features/chat/conversation-history.tsx#L254>)
+- setEdit — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:252](<../../../../../../features/chat/conversation-history.tsx#L252>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-e60fbb597144ba7d"></a>
+<a id="s-8b776e33d603db96"></a>
 
-## ConversationHistory.&lt;anonymous@265:23&gt;
+## ConversationHistory.&lt;anonymous@263:23&gt;
 
-[features/chat/conversation-history.tsx:265](<../../../../../../features/chat/conversation-history.tsx#L265>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/conversation-history.tsx:263](<../../../../../../features/chat/conversation-history.tsx#L263>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -834,17 +833,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setQuery — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:265](<../../../../../../features/chat/conversation-history.tsx#L265>)
+- setQuery — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:263](<../../../../../../features/chat/conversation-history.tsx#L263>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-5409742ae935f6d0"></a>
+<a id="s-525f9cafd04241b2"></a>
 
-## ConversationHistory.&lt;anonymous@271:24&gt;
+## ConversationHistory.&lt;anonymous@269:24&gt;
 
-[features/chat/conversation-history.tsx:271](<../../../../../../features/chat/conversation-history.tsx#L271>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/conversation-history.tsx:269](<../../../../../../features/chat/conversation-history.tsx#L269>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -868,18 +867,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- confirm — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:273](<../../../../../../features/chat/conversation-history.tsx#L273>)
-- chat.remove — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:278](<../../../../../../features/chat/conversation-history.tsx#L278>)
+- confirm — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:271](<../../../../../../features/chat/conversation-history.tsx#L271>)
+- chat.remove — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:276](<../../../../../../features/chat/conversation-history.tsx#L276>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-bb6ce5e0a12d7200"></a>
+<a id="s-155ac7f406e7968e"></a>
 
-## ConversationHistory.&lt;anonymous@285:21&gt;
+## ConversationHistory.&lt;anonymous@283:21&gt;
 
-[features/chat/conversation-history.tsx:285](<../../../../../../features/chat/conversation-history.tsx#L285>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/conversation-history.tsx:283](<../../../../../../features/chat/conversation-history.tsx#L283>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -903,19 +902,19 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 3.
 
-- c.title.toLowerCase().includes — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:285](<../../../../../../features/chat/conversation-history.tsx#L285>)
-- c.title.toLowerCase — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:285](<../../../../../../features/chat/conversation-history.tsx#L285>)
-- query.toLowerCase — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:285](<../../../../../../features/chat/conversation-history.tsx#L285>)
+- c.title.toLowerCase().includes — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:283](<../../../../../../features/chat/conversation-history.tsx#L283>)
+- c.title.toLowerCase — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:283](<../../../../../../features/chat/conversation-history.tsx#L283>)
+- query.toLowerCase — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:283](<../../../../../../features/chat/conversation-history.tsx#L283>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-7de7de645db1402f"></a>
+<a id="s-22e4ec87c2b4ee87"></a>
 
-## ConversationHistory.&lt;anonymous@286:18&gt;
+## ConversationHistory.&lt;anonymous@284:18&gt;
 
-[features/chat/conversation-history.tsx:286](<../../../../../../features/chat/conversation-history.tsx#L286>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/conversation-history.tsx:284](<../../../../../../features/chat/conversation-history.tsx#L284>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -931,7 +930,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [conversationSourceLabel](<source-label.ts.md#s-af86551cff8d3283>) — [features/chat/conversation-history.tsx:309](<../../../../../../features/chat/conversation-history.tsx#L309>)
+- [conversationSourceLabel](<source-label.ts.md#s-af86551cff8d3283>) — [features/chat/conversation-history.tsx:307](<../../../../../../features/chat/conversation-history.tsx#L307>)
 
 **Called by (statically resolved):**
 
@@ -939,24 +938,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- new Date(c.updatedAt).toLocaleString — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:310](<../../../../../../features/chat/conversation-history.tsx#L310>)
-- Date — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:310](<../../../../../../features/chat/conversation-history.tsx#L310>)
+- new Date(c.updatedAt).toLocaleString — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:308](<../../../../../../features/chat/conversation-history.tsx#L308>)
+- Date — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:308](<../../../../../../features/chat/conversation-history.tsx#L308>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-b63895ac7724dcad"></a>
+<a id="s-9662a6e18ad855ef"></a>
 
-## ConversationHistory.&lt;anonymous@286:18&gt;.&lt;anonymous@301:28&gt;
+## ConversationHistory.&lt;anonymous@284:18&gt;.&lt;anonymous@299:28&gt;
 
-[features/chat/conversation-history.tsx:301](<../../../../../../features/chat/conversation-history.tsx#L301>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/conversation-history.tsx:299](<../../../../../../features/chat/conversation-history.tsx#L299>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ConversationHistory.&lt;anonymous@286:18&gt;](<conversation-history.tsx.md#s-7de7de645db1402f>).
+Lexical owner: [ConversationHistory.&lt;anonymous@284:18&gt;](<conversation-history.tsx.md#s-22e4ec87c2b4ee87>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -974,25 +973,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 3.
 
-- chat.selectChat — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:302](<../../../../../../features/chat/conversation-history.tsx#L302>)
-- setHistory — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:303](<../../../../../../features/chat/conversation-history.tsx#L303>)
-- onCompose — declaration-without-runtime-body; [features/chat/conversation-history.tsx:304](<../../../../../../features/chat/conversation-history.tsx#L304>)
+- chat.selectChat — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:300](<../../../../../../features/chat/conversation-history.tsx#L300>)
+- setHistory — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:301](<../../../../../../features/chat/conversation-history.tsx#L301>)
+- onCompose — declaration-without-runtime-body; [features/chat/conversation-history.tsx:302](<../../../../../../features/chat/conversation-history.tsx#L302>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-61d0907a2238d18b"></a>
+<a id="s-415b5fde40f92aaa"></a>
 
-## ConversationHistory.&lt;anonymous@286:18&gt;.&lt;anonymous@316:28&gt;
+## ConversationHistory.&lt;anonymous@284:18&gt;.&lt;anonymous@314:28&gt;
 
-[features/chat/conversation-history.tsx:316](<../../../../../../features/chat/conversation-history.tsx#L316>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/conversation-history.tsx:314](<../../../../../../features/chat/conversation-history.tsx#L314>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ConversationHistory.&lt;anonymous@286:18&gt;](<conversation-history.tsx.md#s-7de7de645db1402f>).
+Lexical owner: [ConversationHistory.&lt;anonymous@284:18&gt;](<conversation-history.tsx.md#s-22e4ec87c2b4ee87>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1002,7 +1001,7 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [ConversationHistory.startRename](<conversation-history.tsx.md#s-0f3f5ae8974dde9a>) — [features/chat/conversation-history.tsx:316](<../../../../../../features/chat/conversation-history.tsx#L316>)
+- [ConversationHistory.startRename](<conversation-history.tsx.md#s-d1853e5ba27fdfe7>) — [features/chat/conversation-history.tsx:314](<../../../../../../features/chat/conversation-history.tsx#L314>)
 
 **Called by (statically resolved):**
 
@@ -1015,17 +1014,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-1859bf9c111e839b"></a>
+<a id="s-f7dc29d82df57603"></a>
 
-## ConversationHistory.&lt;anonymous@286:18&gt;.&lt;anonymous@323:28&gt;
+## ConversationHistory.&lt;anonymous@284:18&gt;.&lt;anonymous@321:28&gt;
 
-[features/chat/conversation-history.tsx:323](<../../../../../../features/chat/conversation-history.tsx#L323>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/conversation-history.tsx:321](<../../../../../../features/chat/conversation-history.tsx#L321>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [ConversationHistory.&lt;anonymous@286:18&gt;](<conversation-history.tsx.md#s-7de7de645db1402f>).
+Lexical owner: [ConversationHistory.&lt;anonymous@284:18&gt;](<conversation-history.tsx.md#s-22e4ec87c2b4ee87>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1043,18 +1042,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- confirm — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:325](<../../../../../../features/chat/conversation-history.tsx#L325>)
-- chat.remove — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:330](<../../../../../../features/chat/conversation-history.tsx#L330>)
+- confirm — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:323](<../../../../../../features/chat/conversation-history.tsx#L323>)
+- chat.remove — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:328](<../../../../../../features/chat/conversation-history.tsx#L328>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-f6fd2be46e956c99"></a>
+<a id="s-d944b7c29125f3a2"></a>
 
-## ConversationHistory.&lt;anonymous@343:19&gt;
+## ConversationHistory.&lt;anonymous@341:19&gt;
 
-[features/chat/conversation-history.tsx:343](<../../../../../../features/chat/conversation-history.tsx#L343>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/conversation-history.tsx:341](<../../../../../../features/chat/conversation-history.tsx#L341>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1078,18 +1077,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- e.preventDefault — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:344](<../../../../../../features/chat/conversation-history.tsx#L344>)
-- chat.cancelCreation — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:345](<../../../../../../features/chat/conversation-history.tsx#L345>)
+- e.preventDefault — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:342](<../../../../../../features/chat/conversation-history.tsx#L342>)
+- chat.cancelCreation — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:343](<../../../../../../features/chat/conversation-history.tsx#L343>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-386f40fb45bd4c6b"></a>
+<a id="s-b5cba3f97a21fe21"></a>
 
-## ConversationHistory.&lt;anonymous@357:22&gt;
+## ConversationHistory.&lt;anonymous@355:22&gt;
 
-[features/chat/conversation-history.tsx:357](<../../../../../../features/chat/conversation-history.tsx#L357>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/conversation-history.tsx:355](<../../../../../../features/chat/conversation-history.tsx#L355>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1113,8 +1112,8 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- chat.createChat("", creationId.current).then — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:358](<../../../../../../features/chat/conversation-history.tsx#L358>)
-- chat.createChat — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:358](<../../../../../../features/chat/conversation-history.tsx#L358>)
+- chat.createChat("", creationId.current).then — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:356](<../../../../../../features/chat/conversation-history.tsx#L356>)
+- chat.createChat — external-or-dynamic-dispatch; [features/chat/conversation-history.tsx:356](<../../../../../../features/chat/conversation-history.tsx#L356>)
 
 **Related tests / acceptance harnesses:**
 

@@ -23,11 +23,8 @@ async function jurisdiction(root, binding) {
       .digest("hex"),
     jurisdiction: Object.freeze({
       knowledgeRead: "connected-knowledge-node-only",
-      knowledgeUpdate: "authorized-engine-operations-only",
-      localEngineExecution: "applied-node-policy",
       connectorMetadataRead: true,
       crossEntityKnowledgeRead: false,
-      crossEntityEngineExecution: false,
       directAgentDelegation: false,
     }),
   });

@@ -27,7 +27,7 @@ Purpose evidence: structural.
 **Calls (statically resolved):**
 
 - [selectUserDataPath](<../electron/user-data-path.cjs.md#s-9b29881ed0ce8238>) — [scripts/nvidia-thinking-probe-main.cjs:13](<../../../../../scripts/nvidia-thinking-probe-main.cjs#L13>)
-- [CredentialStore.constructor](<../electron/ai/credential-store.cjs.md#s-c8610b530f19a67b>) — [scripts/nvidia-thinking-probe-main.cjs:49](<../../../../../scripts/nvidia-thinking-probe-main.cjs#L49>)
+- [CredentialStore.constructor](<../electron/ai/credential-store.cjs.md#s-c3ec2387b1e982dc>) — [scripts/nvidia-thinking-probe-main.cjs:49](<../../../../../scripts/nvidia-thinking-probe-main.cjs#L49>)
 - [NvidiaProvider](<../electron/ai/providers/nvidia-provider.cjs.md#s-72fe974a679af8ae>) — [scripts/nvidia-thinking-probe-main.cjs:50](<../../../../../scripts/nvidia-thinking-probe-main.cjs#L50>)
 
 **Called by (statically resolved):**

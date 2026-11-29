@@ -10,7 +10,6 @@ const kinds = [
   "Workflow",
   "Knowledge",
   "Output",
-  "Engine",
 ];
 const identifier = z.string().regex(/^[a-zA-Z0-9_-]{1,64}$/);
 const contextBoxBindingSchema = z
@@ -102,21 +101,6 @@ const nodeSchema = z
           .optional(),
         modelId: z.string().trim().max(240).optional(),
         skillId: z.enum(["knowledge-consolidation"]).optional(),
-        engineId: identifier.optional(),
-        operation: identifier.optional(),
-        packageDigest: z
-          .string()
-          .regex(/^[0-9a-f]{64}$/)
-          .optional(),
-        engineVersion: z.string().max(64).optional(),
-        parameters: z
-          .object({ force: z.boolean().optional() })
-          .strict()
-          .optional(),
-        permissionPolicy: z
-          .enum(["disabled", "read-only-approval", "read-only-auto"])
-          .optional(),
-        instanceId: z.string().uuid().optional(),
         mode: z
           .enum(["bound-only", "single-pass", "preview-only", "text"])
           .optional(),
@@ -220,26 +204,17 @@ function defaults(row, generic = false) {
 function invalid(message) {
   throw new ModelRuntimeError("MODEL_INVALID_REQUEST", message);
 }
-/** Validates saved or applied graphs, preserving singleton inputs and legacy CHronoZ bindings. Throws before persistence on invalid node contracts. */
+/** Validates saved or applied Agent graphs and rejects removed Engine nodes. */
 function validateConstruction(value, agentId, apply = false) {
   const config = parse(configSchema, value);
   const nodes = new Map(config.nodes.map((node) => [node.id, node]));
   if (
     nodes.size !== config.nodes.length ||
     new Set(
-      config.nodes
-        .filter((node) => node.kind !== "Engine")
-        .map((node) => node.kind),
-    ).size !== config.nodes.filter((node) => node.kind !== "Engine").length
+      config.nodes.map((node) => node.kind),
+    ).size !== config.nodes.length
   )
     invalid("Use unique node IDs and at most one node of each category.");
-  const engines = config.nodes.filter((node) => node.kind === "Engine");
-  if (engines.length > 16) invalid("Use at most sixteen Engine nodes.");
-  if (
-    new Set(engines.map((node) => node.config.instanceId)).size !==
-    engines.length
-  )
-    invalid("Each Engine node needs a unique instance ID.");
   const fields = {
     Context: ["mode", "contextBox", "contextFile"],
     Personality: ["instructions", "contextBox", "contextFile"],
@@ -248,15 +223,6 @@ function validateConstruction(value, agentId, apply = false) {
     Workflow: ["mode", "instructions", "contextBox", "contextFile"],
     Knowledge: ["mode", "maxTokens", "contextBox", "contextFile"],
     Output: ["mode", "instructions", "contextBox", "contextFile"],
-    Engine: [
-      "engineId",
-      "instanceId",
-      "operation",
-      "engineVersion",
-      "packageDigest",
-      "parameters",
-      "permissionPolicy",
-    ],
   };
   const modes = {
     Context: "bound-only",
@@ -265,46 +231,6 @@ function validateConstruction(value, agentId, apply = false) {
     Output: "text",
   };
   for (const node of config.nodes) {
-    if (node.kind === "Engine" && !node.config.instanceId)
-      invalid(`Engine ${node.id} needs a stable instance ID.`);
-    if (node.kind === "Engine") {
-      const definitions = require("../engine-registry.cjs").ENGINE_DEFINITIONS;
-      const definition = Object.hasOwn(definitions, node.config.engineId)
-        ? definitions[node.config.engineId]
-        : null;
-      // Old CHronoZ graphs omitted operation/version/policy. Their existing execution path remains valid.
-      const operation =
-        node.config.operation ??
-        (node.config.engineId === "chronoz" ? "get_report" : undefined);
-      // A digest-pinned package node is portable configuration. The assignment checks the active Universe at execution.
-      const external = Boolean(
-        !definition &&
-        node.config.packageDigest &&
-        node.config.engineVersion &&
-        operation,
-      );
-      if (
-        node.config.packageDigest &&
-        (!external || node.config.permissionPolicy === "read-only-auto")
-      )
-        invalid(
-          "External Engine nodes require a pinned version and explicit approval.",
-        );
-      if (
-        apply &&
-        !external &&
-        (!definition || !definition.operations.includes(operation))
-      )
-        invalid(`Engine ${node.id} needs a registered engine and operation.`);
-      if (
-        !external &&
-        node.config.engineVersion &&
-        definition?.version !== node.config.engineVersion
-      )
-        invalid(
-          `Engine ${node.id} registered version changed. Reconfigure this node.`,
-        );
-    }
     if (
       Object.keys(node.config).some((key) => !fields[node.kind].includes(key))
     )

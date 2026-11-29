@@ -80,7 +80,7 @@ Returns: any (compiler-inferred). Implementation present.
 - [ChatService.constructor](<../electron/ai/chat/chat-service.cjs.md#s-821f32a93ec900a8>) — [scripts/dataset-live-acceptance.cjs:21](<../../../../../scripts/dataset-live-acceptance.cjs#L21>)
 - [addContext](<../electron/domains/universe/station-service.cjs.md#s-8078b0ccaa1169b3>) — [scripts/dataset-live-acceptance.cjs:61](<../../../../../scripts/dataset-live-acceptance.cjs#L61>)
 - [createBound](<dataset-live-acceptance.cjs.md#s-594b6adc8dae680f>) — [scripts/dataset-live-acceptance.cjs:62](<../../../../../scripts/dataset-live-acceptance.cjs#L62>)
-- [ChatService.run](<../electron/ai/chat/chat-service.cjs.md#s-bed13c7861a5021f>) — [scripts/dataset-live-acceptance.cjs:78](<../../../../../scripts/dataset-live-acceptance.cjs#L78>)
+- [ChatService.run](<../electron/ai/chat/chat-service.cjs.md#s-cd92f870d11b7a30>) — [scripts/dataset-live-acceptance.cjs:78](<../../../../../scripts/dataset-live-acceptance.cjs#L78>)
 - [ChatService.cancelAll](<../electron/ai/chat/chat-service.cjs.md#s-a13b96186264285e>) — [scripts/dataset-live-acceptance.cjs:125](<../../../../../scripts/dataset-live-acceptance.cjs#L125>)
 
 **Called by (statically resolved):**

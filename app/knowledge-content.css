@@ -54,8 +54,7 @@
   color: var(--knowledge-accent);
 }
 .knowledge-content-caption,
-.knowledge-widget > header,
-.financial-trend > footer {
+.knowledge-widget > header {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
@@ -184,101 +183,9 @@
   font-size: 10px;
   color: var(--orb-muted);
 }
-.knowledge-content :is(table, .daily-price-value) {
+.knowledge-content table {
   font-family: "IBM Plex Mono", monospace;
   font-variant-numeric: tabular-nums;
-}
-.knowledge-content table {
-  font-size: 12px;
-}
-.knowledge-content .excel-table-scroll {
-  border-color: var(--orb-slate);
-  max-height: 480px;
-  scrollbar-color: var(--orb-slate) var(--orb-ink);
-}
-.knowledge-content .excel-preview :is(th, td) {
-  padding: 9px 12px;
-  border: 0;
-  border-bottom: 1px solid var(--orb-hover);
-  line-height: 1.6;
-}
-.knowledge-content .excel-preview thead th {
-  background: var(--orb-panel);
-  color: var(--knowledge-accent);
-  white-space: nowrap;
-}
-.knowledge-content .excel-preview tbody tr:hover {
-  background: var(--orb-panel);
-}
-.knowledge-content .excel-preview .excel-number {
-  text-align: right;
-}
-.knowledge-content .excel-preview tbody th {
-  position: sticky;
-  left: 0;
-  background: var(--orb-ink);
-  font-weight: 400;
-  min-width: 150px;
-  max-width: 270px;
-}
-.knowledge-content .excel-tabs {
-  gap: 4px;
-  padding-bottom: 8px;
-  border-bottom: 1px solid var(--orb-slate);
-}
-.knowledge-content .excel-tabs button {
-  padding: 7px 10px;
-  font-size: 11px;
-}
-.knowledge-content
-  .excel-tabs
-  :is([aria-selected="true"], [aria-pressed="true"]) {
-  background: var(--orb-hover);
-  color: var(--knowledge-accent);
-}
-.knowledge-content .financial-trend {
-  margin: 14px 0;
-  padding: 12px;
-}
-.financial-trend svg {
-  width: 100%;
-  height: auto;
-  max-height: 200px;
-  overflow: visible;
-}
-.financial-trend svg path {
-  fill: none;
-  stroke-width: 2;
-  stroke-linecap: round;
-  vector-effect: non-scaling-stroke;
-}
-.financial-trend-grid {
-  stroke: var(--orb-hover);
-  stroke-width: 1;
-}
-.financial-trend-revenue {
-  stroke: var(--knowledge-accent);
-}
-.financial-trend-income {
-  stroke: #aab2b6;
-}
-.financial-trend text {
-  font:
-    10px "IBM Plex Mono",
-    monospace;
-  fill: var(--orb-muted);
-}
-.financial-revenue-key {
-  color: var(--knowledge-accent);
-}
-.financial-income-key {
-  color: #aab2b6;
-}
-.financial-positive {
-  color: var(--knowledge-positive);
-}
-.financial-negative {
-  color: var(--knowledge-negative);
 }
 .knowledge-content :is(button, summary, [tabindex="0"]):focus-visible {
   outline: 2px solid var(--knowledge-accent);

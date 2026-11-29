@@ -105,7 +105,7 @@ Returns: EntityService (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [registerWorldViewIpc](<../../../core/ipc/worldview-ipc.cjs.md#s-a743a4d867b92345>) — [electron/core/ipc/worldview-ipc.cjs:24](<../../../../../../../../electron/core/ipc/worldview-ipc.cjs#L24>)
+- [registerWorldViewIpc](<../../../core/ipc/worldview-ipc.cjs.md#s-820a552f500a2bc1>) — [electron/core/ipc/worldview-ipc.cjs:11](<../../../../../../../../electron/core/ipc/worldview-ipc.cjs#L11>)
 - [&lt;anonymous@35:94&gt;](<../tests/entity-repository.test.cjs.md#s-f6295f2de7da93d4>) — [electron/domains/entity/tests/entity-repository.test.cjs:38](<../../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L38>)
 - [&lt;anonymous@129:97&gt;](<../tests/entity-repository.test.cjs.md#s-a09e4e6fcd25c9f0>) — [electron/domains/entity/tests/entity-repository.test.cjs:137](<../../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L137>)
 - [&lt;anonymous@129:97&gt;](<../tests/entity-repository.test.cjs.md#s-a09e4e6fcd25c9f0>) — [electron/domains/entity/tests/entity-repository.test.cjs:145](<../../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L145>)
@@ -557,7 +557,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [registerWorldViewIpc.assign](<../../../core/ipc/worldview-ipc.cjs.md#s-3fd62aa15d4ee122>) — [electron/core/ipc/worldview-ipc.cjs:261](<../../../../../../../../electron/core/ipc/worldview-ipc.cjs#L261>)
+- [registerWorldViewIpc.assign](<../../../core/ipc/worldview-ipc.cjs.md#s-bedcec8d5ed8ff6d>) — [electron/core/ipc/worldview-ipc.cjs:47](<../../../../../../../../electron/core/ipc/worldview-ipc.cjs#L47>)
 - [&lt;anonymous@35:94&gt;](<../tests/entity-repository.test.cjs.md#s-f6295f2de7da93d4>) — [electron/domains/entity/tests/entity-repository.test.cjs:64](<../../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L64>)
 - [&lt;anonymous@35:94&gt;](<../tests/entity-repository.test.cjs.md#s-f6295f2de7da93d4>) — [electron/domains/entity/tests/entity-repository.test.cjs:71](<../../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L71>)
 - [&lt;anonymous@129:97&gt;](<../tests/entity-repository.test.cjs.md#s-a09e4e6fcd25c9f0>) — [electron/domains/entity/tests/entity-repository.test.cjs:142](<../../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L142>)
@@ -634,7 +634,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [registerWorldViewIpc.unassign](<../../../core/ipc/worldview-ipc.cjs.md#s-98095af30a52df49>) — [electron/core/ipc/worldview-ipc.cjs:264](<../../../../../../../../electron/core/ipc/worldview-ipc.cjs#L264>)
+- [registerWorldViewIpc.unassign](<../../../core/ipc/worldview-ipc.cjs.md#s-a2dc33998f198d56>) — [electron/core/ipc/worldview-ipc.cjs:48](<../../../../../../../../electron/core/ipc/worldview-ipc.cjs#L48>)
 - [&lt;anonymous@6:88&gt;.&lt;anonymous@19:7&gt;](<../tests/entity-service.test.cjs.md#s-4d5caf0dfe0903c9>) — [electron/domains/entity/tests/entity-service.test.cjs:19](<../../../../../../../../electron/domains/entity/tests/entity-service.test.cjs#L19>)
 
 Unresolved / external call sites: 0.

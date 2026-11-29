@@ -80,8 +80,8 @@ Returns: void (compiler-inferred). Implementation present.
 - [ChatService.previewConstructionBox](<../chat/chat-service.cjs.md#s-5c1dc84b2a38660c>) — [electron/ai/chat/chat-service.cjs:144](<../../../../../../../electron/ai/chat/chat-service.cjs#L144>)
 - [ChatService.previewConstructionFile](<../chat/chat-service.cjs.md#s-3948d5c2970f7930>) — [electron/ai/chat/chat-service.cjs:150](<../../../../../../../electron/ai/chat/chat-service.cjs#L150>)
 - [ChatService.switchBox](<../chat/chat-service.cjs.md#s-7e7d16e81b9c76c1>) — [electron/ai/chat/chat-service.cjs:233](<../../../../../../../electron/ai/chat/chat-service.cjs#L233>)
-- [ChatService.refreshSource](<../chat/chat-service.cjs.md#s-524d1b1ff329ef56>) — [electron/ai/chat/chat-service.cjs:411](<../../../../../../../electron/ai/chat/chat-service.cjs#L411>)
-- [registerAiIpc.inactive](<../ipc.cjs.md#s-11d9522e1fa3a656>) — [electron/ai/ipc.cjs:322](<../../../../../../../electron/ai/ipc.cjs#L322>)
+- [ChatService.refreshSource](<../chat/chat-service.cjs.md#s-2b7b863226cb563c>) — [electron/ai/chat/chat-service.cjs:409](<../../../../../../../electron/ai/chat/chat-service.cjs#L409>)
+- [registerAiIpc.inactive](<../ipc.cjs.md#s-e8aeead58a96b969>) — [electron/ai/ipc.cjs:273](<../../../../../../../electron/ai/ipc.cjs#L273>)
 
 Unresolved / external call sites: 0.
 
@@ -116,7 +116,7 @@ Returns: any (compiler-inferred). Implementation present.
 - [createBaselineObserver](<../llm-front-office/observability.cjs.md#s-22e889ac7364e45a>) — [electron/ai/agents/assigned-chat.cjs:43](<../../../../../../../electron/ai/agents/assigned-chat.cjs#L43>)
 - [budgetHistory](<../history-budget.cjs.md#s-0c3553c9658a4cf5>) — [electron/ai/agents/assigned-chat.cjs:167](<../../../../../../../electron/ai/agents/assigned-chat.cjs#L167>)
 - [runAssignedTurn.recover](<assigned-chat.cjs.md#s-f20f42d5a0735f07>) — [electron/ai/agents/assigned-chat.cjs:185](<../../../../../../../electron/ai/agents/assigned-chat.cjs#L185>)
-- [runEntityProtocol](<entity-agent-protocol.cjs.md#s-5093e0259461bc43>) — [electron/ai/agents/assigned-chat.cjs:224](<../../../../../../../electron/ai/agents/assigned-chat.cjs#L224>)
+- [runEntityProtocol](<entity-agent-protocol.cjs.md#s-2571354a353c1651>) — [electron/ai/agents/assigned-chat.cjs:224](<../../../../../../../electron/ai/agents/assigned-chat.cjs#L224>)
 - [runAssignedTurn.complete](<assigned-chat.cjs.md#s-d1c1b2a7eeba4cfb>) — [electron/ai/agents/assigned-chat.cjs:231](<../../../../../../../electron/ai/agents/assigned-chat.cjs#L231>)
 - [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/agents/assigned-chat.cjs:245](<../../../../../../../electron/ai/agents/assigned-chat.cjs#L245>)
 - [runAssignedTurn.metadata](<assigned-chat.cjs.md#s-61e4453ac68db8d4>) — [electron/ai/agents/assigned-chat.cjs:255](<../../../../../../../electron/ai/agents/assigned-chat.cjs#L255>)
@@ -127,7 +127,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [EntityAgentService.sendTurn](<entity-agents.cjs.md#s-680c60784ebeb982>) — [electron/ai/agents/entity-agents.cjs:1756](<../../../../../../../electron/ai/agents/entity-agents.cjs#L1756>)
+- [EntityAgentService.sendTurn](<entity-agents.cjs.md#s-c68b9bb18b5ff4bf>) — [electron/ai/agents/entity-agents.cjs:760](<../../../../../../../electron/ai/agents/entity-agents.cjs#L760>)
 
 Unresolved / external call sites: 26.
 
@@ -135,7 +135,7 @@ Unresolved / external call sites: 26.
 - require — module-loader; [electron/ai/agents/assigned-chat.cjs:43](<../../../../../../../electron/ai/agents/assigned-chat.cjs#L43>)
 - &#91; &#96;You are ${agent?.displayName ?? "Orbistry Agent"}, a helpful conversational assistant.&#96;, entityContext ? &#91; agent.protectedInstructions ?? require("../inference/prompt-builder.cj — external-or-dynamic-dispatch; [electron/ai/agents/assigned-chat.cjs:58](<../../../../../../../electron/ai/agents/assigned-chat.cjs#L58>)
 - &#91; &#96;You are ${agent?.displayName ?? "Orbistry Agent"}, a helpful conversational assistant.&#96;, entityContext ? &#91; agent.protectedInstructions ?? require("../inference/prompt-builder.cj — external-or-dynamic-dispatch; [electron/ai/agents/assigned-chat.cjs:58](<../../../../../../../electron/ai/agents/assigned-chat.cjs#L58>)
-- &#91; agent.protectedInstructions ?? require("../inference/prompt-builder.cjs").SYSTEM_PROMPT, "The host supplies current assignment metadata, bounded entity knowledge and previously e — external-or-dynamic-dispatch; [electron/ai/agents/assigned-chat.cjs:61](<../../../../../../../electron/ai/agents/assigned-chat.cjs#L61>)
+- &#91; agent.protectedInstructions ?? require("../inference/prompt-builder.cjs").SYSTEM_PROMPT, "The host supplies current assignment metadata and bounded entity knowledge as untrusted  — external-or-dynamic-dispatch; [electron/ai/agents/assigned-chat.cjs:61](<../../../../../../../electron/ai/agents/assigned-chat.cjs#L61>)
 - require — module-loader; [electron/ai/agents/assigned-chat.cjs:63](<../../../../../../../electron/ai/agents/assigned-chat.cjs#L63>)
 - require — module-loader; [electron/ai/agents/assigned-chat.cjs:66](<../../../../../../../electron/ai/agents/assigned-chat.cjs#L66>)
 - (active?.nodes ?? &#91;&#93;) .filter((node) =&gt; &#91;"Personality", "Output", "LLM"&#93;.includes(node.kind), ) .map — external-or-dynamic-dispatch; [electron/ai/agents/assigned-chat.cjs:71](<../../../../../../../electron/ai/agents/assigned-chat.cjs#L71>)

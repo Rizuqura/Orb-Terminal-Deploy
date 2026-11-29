@@ -55,14 +55,14 @@ async function optional(file) {
   }
 }
 
-/** Hashes a retained file in bounded stream chunks instead of loading its entire Engine result into memory. Read errors abort reset verification. */
+/** Hashes retained state in bounded stream chunks. Read errors abort reset verification. */
 async function hashFile(file) {
   const hash = createHash("sha256");
   for await (const chunk of createReadStream(file)) hash.update(chunk);
   return hash.digest("hex");
 }
 
-/** Plans or applies the explicitly requested history/provider reset. Preserves definitions, construction, assignments, source/index/Identity data and Engine execution/results; never decrypts credentials or calls a provider. */
+/** Plans or applies the explicitly requested history/provider reset. Preserves definitions, construction, assignments and source/index/Identity data; never decrypts credentials or calls a provider. */
 async function resetBackend({ profile, vault, apply = false }) {
   profile = await fs.realpath(profile);
   vault = await fs.realpath(vault);
@@ -107,16 +107,8 @@ async function resetBackend({ profile, vault, apply = false }) {
   if (settings !== null) validateSettings(settings);
   const protectedFiles = [
     await target(profile, "agents.json"),
-    await target(profile, "engines.json"),
     await target(vault, ".wonnyy/worldview/agents/assignments.json"),
   ];
-  for (const relative of apply
-    ? [
-        ".wonnyy/worldview/agents/executions",
-        ".wonnyy/worldview/agents/results",
-      ]
-    : [])
-    protectedFiles.push(...(await inventory(await target(vault, relative))));
   const preserved = new Map();
   for (const file of apply ? protectedFiles : []) {
     try {
@@ -137,15 +129,7 @@ async function resetBackend({ profile, vault, apply = false }) {
     const session = await optional(file);
     if (
       !session ||
-      !Array.isArray(session.messages) ||
-      !Array.isArray(session.executions) ||
-      !Array.isArray(session.requests) ||
-      !session.requests.every(
-        (request) =>
-          request &&
-          typeof request === "object" &&
-          typeof request.status === "string",
-      )
+      !Array.isArray(session.messages)
     )
       throw Error("Invalid assigned session; reset aborted.");
     sessions.push({ file, session });
@@ -181,8 +165,6 @@ async function resetBackend({ profile, vault, apply = false }) {
   for (const { file, session } of sessions) {
     session.messages = [];
     session.error = null;
-    for (const request of session.requests)
-      if (request.status === "awaiting-approval") request.status = "cancelled";
     await writeJson(file, session);
   }
   for (const [file, hash] of preserved) {

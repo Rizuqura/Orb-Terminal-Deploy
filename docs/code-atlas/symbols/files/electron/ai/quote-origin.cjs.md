@@ -53,7 +53,7 @@ Lexical owner: [electron/ai/quote-origin.cjs](<quote-origin.cjs.md#s-039ceb29467
 | quote | any | compiler-inferred | required |
 | historical | boolean | compiler-inferred | optional, default present |
 
-Returns: "historical" &#124; "stale_cache" &#124; "valid_cache" &#124; "provider" (compiler-inferred). Implementation present.
+Returns: "provider" &#124; "historical" &#124; "stale_cache" &#124; "valid_cache" (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
@@ -61,7 +61,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [priceEvidence](<agents/entity-agent-protocol.cjs.md#s-db43e3ad616645c2>) — [electron/ai/agents/entity-agent-protocol.cjs:296](<../../../../../../electron/ai/agents/entity-agent-protocol.cjs#L296>)
+No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 0.
 

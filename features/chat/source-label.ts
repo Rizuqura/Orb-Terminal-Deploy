@@ -11,10 +11,8 @@ export const conversationSourceLabel = (
 ) =>
   conversation.standalone
     ? "Universe chat"
-    : conversation.engineOnly
-      ? "Engine chat · no research context"
-      : (conversation.contextFile?.relativePath ??
-        boxes.find((box) => box.id === conversation.contextBoxId)?.name ??
-        (conversation.contextBoxId
-          ? "Unavailable Context Box"
-          : "Legacy context"));
+    : (conversation.contextFile?.relativePath ??
+      boxes.find((box) => box.id === conversation.contextBoxId)?.name ??
+      (conversation.contextBoxId
+        ? "Unavailable Context Box"
+        : "Legacy context"));

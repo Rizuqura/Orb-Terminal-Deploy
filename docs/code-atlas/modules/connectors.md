@@ -27,7 +27,7 @@ Literal runtime production-file imports only; lazy imports are included. Type, t
 Literal runtime production-file imports only; lazy imports are included. Type, test, tool and external dependencies remain available in the full index.
 
 - [Assigned Agents and jurisdiction](<agents.md>): 1 import sites; example [electron/ai/agents/entity-jurisdiction.cjs:3](<../../../electron/ai/agents/entity-jurisdiction.cjs#L3>).
-- [Backend Identity Engine](<identity.md>): 1 import sites; example [electron/engines/backend-identity/identity-compiler.cjs:12](<../../../electron/engines/backend-identity/identity-compiler.cjs#L12>).
+- [Backend Identity](<identity.md>): 1 import sites; example [electron/engines/backend-identity/identity-compiler.cjs:12](<../../../electron/engines/backend-identity/identity-compiler.cjs#L12>).
 
 ## Contracts
 

@@ -22,7 +22,6 @@ const {
 const { digest, LIMITS } = require("./engines/backend-identity/schema.cjs");
 const compiler = require("./engines/backend-identity/identity-compiler.cjs");
 const storage = require("./engines/backend-identity/snapshot-store.cjs");
-const { financialService } = require("./financial-service.cjs");
 const { inspect } = require("./domains/knowledge/backend-identity-service.cjs");
 const {
   createConnector,
@@ -243,7 +242,7 @@ async function fixture(run) {
     await saveKnowledgeIndex(
       root,
       "company",
-      '# About\nsource: profile.md\n# Financials\nsource: yahooFinancials("2330.TW")',
+      "# About\nsource: profile.md",
       null,
       true,
     );
@@ -251,8 +250,6 @@ async function fixture(run) {
       "entity:read",
       "knowledge:read",
       "identity:compile",
-      "capability:execute",
-      "provider:yahoo-finance:read",
     ]);
     const runtime = createIdentityRuntime({
       authorize: ({ permission, entityId }) =>
@@ -385,69 +382,47 @@ test("existing source notes remain attributed, independently versioned untrusted
     );
   }));
 
-test("compilation is offline, compact, immutable and idempotent; capabilities are discovered without execution", () =>
+test("compilation is offline, compact, immutable and idempotent; no executable capabilities are discovered", () =>
   fixture(async ({ root, runtime, scope }) => {
-    const original = financialService.get;
-    let executions = 0;
-    financialService.get = async () => {
-      executions++;
-      throw Error("Compilation must not call a provider");
-    };
-    try {
-      assert.equal((await runtime.getIdentity(scope)).status, "missing");
-      assert.equal(
-        await fs.stat(path.join(root, ".engine")).catch(() => null),
-        null,
-      );
-      const first = await runtime.generate(scope);
-      assert.equal(first.status, "fresh");
-      assert.equal(first.manifest.sources[0].sourceRef, "profile.md");
-      assert.equal(
-        first.manifest.sources[0].fingerprintMethod,
-        "sha256-content",
-      );
-      assert.match(first.manifest.sources[0].modifiedAt, /^\d{4}-/);
-      assert.ok(first.manifest.knowledge.chunkCount > 1);
-      assert.equal(first.manifest.capabilities.length, 1);
-      assert.doesNotMatch(
-        JSON.stringify(first.manifest),
-        /Gross margin is an observation/,
-      );
-      const pointer = path.join(
-        root,
-        ".engine/backend-identity/entities/company/current.json",
-      );
-      const before = await fs.stat(pointer);
-      const again = await runtime.generate(scope);
-      assert.equal(again.reused, true);
-      assert.deepEqual(again.manifest, first.manifest);
-      assert.equal((await fs.stat(pointer)).mtimeMs, before.mtimeMs);
-      const page = await runtime.searchChunks({
-        ...scope,
-        query: "Gross Margin",
-      });
-      assert.ok(
-        page.items.some((chunk) => chunk.headingPath.includes("Gross Margin")),
-      );
-      const chunk = await runtime.getChunk({
-        ...scope,
-        chunkId: page.items[0].chunkId,
-        version: first.manifest.identityVersion,
-      });
-      assert.equal(chunk.contentHash, digest(chunk.content));
-      const capabilities = await runtime.listCapabilities(scope);
-      assert.equal(capabilities[0].symbol, "2330.TW");
-      assert.deepEqual(Object.keys(capabilities[0].inputSchema.properties), [
-        "force",
-      ]);
-      assert.equal(
-        capabilities[0].executionMode,
-        "explicit-authorized-request",
-      );
-      assert.equal(executions, 0);
-    } finally {
-      financialService.get = original;
-    }
+    assert.equal((await runtime.getIdentity(scope)).status, "missing");
+    assert.equal(
+      await fs.stat(path.join(root, ".engine")).catch(() => null),
+      null,
+    );
+    const first = await runtime.generate(scope);
+    assert.equal(first.status, "fresh");
+    assert.equal(first.manifest.sources[0].sourceRef, "profile.md");
+    assert.equal(first.manifest.sources[0].fingerprintMethod, "sha256-content");
+    assert.match(first.manifest.sources[0].modifiedAt, /^\d{4}-/);
+    assert.ok(first.manifest.knowledge.chunkCount > 1);
+    assert.deepEqual(first.manifest.capabilities, []);
+    assert.doesNotMatch(
+      JSON.stringify(first.manifest),
+      /Gross margin is an observation/,
+    );
+    const pointer = path.join(
+      root,
+      ".engine/backend-identity/entities/company/current.json",
+    );
+    const before = await fs.stat(pointer);
+    const again = await runtime.generate(scope);
+    assert.equal(again.reused, true);
+    assert.deepEqual(again.manifest, first.manifest);
+    assert.equal((await fs.stat(pointer)).mtimeMs, before.mtimeMs);
+    const page = await runtime.searchChunks({
+      ...scope,
+      query: "Gross Margin",
+    });
+    assert.ok(
+      page.items.some((chunk) => chunk.headingPath.includes("Gross Margin")),
+    );
+    const chunk = await runtime.getChunk({
+      ...scope,
+      chunkId: page.items[0].chunkId,
+      version: first.manifest.identityVersion,
+    });
+    assert.equal(chunk.contentHash, digest(chunk.content));
+    assert.deepEqual(await runtime.listCapabilities(scope), []);
   }));
 
 test("source byte changes, entity edits and declaration changes mark snapshots stale; drafts do not", () =>
@@ -521,53 +496,16 @@ test("future runtime permissions are fail-closed and chunks cannot cross entity/
     await assert.rejects(runtime.getIdentity(scope));
   }));
 
-test("capability execution requires backend grants, exact entity declarations and schema-valid arguments", () =>
+test("Backend Identity cannot execute operations", () =>
   fixture(async ({ runtime, grants, scope }) => {
-    const original = financialService.get;
-    let executions = 0;
-    financialService.get = async (_, symbol, kind) => {
-      executions++;
-      return {
-        snapshot: { symbol, kind },
-        cached: false,
-        stale: false,
-        warning: null,
-      };
-    };
-    try {
-      await runtime.generate(scope);
-      const [capability] = await runtime.listCapabilities(scope);
-      grants.delete("provider:yahoo-finance:read");
-      await assert.rejects(
-        runtime.executeCapability({
-          ...scope,
-          capabilityId: capability.capabilityId,
-        }),
-        /permission denied/,
-      );
-      assert.equal(executions, 0);
-      grants.add("provider:yahoo-finance:read");
-      await assert.rejects(
-        runtime.executeCapability({
-          ...scope,
-          capabilityId: capability.capabilityId,
-          arguments: { script: "evil()", symbol: "OTHER" },
-        }),
-      );
-      await assert.rejects(
-        runtime.executeCapability({ ...scope, capabilityId: "a".repeat(64) }),
-      );
-      assert.equal(executions, 0);
-      const result = await runtime.executeCapability({
-        ...scope,
-        capabilityId: capability.capabilityId,
-        arguments: { force: false },
-      });
-      assert.equal(result.snapshot.symbol, "2330.TW");
-      assert.equal(executions, 1);
-    } finally {
-      financialService.get = original;
-    }
+    await runtime.generate(scope);
+    assert.deepEqual(await runtime.listCapabilities(scope), []);
+    grants.add("capability:execute");
+    await assert.rejects(
+      runtime.executeCapability({ ...scope, capabilityId: "a".repeat(64) }),
+      /not declared/,
+    );
+    assert.equal(grants.has("provider:yahoo-finance:read"), false);
   }));
 
 test("removed source permissions are checked after chunk reads and changed inputs cannot publish mixed snapshots", () =>
@@ -658,7 +596,7 @@ test("scripts are reference-only, credential filenames are excluded, and inspect
       inspect(root, "status", {
         vaultPath: root,
         id: "company",
-        permissions: ["provider:yahoo-finance:read"],
+        permissions: ["capability:execute"],
       }),
     );
   }));

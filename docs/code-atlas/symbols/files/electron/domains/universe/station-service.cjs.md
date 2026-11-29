@@ -142,7 +142,7 @@ Unresolved / external call sites: 10.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -168,8 +168,8 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [readIndexedPdfText](<vault-service.cjs.md#s-af94c3891425ab49>) — [electron/domains/universe/station-service.cjs:29](<../../../../../../../electron/domains/universe/station-service.cjs#L29>)
-- [readVaultFile](<vault-service.cjs.md#s-9d052ebb9a7eb12e>) — [electron/domains/universe/station-service.cjs:30](<../../../../../../../electron/domains/universe/station-service.cjs#L30>)
+- [readIndexedPdfText](<vault-service.cjs.md#s-b57d369d8538573b>) — [electron/domains/universe/station-service.cjs:29](<../../../../../../../electron/domains/universe/station-service.cjs#L29>)
+- [readVaultFile](<vault-service.cjs.md#s-fa33d262474b556f>) — [electron/domains/universe/station-service.cjs:30](<../../../../../../../electron/domains/universe/station-service.cjs#L30>)
 
 **Called by (statically resolved):**
 
@@ -191,7 +191,7 @@ Unresolved / external call sites: 1.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -233,7 +233,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -277,7 +277,7 @@ Unresolved / external call sites: 1.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -332,7 +332,7 @@ Unresolved / external call sites: 10.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -382,7 +382,7 @@ Unresolved / external call sites: 5.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -433,7 +433,7 @@ Unresolved / external call sites: 21.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -475,7 +475,7 @@ Unresolved / external call sites: 1.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -530,7 +530,7 @@ Unresolved / external call sites: 7.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -582,7 +582,7 @@ Unresolved / external call sites: 9.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -638,7 +638,7 @@ Unresolved / external call sites: 5.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -685,7 +685,7 @@ Unresolved / external call sites: 3.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -726,7 +726,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -779,7 +779,7 @@ Unresolved / external call sites: 2.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -808,7 +808,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 - [load](<station-service.cjs.md#s-466d0729aae393b6>) — [electron/domains/universe/station-service.cjs:198](<../../../../../../../electron/domains/universe/station-service.cjs#L198>)
 - [flatten](<station-service.cjs.md#s-896e8c03bede8f3c>) — [electron/domains/universe/station-service.cjs:199](<../../../../../../../electron/domains/universe/station-service.cjs#L199>)
-- [scanVault](<vault-service.cjs.md#s-ad799bd82bfa8317>) — [electron/domains/universe/station-service.cjs:199](<../../../../../../../electron/domains/universe/station-service.cjs#L199>)
+- [scanVault](<vault-service.cjs.md#s-9cfd9918ff7b9ead>) — [electron/domains/universe/station-service.cjs:199](<../../../../../../../electron/domains/universe/station-service.cjs#L199>)
 - [readSourceText](<station-service.cjs.md#s-b15f015203af0811>) — [electron/domains/universe/station-service.cjs:216](<../../../../../../../electron/domains/universe/station-service.cjs#L216>)
 - [fingerprint](<station-service.cjs.md#s-1a95c3e83c84d859>) — [electron/domains/universe/station-service.cjs:219](<../../../../../../../electron/domains/universe/station-service.cjs#L219>)
 
@@ -843,7 +843,7 @@ Unresolved / external call sites: 8.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -884,7 +884,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -927,7 +927,7 @@ Unresolved / external call sites: 2.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -970,7 +970,7 @@ Unresolved / external call sites: 2.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -1012,7 +1012,7 @@ Unresolved / external call sites: 1.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -1076,7 +1076,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -1123,7 +1123,7 @@ Unresolved / external call sites: 6.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -1164,7 +1164,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -1209,7 +1209,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -1256,7 +1256,7 @@ Unresolved / external call sites: 6.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -1297,7 +1297,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -1338,7 +1338,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -1382,7 +1382,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -1428,7 +1428,7 @@ Unresolved / external call sites: 5.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -1469,7 +1469,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -1510,7 +1510,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -1552,7 +1552,7 @@ Unresolved / external call sites: 1.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -1593,7 +1593,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -1634,7 +1634,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -1689,7 +1689,7 @@ Unresolved / external call sites: 5.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -1749,7 +1749,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -1775,7 +1775,7 @@ Returns: any (compiler-inferred). Implementation present.
 **Calls (statically resolved):**
 
 - [flatten](<station-service.cjs.md#s-896e8c03bede8f3c>) — [electron/domains/universe/station-service.cjs:305](<../../../../../../../electron/domains/universe/station-service.cjs#L305>)
-- [scanVault](<vault-service.cjs.md#s-ad799bd82bfa8317>) — [electron/domains/universe/station-service.cjs:305](<../../../../../../../electron/domains/universe/station-service.cjs#L305>)
+- [scanVault](<vault-service.cjs.md#s-9cfd9918ff7b9ead>) — [electron/domains/universe/station-service.cjs:305](<../../../../../../../electron/domains/universe/station-service.cjs#L305>)
 - [fingerprint](<station-service.cjs.md#s-1a95c3e83c84d859>) — [electron/domains/universe/station-service.cjs:318](<../../../../../../../electron/domains/universe/station-service.cjs#L318>)
 
 **Called by (statically resolved):**
@@ -1801,7 +1801,7 @@ Unresolved / external call sites: 10.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -1842,7 +1842,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -1883,7 +1883,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -1924,7 +1924,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -1965,7 +1965,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -2011,7 +2011,7 @@ Unresolved / external call sites: 2.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -2040,7 +2040,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 **Calls (statically resolved):**
 
 - [flatten](<station-service.cjs.md#s-896e8c03bede8f3c>) — [electron/domains/universe/station-service.cjs:347](<../../../../../../../electron/domains/universe/station-service.cjs#L347>)
-- [scanVault](<vault-service.cjs.md#s-ad799bd82bfa8317>) — [electron/domains/universe/station-service.cjs:347](<../../../../../../../electron/domains/universe/station-service.cjs#L347>)
+- [scanVault](<vault-service.cjs.md#s-9cfd9918ff7b9ead>) — [electron/domains/universe/station-service.cjs:347](<../../../../../../../electron/domains/universe/station-service.cjs#L347>)
 - [memoryEntry](<../../agent-memory-source.cjs.md#s-e6fa767eba9e5364>) — [electron/domains/universe/station-service.cjs:350](<../../../../../../../electron/domains/universe/station-service.cjs#L350>)
 - [resolveKnowledgeObject](<station-service.cjs.md#s-e7310c03bf587c63>) — [electron/domains/universe/station-service.cjs:364](<../../../../../../../electron/domains/universe/station-service.cjs#L364>)
 - [previewBoxSelection.visit](<station-service.cjs.md#s-050d961bdd5266f6>) — [electron/domains/universe/station-service.cjs:366](<../../../../../../../electron/domains/universe/station-service.cjs#L366>)
@@ -2070,7 +2070,7 @@ Unresolved / external call sites: 12.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -2115,7 +2115,7 @@ Unresolved / external call sites: 3.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -2144,7 +2144,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 **Calls (statically resolved):**
 
 - [flatten](<station-service.cjs.md#s-896e8c03bede8f3c>) — [electron/domains/universe/station-service.cjs:372](<../../../../../../../electron/domains/universe/station-service.cjs#L372>)
-- [scanVault](<vault-service.cjs.md#s-ad799bd82bfa8317>) — [electron/domains/universe/station-service.cjs:372](<../../../../../../../electron/domains/universe/station-service.cjs#L372>)
+- [scanVault](<vault-service.cjs.md#s-9cfd9918ff7b9ead>) — [electron/domains/universe/station-service.cjs:372](<../../../../../../../electron/domains/universe/station-service.cjs#L372>)
 
 **Called by (statically resolved):**
 
@@ -2164,7 +2164,7 @@ Unresolved / external call sites: 2.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -2211,7 +2211,7 @@ Unresolved / external call sites: 5.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -2240,7 +2240,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 **Calls (statically resolved):**
 
 - [flatten](<station-service.cjs.md#s-896e8c03bede8f3c>) — [electron/domains/universe/station-service.cjs:403](<../../../../../../../electron/domains/universe/station-service.cjs#L403>)
-- [scanVault](<vault-service.cjs.md#s-ad799bd82bfa8317>) — [electron/domains/universe/station-service.cjs:403](<../../../../../../../electron/domains/universe/station-service.cjs#L403>)
+- [scanVault](<vault-service.cjs.md#s-9cfd9918ff7b9ead>) — [electron/domains/universe/station-service.cjs:403](<../../../../../../../electron/domains/universe/station-service.cjs#L403>)
 - [collectFiles](<station-service.cjs.md#s-9a436770084fe610>) — [electron/domains/universe/station-service.cjs:408](<../../../../../../../electron/domains/universe/station-service.cjs#L408>)
 - [readSourceText](<station-service.cjs.md#s-b15f015203af0811>) — [electron/domains/universe/station-service.cjs:415](<../../../../../../../electron/domains/universe/station-service.cjs#L415>)
 
@@ -2271,7 +2271,7 @@ Unresolved / external call sites: 10.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -2309,7 +2309,7 @@ Returns: any (compiler-inferred). Implementation present.
 - [&lt;anonymous@73:81&gt;.&lt;anonymous@74:19&gt;](<station-service.test.cjs.md#s-0d7f2130fe4d52bc>) — [electron/domains/universe/station-service.test.cjs:94](<../../../../../../../electron/domains/universe/station-service.test.cjs#L94>)
 - [&lt;anonymous@158:89&gt;.&lt;anonymous@159:19&gt;](<station-service.test.cjs.md#s-57cb4a1933657830>) — [electron/domains/universe/station-service.test.cjs:260](<../../../../../../../electron/domains/universe/station-service.test.cjs#L260>)
 - [&lt;anonymous@276:81&gt;.&lt;anonymous@277:19&gt;](<station-service.test.cjs.md#s-9f71bd2ebcd5af59>) — [electron/domains/universe/station-service.test.cjs:310](<../../../../../../../electron/domains/universe/station-service.test.cjs#L310>)
-- [&lt;anonymous@383:76&gt;.&lt;anonymous@385:19&gt;](<vault-service.test.cjs.md#s-0ec957f2999c9328>) — [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>)
+- [&lt;anonymous@386:76&gt;.&lt;anonymous@388:19&gt;](<vault-service.test.cjs.md#s-da3a3bccb999d2ff>) — [electron/domains/universe/vault-service.test.cjs:390](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L390>)
 - [main](<../../../scripts/chat-live-acceptance.cjs.md#s-37e0176fb42530c3>) — [scripts/chat-live-acceptance.cjs:174](<../../../../../../../scripts/chat-live-acceptance.cjs#L174>)
 - [main](<../../../scripts/chat-live-acceptance.cjs.md#s-37e0176fb42530c3>) — [scripts/chat-live-acceptance.cjs:239](<../../../../../../../scripts/chat-live-acceptance.cjs#L239>)
 - [main](<../../../scripts/dataset-live-acceptance.cjs.md#s-926d3fce0595b737>) — [scripts/dataset-live-acceptance.cjs:61](<../../../../../../../scripts/dataset-live-acceptance.cjs#L61>)
@@ -2328,7 +2328,7 @@ Unresolved / external call sites: 0.
 - [electron/domains/universe/station-service.test.cjs:94](<../../../../../../../electron/domains/universe/station-service.test.cjs#L94>) — static-call-site; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:260](<../../../../../../../electron/domains/universe/station-service.test.cjs#L260>) — static-call-site; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:310](<../../../../../../../electron/domains/universe/station-service.test.cjs#L310>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:390](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L390>) — static-call-site; coverage not established.
 - [scripts/chat-live-acceptance.cjs:174](<../../../../../../../scripts/chat-live-acceptance.cjs#L174>) — static-call-site; coverage not established.
 - [scripts/chat-live-acceptance.cjs:239](<../../../../../../../scripts/chat-live-acceptance.cjs#L239>) — static-call-site; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:61](<../../../../../../../scripts/dataset-live-acceptance.cjs#L61>) — static-call-site; coverage not established.
@@ -2339,7 +2339,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -2387,7 +2387,7 @@ Unresolved / external call sites: 6.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -2428,7 +2428,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -2472,7 +2472,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -2515,7 +2515,7 @@ Unresolved / external call sites: 2.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -2557,7 +2557,7 @@ Unresolved / external call sites: 1.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -2605,7 +2605,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -2646,7 +2646,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -2690,7 +2690,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -2715,7 +2715,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [scanVault](<vault-service.cjs.md#s-ad799bd82bfa8317>) — [electron/domains/universe/station-service.cjs:455](<../../../../../../../electron/domains/universe/station-service.cjs#L455>)
+- [scanVault](<vault-service.cjs.md#s-9cfd9918ff7b9ead>) — [electron/domains/universe/station-service.cjs:455](<../../../../../../../electron/domains/universe/station-service.cjs#L455>)
 - [readSourceText](<station-service.cjs.md#s-b15f015203af0811>) — [electron/domains/universe/station-service.cjs:464](<../../../../../../../electron/domains/universe/station-service.cjs#L464>)
 - [BrainScopeError.constructor](<../../brain-errors.cjs.md#s-d5903b380579f4df>) — [electron/domains/universe/station-service.cjs:470](<../../../../../../../electron/domains/universe/station-service.cjs#L470>)
 - [fingerprint](<station-service.cjs.md#s-1a95c3e83c84d859>) — [electron/domains/universe/station-service.cjs:477](<../../../../../../../electron/domains/universe/station-service.cjs#L477>)
@@ -2743,7 +2743,7 @@ Unresolved / external call sites: 11.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -2786,7 +2786,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -2830,7 +2830,7 @@ Unresolved / external call sites: 3.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -2859,7 +2859,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 - [load](<station-service.cjs.md#s-466d0729aae393b6>) — [electron/domains/universe/station-service.cjs:496](<../../../../../../../electron/domains/universe/station-service.cjs#L496>)
 - [flatten](<station-service.cjs.md#s-896e8c03bede8f3c>) — [electron/domains/universe/station-service.cjs:497](<../../../../../../../electron/domains/universe/station-service.cjs#L497>)
-- [scanVault](<vault-service.cjs.md#s-ad799bd82bfa8317>) — [electron/domains/universe/station-service.cjs:497](<../../../../../../../electron/domains/universe/station-service.cjs#L497>)
+- [scanVault](<vault-service.cjs.md#s-9cfd9918ff7b9ead>) — [electron/domains/universe/station-service.cjs:497](<../../../../../../../electron/domains/universe/station-service.cjs#L497>)
 - [readSourceText](<station-service.cjs.md#s-b15f015203af0811>) — [electron/domains/universe/station-service.cjs:523](<../../../../../../../electron/domains/universe/station-service.cjs#L523>)
 
 **Called by (statically resolved):**
@@ -2886,7 +2886,7 @@ Unresolved / external call sites: 20.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -2927,7 +2927,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -2968,7 +2968,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -3010,7 +3010,7 @@ Unresolved / external call sites: 1.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -3052,7 +3052,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -3108,7 +3108,7 @@ Unresolved / external call sites: 12.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -3150,7 +3150,7 @@ Unresolved / external call sites: 1.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -3194,7 +3194,7 @@ Unresolved / external call sites: 1.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -3241,7 +3241,7 @@ Unresolved / external call sites: 2.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -3293,7 +3293,7 @@ Unresolved / external call sites: 7.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -3335,7 +3335,7 @@ Unresolved / external call sites: 1.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -3376,7 +3376,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -3424,7 +3424,7 @@ Unresolved / external call sites: 3.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -3466,7 +3466,7 @@ Unresolved / external call sites: 1.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -3512,7 +3512,7 @@ Unresolved / external call sites: 5.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -3562,7 +3562,7 @@ Unresolved / external call sites: 5.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -3603,7 +3603,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -3634,11 +3634,11 @@ Returns: unknown (compiler-inferred). Implementation present.
 **Calls (statically resolved):**
 
 - [BrainScopeError.constructor](<../../brain-errors.cjs.md#s-d5903b380579f4df>) — [electron/domains/universe/station-service.cjs:704](<../../../../../../../electron/domains/universe/station-service.cjs#L704>)
-- [scanVault](<vault-service.cjs.md#s-ad799bd82bfa8317>) — [electron/domains/universe/station-service.cjs:712](<../../../../../../../electron/domains/universe/station-service.cjs#L712>)
+- [scanVault](<vault-service.cjs.md#s-9cfd9918ff7b9ead>) — [electron/domains/universe/station-service.cjs:712](<../../../../../../../electron/domains/universe/station-service.cjs#L712>)
 - [validateScopeRequest](<station-service.cjs.md#s-41dc8ad7217c8b86>) — [electron/domains/universe/station-service.cjs:713](<../../../../../../../electron/domains/universe/station-service.cjs#L713>)
 - [load](<station-service.cjs.md#s-466d0729aae393b6>) — [electron/domains/universe/station-service.cjs:715](<../../../../../../../electron/domains/universe/station-service.cjs#L715>)
 - [BrainScopeError.constructor](<../../brain-errors.cjs.md#s-d5903b380579f4df>) — [electron/domains/universe/station-service.cjs:717](<../../../../../../../electron/domains/universe/station-service.cjs#L717>)
-- [getVaultSnapshot](<vault-service.cjs.md#s-60cd18784dff7ee6>) — [electron/domains/universe/station-service.cjs:723](<../../../../../../../electron/domains/universe/station-service.cjs#L723>)
+- [getVaultSnapshot](<vault-service.cjs.md#s-aaea29821852f806>) — [electron/domains/universe/station-service.cjs:723](<../../../../../../../electron/domains/universe/station-service.cjs#L723>)
 - [BrainScopeError.constructor](<../../brain-errors.cjs.md#s-d5903b380579f4df>) — [electron/domains/universe/station-service.cjs:725](<../../../../../../../electron/domains/universe/station-service.cjs#L725>)
 - [flatten](<station-service.cjs.md#s-896e8c03bede8f3c>) — [electron/domains/universe/station-service.cjs:729](<../../../../../../../electron/domains/universe/station-service.cjs#L729>)
 - [isMemoryPath](<../../agent-memory-source.cjs.md#s-e1cf95cc204c7e92>) — [electron/domains/universe/station-service.cjs:731](<../../../../../../../electron/domains/universe/station-service.cjs#L731>)
@@ -3670,7 +3670,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 - [&lt;anonymous@276:81&gt;.&lt;anonymous@277:19&gt;.&lt;anonymous@312:7&gt;](<station-service.test.cjs.md#s-9d670fa6adf6ccf7>) — [electron/domains/universe/station-service.test.cjs:313](<../../../../../../../electron/domains/universe/station-service.test.cjs#L313>)
 - [&lt;anonymous@324:93&gt;.&lt;anonymous@325:19&gt;](<station-service.test.cjs.md#s-ff412cba7caf8dbc>) — [electron/domains/universe/station-service.test.cjs:331](<../../../../../../../electron/domains/universe/station-service.test.cjs#L331>)
 - [&lt;anonymous@324:93&gt;.&lt;anonymous@325:19&gt;](<station-service.test.cjs.md#s-ff412cba7caf8dbc>) — [electron/domains/universe/station-service.test.cjs:348](<../../../../../../../electron/domains/universe/station-service.test.cjs#L348>)
-- [&lt;anonymous@383:76&gt;.&lt;anonymous@385:19&gt;](<vault-service.test.cjs.md#s-0ec957f2999c9328>) — [electron/domains/universe/vault-service.test.cjs:395](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L395>)
+- [&lt;anonymous@386:76&gt;.&lt;anonymous@388:19&gt;](<vault-service.test.cjs.md#s-da3a3bccb999d2ff>) — [electron/domains/universe/vault-service.test.cjs:398](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L398>)
 - [main.prepareScope](<../../../scripts/m72-live-proof.cjs.md#s-bac3e46b8a0fbb66>) — [scripts/m72-live-proof.cjs:32](<../../../../../../../scripts/m72-live-proof.cjs#L32>)
 
 Unresolved / external call sites: 46.
@@ -3702,13 +3702,13 @@ Unresolved / external call sites: 46.
 - [electron/domains/universe/station-service.test.cjs:313](<../../../../../../../electron/domains/universe/station-service.test.cjs#L313>) — static-call-site; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:331](<../../../../../../../electron/domains/universe/station-service.test.cjs#L331>) — static-call-site; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:348](<../../../../../../../electron/domains/universe/station-service.test.cjs#L348>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:395](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L395>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:398](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L398>) — static-call-site; coverage not established.
 - [electron/agent-memory-binding.test.cjs:12](<../../../../../../../electron/agent-memory-binding.test.cjs#L12>) — file-import-only; coverage not established.
 - [electron/ai/context-box-store.test.cjs:7](<../../../../../../../electron/ai/context-box-store.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -3749,7 +3749,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -3790,7 +3790,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -3832,7 +3832,7 @@ Unresolved / external call sites: 1.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -3873,7 +3873,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -3914,7 +3914,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -3955,7 +3955,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -3997,7 +3997,7 @@ Unresolved / external call sites: 1.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -4039,7 +4039,7 @@ Unresolved / external call sites: 1.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -4081,7 +4081,7 @@ Unresolved / external call sites: 1.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -4123,7 +4123,7 @@ Unresolved / external call sites: 1.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -4164,7 +4164,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -4206,7 +4206,7 @@ Unresolved / external call sites: 1.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -4248,7 +4248,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -4289,7 +4289,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -4330,7 +4330,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -4364,7 +4364,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 - [BrainScopeError.constructor](<../../brain-errors.cjs.md#s-d5903b380579f4df>) — [electron/domains/universe/station-service.cjs:924](<../../../../../../../electron/domains/universe/station-service.cjs#L924>)
 - [BrainScopeError.constructor](<../../brain-errors.cjs.md#s-d5903b380579f4df>) — [electron/domains/universe/station-service.cjs:931](<../../../../../../../electron/domains/universe/station-service.cjs#L931>)
 - [isMemoryPath](<../../agent-memory-source.cjs.md#s-e1cf95cc204c7e92>) — [electron/domains/universe/station-service.cjs:937](<../../../../../../../electron/domains/universe/station-service.cjs#L937>)
-- [getVaultSnapshot](<vault-service.cjs.md#s-60cd18784dff7ee6>) — [electron/domains/universe/station-service.cjs:939](<../../../../../../../electron/domains/universe/station-service.cjs#L939>)
+- [getVaultSnapshot](<vault-service.cjs.md#s-aaea29821852f806>) — [electron/domains/universe/station-service.cjs:939](<../../../../../../../electron/domains/universe/station-service.cjs#L939>)
 - [isMemoryPath](<../../agent-memory-source.cjs.md#s-e1cf95cc204c7e92>) — [electron/domains/universe/station-service.cjs:942](<../../../../../../../electron/domains/universe/station-service.cjs#L942>)
 - [memoryEntry](<../../agent-memory-source.cjs.md#s-e6fa767eba9e5364>) — [electron/domains/universe/station-service.cjs:943](<../../../../../../../electron/domains/universe/station-service.cjs#L943>)
 - [flatten](<station-service.cjs.md#s-896e8c03bede8f3c>) — [electron/domains/universe/station-service.cjs:944](<../../../../../../../electron/domains/universe/station-service.cjs#L944>)
@@ -4386,8 +4386,8 @@ Returns: unknown (compiler-inferred). Implementation present.
 - [&lt;anonymous@158:89&gt;.&lt;anonymous@159:19&gt;.&lt;anonymous@251:7&gt;](<station-service.test.cjs.md#s-9321225a82a2950d>) — [electron/domains/universe/station-service.test.cjs:252](<../../../../../../../electron/domains/universe/station-service.test.cjs#L252>)
 - [&lt;anonymous@324:93&gt;.&lt;anonymous@325:19&gt;.&lt;anonymous@338:9&gt;](<station-service.test.cjs.md#s-1b9651b814e99b79>) — [electron/domains/universe/station-service.test.cjs:339](<../../../../../../../electron/domains/universe/station-service.test.cjs#L339>)
 - [&lt;anonymous@324:93&gt;.&lt;anonymous@325:19&gt;.&lt;anonymous@355:9&gt;](<station-service.test.cjs.md#s-e5b5374617a2ff66>) — [electron/domains/universe/station-service.test.cjs:356](<../../../../../../../electron/domains/universe/station-service.test.cjs#L356>)
-- [&lt;anonymous@383:76&gt;.&lt;anonymous@385:19&gt;](<vault-service.test.cjs.md#s-0ec957f2999c9328>) — [electron/domains/universe/vault-service.test.cjs:406](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L406>)
-- [&lt;anonymous@383:76&gt;.&lt;anonymous@385:19&gt;](<vault-service.test.cjs.md#s-0ec957f2999c9328>) — [electron/domains/universe/vault-service.test.cjs:410](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L410>)
+- [&lt;anonymous@386:76&gt;.&lt;anonymous@388:19&gt;](<vault-service.test.cjs.md#s-da3a3bccb999d2ff>) — [electron/domains/universe/vault-service.test.cjs:409](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L409>)
+- [&lt;anonymous@386:76&gt;.&lt;anonymous@388:19&gt;](<vault-service.test.cjs.md#s-da3a3bccb999d2ff>) — [electron/domains/universe/vault-service.test.cjs:413](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L413>)
 - [main.readSource](<../../../scripts/m72-live-proof.cjs.md#s-af26382042c77efe>) — [scripts/m72-live-proof.cjs:33](<../../../../../../../scripts/m72-live-proof.cjs#L33>)
 
 Unresolved / external call sites: 14.
@@ -4416,14 +4416,14 @@ Unresolved / external call sites: 14.
 - [electron/domains/universe/station-service.test.cjs:252](<../../../../../../../electron/domains/universe/station-service.test.cjs#L252>) — static-call-site; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:339](<../../../../../../../electron/domains/universe/station-service.test.cjs#L339>) — static-call-site; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:356](<../../../../../../../electron/domains/universe/station-service.test.cjs#L356>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:406](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L406>) — static-call-site; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:410](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L410>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:409](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L409>) — static-call-site; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:413](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L413>) — static-call-site; coverage not established.
 - [electron/agent-memory-binding.test.cjs:12](<../../../../../../../electron/agent-memory-binding.test.cjs#L12>) — file-import-only; coverage not established.
 - [electron/ai/context-box-store.test.cjs:7](<../../../../../../../electron/ai/context-box-store.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -4452,7 +4452,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 - [load](<station-service.cjs.md#s-466d0729aae393b6>) — [electron/domains/universe/station-service.cjs:984](<../../../../../../../electron/domains/universe/station-service.cjs#L984>)
 - [flatten](<station-service.cjs.md#s-896e8c03bede8f3c>) — [electron/domains/universe/station-service.cjs:985](<../../../../../../../electron/domains/universe/station-service.cjs#L985>)
-- [scanVault](<vault-service.cjs.md#s-ad799bd82bfa8317>) — [electron/domains/universe/station-service.cjs:985](<../../../../../../../electron/domains/universe/station-service.cjs#L985>)
+- [scanVault](<vault-service.cjs.md#s-9cfd9918ff7b9ead>) — [electron/domains/universe/station-service.cjs:985](<../../../../../../../electron/domains/universe/station-service.cjs#L985>)
 - [resolveKnowledgeObject](<station-service.cjs.md#s-e7310c03bf587c63>) — [electron/domains/universe/station-service.cjs:994](<../../../../../../../electron/domains/universe/station-service.cjs#L994>)
 - [fingerprint](<station-service.cjs.md#s-1a95c3e83c84d859>) — [electron/domains/universe/station-service.cjs:998](<../../../../../../../electron/domains/universe/station-service.cjs#L998>)
 
@@ -4477,7 +4477,7 @@ Unresolved / external call sites: 5.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -4519,7 +4519,7 @@ Unresolved / external call sites: 1.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -4566,7 +4566,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -4613,7 +4613,7 @@ Unresolved / external call sites: 5.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -4654,7 +4654,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.
@@ -4695,7 +4695,7 @@ Unresolved / external call sites: 0.
 - [electron/ai/orchestrator.test.cjs:6](<../../../../../../../electron/ai/orchestrator.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/document-ocr.test.cjs:7](<../../../../../../../electron/document-ocr.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/universe/station-service.test.cjs:7](<../../../../../../../electron/domains/universe/station-service.test.cjs#L7>) — file-import-only; coverage not established.
-- [electron/domains/universe/vault-service.test.cjs:384](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L384>) — file-import-only; coverage not established.
+- [electron/domains/universe/vault-service.test.cjs:387](<../../../../../../../electron/domains/universe/vault-service.test.cjs#L387>) — file-import-only; coverage not established.
 - [scripts/chat-live-acceptance.cjs:6](<../../../../../../../scripts/chat-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/dataset-live-acceptance.cjs:6](<../../../../../../../scripts/dataset-live-acceptance.cjs#L6>) — file-import-only; coverage not established.
 - [scripts/statistics-live-acceptance.cjs:7](<../../../../../../../scripts/statistics-live-acceptance.cjs#L7>) — file-import-only; coverage not established.

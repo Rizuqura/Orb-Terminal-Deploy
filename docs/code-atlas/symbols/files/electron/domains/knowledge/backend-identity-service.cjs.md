@@ -1,6 +1,6 @@
 # electron/domains/knowledge/backend-identity-service.cjs: symbols
 
-[Atlas](<../../../../../README.md>) / [Backend Identity Engine](<../../../../../modules/identity.md>) / [electron/domains/knowledge/backend-identity-service.cjs:1](<../../../../../../../electron/domains/knowledge/backend-identity-service.cjs#L1>)
+[Atlas](<../../../../../README.md>) / [Backend Identity](<../../../../../modules/identity.md>) / [electron/domains/knowledge/backend-identity-service.cjs:1](<../../../../../../../electron/domains/knowledge/backend-identity-service.cjs#L1>)
 
 Compiler-inferred contracts exclude external/global types. No static relationship establishes execution, authorization or coverage.
 
@@ -15,7 +15,7 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 
 ## electron/domains/knowledge/backend-identity-service.cjs
 
-[electron/domains/knowledge/backend-identity-service.cjs:1](<../../../../../../../electron/domains/knowledge/backend-identity-service.cjs#L1>) · Module · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/domains/knowledge/backend-identity-service.cjs:1](<../../../../../../../electron/domains/knowledge/backend-identity-service.cjs#L1>) · Module · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Source-file initialization scope; call edges here describe top-level expressions.
 
@@ -39,13 +39,13 @@ Unresolved / external call sites: 5.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/backend-identity.test.cjs:26](<../../../../../../../electron/backend-identity.test.cjs#L26>) — file-import-only; coverage not established.
+- [electron/backend-identity.test.cjs:25](<../../../../../../../electron/backend-identity.test.cjs#L25>) — file-import-only; coverage not established.
 
 <a id="s-335b6ac113030e6f"></a>
 
 ## inputSchema
 
-[electron/domains/knowledge/backend-identity-service.cjs:11](<../../../../../../../electron/domains/knowledge/backend-identity-service.cjs#L11>) · SchemaBinding · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/domains/knowledge/backend-identity-service.cjs:11](<../../../../../../../electron/domains/knowledge/backend-identity-service.cjs#L11>) · SchemaBinding · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -77,13 +77,13 @@ Unresolved / external call sites: 17.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/backend-identity.test.cjs:26](<../../../../../../../electron/backend-identity.test.cjs#L26>) — file-import-only; coverage not established.
+- [electron/backend-identity.test.cjs:25](<../../../../../../../electron/backend-identity.test.cjs#L25>) — file-import-only; coverage not established.
 
 <a id="s-ce9a187a9463c465"></a>
 
 ## inspect
 
-[electron/domains/knowledge/backend-identity-service.cjs:22](<../../../../../../../electron/domains/knowledge/backend-identity-service.cjs#L22>) · FunctionDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/domains/knowledge/backend-identity-service.cjs:22](<../../../../../../../electron/domains/knowledge/backend-identity-service.cjs#L22>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Restricts the inspector to local reading/manual compilation. There is deliberately no renderer capability-execution or caller-supplied permission endpoint.
 
@@ -107,13 +107,9 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@616:111&gt;.&lt;anonymous@617:11&gt;](<../../backend-identity.test.cjs.md#s-04a3ff3542bf8529>) — [electron/backend-identity.test.cjs:654](<../../../../../../../electron/backend-identity.test.cjs#L654>)
-- [&lt;anonymous@616:111&gt;.&lt;anonymous@617:11&gt;](<../../backend-identity.test.cjs.md#s-04a3ff3542bf8529>) — [electron/backend-identity.test.cjs:658](<../../../../../../../electron/backend-identity.test.cjs#L658>)
-- [registerWorldViewIpc."identity-copy"](<../../core/ipc/worldview-ipc.cjs.md#s-3cf5f29d848d0736>) — [electron/core/ipc/worldview-ipc.cjs:53](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L53>)
-- [registerWorldViewIpc."identity-status"](<../../core/ipc/worldview-ipc.cjs.md#s-a8b93ed20dd56505>) — [electron/core/ipc/worldview-ipc.cjs:72](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L72>)
-- [registerWorldViewIpc."identity-generate"](<../../core/ipc/worldview-ipc.cjs.md#s-5e47ccc438f0c9bd>) — [electron/core/ipc/worldview-ipc.cjs:79](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L79>)
-- [registerWorldViewIpc."identity-chunks"](<../../core/ipc/worldview-ipc.cjs.md#s-17996f18b05a2ff5>) — [electron/core/ipc/worldview-ipc.cjs:86](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L86>)
-- [registerWorldViewIpc."identity-capabilities"](<../../core/ipc/worldview-ipc.cjs.md#s-1629cbb628d9da13>) — [electron/core/ipc/worldview-ipc.cjs:93](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L93>)
+- [&lt;anonymous@554:111&gt;.&lt;anonymous@555:11&gt;](<../../backend-identity.test.cjs.md#s-c55af5cfbf10921e>) — [electron/backend-identity.test.cjs:592](<../../../../../../../electron/backend-identity.test.cjs#L592>)
+- [&lt;anonymous@554:111&gt;.&lt;anonymous@555:11&gt;](<../../backend-identity.test.cjs.md#s-c55af5cfbf10921e>) — [electron/backend-identity.test.cjs:596](<../../../../../../../electron/backend-identity.test.cjs#L596>)
+- [registerWorldViewIpc.inspectIdentity](<../../core/ipc/worldview-ipc.cjs.md#s-283f7f5c9bfa8b2e>) — [electron/core/ipc/worldview-ipc.cjs:13](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L13>)
 
 Unresolved / external call sites: 9.
 
@@ -129,15 +125,15 @@ Unresolved / external call sites: 9.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/backend-identity.test.cjs:654](<../../../../../../../electron/backend-identity.test.cjs#L654>) — static-call-site; coverage not established.
-- [electron/backend-identity.test.cjs:658](<../../../../../../../electron/backend-identity.test.cjs#L658>) — static-call-site; coverage not established.
-- [electron/backend-identity.test.cjs:26](<../../../../../../../electron/backend-identity.test.cjs#L26>) — file-import-only; coverage not established.
+- [electron/backend-identity.test.cjs:592](<../../../../../../../electron/backend-identity.test.cjs#L592>) — static-call-site; coverage not established.
+- [electron/backend-identity.test.cjs:596](<../../../../../../../electron/backend-identity.test.cjs#L596>) — static-call-site; coverage not established.
+- [electron/backend-identity.test.cjs:25](<../../../../../../../electron/backend-identity.test.cjs#L25>) — file-import-only; coverage not established.
 
 <a id="s-f958d8a5c5e1a550"></a>
 
 ## inspect.authorize
 
-[electron/domains/knowledge/backend-identity-service.cjs:28](<../../../../../../../electron/domains/knowledge/backend-identity-service.cjs#L28>) · MethodDeclaration · production · [Backend Identity Engine](<../../../../../modules/identity.md>)
+[electron/domains/knowledge/backend-identity-service.cjs:28](<../../../../../../../electron/domains/knowledge/backend-identity-service.cjs#L28>) · MethodDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 The outer trusted IPC verifies the active root; this policy additionally verifies entity existence on every operation.
 
@@ -166,4 +162,4 @@ Unresolved / external call sites: 2.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/backend-identity.test.cjs:26](<../../../../../../../electron/backend-identity.test.cjs#L26>) — file-import-only; coverage not established.
+- [electron/backend-identity.test.cjs:25](<../../../../../../../electron/backend-identity.test.cjs#L25>) — file-import-only; coverage not established.

@@ -153,8 +153,6 @@ export type ContextIdentity = {
 };
 export type ChatMessage = {
   standalone?: boolean;
-  engineToolTurn?: boolean;
-  engineReports?: ChatEngineReport[];
   contextFile?: { relativePath: string };
   knowledgeBox?: { id: string; name: string };
   contextIdentity?: ContextIdentity;
@@ -205,7 +203,6 @@ export type ContextBoxEdit = {
   relativePath?: string;
 };
 export type Conversation = {
-  engineOnly?: boolean;
   agentKnowledge?: ConstructionSourceBinding;
   contextFile?: ConstructionFileBinding;
   agentId?: string;
@@ -228,33 +225,7 @@ export type AgentNodeKind =
   | "LLM"
   | "Workflow"
   | "Knowledge"
-  | "Engine"
   | "Output";
-export type EngineState = {
-  id: "chronoz";
-  name: string;
-  version: string;
-  operations: string[];
-  nativeToolCalling: boolean;
-  bundlePath: string | null;
-  status: string;
-  probe: { status: string; diagnostic: string; at: string } | null;
-};
-export type EngineReportResult = {
-  status: string;
-  diagnostic: string;
-  attachment: null | {
-    runId: string;
-    month: string;
-    researchStatus: string;
-    sha256: string;
-    sourcePath: string;
-  };
-};
-export type ChatEngineReport = NonNullable<EngineReportResult["attachment"]> & {
-  engineId: "chronoz";
-  instanceId: string;
-};
 export type ConstructionBoxBinding = {
   vaultPath: string;
   boxId: string;
@@ -302,13 +273,6 @@ export type AgentConstructionConfig = {
       providerId?: ModelSettings["providerId"];
       modelId?: string;
       skillId?: "knowledge-consolidation";
-      engineId?: string;
-      operation?: string;
-      engineVersion?: string;
-      packageDigest?: string;
-      parameters?: { force?: boolean };
-      permissionPolicy?: "disabled" | "read-only-approval" | "read-only-auto";
-      instanceId?: string;
       mode?: "bound-only" | "single-pass" | "preview-only" | "text";
     };
   }[];
@@ -546,32 +510,11 @@ export interface AiBridge extends EntityAgentBridge {
     conversationId: string;
     requestId: string;
     userMessage: string;
-    transport?: "direct" | "litellm";
     task?: "general" | "finance" | "format" | "retrieval" | "conversation";
     retryOf?: string;
   }): Promise<ExperimentResult>;
   onFrontOfficeEvent(callback: (event: ExperimentEvent) => void): () => void;
   listConstructionFiles?(): Promise<string[]>;
-  engineState?(): Promise<EngineState>;
-  enginePackageCatalog(input?: {
-    entityId?: string;
-    vaultPath?: string;
-  }): Promise<import("./engine-packages").EnginePackageCatalog>;
-  chooseEngineFolder?(): Promise<EngineState | null>;
-  probeEngine?(): Promise<EngineState>;
-  executeEngine?(input: {
-    agentId: string;
-    instanceId: string;
-    engineId: "chronoz";
-    operation: "get_report";
-    arguments: { month?: string };
-  }): Promise<EngineReportResult>;
-  cancelEngine?(): Promise<boolean>;
-  openEngineReport?(input: {
-    agentId: string;
-    instanceId: string;
-    runId: string;
-  }): Promise<{ opened: boolean }>;
   previewConstructionFile?(input: {
     relativePath: string;
   }): Promise<ConstructionFilePreview>;
@@ -647,16 +590,15 @@ export interface AiBridge extends EntityAgentBridge {
   models(): Promise<RegistryState>;
   settings(input: Partial<ModelSettings>): Promise<ModelSettings>;
   saveCredential(input: {
-    providerId: "gemini" | "nvidia" | "openrouter" | "litellm";
+    providerId: "gemini" | "nvidia" | "openrouter";
     apiKey: string;
   }): Promise<{ configured: boolean; secureStorageAvailable: boolean }>;
   removeCredential(input: {
-    providerId: "gemini" | "nvidia" | "openrouter" | "litellm";
+    providerId: "gemini" | "nvidia" | "openrouter";
   }): Promise<{ configured: boolean; secureStorageAvailable: boolean }>;
   context(input: ScopeSelection): Promise<ContextIdentity>;
   listConversations(): Promise<Conversation[]>;
   createConversation(input: {
-    engineOnly?: boolean;
     includeAgentKnowledge?: boolean;
     agentId?: string;
     contextBoxId?: string;

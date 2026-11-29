@@ -7,7 +7,6 @@ const {
 } = require("../entity/worldview-store.cjs");
 const { readVaultPreview } = require("../universe/vault-service.cjs");
 const { parseKnowledgeIndex } = require("../indexing/knowledge-index.cjs");
-const { normalizeSymbol } = require("../indexing/ticker-syntax.cjs");
 const {
   readRecord,
   resolveKnowledgeSource,
@@ -20,9 +19,6 @@ function publicState(record) {
     applied: record.applied,
     menus: record.menus,
     revision: record.revision,
-    ...(record.metadata?.price_symbol !== undefined
-      ? { priceSymbol: normalizeSymbol(record.metadata.price_symbol) }
-      : {}),
     ...(Array.isArray(record.metadata?.source_notes)
       ? { sourceNotes: record.metadata.source_notes }
       : {}),
@@ -35,7 +31,7 @@ async function readKnowledgeIndex(rootPath, id) {
   return publicState(await readRecord(rootPath, id));
 }
 
-/** Validates file assignments and parsed source declarations without retrieving market data. Yahoo ticker fields can be configured in the applied card. */
+/** Validates file assignments and parsed source declarations without external provider access. */
 async function validateKnowledgeIndex(rootPath, id, draft) {
   const parsed = parseKnowledgeIndex(draft);
   const chip = await readWorldViewChip(rootPath, id);
@@ -119,15 +115,11 @@ async function resolveKnowledgeCarousel(rootPath, id, carouselId) {
   return group;
 }
 
-/** Reads a referenced original through guarded viewers. XLSX computation runs outside the entity write queue and reauthorizes before returning. */
+/** Reads a referenced original through guarded viewers. */
 async function previewKnowledgeSource(rootPath, id, sourceId) {
   const source = await resolveKnowledgeSource(rootPath, id, sourceId);
   if (path.extname(source.sourceRef).toLowerCase() === ".xlsx")
-    return require("../../excel-service.cjs").excelService.request(
-      rootPath,
-      id,
-      sourceId,
-    );
+    return { kind: "unsupported", name: path.basename(source.sourceRef), extension: ".xlsx", reason: "Spreadsheet previews are unavailable." };
   return withWorldViewMutation(rootPath, async function previewSource() {
     const source = await resolveKnowledgeSource(rootPath, id, sourceId);
     return readVaultPreview(rootPath, source.sourceRef);
@@ -160,33 +152,6 @@ async function saveKnowledgeNote(rootPath, id, sourceId, text, revision) {
   });
 }
 
-/** Saves or removes an entity's Yahoo ticker in its existing companion, preserving editor text and checking the expected revision. Writes metadata only. */
-async function savePriceSymbol(rootPath, id, input, revision) {
-  const symbol = input === "" ? "" : normalizeSymbol(input);
-  return withWorldViewMutation(rootPath, async function writePriceSymbol() {
-    await readWorldViewChip(rootPath, id);
-    const record = await readRecord(rootPath, id);
-    if (record.revision !== revision)
-      throw new Error(
-        "Knowledge Card changed. Reopen it before saving the ticker.",
-      );
-    const metadata = {
-      ...record.metadata,
-      schema_version: 1,
-      entity_id: id,
-      draft: record.draft,
-      has_applied: record.applied !== null,
-    };
-    if (symbol) metadata.price_symbol = symbol;
-    else delete metadata.price_symbol;
-    const serialized = `---\n${yaml.dump(metadata, { schema: yaml.JSON_SCHEMA, sortKeys: true, lineWidth: -1, noRefs: true })}---\n${record.applied ?? ""}`;
-    if (Buffer.byteLength(serialized) > 2 * 1024 * 1024)
-      throw new Error("Knowledge Card metadata exceeds 2 MB.");
-    await writeTextAtomic(record.target, serialized, record.original);
-    return publicState(await readRecord(rootPath, id));
-  });
-}
-
 module.exports = {
   readKnowledgeIndex,
   validateKnowledgeIndex,
@@ -195,5 +160,4 @@ module.exports = {
   resolveKnowledgeSource,
   resolveKnowledgeCarousel,
   saveKnowledgeNote,
-  savePriceSymbol,
 };

@@ -82,7 +82,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 - [main.send](<electron-runtime-kernel-smoke.cjs.md#s-db7914df36e0f26f>) — [scripts/acceptance/electron-runtime-kernel-smoke.cjs:105](<../../../../../../scripts/acceptance/electron-runtime-kernel-smoke.cjs#L105>)
 - [main.recordedRequests](<electron-runtime-kernel-smoke.cjs.md#s-6e4c7fbd6e538b4b>) — [scripts/acceptance/electron-runtime-kernel-smoke.cjs:118](<../../../../../../scripts/acceptance/electron-runtime-kernel-smoke.cjs#L118>)
-- [readModelRun](<../../electron/ai/run-store.cjs.md#s-260afe334a71b9ae>) — [scripts/acceptance/electron-runtime-kernel-smoke.cjs:149](<../../../../../../scripts/acceptance/electron-runtime-kernel-smoke.cjs#L149>)
+- [readModelRun](<../../electron/ai/run-store.cjs.md#s-75a890877dc85513>) — [scripts/acceptance/electron-runtime-kernel-smoke.cjs:149](<../../../../../../scripts/acceptance/electron-runtime-kernel-smoke.cjs#L149>)
 - [main.send](<electron-runtime-kernel-smoke.cjs.md#s-db7914df36e0f26f>) — [scripts/acceptance/electron-runtime-kernel-smoke.cjs:155](<../../../../../../scripts/acceptance/electron-runtime-kernel-smoke.cjs#L155>)
 - [main.recordedRequests](<electron-runtime-kernel-smoke.cjs.md#s-6e4c7fbd6e538b4b>) — [scripts/acceptance/electron-runtime-kernel-smoke.cjs:156](<../../../../../../scripts/acceptance/electron-runtime-kernel-smoke.cjs#L156>)
 - [main.send](<electron-runtime-kernel-smoke.cjs.md#s-db7914df36e0f26f>) — [scripts/acceptance/electron-runtime-kernel-smoke.cjs:161](<../../../../../../scripts/acceptance/electron-runtime-kernel-smoke.cjs#L161>)

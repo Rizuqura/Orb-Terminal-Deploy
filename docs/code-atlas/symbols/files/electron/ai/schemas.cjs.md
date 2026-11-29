@@ -11,13 +11,13 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 - [credentialInput](<schemas.cjs.md#s-498dcf3f5bc309b9>) (SchemaBinding)
 - [credentialProvider](<schemas.cjs.md#s-825c894f9ec2c8a6>) (SchemaBinding)
 - [parseCredential](<schemas.cjs.md#s-b69a42e30e64ae53>) (FunctionDeclaration)
-- [settingsSchema](<schemas.cjs.md#s-0eb862618f55f6f1>) (SchemaBinding)
-- [settingsSchema.&lt;anonymous@65:11&gt;](<schemas.cjs.md#s-567f73e50ae868b4>) (ArrowFunction)
-- [settingsSchema.&lt;anonymous@67:5&gt;](<schemas.cjs.md#s-996d3ee73d17c249>) (ArrowFunction)
-- [geminiModel](<schemas.cjs.md#s-b766b12f3fe0fa8a>) (SchemaBinding)
-- [geminiPage](<schemas.cjs.md#s-dd31eb2f37fc0ba9>) (SchemaBinding)
-- [tokenCount](<schemas.cjs.md#s-f630c43aa879e8fe>) (SchemaBinding)
-- [geminiChunk](<schemas.cjs.md#s-c6e950c213a34e76>) (SchemaBinding)
+- [settingsSchema](<schemas.cjs.md#s-8ba0e90781335f19>) (SchemaBinding)
+- [settingsSchema.&lt;anonymous@63:11&gt;](<schemas.cjs.md#s-a66127900a2feade>) (ArrowFunction)
+- [settingsSchema.&lt;anonymous@65:5&gt;](<schemas.cjs.md#s-6c86ee84b752632d>) (ArrowFunction)
+- [geminiModel](<schemas.cjs.md#s-921c06bec1f7b775>) (SchemaBinding)
+- [geminiPage](<schemas.cjs.md#s-e713a4a7a50835af>) (SchemaBinding)
+- [tokenCount](<schemas.cjs.md#s-d14ec7fa599c6e72>) (SchemaBinding)
+- [geminiChunk](<schemas.cjs.md#s-1006ebe764b63685>) (SchemaBinding)
 
 <a id="s-6693489ec78adeba"></a>
 
@@ -46,7 +46,7 @@ Unresolved / external call sites: 3.
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/credential-store.test.cjs:7](<../../../../../../electron/ai/credential-store.test.cjs#L7>) — file-import-only; coverage not established.
-- [tests/integration/architecture-contract.test.cjs:228](<../../../../../../tests/integration/architecture-contract.test.cjs#L228>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:243](<../../../../../../tests/integration/architecture-contract.test.cjs#L243>) — file-import-only; coverage not established.
 
 <a id="s-0cc761e7c918d390"></a>
 
@@ -79,7 +79,7 @@ Unresolved / external call sites: 1.
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/credential-store.test.cjs:7](<../../../../../../electron/ai/credential-store.test.cjs#L7>) — file-import-only; coverage not established.
-- [tests/integration/architecture-contract.test.cjs:228](<../../../../../../tests/integration/architecture-contract.test.cjs#L228>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:243](<../../../../../../tests/integration/architecture-contract.test.cjs#L243>) — file-import-only; coverage not established.
 
 <a id="s-498dcf3f5bc309b9"></a>
 
@@ -107,7 +107,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 8.
 
-- z .object({ providerId: z.enum(&#91;"gemini", "nvidia", "openrouter", "litellm"&#93;), apiKey: z .string() .trim() .min(10) .max(512) // Authorization keys (AQ.*) contain dots; legacy AIza — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:18](<../../../../../../electron/ai/schemas.cjs#L18>)
+- z .object({ providerId: z.enum(&#91;"gemini", "nvidia", "openrouter"&#93;), apiKey: z .string() .trim() .min(10) .max(512) // Authorization keys (AQ.*) contain dots; legacy AIza keys do no — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:18](<../../../../../../electron/ai/schemas.cjs#L18>)
 - z .object — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:18](<../../../../../../electron/ai/schemas.cjs#L18>)
 - z.enum — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:20](<../../../../../../electron/ai/schemas.cjs#L20>)
 - z .string() .trim() .min(10) .max(512) // Authorization keys (AQ.*) contain dots; legacy AIza keys do not. .regex — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:21](<../../../../../../electron/ai/schemas.cjs#L21>)
@@ -119,7 +119,7 @@ Unresolved / external call sites: 8.
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/credential-store.test.cjs:7](<../../../../../../electron/ai/credential-store.test.cjs#L7>) — file-import-only; coverage not established.
-- [tests/integration/architecture-contract.test.cjs:228](<../../../../../../tests/integration/architecture-contract.test.cjs#L228>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:243](<../../../../../../tests/integration/architecture-contract.test.cjs#L243>) — file-import-only; coverage not established.
 
 <a id="s-825c894f9ec2c8a6"></a>
 
@@ -147,14 +147,14 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 3.
 
-- z .object({ providerId: z.enum(&#91;"gemini", "nvidia", "openrouter", "litellm"&#93;), }) .strict — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:30](<../../../../../../electron/ai/schemas.cjs#L30>)
+- z .object({ providerId: z.enum(&#91;"gemini", "nvidia", "openrouter"&#93;), }) .strict — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:30](<../../../../../../electron/ai/schemas.cjs#L30>)
 - z .object — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:30](<../../../../../../electron/ai/schemas.cjs#L30>)
 - z.enum — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:32](<../../../../../../electron/ai/schemas.cjs#L32>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/credential-store.test.cjs:7](<../../../../../../electron/ai/credential-store.test.cjs#L7>) — file-import-only; coverage not established.
-- [tests/integration/architecture-contract.test.cjs:228](<../../../../../../tests/integration/architecture-contract.test.cjs#L228>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:243](<../../../../../../tests/integration/architecture-contract.test.cjs#L243>) — file-import-only; coverage not established.
 
 <a id="s-b69a42e30e64ae53"></a>
 
@@ -182,10 +182,10 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [CredentialStore.save](<credential-store.cjs.md#s-b962c2d90c2198fb>) — [electron/ai/credential-store.cjs:95](<../../../../../../electron/ai/credential-store.cjs#L95>)
-- [&lt;anonymous@89:107&gt;](<credential-store.test.cjs.md#s-98e7a59df07e47a2>) — [electron/ai/credential-store.test.cjs:95](<../../../../../../electron/ai/credential-store.test.cjs#L95>)
-- [&lt;anonymous@89:107&gt;.&lt;anonymous@106:7&gt;](<credential-store.test.cjs.md#s-bbc530ab94f6a051>) — [electron/ai/credential-store.test.cjs:106](<../../../../../../electron/ai/credential-store.test.cjs#L106>)
-- [registerAiIpc.&lt;anonymous@405:28&gt;.&lt;anonymous@406:23&gt;](<ipc.cjs.md#s-89a4e9ad1144b298>) — [electron/ai/ipc.cjs:407](<../../../../../../electron/ai/ipc.cjs#L407>)
+- [CredentialStore.save](<credential-store.cjs.md#s-90de1f87bcc17c41>) — [electron/ai/credential-store.cjs:89](<../../../../../../electron/ai/credential-store.cjs#L89>)
+- [&lt;anonymous@60:107&gt;](<credential-store.test.cjs.md#s-d5e4abde66901bf1>) — [electron/ai/credential-store.test.cjs:66](<../../../../../../electron/ai/credential-store.test.cjs#L66>)
+- [&lt;anonymous@60:107&gt;.&lt;anonymous@77:7&gt;](<credential-store.test.cjs.md#s-2b581fd4c57ce0b2>) — [electron/ai/credential-store.test.cjs:77](<../../../../../../electron/ai/credential-store.test.cjs#L77>)
+- [registerAiIpc.&lt;anonymous@345:28&gt;.&lt;anonymous@346:23&gt;](<ipc.cjs.md#s-305593efe09adb87>) — [electron/ai/ipc.cjs:347](<../../../../../../electron/ai/ipc.cjs#L347>)
 - [ModelAccess.connect](<model-access.cjs.md#s-288ebd01a07b9da9>) — [electron/ai/model-access.cjs:71](<../../../../../../electron/ai/model-access.cjs#L71>)
 
 Unresolved / external call sites: 0.
@@ -193,16 +193,16 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/ai/credential-store.test.cjs:95](<../../../../../../electron/ai/credential-store.test.cjs#L95>) — static-call-site; coverage not established.
-- [electron/ai/credential-store.test.cjs:106](<../../../../../../electron/ai/credential-store.test.cjs#L106>) — static-call-site; coverage not established.
+- [electron/ai/credential-store.test.cjs:66](<../../../../../../electron/ai/credential-store.test.cjs#L66>) — static-call-site; coverage not established.
+- [electron/ai/credential-store.test.cjs:77](<../../../../../../electron/ai/credential-store.test.cjs#L77>) — static-call-site; coverage not established.
 - [electron/ai/credential-store.test.cjs:7](<../../../../../../electron/ai/credential-store.test.cjs#L7>) — file-import-only; coverage not established.
-- [tests/integration/architecture-contract.test.cjs:228](<../../../../../../tests/integration/architecture-contract.test.cjs#L228>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:243](<../../../../../../tests/integration/architecture-contract.test.cjs#L243>) — file-import-only; coverage not established.
 
-<a id="s-0eb862618f55f6f1"></a>
+<a id="s-8ba0e90781335f19"></a>
 
 ## settingsSchema
 
-[electron/ai/schemas.cjs:50](<../../../../../../electron/ai/schemas.cjs#L50>) · SchemaBinding · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/schemas.cjs:48](<../../../../../../electron/ai/schemas.cjs#L48>) · SchemaBinding · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -224,24 +224,58 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 37.
 
-- z .object({ schemaVersion: z.literal(1), providerId, modelId: z.string().min(1).max(200).nullable(), contextWindow: z.number().int().min(2048).max(REMOTE_CONTEXT_LIMIT), outputLimi — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:50](<../../../../../../electron/ai/schemas.cjs#L50>)
-- z .object({ schemaVersion: z.literal(1), providerId, modelId: z.string().min(1).max(200).nullable(), contextWindow: z.number().int().min(2048).max(REMOTE_CONTEXT_LIMIT), outputLimi — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:50](<../../../../../../electron/ai/schemas.cjs#L50>)
-- z .object({ schemaVersion: z.literal(1), providerId, modelId: z.string().min(1).max(200).nullable(), contextWindow: z.number().int().min(2048).max(REMOTE_CONTEXT_LIMIT), outputLimi — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:50](<../../../../../../electron/ai/schemas.cjs#L50>)
-- z .object — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:50](<../../../../../../electron/ai/schemas.cjs#L50>)
-- z.literal — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:52](<../../../../../../electron/ai/schemas.cjs#L52>)
-- z.string().min(1).max(200).nullable — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:54](<../../../../../../electron/ai/schemas.cjs#L54>)
-- z.string().min(1).max — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:54](<../../../../../../electron/ai/schemas.cjs#L54>)
-- z.string().min — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:54](<../../../../../../electron/ai/schemas.cjs#L54>)
+- z .object({ schemaVersion: z.literal(1), providerId, modelId: z.string().min(1).max(200).nullable(), contextWindow: z.number().int().min(2048).max(REMOTE_CONTEXT_LIMIT), outputLimi — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:48](<../../../../../../electron/ai/schemas.cjs#L48>)
+- z .object({ schemaVersion: z.literal(1), providerId, modelId: z.string().min(1).max(200).nullable(), contextWindow: z.number().int().min(2048).max(REMOTE_CONTEXT_LIMIT), outputLimi — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:48](<../../../../../../electron/ai/schemas.cjs#L48>)
+- z .object({ schemaVersion: z.literal(1), providerId, modelId: z.string().min(1).max(200).nullable(), contextWindow: z.number().int().min(2048).max(REMOTE_CONTEXT_LIMIT), outputLimi — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:48](<../../../../../../electron/ai/schemas.cjs#L48>)
+- z .object — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:48](<../../../../../../electron/ai/schemas.cjs#L48>)
+- z.literal — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:50](<../../../../../../electron/ai/schemas.cjs#L50>)
+- z.string().min(1).max(200).nullable — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:52](<../../../../../../electron/ai/schemas.cjs#L52>)
+- z.string().min(1).max — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:52](<../../../../../../electron/ai/schemas.cjs#L52>)
+- z.string().min — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:52](<../../../../../../electron/ai/schemas.cjs#L52>)
 - 29 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/credential-store.test.cjs:7](<../../../../../../electron/ai/credential-store.test.cjs#L7>) — file-import-only; coverage not established.
-- [tests/integration/architecture-contract.test.cjs:228](<../../../../../../tests/integration/architecture-contract.test.cjs#L228>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:243](<../../../../../../tests/integration/architecture-contract.test.cjs#L243>) — file-import-only; coverage not established.
 
-<a id="s-567f73e50ae868b4"></a>
+<a id="s-a66127900a2feade"></a>
 
-## settingsSchema.&lt;anonymous@65:11&gt;
+## settingsSchema.&lt;anonymous@63:11&gt;
+
+[electron/ai/schemas.cjs:63](<../../../../../../electron/ai/schemas.cjs#L63>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [settingsSchema](<schemas.cjs.md#s-8ba0e90781335f19>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| v | any | compiler-inferred | required |
+
+Returns: boolean (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+- [electron/ai/credential-store.test.cjs:7](<../../../../../../electron/ai/credential-store.test.cjs#L7>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:243](<../../../../../../tests/integration/architecture-contract.test.cjs#L243>) — file-import-only; coverage not established.
+
+<a id="s-6c86ee84b752632d"></a>
+
+## settingsSchema.&lt;anonymous@65:5&gt;
 
 [electron/ai/schemas.cjs:65](<../../../../../../electron/ai/schemas.cjs#L65>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
@@ -249,7 +283,7 @@ No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [settingsSchema](<schemas.cjs.md#s-0eb862618f55f6f1>).
+Lexical owner: [settingsSchema](<schemas.cjs.md#s-8ba0e90781335f19>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -271,47 +305,13 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/credential-store.test.cjs:7](<../../../../../../electron/ai/credential-store.test.cjs#L7>) — file-import-only; coverage not established.
-- [tests/integration/architecture-contract.test.cjs:228](<../../../../../../tests/integration/architecture-contract.test.cjs#L228>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:243](<../../../../../../tests/integration/architecture-contract.test.cjs#L243>) — file-import-only; coverage not established.
 
-<a id="s-996d3ee73d17c249"></a>
-
-## settingsSchema.&lt;anonymous@67:5&gt;
-
-[electron/ai/schemas.cjs:67](<../../../../../../electron/ai/schemas.cjs#L67>) · ArrowFunction · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [settingsSchema](<schemas.cjs.md#s-0eb862618f55f6f1>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| v | any | compiler-inferred | required |
-
-Returns: boolean (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-- [electron/ai/credential-store.test.cjs:7](<../../../../../../electron/ai/credential-store.test.cjs#L7>) — file-import-only; coverage not established.
-- [tests/integration/architecture-contract.test.cjs:228](<../../../../../../tests/integration/architecture-contract.test.cjs#L228>) — file-import-only; coverage not established.
-
-<a id="s-b766b12f3fe0fa8a"></a>
+<a id="s-921c06bec1f7b775"></a>
 
 ## geminiModel
 
-[electron/ai/schemas.cjs:69](<../../../../../../electron/ai/schemas.cjs#L69>) · SchemaBinding · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/schemas.cjs:67](<../../../../../../electron/ai/schemas.cjs#L67>) · SchemaBinding · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -331,26 +331,26 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 20.
 
-- z.object — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:69](<../../../../../../electron/ai/schemas.cjs#L69>)
-- z .string() .regex(/^models\\/&#91;A-Za-z0-9._-&#93;+$/) .max — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:70](<../../../../../../electron/ai/schemas.cjs#L70>)
-- z .string() .regex — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:70](<../../../../../../electron/ai/schemas.cjs#L70>)
-- z .string — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:70](<../../../../../../electron/ai/schemas.cjs#L70>)
-- z.string().max(200).optional — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:74](<../../../../../../electron/ai/schemas.cjs#L74>)
-- z.string().max — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:74](<../../../../../../electron/ai/schemas.cjs#L74>)
-- z.string — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:74](<../../../../../../electron/ai/schemas.cjs#L74>)
-- z.array — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:75](<../../../../../../electron/ai/schemas.cjs#L75>)
+- z.object — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:67](<../../../../../../electron/ai/schemas.cjs#L67>)
+- z .string() .regex(/^models\\/&#91;A-Za-z0-9._-&#93;+$/) .max — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:68](<../../../../../../electron/ai/schemas.cjs#L68>)
+- z .string() .regex — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:68](<../../../../../../electron/ai/schemas.cjs#L68>)
+- z .string — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:68](<../../../../../../electron/ai/schemas.cjs#L68>)
+- z.string().max(200).optional — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:72](<../../../../../../electron/ai/schemas.cjs#L72>)
+- z.string().max — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:72](<../../../../../../electron/ai/schemas.cjs#L72>)
+- z.string — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:72](<../../../../../../electron/ai/schemas.cjs#L72>)
+- z.array — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:73](<../../../../../../electron/ai/schemas.cjs#L73>)
 - 12 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/credential-store.test.cjs:7](<../../../../../../electron/ai/credential-store.test.cjs#L7>) — file-import-only; coverage not established.
-- [tests/integration/architecture-contract.test.cjs:228](<../../../../../../tests/integration/architecture-contract.test.cjs#L228>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:243](<../../../../../../tests/integration/architecture-contract.test.cjs#L243>) — file-import-only; coverage not established.
 
-<a id="s-dd31eb2f37fc0ba9"></a>
+<a id="s-e713a4a7a50835af"></a>
 
 ## geminiPage
 
-[electron/ai/schemas.cjs:80](<../../../../../../electron/ai/schemas.cjs#L80>) · SchemaBinding · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/schemas.cjs:78](<../../../../../../electron/ai/schemas.cjs#L78>) · SchemaBinding · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -372,24 +372,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 7.
 
-- z.object — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:80](<../../../../../../electron/ai/schemas.cjs#L80>)
-- z.array(geminiModel).max(1000).default — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:81](<../../../../../../electron/ai/schemas.cjs#L81>)
-- z.array(geminiModel).max — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:81](<../../../../../../electron/ai/schemas.cjs#L81>)
-- z.array — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:81](<../../../../../../electron/ai/schemas.cjs#L81>)
-- z.string().max(4096).optional — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:82](<../../../../../../electron/ai/schemas.cjs#L82>)
-- z.string().max — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:82](<../../../../../../electron/ai/schemas.cjs#L82>)
-- z.string — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:82](<../../../../../../electron/ai/schemas.cjs#L82>)
+- z.object — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:78](<../../../../../../electron/ai/schemas.cjs#L78>)
+- z.array(geminiModel).max(1000).default — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:79](<../../../../../../electron/ai/schemas.cjs#L79>)
+- z.array(geminiModel).max — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:79](<../../../../../../electron/ai/schemas.cjs#L79>)
+- z.array — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:79](<../../../../../../electron/ai/schemas.cjs#L79>)
+- z.string().max(4096).optional — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:80](<../../../../../../electron/ai/schemas.cjs#L80>)
+- z.string().max — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:80](<../../../../../../electron/ai/schemas.cjs#L80>)
+- z.string — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:80](<../../../../../../electron/ai/schemas.cjs#L80>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/credential-store.test.cjs:7](<../../../../../../electron/ai/credential-store.test.cjs#L7>) — file-import-only; coverage not established.
-- [tests/integration/architecture-contract.test.cjs:228](<../../../../../../tests/integration/architecture-contract.test.cjs#L228>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:243](<../../../../../../tests/integration/architecture-contract.test.cjs#L243>) — file-import-only; coverage not established.
 
-<a id="s-f630c43aa879e8fe"></a>
+<a id="s-d14ec7fa599c6e72"></a>
 
 ## tokenCount
 
-[electron/ai/schemas.cjs:84](<../../../../../../electron/ai/schemas.cjs#L84>) · SchemaBinding · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/schemas.cjs:82](<../../../../../../electron/ai/schemas.cjs#L82>) · SchemaBinding · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -409,21 +409,21 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 4.
 
-- z.number().int().nonnegative().optional — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:84](<../../../../../../electron/ai/schemas.cjs#L84>)
-- z.number().int().nonnegative — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:84](<../../../../../../electron/ai/schemas.cjs#L84>)
-- z.number().int — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:84](<../../../../../../electron/ai/schemas.cjs#L84>)
-- z.number — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:84](<../../../../../../electron/ai/schemas.cjs#L84>)
+- z.number().int().nonnegative().optional — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:82](<../../../../../../electron/ai/schemas.cjs#L82>)
+- z.number().int().nonnegative — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:82](<../../../../../../electron/ai/schemas.cjs#L82>)
+- z.number().int — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:82](<../../../../../../electron/ai/schemas.cjs#L82>)
+- z.number — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:82](<../../../../../../electron/ai/schemas.cjs#L82>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/credential-store.test.cjs:7](<../../../../../../electron/ai/credential-store.test.cjs#L7>) — file-import-only; coverage not established.
-- [tests/integration/architecture-contract.test.cjs:228](<../../../../../../tests/integration/architecture-contract.test.cjs#L228>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:243](<../../../../../../tests/integration/architecture-contract.test.cjs#L243>) — file-import-only; coverage not established.
 
-<a id="s-c6e950c213a34e76"></a>
+<a id="s-1006ebe764b63685"></a>
 
 ## geminiChunk
 
-[electron/ai/schemas.cjs:85](<../../../../../../electron/ai/schemas.cjs#L85>) · SchemaBinding · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
+[electron/ai/schemas.cjs:83](<../../../../../../electron/ai/schemas.cjs#L83>) · SchemaBinding · production · [Retained AI runtime](<../../../../modules/ai-runtime.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -445,17 +445,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 28.
 
-- z.object — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:85](<../../../../../../electron/ai/schemas.cjs#L85>)
-- z .array( z.object({ index: z.number().int().optional(), content: z .object({ parts: z .array( z.object({ text: z.string().optional(), thought: z.boolean().optional(), }), ) .optio — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:86](<../../../../../../electron/ai/schemas.cjs#L86>)
-- z .array( z.object({ index: z.number().int().optional(), content: z .object({ parts: z .array( z.object({ text: z.string().optional(), thought: z.boolean().optional(), }), ) .optio — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:86](<../../../../../../electron/ai/schemas.cjs#L86>)
-- z .array — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:86](<../../../../../../electron/ai/schemas.cjs#L86>)
-- z.object — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:88](<../../../../../../electron/ai/schemas.cjs#L88>)
-- z.number().int().optional — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:89](<../../../../../../electron/ai/schemas.cjs#L89>)
-- z.number().int — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:89](<../../../../../../electron/ai/schemas.cjs#L89>)
-- z.number — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:89](<../../../../../../electron/ai/schemas.cjs#L89>)
+- z.object — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:83](<../../../../../../electron/ai/schemas.cjs#L83>)
+- z .array( z.object({ index: z.number().int().optional(), content: z .object({ parts: z .array( z.object({ text: z.string().optional(), thought: z.boolean().optional(), }), ) .optio — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:84](<../../../../../../electron/ai/schemas.cjs#L84>)
+- z .array( z.object({ index: z.number().int().optional(), content: z .object({ parts: z .array( z.object({ text: z.string().optional(), thought: z.boolean().optional(), }), ) .optio — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:84](<../../../../../../electron/ai/schemas.cjs#L84>)
+- z .array — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:84](<../../../../../../electron/ai/schemas.cjs#L84>)
+- z.object — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:86](<../../../../../../electron/ai/schemas.cjs#L86>)
+- z.number().int().optional — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:87](<../../../../../../electron/ai/schemas.cjs#L87>)
+- z.number().int — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:87](<../../../../../../electron/ai/schemas.cjs#L87>)
+- z.number — external-or-dynamic-dispatch; [electron/ai/schemas.cjs:87](<../../../../../../electron/ai/schemas.cjs#L87>)
 - 20 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 - [electron/ai/credential-store.test.cjs:7](<../../../../../../electron/ai/credential-store.test.cjs#L7>) — file-import-only; coverage not established.
-- [tests/integration/architecture-contract.test.cjs:228](<../../../../../../tests/integration/architecture-contract.test.cjs#L228>) — file-import-only; coverage not established.
+- [tests/integration/architecture-contract.test.cjs:243](<../../../../../../tests/integration/architecture-contract.test.cjs#L243>) — file-import-only; coverage not established.

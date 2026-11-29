@@ -6,7 +6,7 @@ Owns controlled file access, Vault settings, stations, source bindings and OCR a
 
 Owns: Vault/station/OCR services under electron/. This ownership is editorial; source locations and import edges below are generated facts.
 
-11 source files; 274 callable declarations; 1 contract declarations.
+11 source files; 273 callable declarations; 1 contract declarations.
 
 ## Entry points and exported symbols
 
@@ -36,19 +36,19 @@ Candidates from compiler export tables and methods on exported classes. Registra
 | [readBrainSource](<../symbols/files/electron/domains/universe/station-service.cjs.md#s-b62c400d5ba597c7>) | [electron/domains/universe/station-service.cjs:904](<../../../electron/domains/universe/station-service.cjs#L904>) | FunctionDeclaration |
 | [suggestReattachments](<../symbols/files/electron/domains/universe/station-service.cjs.md#s-1a29d8ab058ae410>) | [electron/domains/universe/station-service.cjs:983](<../../../electron/domains/universe/station-service.cjs#L983>) | FunctionDeclaration |
 | [reattach](<../symbols/files/electron/domains/universe/station-service.cjs.md#s-99e59c9ef5c1b5f8>) | [electron/domains/universe/station-service.cjs:1007](<../../../electron/domains/universe/station-service.cjs#L1007>) | FunctionDeclaration |
-| [MAX_PDF_BYTES](<../symbols/files/electron/domains/universe/vault-service.cjs.md#s-bcb62e57f8ddadc3>) | [electron/domains/universe/vault-service.cjs:53](<../../../electron/domains/universe/vault-service.cjs#L53>) | VariableDeclaration |
-| [getVaultSnapshot](<../symbols/files/electron/domains/universe/vault-service.cjs.md#s-60cd18784dff7ee6>) | [electron/domains/universe/vault-service.cjs:62](<../../../electron/domains/universe/vault-service.cjs#L62>) | FunctionDeclaration |
-| [readIndexedPdfText](<../symbols/files/electron/domains/universe/vault-service.cjs.md#s-af94c3891425ab49>) | [electron/domains/universe/vault-service.cjs:72](<../../../electron/domains/universe/vault-service.cjs#L72>) | FunctionDeclaration |
-| [scanVault](<../symbols/files/electron/domains/universe/vault-service.cjs.md#s-ad799bd82bfa8317>) | [electron/domains/universe/vault-service.cjs:473](<../../../electron/domains/universe/vault-service.cjs#L473>) | FunctionDeclaration |
-| [resolveVaultFile](<../symbols/files/electron/domains/universe/vault-service.cjs.md#s-33166077e274dba1>) | [electron/domains/universe/vault-service.cjs:553](<../../../electron/domains/universe/vault-service.cjs#L553>) | FunctionDeclaration |
-| [readVaultFile](<../symbols/files/electron/domains/universe/vault-service.cjs.md#s-9d052ebb9a7eb12e>) | [electron/domains/universe/vault-service.cjs:582](<../../../electron/domains/universe/vault-service.cjs#L582>) | FunctionDeclaration |
-| [saveMarkdownFile](<../symbols/files/electron/domains/universe/vault-service.cjs.md#s-cd52a2c411cf82b4>) | [electron/domains/universe/vault-service.cjs:642](<../../../electron/domains/universe/vault-service.cjs#L642>) | FunctionDeclaration |
-| [readPdfFile](<../symbols/files/electron/domains/universe/vault-service.cjs.md#s-c7c9c0d4ce6d660a>) | [electron/domains/universe/vault-service.cjs:716](<../../../electron/domains/universe/vault-service.cjs#L716>) | FunctionDeclaration |
-| [searchPdfText](<../symbols/files/electron/domains/universe/vault-service.cjs.md#s-07da9c56591cfd22>) | [electron/domains/universe/vault-service.cjs:761](<../../../electron/domains/universe/vault-service.cjs#L761>) | FunctionDeclaration |
-| [getIndexedPdfText](<../symbols/files/electron/domains/universe/vault-service.cjs.md#s-c4600a9a0b9e04ff>) | [electron/domains/universe/vault-service.cjs:786](<../../../electron/domains/universe/vault-service.cjs#L786>) | FunctionDeclaration |
-| [statVaultSource](<../symbols/files/electron/domains/universe/vault-service.cjs.md#s-11f97228db17e5f8>) | [electron/domains/universe/vault-service.cjs:793](<../../../electron/domains/universe/vault-service.cjs#L793>) | FunctionDeclaration |
-| [listVaultMetadata](<../symbols/files/electron/domains/universe/vault-service.cjs.md#s-2d9f46608e712f74>) | [electron/domains/universe/vault-service.cjs:852](<../../../electron/domains/universe/vault-service.cjs#L852>) | FunctionDeclaration |
-| [readVaultPreview](<../symbols/files/electron/domains/universe/vault-service.cjs.md#s-729160f41f814b5f>) | [electron/domains/universe/vault-service.cjs:938](<../../../electron/domains/universe/vault-service.cjs#L938>) | FunctionDeclaration |
+| [MAX_PDF_BYTES](<../symbols/files/electron/domains/universe/vault-service.cjs.md#s-6d1a26ebd5c43ddd>) | [electron/domains/universe/vault-service.cjs:25](<../../../electron/domains/universe/vault-service.cjs#L25>) | VariableDeclaration |
+| [getVaultSnapshot](<../symbols/files/electron/domains/universe/vault-service.cjs.md#s-aaea29821852f806>) | [electron/domains/universe/vault-service.cjs:34](<../../../electron/domains/universe/vault-service.cjs#L34>) | FunctionDeclaration |
+| [readIndexedPdfText](<../symbols/files/electron/domains/universe/vault-service.cjs.md#s-b57d369d8538573b>) | [electron/domains/universe/vault-service.cjs:44](<../../../electron/domains/universe/vault-service.cjs#L44>) | FunctionDeclaration |
+| [scanVault](<../symbols/files/electron/domains/universe/vault-service.cjs.md#s-9cfd9918ff7b9ead>) | [electron/domains/universe/vault-service.cjs:411](<../../../electron/domains/universe/vault-service.cjs#L411>) | FunctionDeclaration |
+| [resolveVaultFile](<../symbols/files/electron/domains/universe/vault-service.cjs.md#s-cdd196de791f0b78>) | [electron/domains/universe/vault-service.cjs:491](<../../../electron/domains/universe/vault-service.cjs#L491>) | FunctionDeclaration |
+| [readVaultFile](<../symbols/files/electron/domains/universe/vault-service.cjs.md#s-fa33d262474b556f>) | [electron/domains/universe/vault-service.cjs:520](<../../../electron/domains/universe/vault-service.cjs#L520>) | FunctionDeclaration |
+| [saveMarkdownFile](<../symbols/files/electron/domains/universe/vault-service.cjs.md#s-12b5a0535601e3df>) | [electron/domains/universe/vault-service.cjs:580](<../../../electron/domains/universe/vault-service.cjs#L580>) | FunctionDeclaration |
+| [readPdfFile](<../symbols/files/electron/domains/universe/vault-service.cjs.md#s-e39a9cf0a6b0260f>) | [electron/domains/universe/vault-service.cjs:654](<../../../electron/domains/universe/vault-service.cjs#L654>) | FunctionDeclaration |
+| [searchPdfText](<../symbols/files/electron/domains/universe/vault-service.cjs.md#s-7a406254621878d1>) | [electron/domains/universe/vault-service.cjs:699](<../../../electron/domains/universe/vault-service.cjs#L699>) | FunctionDeclaration |
+| [getIndexedPdfText](<../symbols/files/electron/domains/universe/vault-service.cjs.md#s-b792cf71dc9aa0f4>) | [electron/domains/universe/vault-service.cjs:724](<../../../electron/domains/universe/vault-service.cjs#L724>) | FunctionDeclaration |
+| [statVaultSource](<../symbols/files/electron/domains/universe/vault-service.cjs.md#s-714a6e51f635952a>) | [electron/domains/universe/vault-service.cjs:731](<../../../electron/domains/universe/vault-service.cjs#L731>) | FunctionDeclaration |
+| [listVaultMetadata](<../symbols/files/electron/domains/universe/vault-service.cjs.md#s-a79190f93f10cebe>) | [electron/domains/universe/vault-service.cjs:788](<../../../electron/domains/universe/vault-service.cjs#L788>) | FunctionDeclaration |
+| [readVaultPreview](<../symbols/files/electron/domains/universe/vault-service.cjs.md#s-99bf52d0ee2a836e>) | [electron/domains/universe/vault-service.cjs:869](<../../../electron/domains/universe/vault-service.cjs#L869>) | FunctionDeclaration |
 | [initializeVault](<../symbols/files/electron/domains/universe/vault-settings.cjs.md#s-50d69121ed2233a7>) | [electron/domains/universe/vault-settings.cjs:17](<../../../electron/domains/universe/vault-settings.cjs#L17>) | FunctionDeclaration |
 | [saveVault](<../symbols/files/electron/domains/universe/vault-settings.cjs.md#s-52abb0192c9554e9>) | [electron/domains/universe/vault-settings.cjs:33](<../../../electron/domains/universe/vault-settings.cjs#L33>) | FunctionDeclaration |
 | [recognizeFile](<../symbols/files/electron/local-ocr.cjs.md#s-be136e28f61960a0>) | [electron/local-ocr.cjs:5](<../../../electron/local-ocr.cjs#L5>) | FunctionDeclaration |
@@ -67,11 +67,10 @@ Literal runtime production-file imports only; lazy imports are included. Type, t
 
 - [Retained AI runtime](<ai-runtime.md>): 2 import sites; example [electron/ai/chat/chat-service.cjs:4](<../../../electron/ai/chat/chat-service.cjs#L4>).
 - [Electron composition and IPC security](<desktop.md>): 3 import sites; example [electron/main.cjs:17](<../../../electron/main.cjs#L17>).
-- [Built-in Engines and data adapters](<engines.md>): 3 import sites; example [electron/excel-service.cjs:4](<../../../electron/excel-service.cjs#L4>).
 - [Entity domain](<entity-domain.md>): 1 import sites; example [electron/domains/entity/worldview-store.cjs:10](<../../../electron/domains/entity/worldview-store.cjs#L10>).
-- [Backend Identity Engine](<identity.md>): 1 import sites; example [electron/engines/backend-identity/identity-compiler.cjs:13](<../../../electron/engines/backend-identity/identity-compiler.cjs#L13>).
+- [Backend Identity](<identity.md>): 1 import sites; example [electron/engines/backend-identity/identity-compiler.cjs:13](<../../../electron/engines/backend-identity/identity-compiler.cjs#L13>).
 - [Knowledge indexing and source access](<knowledge.md>): 1 import sites; example [electron/domains/knowledge/knowledge-store.cjs:8](<../../../electron/domains/knowledge/knowledge-store.cjs#L8>).
-- [WorldView desktop IPC](<worldview.md>): 1 import sites; example [electron/core/ipc/worldview-ipc.cjs:13](<../../../electron/core/ipc/worldview-ipc.cjs#L13>).
+- [WorldView desktop IPC](<worldview.md>): 1 import sites; example [electron/core/ipc/worldview-ipc.cjs:5](<../../../electron/core/ipc/worldview-ipc.cjs#L5>).
 
 ## Contracts
 
@@ -86,8 +85,8 @@ Literal runtime production-file imports only; lazy imports are included. Type, t
 | [electron/document-ocr.test.cjs:1](<../../../electron/document-ocr.test.cjs#L1>) | test | 5 |
 | [electron/domains/universe/station-service.cjs:1](<../../../electron/domains/universe/station-service.cjs#L1>) | production | 97 |
 | [electron/domains/universe/station-service.test.cjs:1](<../../../electron/domains/universe/station-service.test.cjs#L1>) | test | 42 |
-| [electron/domains/universe/vault-service.cjs:1](<../../../electron/domains/universe/vault-service.cjs#L1>) | production | 55 |
-| [electron/domains/universe/vault-service.test.cjs:1](<../../../electron/domains/universe/vault-service.test.cjs#L1>) | test | 40 |
+| [electron/domains/universe/vault-service.cjs:1](<../../../electron/domains/universe/vault-service.cjs#L1>) | production | 53 |
+| [electron/domains/universe/vault-service.test.cjs:1](<../../../electron/domains/universe/vault-service.test.cjs#L1>) | test | 41 |
 | [electron/domains/universe/vault-settings.cjs:1](<../../../electron/domains/universe/vault-settings.cjs#L1>) | production | 5 |
 | [electron/domains/universe/vault-settings.test.cjs:1](<../../../electron/domains/universe/vault-settings.test.cjs#L1>) | test | 4 |
 | [electron/local-ocr.cjs:1](<../../../electron/local-ocr.cjs#L1>) | production | 5 |

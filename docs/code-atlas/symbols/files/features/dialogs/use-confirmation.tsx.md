@@ -320,11 +320,11 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 - [AppShell](<../../components/app-shell.tsx.md#s-2ea33cd617f6000a>) — [components/app-shell.tsx:51](<../../../../../../components/app-shell.tsx#L51>)
 - [AgentContact](<../agents/agent-contacts.tsx.md#s-9d6c2af33535b7ae>) — [features/agents/agent-contacts.tsx:47](<../../../../../../features/agents/agent-contacts.tsx#L47>)
 - [AgentSettings](<../agents/agent-settings.tsx.md#s-250a95b02e95b14e>) — [features/agents/agent-settings.tsx:21](<../../../../../../features/agents/agent-settings.tsx#L21>)
-- [AgentWorkspace](<../agents/agent-workspace.tsx.md#s-370d4fa7b9e322b3>) — [features/agents/agent-workspace.tsx:119](<../../../../../../features/agents/agent-workspace.tsx#L119>)
-- [ConversationHistory](<../chat/conversation-history.tsx.md#s-6d7ac1ac2fcf1950>) — [features/chat/conversation-history.tsx:41](<../../../../../../features/chat/conversation-history.tsx#L41>)
+- [AgentWorkspace](<../agents/agent-workspace.tsx.md#s-8f9158359b7a94cc>) — [features/agents/agent-workspace.tsx:118](<../../../../../../features/agents/agent-workspace.tsx#L118>)
+- [ConversationHistory](<../chat/conversation-history.tsx.md#s-6d7ac1ac2fcf1950>) — [features/chat/conversation-history.tsx:40](<../../../../../../features/chat/conversation-history.tsx#L40>)
 - [FileInspector](<../knowledge/file-inspector.tsx.md#s-daeb528002ede13d>) — [features/knowledge/file-inspector.tsx:27](<../../../../../../features/knowledge/file-inspector.tsx#L27>)
 - [KnowledgeCard](<../knowledge/knowledge-card.tsx.md#s-ed4922b5c749bb24>) — [features/knowledge/knowledge-card.tsx:33](<../../../../../../features/knowledge/knowledge-card.tsx#L33>)
-- [KnowledgeWorkspace](<../knowledge/knowledge-workspace.tsx.md#s-31cae44ec8ab38a9>) — [features/knowledge/knowledge-workspace.tsx:52](<../../../../../../features/knowledge/knowledge-workspace.tsx#L52>)
+- [KnowledgeWorkspace](<../knowledge/knowledge-workspace.tsx.md#s-527b3eb0d9d5002c>) — [features/knowledge/knowledge-workspace.tsx:48](<../../../../../../features/knowledge/knowledge-workspace.tsx#L48>)
 - [WorldView](<../worldview/worldview.tsx.md#s-892af518b4cf6aae>) — [features/worldview/worldview.tsx:204](<../../../../../../features/worldview/worldview.tsx#L204>)
 
 Unresolved / external call sites: 5.

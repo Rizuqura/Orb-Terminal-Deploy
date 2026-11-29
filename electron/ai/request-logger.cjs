@@ -111,7 +111,7 @@ const flags = new Set([
 const enums = {
   mode: ["agent", "experiment"],
   routingMode: ["manual", "auto", "agent"],
-  transport: ["direct", "litellm", "local"],
+  transport: ["direct", "local"],
   callType: [
     "generation",
     "answer-repair",
@@ -190,7 +190,6 @@ function safeMetadata(metadata = {}) {
         "nvidia",
         "openrouter",
         "gemini",
-        "litellm",
         "unknown",
       ].includes(value)
     )

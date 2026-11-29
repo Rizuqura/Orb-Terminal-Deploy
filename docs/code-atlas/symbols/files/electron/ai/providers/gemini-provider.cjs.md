@@ -818,7 +818,7 @@ Contract evidence: zod-syntax-candidate. [Full declaration index](<../../../../.
 
 - [isPlanFormat](<../dataset-planner.cjs.md#s-6b924db4a2611106>) — [electron/ai/providers/gemini-provider.cjs:282](<../../../../../../../electron/ai/providers/gemini-provider.cjs#L282>)
 - [isStatisticsFormat](<../statistics.cjs.md#s-2efa6955eff65641>) — [electron/ai/providers/gemini-provider.cjs:283](<../../../../../../../electron/ai/providers/gemini-provider.cjs#L283>)
-- [isEntityProtocolFormat](<../agents/entity-agent-protocol.cjs.md#s-72db01d3c7bc580d>) — [electron/ai/providers/gemini-provider.cjs:285](<../../../../../../../electron/ai/providers/gemini-provider.cjs#L285>)
+- [isEntityProtocolFormat](<../agents/entity-agent-protocol.cjs.md#s-2fa7fd8eafff2d5a>) — [electron/ai/providers/gemini-provider.cjs:285](<../../../../../../../electron/ai/providers/gemini-provider.cjs#L285>)
 - [parse](<../../shared/validation.cjs.md#s-f29367528a73f24d>) — [electron/ai/providers/gemini-provider.cjs:289](<../../../../../../../electron/ai/providers/gemini-provider.cjs#L289>)
 
 **Called by (statically resolved):**

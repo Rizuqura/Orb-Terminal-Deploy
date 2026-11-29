@@ -102,9 +102,9 @@ Returns: any (compiler-inferred). Implementation present.
 - [main.turn](<chat-live-acceptance.cjs.md#s-5c02108372dfce52>) — [scripts/chat-live-acceptance.cjs:242](<../../../../../scripts/chat-live-acceptance.cjs#L242>)
 - [ChatService.constructor](<../electron/ai/chat/chat-service.cjs.md#s-821f32a93ec900a8>) — [scripts/chat-live-acceptance.cjs:244](<../../../../../scripts/chat-live-acceptance.cjs#L244>)
 - [ChatService.list](<../electron/ai/chat/chat-service.cjs.md#s-88b755ecb7271356>) — [scripts/chat-live-acceptance.cjs:245](<../../../../../scripts/chat-live-acceptance.cjs#L245>)
-- [ChatService.resume](<../electron/ai/chat/chat-service.cjs.md#s-6b62ce1e48251c45>) — [scripts/chat-live-acceptance.cjs:246](<../../../../../scripts/chat-live-acceptance.cjs#L246>)
+- [ChatService.resume](<../electron/ai/chat/chat-service.cjs.md#s-481d4316b2efb5af>) — [scripts/chat-live-acceptance.cjs:246](<../../../../../scripts/chat-live-acceptance.cjs#L246>)
 - [main.turn](<chat-live-acceptance.cjs.md#s-5c02108372dfce52>) — [scripts/chat-live-acceptance.cjs:247](<../../../../../scripts/chat-live-acceptance.cjs#L247>)
-- [ChatService.run](<../electron/ai/chat/chat-service.cjs.md#s-bed13c7861a5021f>) — [scripts/chat-live-acceptance.cjs:255](<../../../../../scripts/chat-live-acceptance.cjs#L255>)
+- [ChatService.run](<../electron/ai/chat/chat-service.cjs.md#s-cd92f870d11b7a30>) — [scripts/chat-live-acceptance.cjs:255](<../../../../../scripts/chat-live-acceptance.cjs#L255>)
 - [main.turn](<chat-live-acceptance.cjs.md#s-5c02108372dfce52>) — [scripts/chat-live-acceptance.cjs:273](<../../../../../scripts/chat-live-acceptance.cjs#L273>)
 - [ChatService.cancelAll](<../electron/ai/chat/chat-service.cjs.md#s-a13b96186264285e>) — [scripts/chat-live-acceptance.cjs:281](<../../../../../scripts/chat-live-acceptance.cjs#L281>)
 
@@ -216,7 +216,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [ChatService.run](<../electron/ai/chat/chat-service.cjs.md#s-bed13c7861a5021f>) — [scripts/chat-live-acceptance.cjs:70](<../../../../../scripts/chat-live-acceptance.cjs#L70>)
+- [ChatService.run](<../electron/ai/chat/chat-service.cjs.md#s-cd92f870d11b7a30>) — [scripts/chat-live-acceptance.cjs:70](<../../../../../scripts/chat-live-acceptance.cjs#L70>)
 - [GeminiProvider.request](<../electron/ai/providers/gemini-provider.cjs.md#s-2e56134df44bde91>) — [scripts/chat-live-acceptance.cjs:133](<../../../../../scripts/chat-live-acceptance.cjs#L133>)
 
 **Called by (statically resolved):**

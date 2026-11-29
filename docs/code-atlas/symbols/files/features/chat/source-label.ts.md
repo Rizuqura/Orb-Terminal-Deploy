@@ -9,7 +9,7 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 - [features/chat/source-label.ts](<source-label.ts.md#s-5833ab435cea7869>) (Module)
 - [constructionSourceLabel](<source-label.ts.md#s-b8706325f2eec869>) (ArrowFunction)
 - [conversationSourceLabel](<source-label.ts.md#s-af86551cff8d3283>) (ArrowFunction)
-- [conversationSourceLabel.&lt;anonymous@17:20&gt;](<source-label.ts.md#s-e271604f5ee7dcb9>) (ArrowFunction)
+- [conversationSourceLabel.&lt;anonymous@15:18&gt;](<source-label.ts.md#s-3ff93a64dafa422b>) (ArrowFunction)
 
 <a id="s-5833ab435cea7869"></a>
 
@@ -62,7 +62,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [ConversationHistory](<conversation-history.tsx.md#s-6d7ac1ac2fcf1950>) — [features/chat/conversation-history.tsx:116](<../../../../../../features/chat/conversation-history.tsx#L116>)
+- [ConversationHistory](<conversation-history.tsx.md#s-6d7ac1ac2fcf1950>) — [features/chat/conversation-history.tsx:114](<../../../../../../features/chat/conversation-history.tsx#L114>)
 
 Unresolved / external call sites: 0.
 
@@ -99,22 +99,22 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 **Called by (statically resolved):**
 
 - [AgentContact.&lt;anonymous@134:26&gt;](<../agents/agent-contacts.tsx.md#s-021b6cc19b7265e0>) — [features/agents/agent-contacts.tsx:186](<../../../../../../features/agents/agent-contacts.tsx#L186>)
-- [ConversationHistory](<conversation-history.tsx.md#s-6d7ac1ac2fcf1950>) — [features/chat/conversation-history.tsx:108](<../../../../../../features/chat/conversation-history.tsx#L108>)
-- [ConversationHistory.&lt;anonymous@286:18&gt;](<conversation-history.tsx.md#s-7de7de645db1402f>) — [features/chat/conversation-history.tsx:309](<../../../../../../features/chat/conversation-history.tsx#L309>)
+- [ConversationHistory](<conversation-history.tsx.md#s-6d7ac1ac2fcf1950>) — [features/chat/conversation-history.tsx:106](<../../../../../../features/chat/conversation-history.tsx#L106>)
+- [ConversationHistory.&lt;anonymous@284:18&gt;](<conversation-history.tsx.md#s-22e4ec87c2b4ee87>) — [features/chat/conversation-history.tsx:307](<../../../../../../features/chat/conversation-history.tsx#L307>)
 
 Unresolved / external call sites: 1.
 
-- boxes.find — external-or-dynamic-dispatch; [features/chat/source-label.ts:17](<../../../../../../features/chat/source-label.ts#L17>)
+- boxes.find — external-or-dynamic-dispatch; [features/chat/source-label.ts:15](<../../../../../../features/chat/source-label.ts#L15>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-e271604f5ee7dcb9"></a>
+<a id="s-3ff93a64dafa422b"></a>
 
-## conversationSourceLabel.&lt;anonymous@17:20&gt;
+## conversationSourceLabel.&lt;anonymous@15:18&gt;
 
-[features/chat/source-label.ts:17](<../../../../../../features/chat/source-label.ts#L17>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
+[features/chat/source-label.ts:15](<../../../../../../features/chat/source-label.ts#L15>) · ArrowFunction · production · [Conversation presentation](<../../../../modules/portal-chat.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 

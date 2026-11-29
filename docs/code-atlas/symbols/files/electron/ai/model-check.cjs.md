@@ -71,7 +71,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [registerAiIpc.&lt;anonymous@362:30&gt;.&lt;anonymous@376:30&gt;](<ipc.cjs.md#s-5079164e803c5023>) — [electron/ai/ipc.cjs:385](<../../../../../../electron/ai/ipc.cjs#L385>)
+- [registerAiIpc.&lt;anonymous@302:30&gt;.&lt;anonymous@316:30&gt;](<ipc.cjs.md#s-b21beb87352a7b35>) — [electron/ai/ipc.cjs:325](<../../../../../../electron/ai/ipc.cjs#L325>)
 - [&lt;anonymous@7:90&gt;](<model-check.test.cjs.md#s-6e047a24be49f561>) — [electron/ai/model-check.test.cjs:10](<../../../../../../electron/ai/model-check.test.cjs#L10>)
 - [&lt;anonymous@34:80&gt;](<model-check.test.cjs.md#s-cc39fe664e5a0aa7>) — [electron/ai/model-check.test.cjs:41](<../../../../../../electron/ai/model-check.test.cjs#L41>)
 - [&lt;anonymous@34:80&gt;](<model-check.test.cjs.md#s-cc39fe664e5a0aa7>) — [electron/ai/model-check.test.cjs:49](<../../../../../../electron/ai/model-check.test.cjs#L49>)

@@ -7,23 +7,23 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 ## Declarations
 
 - [scripts/provider-rca-main.cjs](<provider-rca-main.cjs.md#s-b21a107abae20886>) (Module)
-- [&lt;anonymous@65:18&gt;](<provider-rca-main.cjs.md#s-ef72feedeb10393d>) (ArrowFunction)
-- [&lt;anonymous@65:18&gt;.&lt;anonymous@66:21&gt;](<provider-rca-main.cjs.md#s-429f6629d96a0de0>) (ArrowFunction)
-- [stage](<provider-rca-main.cjs.md#s-901541afb13d700c>) (ArrowFunction)
-- [safeText](<provider-rca-main.cjs.md#s-b29b8d33e91adc8f>) (ArrowFunction)
-- [discover](<provider-rca-main.cjs.md#s-e8bb39151ce98975>) (MethodDeclaration)
-- [discover.&lt;anonymous@136:19&gt;](<provider-rca-main.cjs.md#s-1051cb8591b4f5d7>) (ArrowFunction)
-- [discover.&lt;anonymous@137:16&gt;](<provider-rca-main.cjs.md#s-8092932f52d52b07>) (ArrowFunction)
-- [discover.&lt;anonymous@154:19&gt;](<provider-rca-main.cjs.md#s-1385b368a12b126a>) (ArrowFunction)
-- [discover.&lt;anonymous@154:19&gt;.&lt;anonymous@154:41&gt;](<provider-rca-main.cjs.md#s-863e8a230f09a180>) (ArrowFunction)
-- [discover.&lt;anonymous@155:23&gt;](<provider-rca-main.cjs.md#s-7dafaced03d0f4f2>) (ArrowFunction)
-- [discover.&lt;anonymous@159:23&gt;](<provider-rca-main.cjs.md#s-0bfa5b323dc31012>) (ArrowFunction)
-- [discover.&lt;anonymous@162:25&gt;](<provider-rca-main.cjs.md#s-af2455cdc5cca848>) (ArrowFunction)
-- [direct](<provider-rca-main.cjs.md#s-b48a92274fff0066>) (MethodDeclaration)
-- [direct.&lt;anonymous@217:9&gt;](<provider-rca-main.cjs.md#s-2d081c3987fbd0ee>) (ArrowFunction)
-- [direct.&lt;anonymous@217:9&gt;.&lt;anonymous@230:29&gt;](<provider-rca-main.cjs.md#s-0a79a341a24c2d5b>) (ArrowFunction)
-- [direct.&lt;anonymous@217:9&gt;.&lt;anonymous@231:26&gt;](<provider-rca-main.cjs.md#s-3e67d32c235fc70d>) (ArrowFunction)
-- [&lt;anonymous@281:34&gt;](<provider-rca-main.cjs.md#s-5578dcef26eed98f>) (ArrowFunction)
+- [&lt;anonymous@64:18&gt;](<provider-rca-main.cjs.md#s-3d1e6f63bfe56d62>) (ArrowFunction)
+- [&lt;anonymous@64:18&gt;.&lt;anonymous@65:21&gt;](<provider-rca-main.cjs.md#s-3cf472a2b4cfca6b>) (ArrowFunction)
+- [stage](<provider-rca-main.cjs.md#s-91f9c76f0fb7c247>) (ArrowFunction)
+- [safeText](<provider-rca-main.cjs.md#s-4a270d072631acbb>) (ArrowFunction)
+- [discover](<provider-rca-main.cjs.md#s-3166c7d528e2e375>) (MethodDeclaration)
+- [discover.&lt;anonymous@135:19&gt;](<provider-rca-main.cjs.md#s-dce9c8f9ac203ea5>) (ArrowFunction)
+- [discover.&lt;anonymous@136:16&gt;](<provider-rca-main.cjs.md#s-3339bd60b506bb0b>) (ArrowFunction)
+- [discover.&lt;anonymous@153:19&gt;](<provider-rca-main.cjs.md#s-828ea32d6b344587>) (ArrowFunction)
+- [discover.&lt;anonymous@153:19&gt;.&lt;anonymous@153:41&gt;](<provider-rca-main.cjs.md#s-af9654a6c1e40bf1>) (ArrowFunction)
+- [discover.&lt;anonymous@154:23&gt;](<provider-rca-main.cjs.md#s-3125db8815495636>) (ArrowFunction)
+- [discover.&lt;anonymous@158:23&gt;](<provider-rca-main.cjs.md#s-d25a3d7fccf2615a>) (ArrowFunction)
+- [discover.&lt;anonymous@161:25&gt;](<provider-rca-main.cjs.md#s-350ecc399071611e>) (ArrowFunction)
+- [direct](<provider-rca-main.cjs.md#s-9ddf54828d5f0b82>) (MethodDeclaration)
+- [direct.&lt;anonymous@216:9&gt;](<provider-rca-main.cjs.md#s-d68d110fca4fb98c>) (ArrowFunction)
+- [direct.&lt;anonymous@216:9&gt;.&lt;anonymous@229:29&gt;](<provider-rca-main.cjs.md#s-d5e6b2752fe81bab>) (ArrowFunction)
+- [direct.&lt;anonymous@216:9&gt;.&lt;anonymous@230:26&gt;](<provider-rca-main.cjs.md#s-c13ca0514ed21278>) (ArrowFunction)
+- [&lt;anonymous@280:34&gt;](<provider-rca-main.cjs.md#s-d77b9ae3a4216917>) (ArrowFunction)
 
 <a id="s-b21a107abae20886"></a>
 
@@ -38,9 +38,9 @@ Purpose evidence: structural.
 **Calls (statically resolved):**
 
 - [selectUserDataPath](<../electron/user-data-path.cjs.md#s-9b29881ed0ce8238>) — [scripts/provider-rca-main.cjs:19](<../../../../../scripts/provider-rca-main.cjs#L19>)
-- [CredentialStore.constructor](<../electron/ai/credential-store.cjs.md#s-c8610b530f19a67b>) — [scripts/provider-rca-main.cjs:51](<../../../../../scripts/provider-rca-main.cjs#L51>)
-- [OpenRouterProvider.constructor](<../electron/ai/providers/openrouter-provider.cjs.md#s-e3644ae28bea5ca5>) — [scripts/provider-rca-main.cjs:53](<../../../../../scripts/provider-rca-main.cjs#L53>)
-- [NvidiaProvider](<../electron/ai/providers/nvidia-provider.cjs.md#s-72fe974a679af8ae>) — [scripts/provider-rca-main.cjs:54](<../../../../../scripts/provider-rca-main.cjs#L54>)
+- [CredentialStore.constructor](<../electron/ai/credential-store.cjs.md#s-c3ec2387b1e982dc>) — [scripts/provider-rca-main.cjs:50](<../../../../../scripts/provider-rca-main.cjs#L50>)
+- [OpenRouterProvider.constructor](<../electron/ai/providers/openrouter-provider.cjs.md#s-e3644ae28bea5ca5>) — [scripts/provider-rca-main.cjs:52](<../../../../../scripts/provider-rca-main.cjs#L52>)
+- [NvidiaProvider](<../electron/ai/providers/nvidia-provider.cjs.md#s-72fe974a679af8ae>) — [scripts/provider-rca-main.cjs:53](<../../../../../scripts/provider-rca-main.cjs#L53>)
 
 **Called by (statically resolved):**
 
@@ -62,11 +62,11 @@ Unresolved / external call sites: 36.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-ef72feedeb10393d"></a>
+<a id="s-3d1e6f63bfe56d62"></a>
 
-## &lt;anonymous@65:18&gt;
+## &lt;anonymous@64:18&gt;
 
-[scripts/provider-rca-main.cjs:65](<../../../../../scripts/provider-rca-main.cjs#L65>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
+[scripts/provider-rca-main.cjs:64](<../../../../../scripts/provider-rca-main.cjs#L64>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -91,23 +91,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- register — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:66](<../../../../../scripts/provider-rca-main.cjs#L66>)
+- register — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:65](<../../../../../scripts/provider-rca-main.cjs#L65>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-429f6629d96a0de0"></a>
+<a id="s-3cf472a2b4cfca6b"></a>
 
-## &lt;anonymous@65:18&gt;.&lt;anonymous@66:21&gt;
+## &lt;anonymous@64:18&gt;.&lt;anonymous@65:21&gt;
 
-[scripts/provider-rca-main.cjs:66](<../../../../../scripts/provider-rca-main.cjs#L66>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
+[scripts/provider-rca-main.cjs:65](<../../../../../scripts/provider-rca-main.cjs#L65>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@65:18&gt;](<provider-rca-main.cjs.md#s-ef72feedeb10393d>).
+Lexical owner: [&lt;anonymous@64:18&gt;](<provider-rca-main.cjs.md#s-3d1e6f63bfe56d62>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -126,20 +126,20 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 4.
 
-- handler — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:67](<../../../../../scripts/provider-rca-main.cjs#L67>)
-- &#91;"nvidia", "gemini", "openrouter"&#93;.includes — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:70](<../../../../../scripts/provider-rca-main.cjs#L70>)
-- /^&#91;~A-Za-z0-9._:/-&#93;{1,200}$/.test — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:75](<../../../../../scripts/provider-rca-main.cjs#L75>)
-- handler — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:80](<../../../../../scripts/provider-rca-main.cjs#L80>)
+- handler — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:66](<../../../../../scripts/provider-rca-main.cjs#L66>)
+- &#91;"nvidia", "gemini", "openrouter"&#93;.includes — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:69](<../../../../../scripts/provider-rca-main.cjs#L69>)
+- /^&#91;~A-Za-z0-9._:/-&#93;{1,200}$/.test — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:74](<../../../../../scripts/provider-rca-main.cjs#L74>)
+- handler — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:79](<../../../../../scripts/provider-rca-main.cjs#L79>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-901541afb13d700c"></a>
+<a id="s-91f9c76f0fb7c247"></a>
 
 ## stage
 
-[scripts/provider-rca-main.cjs:92](<../../../../../scripts/provider-rca-main.cjs#L92>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
+[scripts/provider-rca-main.cjs:91](<../../../../../scripts/provider-rca-main.cjs#L91>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -163,36 +163,36 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [direct](<provider-rca-main.cjs.md#s-b48a92274fff0066>) — [scripts/provider-rca-main.cjs:191](<../../../../../scripts/provider-rca-main.cjs#L191>)
-- [direct](<provider-rca-main.cjs.md#s-b48a92274fff0066>) — [scripts/provider-rca-main.cjs:195](<../../../../../scripts/provider-rca-main.cjs#L195>)
-- [direct](<provider-rca-main.cjs.md#s-b48a92274fff0066>) — [scripts/provider-rca-main.cjs:196](<../../../../../scripts/provider-rca-main.cjs#L196>)
-- [direct](<provider-rca-main.cjs.md#s-b48a92274fff0066>) — [scripts/provider-rca-main.cjs:197](<../../../../../scripts/provider-rca-main.cjs#L197>)
-- [direct](<provider-rca-main.cjs.md#s-b48a92274fff0066>) — [scripts/provider-rca-main.cjs:201](<../../../../../scripts/provider-rca-main.cjs#L201>)
-- [direct.&lt;anonymous@217:9&gt;](<provider-rca-main.cjs.md#s-2d081c3987fbd0ee>) — [scripts/provider-rca-main.cjs:219](<../../../../../scripts/provider-rca-main.cjs#L219>)
-- [direct.&lt;anonymous@217:9&gt;](<provider-rca-main.cjs.md#s-2d081c3987fbd0ee>) — [scripts/provider-rca-main.cjs:247](<../../../../../scripts/provider-rca-main.cjs#L247>)
-- [direct.&lt;anonymous@217:9&gt;](<provider-rca-main.cjs.md#s-2d081c3987fbd0ee>) — [scripts/provider-rca-main.cjs:250](<../../../../../scripts/provider-rca-main.cjs#L250>)
-- [direct.&lt;anonymous@217:9&gt;](<provider-rca-main.cjs.md#s-2d081c3987fbd0ee>) — [scripts/provider-rca-main.cjs:257](<../../../../../scripts/provider-rca-main.cjs#L257>)
-- [direct.&lt;anonymous@217:9&gt;](<provider-rca-main.cjs.md#s-2d081c3987fbd0ee>) — [scripts/provider-rca-main.cjs:258](<../../../../../scripts/provider-rca-main.cjs#L258>)
-- [direct](<provider-rca-main.cjs.md#s-b48a92274fff0066>) — [scripts/provider-rca-main.cjs:270](<../../../../../scripts/provider-rca-main.cjs#L270>)
-- [direct](<provider-rca-main.cjs.md#s-b48a92274fff0066>) — [scripts/provider-rca-main.cjs:276](<../../../../../scripts/provider-rca-main.cjs#L276>)
+- [direct](<provider-rca-main.cjs.md#s-9ddf54828d5f0b82>) — [scripts/provider-rca-main.cjs:190](<../../../../../scripts/provider-rca-main.cjs#L190>)
+- [direct](<provider-rca-main.cjs.md#s-9ddf54828d5f0b82>) — [scripts/provider-rca-main.cjs:194](<../../../../../scripts/provider-rca-main.cjs#L194>)
+- [direct](<provider-rca-main.cjs.md#s-9ddf54828d5f0b82>) — [scripts/provider-rca-main.cjs:195](<../../../../../scripts/provider-rca-main.cjs#L195>)
+- [direct](<provider-rca-main.cjs.md#s-9ddf54828d5f0b82>) — [scripts/provider-rca-main.cjs:196](<../../../../../scripts/provider-rca-main.cjs#L196>)
+- [direct](<provider-rca-main.cjs.md#s-9ddf54828d5f0b82>) — [scripts/provider-rca-main.cjs:200](<../../../../../scripts/provider-rca-main.cjs#L200>)
+- [direct.&lt;anonymous@216:9&gt;](<provider-rca-main.cjs.md#s-d68d110fca4fb98c>) — [scripts/provider-rca-main.cjs:218](<../../../../../scripts/provider-rca-main.cjs#L218>)
+- [direct.&lt;anonymous@216:9&gt;](<provider-rca-main.cjs.md#s-d68d110fca4fb98c>) — [scripts/provider-rca-main.cjs:246](<../../../../../scripts/provider-rca-main.cjs#L246>)
+- [direct.&lt;anonymous@216:9&gt;](<provider-rca-main.cjs.md#s-d68d110fca4fb98c>) — [scripts/provider-rca-main.cjs:249](<../../../../../scripts/provider-rca-main.cjs#L249>)
+- [direct.&lt;anonymous@216:9&gt;](<provider-rca-main.cjs.md#s-d68d110fca4fb98c>) — [scripts/provider-rca-main.cjs:256](<../../../../../scripts/provider-rca-main.cjs#L256>)
+- [direct.&lt;anonymous@216:9&gt;](<provider-rca-main.cjs.md#s-d68d110fca4fb98c>) — [scripts/provider-rca-main.cjs:257](<../../../../../scripts/provider-rca-main.cjs#L257>)
+- [direct](<provider-rca-main.cjs.md#s-9ddf54828d5f0b82>) — [scripts/provider-rca-main.cjs:269](<../../../../../scripts/provider-rca-main.cjs#L269>)
+- [direct](<provider-rca-main.cjs.md#s-9ddf54828d5f0b82>) — [scripts/provider-rca-main.cjs:275](<../../../../../scripts/provider-rca-main.cjs#L275>)
 
 Unresolved / external call sites: 5.
 
-- report.stages.push — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:93](<../../../../../scripts/provider-rca-main.cjs#L93>)
-- new Date().toISOString — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:94](<../../../../../scripts/provider-rca-main.cjs#L94>)
-- Date — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:94](<../../../../../scripts/provider-rca-main.cjs#L94>)
-- Math.round — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:97](<../../../../../scripts/provider-rca-main.cjs#L97>)
-- performance.now — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:97](<../../../../../scripts/provider-rca-main.cjs#L97>)
+- report.stages.push — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:92](<../../../../../scripts/provider-rca-main.cjs#L92>)
+- new Date().toISOString — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:93](<../../../../../scripts/provider-rca-main.cjs#L93>)
+- Date — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:93](<../../../../../scripts/provider-rca-main.cjs#L93>)
+- Math.round — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:96](<../../../../../scripts/provider-rca-main.cjs#L96>)
+- performance.now — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:96](<../../../../../scripts/provider-rca-main.cjs#L96>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-b29b8d33e91adc8f"></a>
+<a id="s-4a270d072631acbb"></a>
 
 ## safeText
 
-[scripts/provider-rca-main.cjs:101](<../../../../../scripts/provider-rca-main.cjs#L101>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
+[scripts/provider-rca-main.cjs:100](<../../../../../scripts/provider-rca-main.cjs#L100>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -212,22 +212,22 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [direct.&lt;anonymous@217:9&gt;](<provider-rca-main.cjs.md#s-2d081c3987fbd0ee>) — [scripts/provider-rca-main.cjs:235](<../../../../../scripts/provider-rca-main.cjs#L235>)
+- [direct.&lt;anonymous@216:9&gt;](<provider-rca-main.cjs.md#s-d68d110fca4fb98c>) — [scripts/provider-rca-main.cjs:234](<../../../../../scripts/provider-rca-main.cjs#L234>)
 
 Unresolved / external call sites: 2.
 
-- text.trim — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:102](<../../../../../scripts/provider-rca-main.cjs#L102>)
-- text.trim — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:104](<../../../../../scripts/provider-rca-main.cjs#L104>)
+- text.trim — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:101](<../../../../../scripts/provider-rca-main.cjs#L101>)
+- text.trim — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:103](<../../../../../scripts/provider-rca-main.cjs#L103>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-e8bb39151ce98975"></a>
+<a id="s-3166c7d528e2e375"></a>
 
 ## discover
 
-[scripts/provider-rca-main.cjs:112](<../../../../../scripts/provider-rca-main.cjs#L112>) · MethodDeclaration · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
+[scripts/provider-rca-main.cjs:111](<../../../../../scripts/provider-rca-main.cjs#L111>) · MethodDeclaration · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
 
 Read configured status and public model IDs, without inference or returning credentials.
 
@@ -243,8 +243,8 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [CredentialStore.status](<../electron/ai/credential-store.cjs.md#s-2729a6958f70a533>) — [scripts/provider-rca-main.cjs:114](<../../../../../scripts/provider-rca-main.cjs#L114>)
-- [CredentialStore.get](<../electron/ai/credential-store.cjs.md#s-0c057213a95118a0>) — [scripts/provider-rca-main.cjs:125](<../../../../../scripts/provider-rca-main.cjs#L125>)
+- [CredentialStore.status](<../electron/ai/credential-store.cjs.md#s-6deac3cdad9379fd>) — [scripts/provider-rca-main.cjs:113](<../../../../../scripts/provider-rca-main.cjs#L113>)
+- [CredentialStore.get](<../electron/ai/credential-store.cjs.md#s-99efcd0ee33c1552>) — [scripts/provider-rca-main.cjs:124](<../../../../../scripts/provider-rca-main.cjs#L124>)
 
 **Called by (statically resolved):**
 
@@ -252,31 +252,31 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 Unresolved / external call sites: 11.
 
-- Object.entries — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:113](<../../../../../scripts/provider-rca-main.cjs#L113>)
-- provider.listModels — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:133](<../../../../../scripts/provider-rca-main.cjs#L133>)
-- models .filter((m) =&gt; /llama&#124;mistral&#124;gemma&#124;nemotron/i.test(m.name)) .map((m) =&gt; m.name) .slice — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:135](<../../../../../scripts/provider-rca-main.cjs#L135>)
-- models .filter((m) =&gt; /llama&#124;mistral&#124;gemma&#124;nemotron/i.test(m.name)) .map — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:135](<../../../../../scripts/provider-rca-main.cjs#L135>)
-- models .filter — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:135](<../../../../../scripts/provider-rca-main.cjs#L135>)
-- preferred .filter(Boolean) .find — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:152](<../../../../../scripts/provider-rca-main.cjs#L152>)
-- preferred .filter — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:152](<../../../../../scripts/provider-rca-main.cjs#L152>)
-- models.find — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:155](<../../../../../scripts/provider-rca-main.cjs#L155>)
+- Object.entries — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:112](<../../../../../scripts/provider-rca-main.cjs#L112>)
+- provider.listModels — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:132](<../../../../../scripts/provider-rca-main.cjs#L132>)
+- models .filter((m) =&gt; /llama&#124;mistral&#124;gemma&#124;nemotron/i.test(m.name)) .map((m) =&gt; m.name) .slice — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:134](<../../../../../scripts/provider-rca-main.cjs#L134>)
+- models .filter((m) =&gt; /llama&#124;mistral&#124;gemma&#124;nemotron/i.test(m.name)) .map — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:134](<../../../../../scripts/provider-rca-main.cjs#L134>)
+- models .filter — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:134](<../../../../../scripts/provider-rca-main.cjs#L134>)
+- preferred .filter(Boolean) .find — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:151](<../../../../../scripts/provider-rca-main.cjs#L151>)
+- preferred .filter — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:151](<../../../../../scripts/provider-rca-main.cjs#L151>)
+- models.find — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:154](<../../../../../scripts/provider-rca-main.cjs#L154>)
 - 3 additional sites in [symbol-index.json](<../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-1051cb8591b4f5d7"></a>
+<a id="s-dce9c8f9ac203ea5"></a>
 
-## discover.&lt;anonymous@136:19&gt;
+## discover.&lt;anonymous@135:19&gt;
 
-[scripts/provider-rca-main.cjs:136](<../../../../../scripts/provider-rca-main.cjs#L136>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
+[scripts/provider-rca-main.cjs:135](<../../../../../scripts/provider-rca-main.cjs#L135>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [discover](<provider-rca-main.cjs.md#s-e8bb39151ce98975>).
+Lexical owner: [discover](<provider-rca-main.cjs.md#s-3166c7d528e2e375>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -294,23 +294,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- /llama&#124;mistral&#124;gemma&#124;nemotron/i.test — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:136](<../../../../../scripts/provider-rca-main.cjs#L136>)
+- /llama&#124;mistral&#124;gemma&#124;nemotron/i.test — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:135](<../../../../../scripts/provider-rca-main.cjs#L135>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-8092932f52d52b07"></a>
+<a id="s-3339bd60b506bb0b"></a>
 
-## discover.&lt;anonymous@137:16&gt;
+## discover.&lt;anonymous@136:16&gt;
 
-[scripts/provider-rca-main.cjs:137](<../../../../../scripts/provider-rca-main.cjs#L137>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
+[scripts/provider-rca-main.cjs:136](<../../../../../scripts/provider-rca-main.cjs#L136>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [discover](<provider-rca-main.cjs.md#s-e8bb39151ce98975>).
+Lexical owner: [discover](<provider-rca-main.cjs.md#s-3166c7d528e2e375>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -333,17 +333,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-1385b368a12b126a"></a>
+<a id="s-828ea32d6b344587"></a>
 
-## discover.&lt;anonymous@154:19&gt;
+## discover.&lt;anonymous@153:19&gt;
 
-[scripts/provider-rca-main.cjs:154](<../../../../../scripts/provider-rca-main.cjs#L154>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
+[scripts/provider-rca-main.cjs:153](<../../../../../scripts/provider-rca-main.cjs#L153>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [discover](<provider-rca-main.cjs.md#s-e8bb39151ce98975>).
+Lexical owner: [discover](<provider-rca-main.cjs.md#s-3166c7d528e2e375>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -361,23 +361,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- models.some — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:154](<../../../../../scripts/provider-rca-main.cjs#L154>)
+- models.some — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:153](<../../../../../scripts/provider-rca-main.cjs#L153>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-863e8a230f09a180"></a>
+<a id="s-af9654a6c1e40bf1"></a>
 
-## discover.&lt;anonymous@154:19&gt;.&lt;anonymous@154:41&gt;
+## discover.&lt;anonymous@153:19&gt;.&lt;anonymous@153:41&gt;
 
-[scripts/provider-rca-main.cjs:154](<../../../../../scripts/provider-rca-main.cjs#L154>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
+[scripts/provider-rca-main.cjs:153](<../../../../../scripts/provider-rca-main.cjs#L153>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [discover.&lt;anonymous@154:19&gt;](<provider-rca-main.cjs.md#s-1385b368a12b126a>).
+Lexical owner: [discover.&lt;anonymous@153:19&gt;](<provider-rca-main.cjs.md#s-828ea32d6b344587>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -400,17 +400,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-7dafaced03d0f4f2"></a>
+<a id="s-3125db8815495636"></a>
 
-## discover.&lt;anonymous@155:23&gt;
+## discover.&lt;anonymous@154:23&gt;
 
-[scripts/provider-rca-main.cjs:155](<../../../../../scripts/provider-rca-main.cjs#L155>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
+[scripts/provider-rca-main.cjs:154](<../../../../../scripts/provider-rca-main.cjs#L154>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [discover](<provider-rca-main.cjs.md#s-e8bb39151ce98975>).
+Lexical owner: [discover](<provider-rca-main.cjs.md#s-3166c7d528e2e375>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -428,23 +428,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- /llama.*(?:8b&#124;3b)&#124;mistral.*7b/i.test — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:155](<../../../../../scripts/provider-rca-main.cjs#L155>)
+- /llama.*(?:8b&#124;3b)&#124;mistral.*7b/i.test — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:154](<../../../../../scripts/provider-rca-main.cjs#L154>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-0bfa5b323dc31012"></a>
+<a id="s-d25a3d7fccf2615a"></a>
 
-## discover.&lt;anonymous@159:23&gt;
+## discover.&lt;anonymous@158:23&gt;
 
-[scripts/provider-rca-main.cjs:159](<../../../../../scripts/provider-rca-main.cjs#L159>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
+[scripts/provider-rca-main.cjs:158](<../../../../../scripts/provider-rca-main.cjs#L158>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [discover](<provider-rca-main.cjs.md#s-e8bb39151ce98975>).
+Lexical owner: [discover](<provider-rca-main.cjs.md#s-3166c7d528e2e375>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -467,17 +467,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-af2455cdc5cca848"></a>
+<a id="s-350ecc399071611e"></a>
 
-## discover.&lt;anonymous@162:25&gt;
+## discover.&lt;anonymous@161:25&gt;
 
-[scripts/provider-rca-main.cjs:162](<../../../../../scripts/provider-rca-main.cjs#L162>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
+[scripts/provider-rca-main.cjs:161](<../../../../../scripts/provider-rca-main.cjs#L161>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [discover](<provider-rca-main.cjs.md#s-e8bb39151ce98975>).
+Lexical owner: [discover](<provider-rca-main.cjs.md#s-3166c7d528e2e375>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -500,11 +500,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-b48a92274fff0066"></a>
+<a id="s-9ddf54828d5f0b82"></a>
 
 ## direct
 
-[scripts/provider-rca-main.cjs:171](<../../../../../scripts/provider-rca-main.cjs#L171>) · MethodDeclaration · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
+[scripts/provider-rca-main.cjs:170](<../../../../../scripts/provider-rca-main.cjs#L170>) · MethodDeclaration · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
 
 Raw native non-streaming call: bypasses adapter.complete, router, context and agent runtime.
 
@@ -522,13 +522,13 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [stage](<provider-rca-main.cjs.md#s-901541afb13d700c>) — [scripts/provider-rca-main.cjs:191](<../../../../../scripts/provider-rca-main.cjs#L191>)
-- [stage](<provider-rca-main.cjs.md#s-901541afb13d700c>) — [scripts/provider-rca-main.cjs:195](<../../../../../scripts/provider-rca-main.cjs#L195>)
-- [stage](<provider-rca-main.cjs.md#s-901541afb13d700c>) — [scripts/provider-rca-main.cjs:196](<../../../../../scripts/provider-rca-main.cjs#L196>)
-- [stage](<provider-rca-main.cjs.md#s-901541afb13d700c>) — [scripts/provider-rca-main.cjs:197](<../../../../../scripts/provider-rca-main.cjs#L197>)
-- [stage](<provider-rca-main.cjs.md#s-901541afb13d700c>) — [scripts/provider-rca-main.cjs:201](<../../../../../scripts/provider-rca-main.cjs#L201>)
-- [stage](<provider-rca-main.cjs.md#s-901541afb13d700c>) — [scripts/provider-rca-main.cjs:270](<../../../../../scripts/provider-rca-main.cjs#L270>)
-- [stage](<provider-rca-main.cjs.md#s-901541afb13d700c>) — [scripts/provider-rca-main.cjs:276](<../../../../../scripts/provider-rca-main.cjs#L276>)
+- [stage](<provider-rca-main.cjs.md#s-91f9c76f0fb7c247>) — [scripts/provider-rca-main.cjs:190](<../../../../../scripts/provider-rca-main.cjs#L190>)
+- [stage](<provider-rca-main.cjs.md#s-91f9c76f0fb7c247>) — [scripts/provider-rca-main.cjs:194](<../../../../../scripts/provider-rca-main.cjs#L194>)
+- [stage](<provider-rca-main.cjs.md#s-91f9c76f0fb7c247>) — [scripts/provider-rca-main.cjs:195](<../../../../../scripts/provider-rca-main.cjs#L195>)
+- [stage](<provider-rca-main.cjs.md#s-91f9c76f0fb7c247>) — [scripts/provider-rca-main.cjs:196](<../../../../../scripts/provider-rca-main.cjs#L196>)
+- [stage](<provider-rca-main.cjs.md#s-91f9c76f0fb7c247>) — [scripts/provider-rca-main.cjs:200](<../../../../../scripts/provider-rca-main.cjs#L200>)
+- [stage](<provider-rca-main.cjs.md#s-91f9c76f0fb7c247>) — [scripts/provider-rca-main.cjs:269](<../../../../../scripts/provider-rca-main.cjs#L269>)
+- [stage](<provider-rca-main.cjs.md#s-91f9c76f0fb7c247>) — [scripts/provider-rca-main.cjs:275](<../../../../../scripts/provider-rca-main.cjs#L275>)
 
 **Called by (statically resolved):**
 
@@ -538,29 +538,29 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 Unresolved / external call sites: 7.
 
-- crypto.randomUUID — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:172](<../../../../../scripts/provider-rca-main.cjs#L172>)
-- performance.now — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:173](<../../../../../scripts/provider-rca-main.cjs#L173>)
-- providers&#91;providerId&#93;.request — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:203](<../../../../../scripts/provider-rca-main.cjs#L203>)
-- JSON.stringify — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:207](<../../../../../scripts/provider-rca-main.cjs#L207>)
-- Math.round — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:275](<../../../../../scripts/provider-rca-main.cjs#L275>)
-- performance.now — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:275](<../../../../../scripts/provider-rca-main.cjs#L275>)
-- report.requests.push — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:277](<../../../../../scripts/provider-rca-main.cjs#L277>)
+- crypto.randomUUID — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:171](<../../../../../scripts/provider-rca-main.cjs#L171>)
+- performance.now — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:172](<../../../../../scripts/provider-rca-main.cjs#L172>)
+- providers&#91;providerId&#93;.request — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:202](<../../../../../scripts/provider-rca-main.cjs#L202>)
+- JSON.stringify — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:206](<../../../../../scripts/provider-rca-main.cjs#L206>)
+- Math.round — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:274](<../../../../../scripts/provider-rca-main.cjs#L274>)
+- performance.now — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:274](<../../../../../scripts/provider-rca-main.cjs#L274>)
+- report.requests.push — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:276](<../../../../../scripts/provider-rca-main.cjs#L276>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-2d081c3987fbd0ee"></a>
+<a id="s-d68d110fca4fb98c"></a>
 
-## direct.&lt;anonymous@217:9&gt;
+## direct.&lt;anonymous@216:9&gt;
 
-[scripts/provider-rca-main.cjs:217](<../../../../../scripts/provider-rca-main.cjs#L217>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
+[scripts/provider-rca-main.cjs:216](<../../../../../scripts/provider-rca-main.cjs#L216>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [direct](<provider-rca-main.cjs.md#s-b48a92274fff0066>).
+Lexical owner: [direct](<provider-rca-main.cjs.md#s-9ddf54828d5f0b82>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -570,12 +570,12 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [stage](<provider-rca-main.cjs.md#s-901541afb13d700c>) — [scripts/provider-rca-main.cjs:219](<../../../../../scripts/provider-rca-main.cjs#L219>)
-- [safeText](<provider-rca-main.cjs.md#s-b29b8d33e91adc8f>) — [scripts/provider-rca-main.cjs:235](<../../../../../scripts/provider-rca-main.cjs#L235>)
-- [stage](<provider-rca-main.cjs.md#s-901541afb13d700c>) — [scripts/provider-rca-main.cjs:247](<../../../../../scripts/provider-rca-main.cjs#L247>)
-- [stage](<provider-rca-main.cjs.md#s-901541afb13d700c>) — [scripts/provider-rca-main.cjs:250](<../../../../../scripts/provider-rca-main.cjs#L250>)
-- [stage](<provider-rca-main.cjs.md#s-901541afb13d700c>) — [scripts/provider-rca-main.cjs:257](<../../../../../scripts/provider-rca-main.cjs#L257>)
-- [stage](<provider-rca-main.cjs.md#s-901541afb13d700c>) — [scripts/provider-rca-main.cjs:258](<../../../../../scripts/provider-rca-main.cjs#L258>)
+- [stage](<provider-rca-main.cjs.md#s-91f9c76f0fb7c247>) — [scripts/provider-rca-main.cjs:218](<../../../../../scripts/provider-rca-main.cjs#L218>)
+- [safeText](<provider-rca-main.cjs.md#s-4a270d072631acbb>) — [scripts/provider-rca-main.cjs:234](<../../../../../scripts/provider-rca-main.cjs#L234>)
+- [stage](<provider-rca-main.cjs.md#s-91f9c76f0fb7c247>) — [scripts/provider-rca-main.cjs:246](<../../../../../scripts/provider-rca-main.cjs#L246>)
+- [stage](<provider-rca-main.cjs.md#s-91f9c76f0fb7c247>) — [scripts/provider-rca-main.cjs:249](<../../../../../scripts/provider-rca-main.cjs#L249>)
+- [stage](<provider-rca-main.cjs.md#s-91f9c76f0fb7c247>) — [scripts/provider-rca-main.cjs:256](<../../../../../scripts/provider-rca-main.cjs#L256>)
+- [stage](<provider-rca-main.cjs.md#s-91f9c76f0fb7c247>) — [scripts/provider-rca-main.cjs:257](<../../../../../scripts/provider-rca-main.cjs#L257>)
 
 **Called by (statically resolved):**
 
@@ -583,29 +583,29 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 7.
 
-- response.json — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:222](<../../../../../scripts/provider-rca-main.cjs#L222>)
-- Array.isArray — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:228](<../../../../../scripts/provider-rca-main.cjs#L228>)
-- content .filter((p) =&gt; p.type === "text") .map((p) =&gt; p.text ?? "") .join — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:229](<../../../../../scripts/provider-rca-main.cjs#L229>)
-- content .filter((p) =&gt; p.type === "text") .map — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:229](<../../../../../scripts/provider-rca-main.cjs#L229>)
-- content .filter — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:229](<../../../../../scripts/provider-rca-main.cjs#L229>)
-- Boolean — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:236](<../../../../../scripts/provider-rca-main.cjs#L236>)
-- text.trim — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:256](<../../../../../scripts/provider-rca-main.cjs#L256>)
+- response.json — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:221](<../../../../../scripts/provider-rca-main.cjs#L221>)
+- Array.isArray — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:227](<../../../../../scripts/provider-rca-main.cjs#L227>)
+- content .filter((p) =&gt; p.type === "text") .map((p) =&gt; p.text ?? "") .join — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:228](<../../../../../scripts/provider-rca-main.cjs#L228>)
+- content .filter((p) =&gt; p.type === "text") .map — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:228](<../../../../../scripts/provider-rca-main.cjs#L228>)
+- content .filter — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:228](<../../../../../scripts/provider-rca-main.cjs#L228>)
+- Boolean — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:235](<../../../../../scripts/provider-rca-main.cjs#L235>)
+- text.trim — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:255](<../../../../../scripts/provider-rca-main.cjs#L255>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-0a79a341a24c2d5b"></a>
+<a id="s-d5e6b2752fe81bab"></a>
 
-## direct.&lt;anonymous@217:9&gt;.&lt;anonymous@230:29&gt;
+## direct.&lt;anonymous@216:9&gt;.&lt;anonymous@229:29&gt;
 
-[scripts/provider-rca-main.cjs:230](<../../../../../scripts/provider-rca-main.cjs#L230>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
+[scripts/provider-rca-main.cjs:229](<../../../../../scripts/provider-rca-main.cjs#L229>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [direct.&lt;anonymous@217:9&gt;](<provider-rca-main.cjs.md#s-2d081c3987fbd0ee>).
+Lexical owner: [direct.&lt;anonymous@216:9&gt;](<provider-rca-main.cjs.md#s-d68d110fca4fb98c>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -628,17 +628,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-3e67d32c235fc70d"></a>
+<a id="s-c13ca0514ed21278"></a>
 
-## direct.&lt;anonymous@217:9&gt;.&lt;anonymous@231:26&gt;
+## direct.&lt;anonymous@216:9&gt;.&lt;anonymous@230:26&gt;
 
-[scripts/provider-rca-main.cjs:231](<../../../../../scripts/provider-rca-main.cjs#L231>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
+[scripts/provider-rca-main.cjs:230](<../../../../../scripts/provider-rca-main.cjs#L230>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [direct.&lt;anonymous@217:9&gt;](<provider-rca-main.cjs.md#s-2d081c3987fbd0ee>).
+Lexical owner: [direct.&lt;anonymous@216:9&gt;](<provider-rca-main.cjs.md#s-d68d110fca4fb98c>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -661,11 +661,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-5578dcef26eed98f"></a>
+<a id="s-d77b9ae3a4216917"></a>
 
-## &lt;anonymous@281:34&gt;
+## &lt;anonymous@280:34&gt;
 
-[scripts/provider-rca-main.cjs:281](<../../../../../scripts/provider-rca-main.cjs#L281>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
+[scripts/provider-rca-main.cjs:280](<../../../../../scripts/provider-rca-main.cjs#L280>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -690,7 +690,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- window.webContents.setBackgroundThrottling — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:282](<../../../../../scripts/provider-rca-main.cjs#L282>)
+- window.webContents.setBackgroundThrottling — external-or-dynamic-dispatch; [scripts/provider-rca-main.cjs:281](<../../../../../scripts/provider-rca-main.cjs#L281>)
 
 **Related tests / acceptance harnesses:**
 

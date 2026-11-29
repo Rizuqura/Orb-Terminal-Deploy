@@ -131,9 +131,9 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [ChatPanel.&lt;anonymous@276:13&gt;](<chat-panel.tsx.md#s-e81aaa1dd5603618>) — [features/chat/chat-panel.tsx:289](<../../../../../../features/chat/chat-panel.tsx#L289>)
-- [ChatPanel.&lt;anonymous@276:13&gt;.&lt;anonymous@299:41&gt;](<chat-panel.tsx.md#s-6a37fc91e54c7d57>) — [features/chat/chat-panel.tsx:304](<../../../../../../features/chat/chat-panel.tsx#L304>)
-- [ChatPanel.&lt;anonymous@469:22&gt;](<chat-panel.tsx.md#s-bdea4bfc1890b487>) — [features/chat/chat-panel.tsx:474](<../../../../../../features/chat/chat-panel.tsx#L474>)
+- [ChatPanel.&lt;anonymous@275:13&gt;](<chat-panel.tsx.md#s-35169c53745f8d97>) — [features/chat/chat-panel.tsx:288](<../../../../../../features/chat/chat-panel.tsx#L288>)
+- [ChatPanel.&lt;anonymous@275:13&gt;.&lt;anonymous@298:41&gt;](<chat-panel.tsx.md#s-649ec49e491d5117>) — [features/chat/chat-panel.tsx:303](<../../../../../../features/chat/chat-panel.tsx#L303>)
+- [ChatPanel.&lt;anonymous@468:22&gt;](<chat-panel.tsx.md#s-4663bb203b489eab>) — [features/chat/chat-panel.tsx:473](<../../../../../../features/chat/chat-panel.tsx#L473>)
 - [&lt;anonymous@32:73&gt;](<panel-geometry.test.cjs.md#s-2d475c1756b1ccd7>) — [features/chat/panel-geometry.test.cjs:34](<../../../../../../features/chat/panel-geometry.test.cjs#L34>)
 - [defaultFloatingChatGeometry](<panel-geometry.ts.md#s-79f95f5f7edab50e>) — [features/chat/panel-geometry.ts:26](<../../../../../../features/chat/panel-geometry.ts#L26>)
 - [resizeGeometry](<panel-geometry.ts.md#s-b6ba271c6aecd584>) — [features/chat/panel-geometry.ts:65](<../../../../../../features/chat/panel-geometry.ts#L65>)
@@ -188,8 +188,8 @@ Returns: PanelGeometry (annotation). Implementation present.
 
 **Called by (statically resolved):**
 
-- [ChatPanel.resetGeometry](<chat-panel.tsx.md#s-0aa9a591ee170fce>) — [features/chat/chat-panel.tsx:269](<../../../../../../features/chat/chat-panel.tsx#L269>)
-- [ChatPanel.&lt;anonymous@276:13&gt;](<chat-panel.tsx.md#s-e81aaa1dd5603618>) — [features/chat/chat-panel.tsx:292](<../../../../../../features/chat/chat-panel.tsx#L292>)
+- [ChatPanel.resetGeometry](<chat-panel.tsx.md#s-ea7514664bd24af4>) — [features/chat/chat-panel.tsx:268](<../../../../../../features/chat/chat-panel.tsx#L268>)
+- [ChatPanel.&lt;anonymous@275:13&gt;](<chat-panel.tsx.md#s-35169c53745f8d97>) — [features/chat/chat-panel.tsx:291](<../../../../../../features/chat/chat-panel.tsx#L291>)
 - [&lt;anonymous@40:80&gt;](<panel-geometry.test.cjs.md#s-59d307ca215603d1>) — [features/chat/panel-geometry.test.cjs:47](<../../../../../../features/chat/panel-geometry.test.cjs#L47>)
 - [&lt;anonymous@40:80&gt;](<panel-geometry.test.cjs.md#s-59d307ca215603d1>) — [features/chat/panel-geometry.test.cjs:57](<../../../../../../features/chat/panel-geometry.test.cjs#L57>)
 
@@ -239,8 +239,8 @@ Returns: PanelGeometry (annotation). Implementation present.
 
 **Called by (statically resolved):**
 
-- [ChatPanel.resize](<chat-panel.tsx.md#s-aa37a5dd9b9deaa4>) — [features/chat/chat-panel.tsx:249](<../../../../../../features/chat/chat-panel.tsx#L249>)
-- [ChatPanel.&lt;anonymous@938:11&gt;.&lt;anonymous@957:26&gt;](<chat-panel.tsx.md#s-6b6145e55a7c071b>) — [features/chat/chat-panel.tsx:975](<../../../../../../features/chat/chat-panel.tsx#L975>)
+- [ChatPanel.resize](<chat-panel.tsx.md#s-d188f611c98e1d5f>) — [features/chat/chat-panel.tsx:248](<../../../../../../features/chat/chat-panel.tsx#L248>)
+- [ChatPanel.&lt;anonymous@923:11&gt;.&lt;anonymous@942:26&gt;](<chat-panel.tsx.md#s-91f45829d649b038>) — [features/chat/chat-panel.tsx:960](<../../../../../../features/chat/chat-panel.tsx#L960>)
 - [&lt;anonymous@7:5&gt;](<panel-geometry.test.cjs.md#s-f8e9d751721fb4f5>) — [features/chat/panel-geometry.test.cjs:9](<../../../../../../features/chat/panel-geometry.test.cjs#L9>)
 - [&lt;anonymous@7:5&gt;](<panel-geometry.test.cjs.md#s-f8e9d751721fb4f5>) — [features/chat/panel-geometry.test.cjs:15](<../../../../../../features/chat/panel-geometry.test.cjs#L15>)
 - [BackendIdentityWindow.move](<../worldview/backend-identity-window.tsx.md#s-31a99e580498d1a6>) — [features/worldview/backend-identity-window.tsx:299](<../../../../../../features/worldview/backend-identity-window.tsx#L299>)

@@ -161,7 +161,7 @@ Returns: CapabilityRegistry (compiler-inferred). Implementation present.
 - [FrontOfficeService.constructor](<service.cjs.md#s-5295f30f7c1e6f1b>) — [electron/ai/llm-front-office/service.cjs:50](<../../../../../../../electron/ai/llm-front-office/service.cjs#L50>)
 - [&lt;anonymous@158:89&gt;](<../model-access.test.cjs.md#s-77007d01e6d2fabb>) — [electron/ai/model-access.test.cjs:175](<../../../../../../../electron/ai/model-access.test.cjs#L175>)
 - [&lt;anonymous@158:89&gt;](<../model-access.test.cjs.md#s-77007d01e6d2fabb>) — [electron/ai/model-access.test.cjs:183](<../../../../../../../electron/ai/model-access.test.cjs#L183>)
-- [main](<../../../scripts/front-office-benchmark.cjs.md#s-8f8223991922089c>) — [scripts/front-office-benchmark.cjs:147](<../../../../../../../scripts/front-office-benchmark.cjs#L147>)
+- [main](<../../../scripts/front-office-benchmark.cjs.md#s-d442b73ca4bde2b7>) — [scripts/front-office-benchmark.cjs:143](<../../../../../../../scripts/front-office-benchmark.cjs#L143>)
 
 Unresolved / external call sites: 1.
 
@@ -273,10 +273,10 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [FrontOfficeService.refresh.&lt;anonymous@110:35&gt;](<service.cjs.md#s-f9dead8d0c8b23a5>) — [electron/ai/llm-front-office/service.cjs:110](<../../../../../../../electron/ai/llm-front-office/service.cjs#L110>)
+- [FrontOfficeService.refresh.&lt;anonymous@108:35&gt;](<service.cjs.md#s-496b450c6a9676c1>) — [electron/ai/llm-front-office/service.cjs:108](<../../../../../../../electron/ai/llm-front-office/service.cjs#L108>)
 - [&lt;anonymous@158:89&gt;](<../model-access.test.cjs.md#s-77007d01e6d2fabb>) — [electron/ai/model-access.test.cjs:176](<../../../../../../../electron/ai/model-access.test.cjs#L176>)
 - [&lt;anonymous@158:89&gt;](<../model-access.test.cjs.md#s-77007d01e6d2fabb>) — [electron/ai/model-access.test.cjs:182](<../../../../../../../electron/ai/model-access.test.cjs#L182>)
-- [main](<../../../scripts/front-office-benchmark.cjs.md#s-8f8223991922089c>) — [scripts/front-office-benchmark.cjs:148](<../../../../../../../scripts/front-office-benchmark.cjs#L148>)
+- [main](<../../../scripts/front-office-benchmark.cjs.md#s-d442b73ca4bde2b7>) — [scripts/front-office-benchmark.cjs:144](<../../../../../../../scripts/front-office-benchmark.cjs#L144>)
 
 Unresolved / external call sites: 1.
 
@@ -833,9 +833,9 @@ Returns: unknown (compiler-inferred). Implementation present.
 **Called by (statically resolved):**
 
 - [FrontOfficeService.state](<service.cjs.md#s-a7a702002917ed3c>) — [electron/ai/llm-front-office/service.cjs:86](<../../../../../../../electron/ai/llm-front-office/service.cjs#L86>)
-- [FrontOfficeService.run](<service.cjs.md#s-3bd2f92cf25a76d2>) — [electron/ai/llm-front-office/service.cjs:444](<../../../../../../../electron/ai/llm-front-office/service.cjs#L444>)
+- [FrontOfficeService.run](<service.cjs.md#s-35fb4862e76d752b>) — [electron/ai/llm-front-office/service.cjs:442](<../../../../../../../electron/ai/llm-front-office/service.cjs#L442>)
 - [&lt;anonymous@158:89&gt;](<../model-access.test.cjs.md#s-77007d01e6d2fabb>) — [electron/ai/model-access.test.cjs:187](<../../../../../../../electron/ai/model-access.test.cjs#L187>)
-- [main](<../../../scripts/front-office-benchmark.cjs.md#s-8f8223991922089c>) — [scripts/front-office-benchmark.cjs:149](<../../../../../../../scripts/front-office-benchmark.cjs#L149>)
+- [main](<../../../scripts/front-office-benchmark.cjs.md#s-d442b73ca4bde2b7>) — [scripts/front-office-benchmark.cjs:145](<../../../../../../../scripts/front-office-benchmark.cjs#L145>)
 
 Unresolved / external call sites: 4.
 

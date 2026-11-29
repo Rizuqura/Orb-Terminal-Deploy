@@ -10,131 +10,114 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 - [Props](<agent-workspace.tsx.md#s-b1ad1f23d5bd765b>) (TypeAliasDeclaration)
 - [Props.&lt;anonymous@28:16&gt;](<agent-workspace.tsx.md#s-bab1a46618921b0d>) (FunctionType)
 - [Icon](<agent-workspace.tsx.md#s-8b0d7c912f87ae2a>) (FunctionDeclaration)
-- [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>) (FunctionDeclaration)
-- [AgentWorkspace.&lt;anonymous@76:13&gt;](<agent-workspace.tsx.md#s-1383d6eaca52fefc>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@76:13&gt;.&lt;anonymous@83:15&gt;](<agent-workspace.tsx.md#s-855a4a775d174db6>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@76:13&gt;.&lt;anonymous@86:16&gt;](<agent-workspace.tsx.md#s-ccf6b6e63946f25f>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@76:13&gt;.&lt;anonymous@89:12&gt;](<agent-workspace.tsx.md#s-420bdc37717e142f>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@102:13&gt;](<agent-workspace.tsx.md#s-48c961c1572b5973>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@102:13&gt;.close](<agent-workspace.tsx.md#s-7452bae77afde2db>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@102:13&gt;.escape](<agent-workspace.tsx.md#s-2f81b0d8b569c50b>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@102:13&gt;.&lt;anonymous@114:12&gt;](<agent-workspace.tsx.md#s-4db8e396191b3c0a>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@125:13&gt;](<agent-workspace.tsx.md#s-b6e2fd8d41fddc5a>) (ArrowFunction)
-- [AgentWorkspace.changeSidebar](<agent-workspace.tsx.md#s-5c002e4f81cf849a>) (FunctionDeclaration)
-- [AgentWorkspace.startResize](<agent-workspace.tsx.md#s-f542a8cebec12076>) (FunctionDeclaration)
-- [AgentWorkspace.moveResize](<agent-workspace.tsx.md#s-4e80588d7cda1f55>) (FunctionDeclaration)
-- [AgentWorkspace.stopResize](<agent-workspace.tsx.md#s-43d18cefdeb0e26b>) (FunctionDeclaration)
-- [AgentWorkspace.&lt;anonymous@186:13&gt;](<agent-workspace.tsx.md#s-4548864fd353c5d2>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@193:13&gt;](<agent-workspace.tsx.md#s-92a0d4dfdc0bcda9>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@193:13&gt;.&lt;anonymous@199:30&gt;](<agent-workspace.tsx.md#s-1bee5bbb125f21ee>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@193:13&gt;.&lt;anonymous@199:30&gt;.&lt;anonymous@205:15&gt;](<agent-workspace.tsx.md#s-23909800a231aea5>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@193:13&gt;.&lt;anonymous@199:30&gt;.&lt;anonymous@205:15&gt;.&lt;anonymous@207:50&gt;](<agent-workspace.tsx.md#s-7510c424aec8b1c9>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@193:13&gt;.&lt;anonymous@199:30&gt;.&lt;anonymous@209:16&gt;](<agent-workspace.tsx.md#s-7749c1a6ae896810>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@193:13&gt;.&lt;anonymous@216:12&gt;](<agent-workspace.tsx.md#s-519f8a460bbca2ed>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@221:13&gt;](<agent-workspace.tsx.md#s-c7ee1704cb22e842>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@221:13&gt;.&lt;anonymous@235:15&gt;](<agent-workspace.tsx.md#s-124193e0bfe7a0d5>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@221:13&gt;.&lt;anonymous@241:16&gt;](<agent-workspace.tsx.md#s-004159638574178d>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@221:13&gt;.&lt;anonymous@244:12&gt;](<agent-workspace.tsx.md#s-bbd602ce03328f28>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@249:13&gt;](<agent-workspace.tsx.md#s-c7c7856248bca453>) (ArrowFunction)
-- [AgentWorkspace.perform](<agent-workspace.tsx.md#s-8a0d887dd8b0e42e>) (FunctionDeclaration)
-- [AgentWorkspace.perform.&lt;anonymous@256:34&gt;](<agent-workspace.tsx.md#s-217bda82808c6739>) (FunctionType)
-- [AgentWorkspace.open](<agent-workspace.tsx.md#s-925e3962589ec50b>) (FunctionDeclaration)
-- [AgentWorkspace.open.&lt;anonymous@276:19&gt;](<agent-workspace.tsx.md#s-b3b964c44dd8b511>) (ArrowFunction)
-- [AgentWorkspace.deleteAgent](<agent-workspace.tsx.md#s-6a45ab670a828049>) (FunctionDeclaration)
-- [AgentWorkspace.deleteAgent.&lt;anonymous@297:19&gt;](<agent-workspace.tsx.md#s-a29e76e811b48a8e>) (ArrowFunction)
-- [AgentWorkspace.deleteChat](<agent-workspace.tsx.md#s-65b1ea4ee51bc479>) (FunctionDeclaration)
-- [AgentWorkspace.deleteChat.&lt;anonymous@319:19&gt;](<agent-workspace.tsx.md#s-73e22e012d360661>) (ArrowFunction)
-- [AgentWorkspace.deleteChat.&lt;anonymous@319:19&gt;.&lt;anonymous@321:40&gt;](<agent-workspace.tsx.md#s-e7efa9902c66c4bb>) (ArrowFunction)
-- [AgentWorkspace.deleteAssignedChat](<agent-workspace.tsx.md#s-c8dacb368ba0d363>) (FunctionDeclaration)
-- [AgentWorkspace.deleteAssignedChat.&lt;anonymous@342:19&gt;](<agent-workspace.tsx.md#s-7bb690584426370f>) (ArrowFunction)
-- [AgentWorkspace.deleteAssignedChat.&lt;anonymous@342:19&gt;.&lt;anonymous@352:20&gt;](<agent-workspace.tsx.md#s-2c2bce75f25021ad>) (ArrowFunction)
-- [AgentWorkspace.deleteAssignedChat.&lt;anonymous@342:19&gt;.&lt;anonymous@355:19&gt;](<agent-workspace.tsx.md#s-ff28f1b39b0b88aa>) (ArrowFunction)
-- [AgentWorkspace.decideGatewayRequest](<agent-workspace.tsx.md#s-1eaf5d6d20dec7c5>) (FunctionDeclaration)
-- [AgentWorkspace.decideGatewayRequest.&lt;anonymous@369:19&gt;](<agent-workspace.tsx.md#s-9aaf9bc84bbb38c5>) (ArrowFunction)
-- [AgentWorkspace.decideGatewayRequest.&lt;anonymous@369:19&gt;.&lt;anonymous@379:9&gt;](<agent-workspace.tsx.md#s-4dff4f5662d3e620>) (ArrowFunction)
-- [AgentWorkspace.decideGatewayRequest.&lt;anonymous@369:19&gt;.&lt;anonymous@381:26&gt;](<agent-workspace.tsx.md#s-01e01778a00ee148>) (ArrowFunction)
-- [AgentWorkspace.send](<agent-workspace.tsx.md#s-2ec973fd6a5f24a9>) (FunctionDeclaration)
-- [AgentWorkspace.send.&lt;anonymous@399:19&gt;](<agent-workspace.tsx.md#s-4ad6d423732c45b4>) (ArrowFunction)
-- [AgentWorkspace.newChat](<agent-workspace.tsx.md#s-cae66eb642550036>) (FunctionDeclaration)
-- [AgentWorkspace.newChat.&lt;anonymous@423:18&gt;](<agent-workspace.tsx.md#s-278e8b3d03084a6b>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@430:26&gt;](<agent-workspace.tsx.md#s-1e214d78dd8094b7>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@435:30&gt;](<agent-workspace.tsx.md#s-fa03335f35248345>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@445:45&gt;](<agent-workspace.tsx.md#s-14fecba601604f3e>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@503:23&gt;](<agent-workspace.tsx.md#s-8daaa59a02c49466>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@512:15&gt;](<agent-workspace.tsx.md#s-5d61aed789ebae89>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@516:19&gt;](<agent-workspace.tsx.md#s-c2097196ec834476>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@522:18&gt;](<agent-workspace.tsx.md#s-1edb23eb3eebd2f8>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@522:18&gt;.&lt;anonymous@524:41&gt;](<agent-workspace.tsx.md#s-2b0a4f635956d222>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@522:18&gt;.&lt;anonymous@526:44&gt;](<agent-workspace.tsx.md#s-a83dd4430517b6cc>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@522:18&gt;.&lt;anonymous@534:30&gt;](<agent-workspace.tsx.md#s-84c15b6a2a9c3be1>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@522:18&gt;.&lt;anonymous@534:30&gt;.&lt;anonymous@535:36&gt;](<agent-workspace.tsx.md#s-6fbaaba76aee5b89>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@522:18&gt;.&lt;anonymous@550:30&gt;](<agent-workspace.tsx.md#s-b0013442203f2df9>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@522:18&gt;.&lt;anonymous@566:30&gt;](<agent-workspace.tsx.md#s-847046be32b99810>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@579:31&gt;](<agent-workspace.tsx.md#s-b86507c42abdf9de>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@596:23&gt;](<agent-workspace.tsx.md#s-9fe79de7b21ac576>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@599:21&gt;](<agent-workspace.tsx.md#s-3df783d616b43435>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@600:18&gt;](<agent-workspace.tsx.md#s-0979eb2a0cc17933>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@600:18&gt;.&lt;anonymous@604:32&gt;](<agent-workspace.tsx.md#s-58b36c7a40744f71>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@600:18&gt;.&lt;anonymous@619:28&gt;](<agent-workspace.tsx.md#s-f9ec8bb4b29591fd>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@600:18&gt;.&lt;anonymous@643:31&gt;](<agent-workspace.tsx.md#s-2dd27905dd2fc54f>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@600:18&gt;.&lt;anonymous@643:31&gt;.&lt;anonymous@645:36&gt;](<agent-workspace.tsx.md#s-3578489dc2df0e38>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@600:18&gt;.&lt;anonymous@660:33&gt;](<agent-workspace.tsx.md#s-fabbf40239ffaa7a>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@600:18&gt;.&lt;anonymous@661:34&gt;](<agent-workspace.tsx.md#s-6d46c0dc1f2e951d>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@600:18&gt;.&lt;anonymous@666:52&gt;](<agent-workspace.tsx.md#s-32a93df84bc87e37>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@600:18&gt;.&lt;anonymous@674:28&gt;](<agent-workspace.tsx.md#s-73513cce5db77d67>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@600:18&gt;.&lt;anonymous@691:28&gt;](<agent-workspace.tsx.md#s-6e375369b3a03db1>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@705:20&gt;](<agent-workspace.tsx.md#s-ac11fd9049b39073>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@724:31&gt;](<agent-workspace.tsx.md#s-82b2ccd07c0fbcf1>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@727:24&gt;](<agent-workspace.tsx.md#s-9dac18ae3ebc48ce>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@728:20&gt;](<agent-workspace.tsx.md#s-376a82f2e2c93830>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@763:26&gt;](<agent-workspace.tsx.md#s-6d23dbbd8e02707b>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@778:17&gt;](<agent-workspace.tsx.md#s-c61ba84495ab532f>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@781:22&gt;](<agent-workspace.tsx.md#s-36a81ea81b1c3b6c>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@782:22&gt;](<agent-workspace.tsx.md#s-81cf5005834c449a>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@783:23&gt;](<agent-workspace.tsx.md#s-0846a9d0b00702e7>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@791:26&gt;](<agent-workspace.tsx.md#s-63585c54969217b8>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@803:30&gt;](<agent-workspace.tsx.md#s-9feee4c4c692a568>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@808:24&gt;](<agent-workspace.tsx.md#s-eab1ee7b63d45fa6>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@819:24&gt;](<agent-workspace.tsx.md#s-e5073d923a8bff8f>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@819:24&gt;.&lt;anonymous@820:30&gt;](<agent-workspace.tsx.md#s-a36f7fd2d8a65a16>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@854:41&gt;](<agent-workspace.tsx.md#s-b8717a8f1744e26a>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@854:41&gt;.&lt;anonymous@868:32&gt;](<agent-workspace.tsx.md#s-025c3661fa9ab15f>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@854:41&gt;.&lt;anonymous@868:32&gt;.&lt;anonymous@871:34&gt;](<agent-workspace.tsx.md#s-e93aa8cfe576edc3>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@854:41&gt;.&lt;anonymous@881:43&gt;](<agent-workspace.tsx.md#s-f975a699840c55fd>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@903:33&gt;](<agent-workspace.tsx.md#s-f38a14a14c9f3a0a>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@903:33&gt;.&lt;anonymous@935:52&gt;](<agent-workspace.tsx.md#s-d6a7dd1bb0b5e42f>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@903:33&gt;.&lt;anonymous@935:52&gt;.&lt;anonymous@949:44&gt;](<agent-workspace.tsx.md#s-e89277a36bca65b1>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@903:33&gt;.&lt;anonymous@935:52&gt;.&lt;anonymous@959:44&gt;](<agent-workspace.tsx.md#s-43aae5c7d72acbf2>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@986:25&gt;](<agent-workspace.tsx.md#s-ede7426a10694272>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@987:22&gt;](<agent-workspace.tsx.md#s-8bd0f77a18bf0cdf>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@987:22&gt;.&lt;anonymous@992:40&gt;](<agent-workspace.tsx.md#s-1df285cfd2f4766f>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@987:22&gt;.&lt;anonymous@992:40&gt;.&lt;anonymous@996:34&gt;](<agent-workspace.tsx.md#s-5d2d43c63ecd3b57>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@987:22&gt;.&lt;anonymous@992:40&gt;.&lt;anonymous@996:34&gt;.&lt;anonymous@997:40&gt;](<agent-workspace.tsx.md#s-a06f987c37b038ff>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@1022:30&gt;](<agent-workspace.tsx.md#s-32a1f67053e8ec1d>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@1029:45&gt;](<agent-workspace.tsx.md#s-c901e538c3e1b150>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@1029:45&gt;.&lt;anonymous@1033:36&gt;](<agent-workspace.tsx.md#s-31b408dd289181fc>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@1029:45&gt;.&lt;anonymous@1033:36&gt;.&lt;anonymous@1035:31&gt;](<agent-workspace.tsx.md#s-7e59bdb2c48376c2>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@1047:40&gt;](<agent-workspace.tsx.md#s-86f259f9da3274f7>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@1055:54&gt;](<agent-workspace.tsx.md#s-9524710765bf2d08>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@1085:27&gt;](<agent-workspace.tsx.md#s-da5cf6e436a4ecde>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@1095:29&gt;](<agent-workspace.tsx.md#s-b446583be10cbd39>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@1100:30&gt;](<agent-workspace.tsx.md#s-3280e41d20613c34>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@1122:30&gt;](<agent-workspace.tsx.md#s-7b76b963e9825cb0>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@1126:55&gt;](<agent-workspace.tsx.md#s-9aba46958dff89e7>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@1126:55&gt;.&lt;anonymous@1132:32&gt;](<agent-workspace.tsx.md#s-ffc8dd0624685c82>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@1160:51&gt;](<agent-workspace.tsx.md#s-79d7862c3dc11837>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@1177:24&gt;](<agent-workspace.tsx.md#s-206f07837359bcea>) (ArrowFunction)
-- [AgentWorkspace.&lt;anonymous@1187:24&gt;](<agent-workspace.tsx.md#s-b79676de28b1913b>) (ArrowFunction)
-- [AgentInspection](<agent-workspace.tsx.md#s-db67c7bff0bd4bbf>) (FunctionDeclaration)
-- [AgentInspection.&lt;anonymous@1214:12&gt;](<agent-workspace.tsx.md#s-e380d8f65b7e3cb6>) (FunctionType)
-- [AgentInspection.&lt;anonymous@1215:13&gt;](<agent-workspace.tsx.md#s-72694ff3f47cd967>) (FunctionType)
-- [AgentInspection.&lt;anonymous@1216:12&gt;](<agent-workspace.tsx.md#s-8c42cc3142d64f11>) (FunctionType)
-- [AgentInspection.&lt;anonymous@1217:16&gt;](<agent-workspace.tsx.md#s-b1252cd4f49002e3>) (FunctionType)
-- [AgentInspection.&lt;anonymous@1220:13&gt;](<agent-workspace.tsx.md#s-d0733e19ec9c8c79>) (ArrowFunction)
-- [AgentInspection.&lt;anonymous@1220:13&gt;.&lt;anonymous@1223:12&gt;](<agent-workspace.tsx.md#s-0a23cbcaf7c4e3eb>) (ArrowFunction)
-- [AgentInspection.&lt;anonymous@1234:17&gt;](<agent-workspace.tsx.md#s-a2991bad4e10197f>) (ArrowFunction)
-- [AgentInspection.&lt;anonymous@1249:34&gt;](<agent-workspace.tsx.md#s-ddc64b0638d1141c>) (ArrowFunction)
-- [AgentInspection.&lt;anonymous@1263:37&gt;](<agent-workspace.tsx.md#s-ce27d53e4aecff71>) (ArrowFunction)
+- [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>) (FunctionDeclaration)
+- [AgentWorkspace.&lt;anonymous@75:13&gt;](<agent-workspace.tsx.md#s-ae1034c97894946f>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@75:13&gt;.&lt;anonymous@82:15&gt;](<agent-workspace.tsx.md#s-faf8d228f5a11744>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@75:13&gt;.&lt;anonymous@85:16&gt;](<agent-workspace.tsx.md#s-fc6dcff37021daf8>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@75:13&gt;.&lt;anonymous@88:12&gt;](<agent-workspace.tsx.md#s-acb8bf97b8ca73c8>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@101:13&gt;](<agent-workspace.tsx.md#s-db53b1592eafb2b2>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@101:13&gt;.close](<agent-workspace.tsx.md#s-9d3e832b356d9250>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@101:13&gt;.escape](<agent-workspace.tsx.md#s-e3694a307a37e60f>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@101:13&gt;.&lt;anonymous@113:12&gt;](<agent-workspace.tsx.md#s-dd89289b5429fcab>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@124:13&gt;](<agent-workspace.tsx.md#s-41ecc4f86b15fc26>) (ArrowFunction)
+- [AgentWorkspace.changeSidebar](<agent-workspace.tsx.md#s-9145f592c38b2c3c>) (FunctionDeclaration)
+- [AgentWorkspace.startResize](<agent-workspace.tsx.md#s-37888c0a35a92dd1>) (FunctionDeclaration)
+- [AgentWorkspace.moveResize](<agent-workspace.tsx.md#s-b2560f7471206f8c>) (FunctionDeclaration)
+- [AgentWorkspace.stopResize](<agent-workspace.tsx.md#s-54f8faea15467d2b>) (FunctionDeclaration)
+- [AgentWorkspace.&lt;anonymous@188:13&gt;](<agent-workspace.tsx.md#s-0c59ae3278265d9f>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@188:13&gt;.&lt;anonymous@197:11&gt;](<agent-workspace.tsx.md#s-2bc7a4714772d249>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@188:13&gt;.&lt;anonymous@197:11&gt;.&lt;anonymous@199:28&gt;](<agent-workspace.tsx.md#s-14879163c0b62a4c>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@188:13&gt;.&lt;anonymous@201:14&gt;](<agent-workspace.tsx.md#s-62049bea8f7950b3>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@204:13&gt;](<agent-workspace.tsx.md#s-adf6ce3223e204b0>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@204:13&gt;.&lt;anonymous@218:15&gt;](<agent-workspace.tsx.md#s-e1e577f6ade5ea1d>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@204:13&gt;.&lt;anonymous@224:16&gt;](<agent-workspace.tsx.md#s-2332c8e71c7c4f67>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@204:13&gt;.&lt;anonymous@227:12&gt;](<agent-workspace.tsx.md#s-b33b94a28c5bca45>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@232:13&gt;](<agent-workspace.tsx.md#s-4a48f5901068771c>) (ArrowFunction)
+- [AgentWorkspace.perform](<agent-workspace.tsx.md#s-10902fd68c4a4709>) (FunctionDeclaration)
+- [AgentWorkspace.perform.&lt;anonymous@239:34&gt;](<agent-workspace.tsx.md#s-ca421d9f19463407>) (FunctionType)
+- [AgentWorkspace.open](<agent-workspace.tsx.md#s-8a0d887dd8b0e42e>) (FunctionDeclaration)
+- [AgentWorkspace.open.&lt;anonymous@259:19&gt;](<agent-workspace.tsx.md#s-25e077a0c34e766d>) (ArrowFunction)
+- [AgentWorkspace.deleteAgent](<agent-workspace.tsx.md#s-6cc8c803df866a51>) (FunctionDeclaration)
+- [AgentWorkspace.deleteAgent.&lt;anonymous@280:19&gt;](<agent-workspace.tsx.md#s-a4664cbcc0b14758>) (ArrowFunction)
+- [AgentWorkspace.deleteChat](<agent-workspace.tsx.md#s-bc14e954e4f5cb57>) (FunctionDeclaration)
+- [AgentWorkspace.deleteChat.&lt;anonymous@302:19&gt;](<agent-workspace.tsx.md#s-747f73ceb34ea852>) (ArrowFunction)
+- [AgentWorkspace.deleteChat.&lt;anonymous@302:19&gt;.&lt;anonymous@304:40&gt;](<agent-workspace.tsx.md#s-43b9668c2f141c61>) (ArrowFunction)
+- [AgentWorkspace.deleteAssignedChat](<agent-workspace.tsx.md#s-4e99604bc5f82fb1>) (FunctionDeclaration)
+- [AgentWorkspace.deleteAssignedChat.&lt;anonymous@325:19&gt;](<agent-workspace.tsx.md#s-4babc5c26304df9b>) (ArrowFunction)
+- [AgentWorkspace.deleteAssignedChat.&lt;anonymous@325:19&gt;.&lt;anonymous@335:20&gt;](<agent-workspace.tsx.md#s-b64490c67fb2b644>) (ArrowFunction)
+- [AgentWorkspace.deleteAssignedChat.&lt;anonymous@325:19&gt;.&lt;anonymous@338:19&gt;](<agent-workspace.tsx.md#s-0bffa882220efe0a>) (ArrowFunction)
+- [AgentWorkspace.send](<agent-workspace.tsx.md#s-f8725a259daf2960>) (FunctionDeclaration)
+- [AgentWorkspace.send.&lt;anonymous@357:19&gt;](<agent-workspace.tsx.md#s-6068c3690754d706>) (ArrowFunction)
+- [AgentWorkspace.newChat](<agent-workspace.tsx.md#s-8b3fe22874dfb702>) (FunctionDeclaration)
+- [AgentWorkspace.newChat.&lt;anonymous@381:18&gt;](<agent-workspace.tsx.md#s-1b37bc9e37304279>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@388:26&gt;](<agent-workspace.tsx.md#s-dd21900a4fee0da6>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@393:30&gt;](<agent-workspace.tsx.md#s-f9587ff9b96da853>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@403:45&gt;](<agent-workspace.tsx.md#s-f4336f67d48b517d>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@452:23&gt;](<agent-workspace.tsx.md#s-f477de482a9b86cd>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@461:15&gt;](<agent-workspace.tsx.md#s-212afe2400fe2b67>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@465:19&gt;](<agent-workspace.tsx.md#s-e6c722a446ec71d8>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@471:18&gt;](<agent-workspace.tsx.md#s-39bc5d733b3039e7>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@471:18&gt;.&lt;anonymous@473:41&gt;](<agent-workspace.tsx.md#s-2a64519b7b9499f7>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@471:18&gt;.&lt;anonymous@475:44&gt;](<agent-workspace.tsx.md#s-7cbcafe37c7992b8>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@471:18&gt;.&lt;anonymous@483:30&gt;](<agent-workspace.tsx.md#s-2f690a9473a4b3d5>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@471:18&gt;.&lt;anonymous@483:30&gt;.&lt;anonymous@484:36&gt;](<agent-workspace.tsx.md#s-bb20621498d566a9>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@471:18&gt;.&lt;anonymous@499:30&gt;](<agent-workspace.tsx.md#s-84d6b4ac21042862>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@471:18&gt;.&lt;anonymous@515:30&gt;](<agent-workspace.tsx.md#s-f5b87ef5f98780de>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@528:31&gt;](<agent-workspace.tsx.md#s-4eb764179ffe8de7>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@545:23&gt;](<agent-workspace.tsx.md#s-1144919c3a843a18>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@548:21&gt;](<agent-workspace.tsx.md#s-63a6c77e3851ae54>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@549:18&gt;](<agent-workspace.tsx.md#s-c0c656e8c602aed4>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@549:18&gt;.&lt;anonymous@553:32&gt;](<agent-workspace.tsx.md#s-4ac766c213b0092d>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@549:18&gt;.&lt;anonymous@568:28&gt;](<agent-workspace.tsx.md#s-67db6f17d6d9c69c>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@549:18&gt;.&lt;anonymous@592:31&gt;](<agent-workspace.tsx.md#s-bff031aad5615ddb>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@549:18&gt;.&lt;anonymous@592:31&gt;.&lt;anonymous@594:36&gt;](<agent-workspace.tsx.md#s-b9301e3f9154903e>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@549:18&gt;.&lt;anonymous@609:33&gt;](<agent-workspace.tsx.md#s-0506098fa8bd546a>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@549:18&gt;.&lt;anonymous@610:34&gt;](<agent-workspace.tsx.md#s-13fb376cd191ee59>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@549:18&gt;.&lt;anonymous@615:52&gt;](<agent-workspace.tsx.md#s-71f48002a24734a1>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@549:18&gt;.&lt;anonymous@623:28&gt;](<agent-workspace.tsx.md#s-2668d92127931c02>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@549:18&gt;.&lt;anonymous@640:28&gt;](<agent-workspace.tsx.md#s-4a0337c5d6a4537f>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@654:20&gt;](<agent-workspace.tsx.md#s-aae13ce1c3f49162>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@673:31&gt;](<agent-workspace.tsx.md#s-eab5c1e67f125f99>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@676:24&gt;](<agent-workspace.tsx.md#s-3698c85e55937e7b>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@677:20&gt;](<agent-workspace.tsx.md#s-9677261a5507895a>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@712:26&gt;](<agent-workspace.tsx.md#s-ab6efc8608520fbc>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@727:17&gt;](<agent-workspace.tsx.md#s-18d3de531792b8fa>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@730:22&gt;](<agent-workspace.tsx.md#s-4719ec20fcd52f4d>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@731:22&gt;](<agent-workspace.tsx.md#s-d1ef0a6df951236a>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@732:23&gt;](<agent-workspace.tsx.md#s-b2a86b10f40f2560>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@740:26&gt;](<agent-workspace.tsx.md#s-5b0fff2554e23071>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@752:30&gt;](<agent-workspace.tsx.md#s-61c623d7d218c54a>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@757:24&gt;](<agent-workspace.tsx.md#s-f806eed66fefa6f8>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@768:24&gt;](<agent-workspace.tsx.md#s-3563cd78813a6d82>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@768:24&gt;.&lt;anonymous@769:30&gt;](<agent-workspace.tsx.md#s-965a38a973098f57>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@803:41&gt;](<agent-workspace.tsx.md#s-52a73c823194ec33>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@803:41&gt;.&lt;anonymous@817:32&gt;](<agent-workspace.tsx.md#s-df4b518a76034c4a>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@803:41&gt;.&lt;anonymous@817:32&gt;.&lt;anonymous@820:34&gt;](<agent-workspace.tsx.md#s-13920dcc1dd21afe>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@803:41&gt;.&lt;anonymous@830:43&gt;](<agent-workspace.tsx.md#s-13d54d2134561c99>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@852:33&gt;](<agent-workspace.tsx.md#s-2c66352d8b606679>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@889:30&gt;](<agent-workspace.tsx.md#s-ed9bd305936ae00a>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@896:45&gt;](<agent-workspace.tsx.md#s-c6b8ed0d185ecbfe>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@896:45&gt;.&lt;anonymous@900:36&gt;](<agent-workspace.tsx.md#s-5a892a4293e68ec2>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@896:45&gt;.&lt;anonymous@900:36&gt;.&lt;anonymous@902:31&gt;](<agent-workspace.tsx.md#s-95cccb77a569d2b3>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@914:40&gt;](<agent-workspace.tsx.md#s-92c7941802f86d9f>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@932:27&gt;](<agent-workspace.tsx.md#s-93e216119d8e0976>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@942:29&gt;](<agent-workspace.tsx.md#s-b0e3a9a57916d286>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@947:30&gt;](<agent-workspace.tsx.md#s-02f1d81918a25ac8>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@969:30&gt;](<agent-workspace.tsx.md#s-39623825c387afba>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@973:46&gt;](<agent-workspace.tsx.md#s-ffb863861e29216b>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@973:46&gt;.&lt;anonymous@979:32&gt;](<agent-workspace.tsx.md#s-d07853f23b484ab8>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@1007:51&gt;](<agent-workspace.tsx.md#s-9e005a436d9ee708>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@1024:24&gt;](<agent-workspace.tsx.md#s-04078b5d0906b221>) (ArrowFunction)
+- [AgentWorkspace.&lt;anonymous@1034:24&gt;](<agent-workspace.tsx.md#s-83dfb519e8ebfddf>) (ArrowFunction)
+- [AgentInspection](<agent-workspace.tsx.md#s-71bc713175675859>) (FunctionDeclaration)
+- [AgentInspection.&lt;anonymous@1061:12&gt;](<agent-workspace.tsx.md#s-bc8e049324a4ec5e>) (FunctionType)
+- [AgentInspection.&lt;anonymous@1062:13&gt;](<agent-workspace.tsx.md#s-6cf24539882e5a8c>) (FunctionType)
+- [AgentInspection.&lt;anonymous@1063:12&gt;](<agent-workspace.tsx.md#s-0e094a945c413be0>) (FunctionType)
+- [AgentInspection.&lt;anonymous@1064:16&gt;](<agent-workspace.tsx.md#s-73e84f7d6c9fd0bc>) (FunctionType)
+- [AgentInspection.&lt;anonymous@1067:13&gt;](<agent-workspace.tsx.md#s-4c8edb940f4f90e9>) (ArrowFunction)
+- [AgentInspection.&lt;anonymous@1067:13&gt;.&lt;anonymous@1070:12&gt;](<agent-workspace.tsx.md#s-5598c3c2fffbfc49>) (ArrowFunction)
+- [AgentInspection.&lt;anonymous@1081:17&gt;](<agent-workspace.tsx.md#s-6c7c55907be71a62>) (ArrowFunction)
+- [AgentInspection.&lt;anonymous@1104:37&gt;](<agent-workspace.tsx.md#s-34e2fd92c1625efa>) (ArrowFunction)
 
 <a id="s-562719f8060e6b19"></a>
 
@@ -257,11 +240,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-370d4fa7b9e322b3"></a>
+<a id="s-8f9158359b7a94cc"></a>
 
 ## AgentWorkspace
 
-[features/agents/agent-workspace.tsx:58](<../../../../../../features/agents/agent-workspace.tsx#L58>) · FunctionDeclaration · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:57](<../../../../../../features/agents/agent-workspace.tsx#L57>) · FunctionDeclaration · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 Renders the Universe coordinator and persisted history. Inspection sends new requests through the Gateway; original worker transcripts and the advanced workspace retain their stores.
 
@@ -279,40 +262,40 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [useChatRuntime](<../chat/use-chat-runtime.ts.md#s-d4d4ff115586ac58>) — [features/agents/agent-workspace.tsx:64](<../../../../../../features/agents/agent-workspace.tsx#L64>)
-- [useConfirmation](<../dialogs/use-confirmation.tsx.md#s-68cb241f4bfc872f>) — [features/agents/agent-workspace.tsx:119](<../../../../../../features/agents/agent-workspace.tsx#L119>)
+- [useChatRuntime](<../chat/use-chat-runtime.ts.md#s-d4d4ff115586ac58>) — [features/agents/agent-workspace.tsx:63](<../../../../../../features/agents/agent-workspace.tsx#L63>)
+- [useConfirmation](<../dialogs/use-confirmation.tsx.md#s-68cb241f4bfc872f>) — [features/agents/agent-workspace.tsx:118](<../../../../../../features/agents/agent-workspace.tsx#L118>)
 
 **Called by (statically resolved):**
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 59.
+Unresolved / external call sites: 53.
 
-- useRef — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:60](<../../../../../../features/agents/agent-workspace.tsx#L60>)
-- useState — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:70](<../../../../../../features/agents/agent-workspace.tsx#L70>)
+- useRef — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:59](<../../../../../../features/agents/agent-workspace.tsx#L59>)
+- useState — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:69](<../../../../../../features/agents/agent-workspace.tsx#L69>)
+- useState — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:71](<../../../../../../features/agents/agent-workspace.tsx#L71>)
 - useState — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:72](<../../../../../../features/agents/agent-workspace.tsx#L72>)
-- useState — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:73](<../../../../../../features/agents/agent-workspace.tsx#L73>)
-- useEffect — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:76](<../../../../../../features/agents/agent-workspace.tsx#L76>)
-- useState — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:93](<../../../../../../features/agents/agent-workspace.tsx#L93>)
+- useEffect — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:75](<../../../../../../features/agents/agent-workspace.tsx#L75>)
+- useState — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:92](<../../../../../../features/agents/agent-workspace.tsx#L92>)
+- useState — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:98](<../../../../../../features/agents/agent-workspace.tsx#L98>)
 - useState — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:99](<../../../../../../features/agents/agent-workspace.tsx#L99>)
-- useState — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:100](<../../../../../../features/agents/agent-workspace.tsx#L100>)
-- 51 additional sites in [symbol-index.json](<../../../symbol-index.json>).
+- 45 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-1383d6eaca52fefc"></a>
+<a id="s-ae1034c97894946f"></a>
 
-## AgentWorkspace.&lt;anonymous@76:13&gt;
+## AgentWorkspace.&lt;anonymous@75:13&gt;
 
-[features/agents/agent-workspace.tsx:76](<../../../../../../features/agents/agent-workspace.tsx#L76>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:75](<../../../../../../features/agents/agent-workspace.tsx#L75>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -330,26 +313,26 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 4.
 
-- setSavedActivity — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:78](<../../../../../../features/agents/agent-workspace.tsx#L78>)
-- window.orbistryDesktop?.ai .gatewayActivity(id) .then((tasks) =&gt; { if (alive) setSavedActivity(tasks); }) .catch — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:81](<../../../../../../features/agents/agent-workspace.tsx#L81>)
-- window.orbistryDesktop?.ai .gatewayActivity(id) .then — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:81](<../../../../../../features/agents/agent-workspace.tsx#L81>)
-- window.orbistryDesktop?.ai .gatewayActivity — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:81](<../../../../../../features/agents/agent-workspace.tsx#L81>)
+- setSavedActivity — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:77](<../../../../../../features/agents/agent-workspace.tsx#L77>)
+- window.orbistryDesktop?.ai .gatewayActivity(id) .then((tasks) =&gt; { if (alive) setSavedActivity(tasks); }) .catch — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:80](<../../../../../../features/agents/agent-workspace.tsx#L80>)
+- window.orbistryDesktop?.ai .gatewayActivity(id) .then — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:80](<../../../../../../features/agents/agent-workspace.tsx#L80>)
+- window.orbistryDesktop?.ai .gatewayActivity — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:80](<../../../../../../features/agents/agent-workspace.tsx#L80>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-855a4a775d174db6"></a>
+<a id="s-faf8d228f5a11744"></a>
 
-## AgentWorkspace.&lt;anonymous@76:13&gt;.&lt;anonymous@83:15&gt;
+## AgentWorkspace.&lt;anonymous@75:13&gt;.&lt;anonymous@82:15&gt;
 
-[features/agents/agent-workspace.tsx:83](<../../../../../../features/agents/agent-workspace.tsx#L83>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:82](<../../../../../../features/agents/agent-workspace.tsx#L82>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@76:13&gt;](<agent-workspace.tsx.md#s-1383d6eaca52fefc>).
+Lexical owner: [AgentWorkspace.&lt;anonymous@75:13&gt;](<agent-workspace.tsx.md#s-ae1034c97894946f>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -367,23 +350,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setSavedActivity — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:84](<../../../../../../features/agents/agent-workspace.tsx#L84>)
+- setSavedActivity — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:83](<../../../../../../features/agents/agent-workspace.tsx#L83>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-ccf6b6e63946f25f"></a>
+<a id="s-fc6dcff37021daf8"></a>
 
-## AgentWorkspace.&lt;anonymous@76:13&gt;.&lt;anonymous@86:16&gt;
+## AgentWorkspace.&lt;anonymous@75:13&gt;.&lt;anonymous@85:16&gt;
 
-[features/agents/agent-workspace.tsx:86](<../../../../../../features/agents/agent-workspace.tsx#L86>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:85](<../../../../../../features/agents/agent-workspace.tsx#L85>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@76:13&gt;](<agent-workspace.tsx.md#s-1383d6eaca52fefc>).
+Lexical owner: [AgentWorkspace.&lt;anonymous@75:13&gt;](<agent-workspace.tsx.md#s-ae1034c97894946f>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -401,23 +384,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setError — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:87](<../../../../../../features/agents/agent-workspace.tsx#L87>)
+- setError — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:86](<../../../../../../features/agents/agent-workspace.tsx#L86>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-420bdc37717e142f"></a>
+<a id="s-acb8bf97b8ca73c8"></a>
 
-## AgentWorkspace.&lt;anonymous@76:13&gt;.&lt;anonymous@89:12&gt;
+## AgentWorkspace.&lt;anonymous@75:13&gt;.&lt;anonymous@88:12&gt;
 
-[features/agents/agent-workspace.tsx:89](<../../../../../../features/agents/agent-workspace.tsx#L89>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:88](<../../../../../../features/agents/agent-workspace.tsx#L88>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@76:13&gt;](<agent-workspace.tsx.md#s-1383d6eaca52fefc>).
+Lexical owner: [AgentWorkspace.&lt;anonymous@75:13&gt;](<agent-workspace.tsx.md#s-ae1034c97894946f>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -440,17 +423,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-48c961c1572b5973"></a>
+<a id="s-db53b1592eafb2b2"></a>
 
-## AgentWorkspace.&lt;anonymous@102:13&gt;
+## AgentWorkspace.&lt;anonymous@101:13&gt;
 
-[features/agents/agent-workspace.tsx:102](<../../../../../../features/agents/agent-workspace.tsx#L102>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:101](<../../../../../../features/agents/agent-workspace.tsx#L101>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -468,26 +451,26 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 4.
 
-- menuRef.current?.querySelector&lt;HTMLButtonElement&gt;("button")?.focus — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:104](<../../../../../../features/agents/agent-workspace.tsx#L104>)
-- menuRef.current?.querySelector — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:104](<../../../../../../features/agents/agent-workspace.tsx#L104>)
+- menuRef.current?.querySelector&lt;HTMLButtonElement&gt;("button")?.focus — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:103](<../../../../../../features/agents/agent-workspace.tsx#L103>)
+- menuRef.current?.querySelector — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:103](<../../../../../../features/agents/agent-workspace.tsx#L103>)
+- document.addEventListener — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:111](<../../../../../../features/agents/agent-workspace.tsx#L111>)
 - document.addEventListener — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:112](<../../../../../../features/agents/agent-workspace.tsx#L112>)
-- document.addEventListener — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:113](<../../../../../../features/agents/agent-workspace.tsx#L113>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-7452bae77afde2db"></a>
+<a id="s-9d3e832b356d9250"></a>
 
-## AgentWorkspace.&lt;anonymous@102:13&gt;.close
+## AgentWorkspace.&lt;anonymous@101:13&gt;.close
 
-[features/agents/agent-workspace.tsx:105](<../../../../../../features/agents/agent-workspace.tsx#L105>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:104](<../../../../../../features/agents/agent-workspace.tsx#L104>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@102:13&gt;](<agent-workspace.tsx.md#s-48c961c1572b5973>).
+Lexical owner: [AgentWorkspace.&lt;anonymous@101:13&gt;](<agent-workspace.tsx.md#s-db53b1592eafb2b2>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -505,24 +488,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- (event.target as Element).closest — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:106](<../../../../../../features/agents/agent-workspace.tsx#L106>)
-- setMenu — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:107](<../../../../../../features/agents/agent-workspace.tsx#L107>)
+- (event.target as Element).closest — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:105](<../../../../../../features/agents/agent-workspace.tsx#L105>)
+- setMenu — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:106](<../../../../../../features/agents/agent-workspace.tsx#L106>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-2f81b0d8b569c50b"></a>
+<a id="s-e3694a307a37e60f"></a>
 
-## AgentWorkspace.&lt;anonymous@102:13&gt;.escape
+## AgentWorkspace.&lt;anonymous@101:13&gt;.escape
 
-[features/agents/agent-workspace.tsx:109](<../../../../../../features/agents/agent-workspace.tsx#L109>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:108](<../../../../../../features/agents/agent-workspace.tsx#L108>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@102:13&gt;](<agent-workspace.tsx.md#s-48c961c1572b5973>).
+Lexical owner: [AgentWorkspace.&lt;anonymous@101:13&gt;](<agent-workspace.tsx.md#s-db53b1592eafb2b2>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -540,23 +523,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setMenu — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:110](<../../../../../../features/agents/agent-workspace.tsx#L110>)
+- setMenu — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:109](<../../../../../../features/agents/agent-workspace.tsx#L109>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-4db8e396191b3c0a"></a>
+<a id="s-dd89289b5429fcab"></a>
 
-## AgentWorkspace.&lt;anonymous@102:13&gt;.&lt;anonymous@114:12&gt;
+## AgentWorkspace.&lt;anonymous@101:13&gt;.&lt;anonymous@113:12&gt;
 
-[features/agents/agent-workspace.tsx:114](<../../../../../../features/agents/agent-workspace.tsx#L114>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:113](<../../../../../../features/agents/agent-workspace.tsx#L113>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@102:13&gt;](<agent-workspace.tsx.md#s-48c961c1572b5973>).
+Lexical owner: [AgentWorkspace.&lt;anonymous@101:13&gt;](<agent-workspace.tsx.md#s-db53b1592eafb2b2>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -574,24 +557,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
+- document.removeEventListener — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:114](<../../../../../../features/agents/agent-workspace.tsx#L114>)
 - document.removeEventListener — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:115](<../../../../../../features/agents/agent-workspace.tsx#L115>)
-- document.removeEventListener — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:116](<../../../../../../features/agents/agent-workspace.tsx#L116>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-b6e2fd8d41fddc5a"></a>
+<a id="s-41ecc4f86b15fc26"></a>
 
-## AgentWorkspace.&lt;anonymous@125:13&gt;
+## AgentWorkspace.&lt;anonymous@124:13&gt;
 
-[features/agents/agent-workspace.tsx:125](<../../../../../../features/agents/agent-workspace.tsx#L125>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:124](<../../../../../../features/agents/agent-workspace.tsx#L124>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -609,30 +592,30 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 8.
 
-- localStorage.getItem — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:127](<../../../../../../features/agents/agent-workspace.tsx#L127>)
-- Number.isFinite — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:128](<../../../../../../features/agents/agent-workspace.tsx#L128>)
+- localStorage.getItem — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:126](<../../../../../../features/agents/agent-workspace.tsx#L126>)
+- Number.isFinite — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:127](<../../../../../../features/agents/agent-workspace.tsx#L127>)
+- Number — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:127](<../../../../../../features/agents/agent-workspace.tsx#L127>)
+- setSidebarWidth — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:128](<../../../../../../features/agents/agent-workspace.tsx#L128>)
+- Math.max — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:128](<../../../../../../features/agents/agent-workspace.tsx#L128>)
+- Math.min — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:128](<../../../../../../features/agents/agent-workspace.tsx#L128>)
 - Number — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:128](<../../../../../../features/agents/agent-workspace.tsx#L128>)
-- setSidebarWidth — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:129](<../../../../../../features/agents/agent-workspace.tsx#L129>)
-- Math.max — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:129](<../../../../../../features/agents/agent-workspace.tsx#L129>)
-- Math.min — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:129](<../../../../../../features/agents/agent-workspace.tsx#L129>)
-- Number — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:129](<../../../../../../features/agents/agent-workspace.tsx#L129>)
-- console.warn — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:131](<../../../../../../features/agents/agent-workspace.tsx#L131>)
+- console.warn — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:130](<../../../../../../features/agents/agent-workspace.tsx#L130>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-5c002e4f81cf849a"></a>
+<a id="s-9145f592c38b2c3c"></a>
 
 ## AgentWorkspace.changeSidebar
 
-[features/agents/agent-workspace.tsx:135](<../../../../../../features/agents/agent-workspace.tsx#L135>) · FunctionDeclaration · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:134](<../../../../../../features/agents/agent-workspace.tsx#L134>) · FunctionDeclaration · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 Applies bounded layout units and persists the sidebar preference.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -646,34 +629,34 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [AgentWorkspace.moveResize](<agent-workspace.tsx.md#s-4e80588d7cda1f55>) — [features/agents/agent-workspace.tsx:161](<../../../../../../features/agents/agent-workspace.tsx#L161>)
-- [AgentWorkspace.&lt;anonymous@727:24&gt;](<agent-workspace.tsx.md#s-9dac18ae3ebc48ce>) — [features/agents/agent-workspace.tsx:727](<../../../../../../features/agents/agent-workspace.tsx#L727>)
-- [AgentWorkspace.&lt;anonymous@728:20&gt;](<agent-workspace.tsx.md#s-376a82f2e2c93830>) — [features/agents/agent-workspace.tsx:735](<../../../../../../features/agents/agent-workspace.tsx#L735>)
+- [AgentWorkspace.moveResize](<agent-workspace.tsx.md#s-b2560f7471206f8c>) — [features/agents/agent-workspace.tsx:160](<../../../../../../features/agents/agent-workspace.tsx#L160>)
+- [AgentWorkspace.&lt;anonymous@676:24&gt;](<agent-workspace.tsx.md#s-3698c85e55937e7b>) — [features/agents/agent-workspace.tsx:676](<../../../../../../features/agents/agent-workspace.tsx#L676>)
+- [AgentWorkspace.&lt;anonymous@677:20&gt;](<agent-workspace.tsx.md#s-9677261a5507895a>) — [features/agents/agent-workspace.tsx:684](<../../../../../../features/agents/agent-workspace.tsx#L684>)
 
 Unresolved / external call sites: 6.
 
-- Math.max — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:136](<../../../../../../features/agents/agent-workspace.tsx#L136>)
-- Math.min — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:136](<../../../../../../features/agents/agent-workspace.tsx#L136>)
-- setSidebarWidth — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:137](<../../../../../../features/agents/agent-workspace.tsx#L137>)
-- localStorage.setItem — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:139](<../../../../../../features/agents/agent-workspace.tsx#L139>)
-- String — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:139](<../../../../../../features/agents/agent-workspace.tsx#L139>)
-- console.warn — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:141](<../../../../../../features/agents/agent-workspace.tsx#L141>)
+- Math.max — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:135](<../../../../../../features/agents/agent-workspace.tsx#L135>)
+- Math.min — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:135](<../../../../../../features/agents/agent-workspace.tsx#L135>)
+- setSidebarWidth — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:136](<../../../../../../features/agents/agent-workspace.tsx#L136>)
+- localStorage.setItem — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:138](<../../../../../../features/agents/agent-workspace.tsx#L138>)
+- String — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:138](<../../../../../../features/agents/agent-workspace.tsx#L138>)
+- console.warn — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:140](<../../../../../../features/agents/agent-workspace.tsx#L140>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-f542a8cebec12076"></a>
+<a id="s-37888c0a35a92dd1"></a>
 
 ## AgentWorkspace.startResize
 
-[features/agents/agent-workspace.tsx:145](<../../../../../../features/agents/agent-workspace.tsx#L145>) · FunctionDeclaration · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:144](<../../../../../../features/agents/agent-workspace.tsx#L144>) · FunctionDeclaration · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 Captures a divider drag using the sidebar's actual rendered width, including compact zoom.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -691,26 +674,26 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 4.
 
-- event.preventDefault — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:147](<../../../../../../features/agents/agent-workspace.tsx#L147>)
-- gateway.current ?.querySelector(".gateway-sidebar") ?.getBoundingClientRect — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:152](<../../../../../../features/agents/agent-workspace.tsx#L152>)
-- gateway.current ?.querySelector — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:152](<../../../../../../features/agents/agent-workspace.tsx#L152>)
-- event.currentTarget.setPointerCapture — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:156](<../../../../../../features/agents/agent-workspace.tsx#L156>)
+- event.preventDefault — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:146](<../../../../../../features/agents/agent-workspace.tsx#L146>)
+- gateway.current ?.querySelector(".gateway-sidebar") ?.getBoundingClientRect — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:151](<../../../../../../features/agents/agent-workspace.tsx#L151>)
+- gateway.current ?.querySelector — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:151](<../../../../../../features/agents/agent-workspace.tsx#L151>)
+- event.currentTarget.setPointerCapture — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:155](<../../../../../../features/agents/agent-workspace.tsx#L155>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-4e80588d7cda1f55"></a>
+<a id="s-b2560f7471206f8c"></a>
 
 ## AgentWorkspace.moveResize
 
-[features/agents/agent-workspace.tsx:159](<../../../../../../features/agents/agent-workspace.tsx#L159>) · FunctionDeclaration · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:158](<../../../../../../features/agents/agent-workspace.tsx#L158>) · FunctionDeclaration · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 Converts screen movement into compact layout units without changing any chat state.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -720,7 +703,7 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [AgentWorkspace.changeSidebar](<agent-workspace.tsx.md#s-5c002e4f81cf849a>) — [features/agents/agent-workspace.tsx:161](<../../../../../../features/agents/agent-workspace.tsx#L161>)
+- [AgentWorkspace.changeSidebar](<agent-workspace.tsx.md#s-9145f592c38b2c3c>) — [features/agents/agent-workspace.tsx:160](<../../../../../../features/agents/agent-workspace.tsx#L160>)
 
 **Called by (statically resolved):**
 
@@ -733,17 +716,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-43d18cefdeb0e26b"></a>
+<a id="s-54f8faea15467d2b"></a>
 
 ## AgentWorkspace.stopResize
 
-[features/agents/agent-workspace.tsx:166](<../../../../../../features/agents/agent-workspace.tsx#L166>) · FunctionDeclaration · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:165](<../../../../../../features/agents/agent-workspace.tsx#L165>) · FunctionDeclaration · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 Ends a captured drag cleanly on release or cancellation.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -761,28 +744,67 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- event.currentTarget.hasPointerCapture — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:168](<../../../../../../features/agents/agent-workspace.tsx#L168>)
-- event.currentTarget.releasePointerCapture — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:169](<../../../../../../features/agents/agent-workspace.tsx#L169>)
+- event.currentTarget.hasPointerCapture — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:167](<../../../../../../features/agents/agent-workspace.tsx#L167>)
+- event.currentTarget.releasePointerCapture — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:168](<../../../../../../features/agents/agent-workspace.tsx#L168>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-4548864fd353c5d2"></a>
+<a id="s-0c59ae3278265d9f"></a>
 
-## AgentWorkspace.&lt;anonymous@186:13&gt;
+## AgentWorkspace.&lt;anonymous@188:13&gt;
 
-[features/agents/agent-workspace.tsx:186](<../../../../../../features/agents/agent-workspace.tsx#L186>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:188](<../../../../../../features/agents/agent-workspace.tsx#L188>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
 | (none) | — | source syntax | — |
+
+Returns: void (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 6.
+
+- agentQuery.trim().toLocaleLowerCase — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:189](<../../../../../../features/agents/agent-workspace.tsx#L189>)
+- agentQuery.trim — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:189](<../../../../../../features/agents/agent-workspace.tsx#L189>)
+- setRankedEntities — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:191](<../../../../../../features/agents/agent-workspace.tsx#L191>)
+- setRankedEntities — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:194](<../../../../../../features/agents/agent-workspace.tsx#L194>)
+- (world?.chips ?? &#91;&#93;) .filter( (chip) =&gt; chip.name.toLocaleLowerCase().includes(normalized) &#124;&#124; chip.tags.some((tag) =&gt; tag.toLocaleLowerCase().includes(normalized)), ) .map — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:195](<../../../../../../features/agents/agent-workspace.tsx#L195>)
+- (world?.chips ?? &#91;&#93;) .filter — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:195](<../../../../../../features/agents/agent-workspace.tsx#L195>)
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-2bc7a4714772d249"></a>
+
+## AgentWorkspace.&lt;anonymous@188:13&gt;.&lt;anonymous@197:11&gt;
+
+[features/agents/agent-workspace.tsx:197](<../../../../../../features/agents/agent-workspace.tsx#L197>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [AgentWorkspace.&lt;anonymous@188:13&gt;](<agent-workspace.tsx.md#s-0c59ae3278265d9f>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| chip | any | compiler-inferred | required |
 
 Returns: any (compiler-inferred). Implementation present.
 
@@ -794,53 +816,19 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 1.
-
-- setApprovalResults — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:186](<../../../../../../features/agents/agent-workspace.tsx#L186>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-92a0d4dfdc0bcda9"></a>
-
-## AgentWorkspace.&lt;anonymous@193:13&gt;
-
-[features/agents/agent-workspace.tsx:193](<../../../../../../features/agents/agent-workspace.tsx#L193>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: () =&gt; void (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
 Unresolved / external call sites: 3.
 
-- agentQuery.trim — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:195](<../../../../../../features/agents/agent-workspace.tsx#L195>)
-- setRankedEntities — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:196](<../../../../../../features/agents/agent-workspace.tsx#L196>)
-- setTimeout — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:199](<../../../../../../features/agents/agent-workspace.tsx#L199>)
+- chip.name.toLocaleLowerCase().includes — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:198](<../../../../../../features/agents/agent-workspace.tsx#L198>)
+- chip.name.toLocaleLowerCase — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:198](<../../../../../../features/agents/agent-workspace.tsx#L198>)
+- chip.tags.some — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:199](<../../../../../../features/agents/agent-workspace.tsx#L199>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-1bee5bbb125f21ee"></a>
+<a id="s-14879163c0b62a4c"></a>
 
-## AgentWorkspace.&lt;anonymous@193:13&gt;.&lt;anonymous@199:30&gt;
+## AgentWorkspace.&lt;anonymous@188:13&gt;.&lt;anonymous@197:11&gt;.&lt;anonymous@199:28&gt;
 
 [features/agents/agent-workspace.tsx:199](<../../../../../../features/agents/agent-workspace.tsx#L199>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
@@ -848,49 +836,13 @@ No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@193:13&gt;](<agent-workspace.tsx.md#s-92a0d4dfdc0bcda9>).
+Lexical owner: [AgentWorkspace.&lt;anonymous@188:13&gt;.&lt;anonymous@197:11&gt;](<agent-workspace.tsx.md#s-2bc7a4714772d249>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| (none) | — | source syntax | — |
+| tag | any | compiler-inferred | required |
 
-Returns: void (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [requireWorldViewBridge](<../worldview/chip-session.ts.md#s-724ceb52bd424e76>) — [features/agents/agent-workspace.tsx:200](<../../../../../../features/agents/agent-workspace.tsx#L200>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 3.
-
-- requireWorldViewBridge() .request&lt;{ results: { entityId: string }&#91;&#93; }&gt;("tag-search", { vaultPath, query: agentQuery, }) .then((result) =&gt; { if (alive) setRankedEntities(result.resu — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:200](<../../../../../../features/agents/agent-workspace.tsx#L200>)
-- requireWorldViewBridge() .request&lt;{ results: { entityId: string }&#91;&#93; }&gt;("tag-search", { vaultPath, query: agentQuery, }) .then — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:200](<../../../../../../features/agents/agent-workspace.tsx#L200>)
-- requireWorldViewBridge() .request — declaration-without-runtime-body; [features/agents/agent-workspace.tsx:200](<../../../../../../features/agents/agent-workspace.tsx#L200>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-23909800a231aea5"></a>
-
-## AgentWorkspace.&lt;anonymous@193:13&gt;.&lt;anonymous@199:30&gt;.&lt;anonymous@205:15&gt;
-
-[features/agents/agent-workspace.tsx:205](<../../../../../../features/agents/agent-workspace.tsx#L205>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [AgentWorkspace.&lt;anonymous@193:13&gt;.&lt;anonymous@199:30&gt;](<agent-workspace.tsx.md#s-1bee5bbb125f21ee>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| result | any | compiler-inferred | required |
-
-Returns: void (compiler-inferred). Implementation present.
+Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
@@ -902,28 +854,28 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- setRankedEntities — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:207](<../../../../../../features/agents/agent-workspace.tsx#L207>)
-- result.results.map — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:207](<../../../../../../features/agents/agent-workspace.tsx#L207>)
+- tag.toLocaleLowerCase().includes — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:199](<../../../../../../features/agents/agent-workspace.tsx#L199>)
+- tag.toLocaleLowerCase — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:199](<../../../../../../features/agents/agent-workspace.tsx#L199>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-7510c424aec8b1c9"></a>
+<a id="s-62049bea8f7950b3"></a>
 
-## AgentWorkspace.&lt;anonymous@193:13&gt;.&lt;anonymous@199:30&gt;.&lt;anonymous@205:15&gt;.&lt;anonymous@207:50&gt;
+## AgentWorkspace.&lt;anonymous@188:13&gt;.&lt;anonymous@201:14&gt;
 
-[features/agents/agent-workspace.tsx:207](<../../../../../../features/agents/agent-workspace.tsx#L207>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:201](<../../../../../../features/agents/agent-workspace.tsx#L201>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@193:13&gt;.&lt;anonymous@199:30&gt;.&lt;anonymous@205:15&gt;](<agent-workspace.tsx.md#s-23909800a231aea5>).
+Lexical owner: [AgentWorkspace.&lt;anonymous@188:13&gt;](<agent-workspace.tsx.md#s-0c59ae3278265d9f>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
-| item | any | compiler-inferred | required |
+| chip | any | compiler-inferred | required |
 
 Returns: any (compiler-inferred). Implementation present.
 
@@ -942,86 +894,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-7749c1a6ae896810"></a>
+<a id="s-adf6ce3223e204b0"></a>
 
-## AgentWorkspace.&lt;anonymous@193:13&gt;.&lt;anonymous@199:30&gt;.&lt;anonymous@209:16&gt;
+## AgentWorkspace.&lt;anonymous@204:13&gt;
 
-[features/agents/agent-workspace.tsx:209](<../../../../../../features/agents/agent-workspace.tsx#L209>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [AgentWorkspace.&lt;anonymous@193:13&gt;.&lt;anonymous@199:30&gt;](<agent-workspace.tsx.md#s-1bee5bbb125f21ee>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| reason | Error | annotation | required |
-
-Returns: void (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 2.
-
-- setRankedEntities — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:211](<../../../../../../features/agents/agent-workspace.tsx#L211>)
-- setError — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:212](<../../../../../../features/agents/agent-workspace.tsx#L212>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-519f8a460bbca2ed"></a>
-
-## AgentWorkspace.&lt;anonymous@193:13&gt;.&lt;anonymous@216:12&gt;
-
-[features/agents/agent-workspace.tsx:216](<../../../../../../features/agents/agent-workspace.tsx#L216>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:204](<../../../../../../features/agents/agent-workspace.tsx#L204>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@193:13&gt;](<agent-workspace.tsx.md#s-92a0d4dfdc0bcda9>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: void (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 1.
-
-- clearTimeout — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:218](<../../../../../../features/agents/agent-workspace.tsx#L218>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-c7ee1704cb22e842"></a>
-
-## AgentWorkspace.&lt;anonymous@221:13&gt;
-
-[features/agents/agent-workspace.tsx:221](<../../../../../../features/agents/agent-workspace.tsx#L221>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1031,7 +914,7 @@ Returns: () =&gt; void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [requireWorldViewBridge](<../worldview/chip-session.ts.md#s-724ceb52bd424e76>) — [features/agents/agent-workspace.tsx:233](<../../../../../../features/agents/agent-workspace.tsx#L233>)
+- [requireWorldViewBridge](<../worldview/chip-session.ts.md#s-724ceb52bd424e76>) — [features/agents/agent-workspace.tsx:216](<../../../../../../features/agents/agent-workspace.tsx#L216>)
 
 **Called by (statically resolved):**
 
@@ -1039,31 +922,31 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 11.
 
-- setAssignments — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:224](<../../../../../../features/agents/agent-workspace.tsx#L224>)
-- setSelected — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:225](<../../../../../../features/agents/agent-workspace.tsx#L225>)
-- setInspected — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:226](<../../../../../../features/agents/agent-workspace.tsx#L226>)
-- setLegacyMode — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:227](<../../../../../../features/agents/agent-workspace.tsx#L227>)
-- setWorld — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:228](<../../../../../../features/agents/agent-workspace.tsx#L228>)
-- setError — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:229](<../../../../../../features/agents/agent-workspace.tsx#L229>)
-- Promise.all(&#91; api.listEntityAgents({ vaultPath }), requireWorldViewBridge().request&lt;WorldViewState&gt;("load", { vaultPath }), &#93;) .then((&#91;records, state&#93;) =&gt; { if (alive) { setAssignm — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:231](<../../../../../../features/agents/agent-workspace.tsx#L231>)
-- Promise.all(&#91; api.listEntityAgents({ vaultPath }), requireWorldViewBridge().request&lt;WorldViewState&gt;("load", { vaultPath }), &#93;) .then — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:231](<../../../../../../features/agents/agent-workspace.tsx#L231>)
+- setAssignments — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:207](<../../../../../../features/agents/agent-workspace.tsx#L207>)
+- setSelected — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:208](<../../../../../../features/agents/agent-workspace.tsx#L208>)
+- setInspected — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:209](<../../../../../../features/agents/agent-workspace.tsx#L209>)
+- setLegacyMode — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:210](<../../../../../../features/agents/agent-workspace.tsx#L210>)
+- setWorld — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:211](<../../../../../../features/agents/agent-workspace.tsx#L211>)
+- setError — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:212](<../../../../../../features/agents/agent-workspace.tsx#L212>)
+- Promise.all(&#91; api.listEntityAgents({ vaultPath }), requireWorldViewBridge().request&lt;WorldViewState&gt;("load", { vaultPath }), &#93;) .then((&#91;records, state&#93;) =&gt; { if (alive) { setAssignm — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:214](<../../../../../../features/agents/agent-workspace.tsx#L214>)
+- Promise.all(&#91; api.listEntityAgents({ vaultPath }), requireWorldViewBridge().request&lt;WorldViewState&gt;("load", { vaultPath }), &#93;) .then — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:214](<../../../../../../features/agents/agent-workspace.tsx#L214>)
 - 3 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-124193e0bfe7a0d5"></a>
+<a id="s-e1e577f6ade5ea1d"></a>
 
-## AgentWorkspace.&lt;anonymous@221:13&gt;.&lt;anonymous@235:15&gt;
+## AgentWorkspace.&lt;anonymous@204:13&gt;.&lt;anonymous@218:15&gt;
 
-[features/agents/agent-workspace.tsx:235](<../../../../../../features/agents/agent-workspace.tsx#L235>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:218](<../../../../../../features/agents/agent-workspace.tsx#L218>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@221:13&gt;](<agent-workspace.tsx.md#s-c7ee1704cb22e842>).
+Lexical owner: [AgentWorkspace.&lt;anonymous@204:13&gt;](<agent-workspace.tsx.md#s-adf6ce3223e204b0>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1081,24 +964,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- setAssignments — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:237](<../../../../../../features/agents/agent-workspace.tsx#L237>)
-- setWorld — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:238](<../../../../../../features/agents/agent-workspace.tsx#L238>)
+- setAssignments — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:220](<../../../../../../features/agents/agent-workspace.tsx#L220>)
+- setWorld — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:221](<../../../../../../features/agents/agent-workspace.tsx#L221>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-004159638574178d"></a>
+<a id="s-2332c8e71c7c4f67"></a>
 
-## AgentWorkspace.&lt;anonymous@221:13&gt;.&lt;anonymous@241:16&gt;
+## AgentWorkspace.&lt;anonymous@204:13&gt;.&lt;anonymous@224:16&gt;
 
-[features/agents/agent-workspace.tsx:241](<../../../../../../features/agents/agent-workspace.tsx#L241>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:224](<../../../../../../features/agents/agent-workspace.tsx#L224>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@221:13&gt;](<agent-workspace.tsx.md#s-c7ee1704cb22e842>).
+Lexical owner: [AgentWorkspace.&lt;anonymous@204:13&gt;](<agent-workspace.tsx.md#s-adf6ce3223e204b0>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1116,23 +999,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setError — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:242](<../../../../../../features/agents/agent-workspace.tsx#L242>)
+- setError — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:225](<../../../../../../features/agents/agent-workspace.tsx#L225>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-bbd602ce03328f28"></a>
+<a id="s-b33b94a28c5bca45"></a>
 
-## AgentWorkspace.&lt;anonymous@221:13&gt;.&lt;anonymous@244:12&gt;
+## AgentWorkspace.&lt;anonymous@204:13&gt;.&lt;anonymous@227:12&gt;
 
-[features/agents/agent-workspace.tsx:244](<../../../../../../features/agents/agent-workspace.tsx#L244>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:227](<../../../../../../features/agents/agent-workspace.tsx#L227>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@221:13&gt;](<agent-workspace.tsx.md#s-c7ee1704cb22e842>).
+Lexical owner: [AgentWorkspace.&lt;anonymous@204:13&gt;](<agent-workspace.tsx.md#s-adf6ce3223e204b0>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1155,17 +1038,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-c7c7856248bca453"></a>
+<a id="s-4a48f5901068771c"></a>
 
-## AgentWorkspace.&lt;anonymous@249:13&gt;
+## AgentWorkspace.&lt;anonymous@232:13&gt;
 
-[features/agents/agent-workspace.tsx:249](<../../../../../../features/agents/agent-workspace.tsx#L249>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:232](<../../../../../../features/agents/agent-workspace.tsx#L232>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1183,23 +1066,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- transcript?.scrollTo — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:253](<../../../../../../features/agents/agent-workspace.tsx#L253>)
+- transcript?.scrollTo — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:236](<../../../../../../features/agents/agent-workspace.tsx#L236>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-8a0d887dd8b0e42e"></a>
+<a id="s-10902fd68c4a4709"></a>
 
 ## AgentWorkspace.perform
 
-[features/agents/agent-workspace.tsx:256](<../../../../../../features/agents/agent-workspace.tsx#L256>) · FunctionDeclaration · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:239](<../../../../../../features/agents/agent-workspace.tsx#L239>) · FunctionDeclaration · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 Serializes actions and ignores responses from an obsolete Universe or unmounted surface.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1213,41 +1096,39 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [AgentWorkspace.open](<agent-workspace.tsx.md#s-925e3962589ec50b>) — [features/agents/agent-workspace.tsx:276](<../../../../../../features/agents/agent-workspace.tsx#L276>)
-- [AgentWorkspace.deleteAgent](<agent-workspace.tsx.md#s-6a45ab670a828049>) — [features/agents/agent-workspace.tsx:297](<../../../../../../features/agents/agent-workspace.tsx#L297>)
-- [AgentWorkspace.deleteChat](<agent-workspace.tsx.md#s-65b1ea4ee51bc479>) — [features/agents/agent-workspace.tsx:319](<../../../../../../features/agents/agent-workspace.tsx#L319>)
-- [AgentWorkspace.deleteAssignedChat](<agent-workspace.tsx.md#s-c8dacb368ba0d363>) — [features/agents/agent-workspace.tsx:342](<../../../../../../features/agents/agent-workspace.tsx#L342>)
-- [AgentWorkspace.decideGatewayRequest](<agent-workspace.tsx.md#s-1eaf5d6d20dec7c5>) — [features/agents/agent-workspace.tsx:369](<../../../../../../features/agents/agent-workspace.tsx#L369>)
-- [AgentWorkspace.send](<agent-workspace.tsx.md#s-2ec973fd6a5f24a9>) — [features/agents/agent-workspace.tsx:399](<../../../../../../features/agents/agent-workspace.tsx#L399>)
-- [AgentWorkspace.newChat](<agent-workspace.tsx.md#s-cae66eb642550036>) — [features/agents/agent-workspace.tsx:423](<../../../../../../features/agents/agent-workspace.tsx#L423>)
-- [AgentWorkspace.&lt;anonymous@522:18&gt;.&lt;anonymous@534:30&gt;](<agent-workspace.tsx.md#s-84c15b6a2a9c3be1>) — [features/agents/agent-workspace.tsx:535](<../../../../../../features/agents/agent-workspace.tsx#L535>)
-- [AgentWorkspace.&lt;anonymous@600:18&gt;.&lt;anonymous@643:31&gt;](<agent-workspace.tsx.md#s-2dd27905dd2fc54f>) — [features/agents/agent-workspace.tsx:645](<../../../../../../features/agents/agent-workspace.tsx#L645>)
-- [AgentWorkspace.&lt;anonymous@819:24&gt;](<agent-workspace.tsx.md#s-e5073d923a8bff8f>) — [features/agents/agent-workspace.tsx:820](<../../../../../../features/agents/agent-workspace.tsx#L820>)
-- [AgentWorkspace.&lt;anonymous@987:22&gt;.&lt;anonymous@992:40&gt;.&lt;anonymous@996:34&gt;](<agent-workspace.tsx.md#s-5d2d43c63ecd3b57>) — [features/agents/agent-workspace.tsx:997](<../../../../../../features/agents/agent-workspace.tsx#L997>)
+- [AgentWorkspace.open](<agent-workspace.tsx.md#s-8a0d887dd8b0e42e>) — [features/agents/agent-workspace.tsx:259](<../../../../../../features/agents/agent-workspace.tsx#L259>)
+- [AgentWorkspace.deleteAgent](<agent-workspace.tsx.md#s-6cc8c803df866a51>) — [features/agents/agent-workspace.tsx:280](<../../../../../../features/agents/agent-workspace.tsx#L280>)
+- [AgentWorkspace.deleteChat](<agent-workspace.tsx.md#s-bc14e954e4f5cb57>) — [features/agents/agent-workspace.tsx:302](<../../../../../../features/agents/agent-workspace.tsx#L302>)
+- [AgentWorkspace.deleteAssignedChat](<agent-workspace.tsx.md#s-4e99604bc5f82fb1>) — [features/agents/agent-workspace.tsx:325](<../../../../../../features/agents/agent-workspace.tsx#L325>)
+- [AgentWorkspace.send](<agent-workspace.tsx.md#s-f8725a259daf2960>) — [features/agents/agent-workspace.tsx:357](<../../../../../../features/agents/agent-workspace.tsx#L357>)
+- [AgentWorkspace.newChat](<agent-workspace.tsx.md#s-8b3fe22874dfb702>) — [features/agents/agent-workspace.tsx:381](<../../../../../../features/agents/agent-workspace.tsx#L381>)
+- [AgentWorkspace.&lt;anonymous@471:18&gt;.&lt;anonymous@483:30&gt;](<agent-workspace.tsx.md#s-2f690a9473a4b3d5>) — [features/agents/agent-workspace.tsx:484](<../../../../../../features/agents/agent-workspace.tsx#L484>)
+- [AgentWorkspace.&lt;anonymous@549:18&gt;.&lt;anonymous@592:31&gt;](<agent-workspace.tsx.md#s-bff031aad5615ddb>) — [features/agents/agent-workspace.tsx:594](<../../../../../../features/agents/agent-workspace.tsx#L594>)
+- [AgentWorkspace.&lt;anonymous@768:24&gt;](<agent-workspace.tsx.md#s-3563cd78813a6d82>) — [features/agents/agent-workspace.tsx:769](<../../../../../../features/agents/agent-workspace.tsx#L769>)
 
 Unresolved / external call sites: 5.
 
-- setBusy — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:259](<../../../../../../features/agents/agent-workspace.tsx#L259>)
-- setError — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:260](<../../../../../../features/agents/agent-workspace.tsx#L260>)
-- action — declaration-without-runtime-body; [features/agents/agent-workspace.tsx:262](<../../../../../../features/agents/agent-workspace.tsx#L262>)
-- setError — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:264](<../../../../../../features/agents/agent-workspace.tsx#L264>)
-- setBusy — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:269](<../../../../../../features/agents/agent-workspace.tsx#L269>)
+- setBusy — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:242](<../../../../../../features/agents/agent-workspace.tsx#L242>)
+- setError — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:243](<../../../../../../features/agents/agent-workspace.tsx#L243>)
+- action — declaration-without-runtime-body; [features/agents/agent-workspace.tsx:245](<../../../../../../features/agents/agent-workspace.tsx#L245>)
+- setError — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:247](<../../../../../../features/agents/agent-workspace.tsx#L247>)
+- setBusy — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:252](<../../../../../../features/agents/agent-workspace.tsx#L252>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-217bda82808c6739"></a>
+<a id="s-ca421d9f19463407"></a>
 
-## AgentWorkspace.perform.&lt;anonymous@256:34&gt;
+## AgentWorkspace.perform.&lt;anonymous@239:34&gt;
 
-[features/agents/agent-workspace.tsx:256](<../../../../../../features/agents/agent-workspace.tsx#L256>) · FunctionType · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:239](<../../../../../../features/agents/agent-workspace.tsx#L239>) · FunctionType · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.perform](<agent-workspace.tsx.md#s-8a0d887dd8b0e42e>).
+Lexical owner: [AgentWorkspace.perform](<agent-workspace.tsx.md#s-10902fd68c4a4709>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1270,17 +1151,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-925e3962589ec50b"></a>
+<a id="s-8a0d887dd8b0e42e"></a>
 
 ## AgentWorkspace.open
 
-[features/agents/agent-workspace.tsx:273](<../../../../../../features/agents/agent-workspace.tsx#L273>) · FunctionDeclaration · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:256](<../../../../../../features/agents/agent-workspace.tsx#L256>) · FunctionDeclaration · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 Opens the assignment's persisted transcript without invoking a provider.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1290,12 +1171,12 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [AgentWorkspace.perform](<agent-workspace.tsx.md#s-8a0d887dd8b0e42e>) — [features/agents/agent-workspace.tsx:276](<../../../../../../features/agents/agent-workspace.tsx#L276>)
+- [AgentWorkspace.perform](<agent-workspace.tsx.md#s-10902fd68c4a4709>) — [features/agents/agent-workspace.tsx:259](<../../../../../../features/agents/agent-workspace.tsx#L259>)
 
 **Called by (statically resolved):**
 
-- [AgentWorkspace.&lt;anonymous@522:18&gt;.&lt;anonymous@550:30&gt;](<agent-workspace.tsx.md#s-b0013442203f2df9>) — [features/agents/agent-workspace.tsx:550](<../../../../../../features/agents/agent-workspace.tsx#L550>)
-- [AgentWorkspace.&lt;anonymous@1029:45&gt;.&lt;anonymous@1033:36&gt;](<agent-workspace.tsx.md#s-31b408dd289181fc>) — [features/agents/agent-workspace.tsx:1037](<../../../../../../features/agents/agent-workspace.tsx#L1037>)
+- [AgentWorkspace.&lt;anonymous@471:18&gt;.&lt;anonymous@499:30&gt;](<agent-workspace.tsx.md#s-84d6b4ac21042862>) — [features/agents/agent-workspace.tsx:499](<../../../../../../features/agents/agent-workspace.tsx#L499>)
+- [AgentWorkspace.&lt;anonymous@896:45&gt;.&lt;anonymous@900:36&gt;](<agent-workspace.tsx.md#s-5a892a4293e68ec2>) — [features/agents/agent-workspace.tsx:904](<../../../../../../features/agents/agent-workspace.tsx#L904>)
 
 Unresolved / external call sites: 0.
 
@@ -1304,17 +1185,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-b3b964c44dd8b511"></a>
+<a id="s-25e077a0c34e766d"></a>
 
-## AgentWorkspace.open.&lt;anonymous@276:19&gt;
+## AgentWorkspace.open.&lt;anonymous@259:19&gt;
 
-[features/agents/agent-workspace.tsx:276](<../../../../../../features/agents/agent-workspace.tsx#L276>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:259](<../../../../../../features/agents/agent-workspace.tsx#L259>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.open](<agent-workspace.tsx.md#s-925e3962589ec50b>).
+Lexical owner: [AgentWorkspace.open](<agent-workspace.tsx.md#s-8a0d887dd8b0e42e>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1332,25 +1213,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 3.
 
-- api.openEntityAgent — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:277](<../../../../../../features/agents/agent-workspace.tsx#L277>)
-- setInspected — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:282](<../../../../../../features/agents/agent-workspace.tsx#L282>)
-- setPanel — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:283](<../../../../../../features/agents/agent-workspace.tsx#L283>)
+- api.openEntityAgent — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:260](<../../../../../../features/agents/agent-workspace.tsx#L260>)
+- setInspected — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:265](<../../../../../../features/agents/agent-workspace.tsx#L265>)
+- setPanel — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:266](<../../../../../../features/agents/agent-workspace.tsx#L266>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-6a45ab670a828049"></a>
+<a id="s-6cc8c803df866a51"></a>
 
 ## AgentWorkspace.deleteAgent
 
-[features/agents/agent-workspace.tsx:287](<../../../../../../features/agents/agent-workspace.tsx#L287>) · FunctionDeclaration · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:270](<../../../../../../features/agents/agent-workspace.tsx#L270>) · FunctionDeclaration · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 Confirms global agent removal while retaining immutable historical files. Refreshes current assignments only after the backend succeeds.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1361,31 +1242,31 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [AgentWorkspace.perform](<agent-workspace.tsx.md#s-8a0d887dd8b0e42e>) — [features/agents/agent-workspace.tsx:297](<../../../../../../features/agents/agent-workspace.tsx#L297>)
+- [AgentWorkspace.perform](<agent-workspace.tsx.md#s-10902fd68c4a4709>) — [features/agents/agent-workspace.tsx:280](<../../../../../../features/agents/agent-workspace.tsx#L280>)
 
 **Called by (statically resolved):**
 
-- [AgentWorkspace.&lt;anonymous@522:18&gt;.&lt;anonymous@566:30&gt;](<agent-workspace.tsx.md#s-847046be32b99810>) — [features/agents/agent-workspace.tsx:567](<../../../../../../features/agents/agent-workspace.tsx#L567>)
+- [AgentWorkspace.&lt;anonymous@471:18&gt;.&lt;anonymous@515:30&gt;](<agent-workspace.tsx.md#s-f5b87ef5f98780de>) — [features/agents/agent-workspace.tsx:516](<../../../../../../features/agents/agent-workspace.tsx#L516>)
 
 Unresolved / external call sites: 1.
 
-- confirm — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:291](<../../../../../../features/agents/agent-workspace.tsx#L291>)
+- confirm — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:274](<../../../../../../features/agents/agent-workspace.tsx#L274>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-a29e76e811b48a8e"></a>
+<a id="s-a4664cbcc0b14758"></a>
 
-## AgentWorkspace.deleteAgent.&lt;anonymous@297:19&gt;
+## AgentWorkspace.deleteAgent.&lt;anonymous@280:19&gt;
 
-[features/agents/agent-workspace.tsx:297](<../../../../../../features/agents/agent-workspace.tsx#L297>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:280](<../../../../../../features/agents/agent-workspace.tsx#L280>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.deleteAgent](<agent-workspace.tsx.md#s-6a45ab670a828049>).
+Lexical owner: [AgentWorkspace.deleteAgent](<agent-workspace.tsx.md#s-6cc8c803df866a51>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1403,28 +1284,28 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 6.
 
-- agentChat.deleteAgent — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:298](<../../../../../../features/agents/agent-workspace.tsx#L298>)
-- Error — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:299](<../../../../../../features/agents/agent-workspace.tsx#L299>)
-- setSelected — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:301](<../../../../../../features/agents/agent-workspace.tsx#L301>)
-- setDraft — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:302](<../../../../../../features/agents/agent-workspace.tsx#L302>)
-- setAssignments — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:305](<../../../../../../features/agents/agent-workspace.tsx#L305>)
-- api.listEntityAgents — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:305](<../../../../../../features/agents/agent-workspace.tsx#L305>)
+- agentChat.deleteAgent — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:281](<../../../../../../features/agents/agent-workspace.tsx#L281>)
+- Error — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:282](<../../../../../../features/agents/agent-workspace.tsx#L282>)
+- setSelected — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:284](<../../../../../../features/agents/agent-workspace.tsx#L284>)
+- setDraft — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:285](<../../../../../../features/agents/agent-workspace.tsx#L285>)
+- setAssignments — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:288](<../../../../../../features/agents/agent-workspace.tsx#L288>)
+- api.listEntityAgents — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:288](<../../../../../../features/agents/agent-workspace.tsx#L288>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-65b1ea4ee51bc479"></a>
+<a id="s-bc14e954e4f5cb57"></a>
 
 ## AgentWorkspace.deleteChat
 
-[features/agents/agent-workspace.tsx:309](<../../../../../../features/agents/agent-workspace.tsx#L309>) · FunctionDeclaration · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:292](<../../../../../../features/agents/agent-workspace.tsx#L292>) · FunctionDeclaration · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 Uses the existing chat deletion controller after confirming the exact conversation title.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1435,32 +1316,32 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [AgentWorkspace.perform](<agent-workspace.tsx.md#s-8a0d887dd8b0e42e>) — [features/agents/agent-workspace.tsx:319](<../../../../../../features/agents/agent-workspace.tsx#L319>)
+- [AgentWorkspace.perform](<agent-workspace.tsx.md#s-10902fd68c4a4709>) — [features/agents/agent-workspace.tsx:302](<../../../../../../features/agents/agent-workspace.tsx#L302>)
 
 **Called by (statically resolved):**
 
-- [AgentWorkspace.&lt;anonymous@600:18&gt;.&lt;anonymous@691:28&gt;](<agent-workspace.tsx.md#s-6e375369b3a03db1>) — [features/agents/agent-workspace.tsx:691](<../../../../../../features/agents/agent-workspace.tsx#L691>)
-- [AgentWorkspace.&lt;anonymous@1187:24&gt;](<agent-workspace.tsx.md#s-b79676de28b1913b>) — [features/agents/agent-workspace.tsx:1190](<../../../../../../features/agents/agent-workspace.tsx#L1190>)
+- [AgentWorkspace.&lt;anonymous@549:18&gt;.&lt;anonymous@640:28&gt;](<agent-workspace.tsx.md#s-4a0337c5d6a4537f>) — [features/agents/agent-workspace.tsx:640](<../../../../../../features/agents/agent-workspace.tsx#L640>)
+- [AgentWorkspace.&lt;anonymous@1034:24&gt;](<agent-workspace.tsx.md#s-83dfb519e8ebfddf>) — [features/agents/agent-workspace.tsx:1037](<../../../../../../features/agents/agent-workspace.tsx#L1037>)
 
 Unresolved / external call sites: 1.
 
-- confirm — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:313](<../../../../../../features/agents/agent-workspace.tsx#L313>)
+- confirm — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:296](<../../../../../../features/agents/agent-workspace.tsx#L296>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-73e22e012d360661"></a>
+<a id="s-747f73ceb34ea852"></a>
 
-## AgentWorkspace.deleteChat.&lt;anonymous@319:19&gt;
+## AgentWorkspace.deleteChat.&lt;anonymous@302:19&gt;
 
-[features/agents/agent-workspace.tsx:319](<../../../../../../features/agents/agent-workspace.tsx#L319>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:302](<../../../../../../features/agents/agent-workspace.tsx#L302>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.deleteChat](<agent-workspace.tsx.md#s-65b1ea4ee51bc479>).
+Lexical owner: [AgentWorkspace.deleteChat](<agent-workspace.tsx.md#s-bc14e954e4f5cb57>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1470,7 +1351,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [useChatRuntime.refreshConversations](<../chat/use-chat-runtime.ts.md#s-077c1e4a2b0e7a3f>) — [features/agents/agent-workspace.tsx:327](<../../../../../../features/agents/agent-workspace.tsx#L327>)
+- [useChatRuntime.refreshConversations](<../chat/use-chat-runtime.ts.md#s-757c978c048e7550>) — [features/agents/agent-workspace.tsx:310](<../../../../../../features/agents/agent-workspace.tsx#L310>)
 
 **Called by (statically resolved):**
 
@@ -1478,26 +1359,26 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 4.
 
-- gatewayChat.conversations.find — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:321](<../../../../../../features/agents/agent-workspace.tsx#L321>)
-- owner.remove — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:325](<../../../../../../features/agents/agent-workspace.tsx#L325>)
-- Error — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:326](<../../../../../../features/agents/agent-workspace.tsx#L326>)
-- setLegacyMode — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:328](<../../../../../../features/agents/agent-workspace.tsx#L328>)
+- gatewayChat.conversations.find — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:304](<../../../../../../features/agents/agent-workspace.tsx#L304>)
+- owner.remove — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:308](<../../../../../../features/agents/agent-workspace.tsx#L308>)
+- Error — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:309](<../../../../../../features/agents/agent-workspace.tsx#L309>)
+- setLegacyMode — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:311](<../../../../../../features/agents/agent-workspace.tsx#L311>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-e7efa9902c66c4bb"></a>
+<a id="s-43b9668c2f141c61"></a>
 
-## AgentWorkspace.deleteChat.&lt;anonymous@319:19&gt;.&lt;anonymous@321:40&gt;
+## AgentWorkspace.deleteChat.&lt;anonymous@302:19&gt;.&lt;anonymous@304:40&gt;
 
-[features/agents/agent-workspace.tsx:321](<../../../../../../features/agents/agent-workspace.tsx#L321>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:304](<../../../../../../features/agents/agent-workspace.tsx#L304>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.deleteChat.&lt;anonymous@319:19&gt;](<agent-workspace.tsx.md#s-73e22e012d360661>).
+Lexical owner: [AgentWorkspace.deleteChat.&lt;anonymous@302:19&gt;](<agent-workspace.tsx.md#s-747f73ceb34ea852>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1520,17 +1401,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-c8dacb368ba0d363"></a>
+<a id="s-4e99604bc5f82fb1"></a>
 
 ## AgentWorkspace.deleteAssignedChat
 
-[features/agents/agent-workspace.tsx:332](<../../../../../../features/agents/agent-workspace.tsx#L332>) · FunctionDeclaration · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:315](<../../../../../../features/agents/agent-workspace.tsx#L315>) · FunctionDeclaration · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
-Clears only an inspected/selected transcript after explicit confirmation; engine receipts and the Gateway conversation remain available.
+Clears only an inspected or selected transcript after explicit confirmation.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1540,32 +1421,32 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [AgentWorkspace.perform](<agent-workspace.tsx.md#s-8a0d887dd8b0e42e>) — [features/agents/agent-workspace.tsx:342](<../../../../../../features/agents/agent-workspace.tsx#L342>)
+- [AgentWorkspace.perform](<agent-workspace.tsx.md#s-10902fd68c4a4709>) — [features/agents/agent-workspace.tsx:325](<../../../../../../features/agents/agent-workspace.tsx#L325>)
 
 **Called by (statically resolved):**
 
-- [AgentWorkspace.&lt;anonymous@782:22&gt;](<agent-workspace.tsx.md#s-81cf5005834c449a>) — [features/agents/agent-workspace.tsx:782](<../../../../../../features/agents/agent-workspace.tsx#L782>)
-- [AgentWorkspace.&lt;anonymous@808:24&gt;](<agent-workspace.tsx.md#s-eab1ee7b63d45fa6>) — [features/agents/agent-workspace.tsx:808](<../../../../../../features/agents/agent-workspace.tsx#L808>)
+- [AgentWorkspace.&lt;anonymous@731:22&gt;](<agent-workspace.tsx.md#s-d1ef0a6df951236a>) — [features/agents/agent-workspace.tsx:731](<../../../../../../features/agents/agent-workspace.tsx#L731>)
+- [AgentWorkspace.&lt;anonymous@757:24&gt;](<agent-workspace.tsx.md#s-f806eed66fefa6f8>) — [features/agents/agent-workspace.tsx:757](<../../../../../../features/agents/agent-workspace.tsx#L757>)
 
 Unresolved / external call sites: 1.
 
-- confirm — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:336](<../../../../../../features/agents/agent-workspace.tsx#L336>)
+- confirm — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:319](<../../../../../../features/agents/agent-workspace.tsx#L319>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-7bb690584426370f"></a>
+<a id="s-4babc5c26304df9b"></a>
 
-## AgentWorkspace.deleteAssignedChat.&lt;anonymous@342:19&gt;
+## AgentWorkspace.deleteAssignedChat.&lt;anonymous@325:19&gt;
 
-[features/agents/agent-workspace.tsx:342](<../../../../../../features/agents/agent-workspace.tsx#L342>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:325](<../../../../../../features/agents/agent-workspace.tsx#L325>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.deleteAssignedChat](<agent-workspace.tsx.md#s-c8dacb368ba0d363>).
+Lexical owner: [AgentWorkspace.deleteAssignedChat](<agent-workspace.tsx.md#s-4e99604bc5f82fb1>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1583,27 +1464,27 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 5.
 
-- Error — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:344](<../../../../../../features/agents/agent-workspace.tsx#L344>)
-- api.clearEntityAgentChat — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:345](<../../../../../../features/agents/agent-workspace.tsx#L345>)
-- setInspected — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:352](<../../../../../../features/agents/agent-workspace.tsx#L352>)
-- setSelected — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:355](<../../../../../../features/agents/agent-workspace.tsx#L355>)
-- setDraft — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:358](<../../../../../../features/agents/agent-workspace.tsx#L358>)
+- Error — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:327](<../../../../../../features/agents/agent-workspace.tsx#L327>)
+- api.clearEntityAgentChat — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:328](<../../../../../../features/agents/agent-workspace.tsx#L328>)
+- setInspected — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:335](<../../../../../../features/agents/agent-workspace.tsx#L335>)
+- setSelected — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:338](<../../../../../../features/agents/agent-workspace.tsx#L338>)
+- setDraft — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:341](<../../../../../../features/agents/agent-workspace.tsx#L341>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-2c2bce75f25021ad"></a>
+<a id="s-b64490c67fb2b644"></a>
 
-## AgentWorkspace.deleteAssignedChat.&lt;anonymous@342:19&gt;.&lt;anonymous@352:20&gt;
+## AgentWorkspace.deleteAssignedChat.&lt;anonymous@325:19&gt;.&lt;anonymous@335:20&gt;
 
-[features/agents/agent-workspace.tsx:352](<../../../../../../features/agents/agent-workspace.tsx#L352>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:335](<../../../../../../features/agents/agent-workspace.tsx#L335>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.deleteAssignedChat.&lt;anonymous@342:19&gt;](<agent-workspace.tsx.md#s-7bb690584426370f>).
+Lexical owner: [AgentWorkspace.deleteAssignedChat.&lt;anonymous@325:19&gt;](<agent-workspace.tsx.md#s-4babc5c26304df9b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1626,17 +1507,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-ff28f1b39b0b88aa"></a>
+<a id="s-0bffa882220efe0a"></a>
 
-## AgentWorkspace.deleteAssignedChat.&lt;anonymous@342:19&gt;.&lt;anonymous@355:19&gt;
+## AgentWorkspace.deleteAssignedChat.&lt;anonymous@325:19&gt;.&lt;anonymous@338:19&gt;
 
-[features/agents/agent-workspace.tsx:355](<../../../../../../features/agents/agent-workspace.tsx#L355>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:338](<../../../../../../features/agents/agent-workspace.tsx#L338>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.deleteAssignedChat.&lt;anonymous@342:19&gt;](<agent-workspace.tsx.md#s-7bb690584426370f>).
+Lexical owner: [AgentWorkspace.deleteAssignedChat.&lt;anonymous@325:19&gt;](<agent-workspace.tsx.md#s-4babc5c26304df9b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1659,154 +1540,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-1eaf5d6d20dec7c5"></a>
-
-## AgentWorkspace.decideGatewayRequest
-
-[features/agents/agent-workspace.tsx:363](<../../../../../../features/agents/agent-workspace.tsx#L363>) · FunctionDeclaration · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-Applies a human decision to an exact existing proposal; it cannot accept model-supplied parameters or start independent worker inference.
-
-Purpose evidence: jsdoc.
-
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| request | { assignmentId: string; requestId: string } | annotation | required |
-| approved | boolean | annotation | required |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [AgentWorkspace.perform](<agent-workspace.tsx.md#s-8a0d887dd8b0e42e>) — [features/agents/agent-workspace.tsx:369](<../../../../../../features/agents/agent-workspace.tsx#L369>)
-
-**Called by (statically resolved):**
-
-- [AgentWorkspace.&lt;anonymous@903:33&gt;.&lt;anonymous@935:52&gt;.&lt;anonymous@949:44&gt;](<agent-workspace.tsx.md#s-e89277a36bca65b1>) — [features/agents/agent-workspace.tsx:950](<../../../../../../features/agents/agent-workspace.tsx#L950>)
-- [AgentWorkspace.&lt;anonymous@903:33&gt;.&lt;anonymous@935:52&gt;.&lt;anonymous@959:44&gt;](<agent-workspace.tsx.md#s-43aae5c7d72acbf2>) — [features/agents/agent-workspace.tsx:960](<../../../../../../features/agents/agent-workspace.tsx#L960>)
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-9aaf9bc84bbb38c5"></a>
-
-## AgentWorkspace.decideGatewayRequest.&lt;anonymous@369:19&gt;
-
-[features/agents/agent-workspace.tsx:369](<../../../../../../features/agents/agent-workspace.tsx#L369>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [AgentWorkspace.decideGatewayRequest](<agent-workspace.tsx.md#s-1eaf5d6d20dec7c5>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 3.
-
-- api.decideEntityAgentRequest — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:370](<../../../../../../features/agents/agent-workspace.tsx#L370>)
-- state.session.requests.find — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:378](<../../../../../../features/agents/agent-workspace.tsx#L378>)
-- setApprovalResults — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:381](<../../../../../../features/agents/agent-workspace.tsx#L381>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-4dff4f5662d3e620"></a>
-
-## AgentWorkspace.decideGatewayRequest.&lt;anonymous@369:19&gt;.&lt;anonymous@379:9&gt;
-
-[features/agents/agent-workspace.tsx:379](<../../../../../../features/agents/agent-workspace.tsx#L379>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [AgentWorkspace.decideGatewayRequest.&lt;anonymous@369:19&gt;](<agent-workspace.tsx.md#s-9aaf9bc84bbb38c5>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| item | any | compiler-inferred | required |
-
-Returns: boolean (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-01e01778a00ee148"></a>
-
-## AgentWorkspace.decideGatewayRequest.&lt;anonymous@369:19&gt;.&lt;anonymous@381:26&gt;
-
-[features/agents/agent-workspace.tsx:381](<../../../../../../features/agents/agent-workspace.tsx#L381>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [AgentWorkspace.decideGatewayRequest.&lt;anonymous@369:19&gt;](<agent-workspace.tsx.md#s-9aaf9bc84bbb38c5>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| values | any | compiler-inferred | required |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-2ec973fd6a5f24a9"></a>
+<a id="s-f8725a259daf2960"></a>
 
 ## AgentWorkspace.send
 
-[features/agents/agent-workspace.tsx:388](<../../../../../../features/agents/agent-workspace.tsx#L388>) · FunctionDeclaration · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:346](<../../../../../../features/agents/agent-workspace.tsx#L346>) · FunctionDeclaration · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 Uses stable request tokens for assignment sends; ordinary chats retain their existing controller.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1816,35 +1560,35 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [AgentWorkspace.perform](<agent-workspace.tsx.md#s-8a0d887dd8b0e42e>) — [features/agents/agent-workspace.tsx:399](<../../../../../../features/agents/agent-workspace.tsx#L399>)
+- [AgentWorkspace.perform](<agent-workspace.tsx.md#s-10902fd68c4a4709>) — [features/agents/agent-workspace.tsx:357](<../../../../../../features/agents/agent-workspace.tsx#L357>)
 
 **Called by (statically resolved):**
 
-- [AgentWorkspace.&lt;anonymous@1085:27&gt;](<agent-workspace.tsx.md#s-da5cf6e436a4ecde>) — [features/agents/agent-workspace.tsx:1087](<../../../../../../features/agents/agent-workspace.tsx#L1087>)
-- [AgentWorkspace.&lt;anonymous@1100:30&gt;](<agent-workspace.tsx.md#s-3280e41d20613c34>) — [features/agents/agent-workspace.tsx:1112](<../../../../../../features/agents/agent-workspace.tsx#L1112>)
+- [AgentWorkspace.&lt;anonymous@932:27&gt;](<agent-workspace.tsx.md#s-93e216119d8e0976>) — [features/agents/agent-workspace.tsx:934](<../../../../../../features/agents/agent-workspace.tsx#L934>)
+- [AgentWorkspace.&lt;anonymous@947:30&gt;](<agent-workspace.tsx.md#s-02f1d81918a25ac8>) — [features/agents/agent-workspace.tsx:959](<../../../../../../features/agents/agent-workspace.tsx#L959>)
 
 Unresolved / external call sites: 4.
 
-- chat.submit — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:390](<../../../../../../features/agents/agent-workspace.tsx#L390>)
-- draft.trim — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:393](<../../../../../../features/agents/agent-workspace.tsx#L393>)
-- draft.trim — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:394](<../../../../../../features/agents/agent-workspace.tsx#L394>)
-- crypto.randomUUID — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:397](<../../../../../../features/agents/agent-workspace.tsx#L397>)
+- chat.submit — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:348](<../../../../../../features/agents/agent-workspace.tsx#L348>)
+- draft.trim — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:351](<../../../../../../features/agents/agent-workspace.tsx#L351>)
+- draft.trim — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:352](<../../../../../../features/agents/agent-workspace.tsx#L352>)
+- crypto.randomUUID — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:355](<../../../../../../features/agents/agent-workspace.tsx#L355>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-4ad6d423732c45b4"></a>
+<a id="s-6068c3690754d706"></a>
 
-## AgentWorkspace.send.&lt;anonymous@399:19&gt;
+## AgentWorkspace.send.&lt;anonymous@357:19&gt;
 
-[features/agents/agent-workspace.tsx:399](<../../../../../../features/agents/agent-workspace.tsx#L399>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:357](<../../../../../../features/agents/agent-workspace.tsx#L357>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.send](<agent-workspace.tsx.md#s-2ec973fd6a5f24a9>).
+Lexical owner: [AgentWorkspace.send](<agent-workspace.tsx.md#s-f8725a259daf2960>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1862,25 +1606,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 3.
 
-- api.sendEntityAgent — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:400](<../../../../../../features/agents/agent-workspace.tsx#L400>)
-- setSelected — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:407](<../../../../../../features/agents/agent-workspace.tsx#L407>)
-- setDraft — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:409](<../../../../../../features/agents/agent-workspace.tsx#L409>)
+- api.sendEntityAgent — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:358](<../../../../../../features/agents/agent-workspace.tsx#L358>)
+- setSelected — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:365](<../../../../../../features/agents/agent-workspace.tsx#L365>)
+- setDraft — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:367](<../../../../../../features/agents/agent-workspace.tsx#L367>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-cae66eb642550036"></a>
+<a id="s-8b3fe22874dfb702"></a>
 
 ## AgentWorkspace.newChat
 
-[features/agents/agent-workspace.tsx:415](<../../../../../../features/agents/agent-workspace.tsx#L415>) · FunctionDeclaration · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:373](<../../../../../../features/agents/agent-workspace.tsx#L373>) · FunctionDeclaration · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 Starts an ordinary chat without deleting the selected assignment's history.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1890,7 +1634,7 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [AgentWorkspace.perform](<agent-workspace.tsx.md#s-8a0d887dd8b0e42e>) — [features/agents/agent-workspace.tsx:423](<../../../../../../features/agents/agent-workspace.tsx#L423>)
+- [AgentWorkspace.perform](<agent-workspace.tsx.md#s-10902fd68c4a4709>) — [features/agents/agent-workspace.tsx:381](<../../../../../../features/agents/agent-workspace.tsx#L381>)
 
 **Called by (statically resolved):**
 
@@ -1898,28 +1642,28 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 6.
 
-- setSelected — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:417](<../../../../../../features/agents/agent-workspace.tsx#L417>)
-- setDraft — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:418](<../../../../../../features/agents/agent-workspace.tsx#L418>)
-- setError — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:419](<../../../../../../features/agents/agent-workspace.tsx#L419>)
-- setPanel — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:420](<../../../../../../features/agents/agent-workspace.tsx#L420>)
-- setLegacyMode — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:421](<../../../../../../features/agents/agent-workspace.tsx#L421>)
-- setInspected — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:422](<../../../../../../features/agents/agent-workspace.tsx#L422>)
+- setSelected — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:375](<../../../../../../features/agents/agent-workspace.tsx#L375>)
+- setDraft — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:376](<../../../../../../features/agents/agent-workspace.tsx#L376>)
+- setError — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:377](<../../../../../../features/agents/agent-workspace.tsx#L377>)
+- setPanel — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:378](<../../../../../../features/agents/agent-workspace.tsx#L378>)
+- setLegacyMode — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:379](<../../../../../../features/agents/agent-workspace.tsx#L379>)
+- setInspected — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:380](<../../../../../../features/agents/agent-workspace.tsx#L380>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-278e8b3d03084a6b"></a>
+<a id="s-1b37bc9e37304279"></a>
 
-## AgentWorkspace.newChat.&lt;anonymous@423:18&gt;
+## AgentWorkspace.newChat.&lt;anonymous@381:18&gt;
 
-[features/agents/agent-workspace.tsx:423](<../../../../../../features/agents/agent-workspace.tsx#L423>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:381](<../../../../../../features/agents/agent-workspace.tsx#L381>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.newChat](<agent-workspace.tsx.md#s-cae66eb642550036>).
+Lexical owner: [AgentWorkspace.newChat](<agent-workspace.tsx.md#s-8b3fe22874dfb702>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1937,24 +1681,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- gatewayChat.createChat — signature-only-candidate; [features/agents/agent-workspace.tsx:424](<../../../../../../features/agents/agent-workspace.tsx#L424>)
-- crypto.randomUUID — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:424](<../../../../../../features/agents/agent-workspace.tsx#L424>)
+- gatewayChat.createChat — signature-only-candidate; [features/agents/agent-workspace.tsx:382](<../../../../../../features/agents/agent-workspace.tsx#L382>)
+- crypto.randomUUID — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:382](<../../../../../../features/agents/agent-workspace.tsx#L382>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-1e214d78dd8094b7"></a>
+<a id="s-dd21900a4fee0da6"></a>
 
-## AgentWorkspace.&lt;anonymous@430:26&gt;
+## AgentWorkspace.&lt;anonymous@388:26&gt;
 
-[features/agents/agent-workspace.tsx:430](<../../../../../../features/agents/agent-workspace.tsx#L430>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:388](<../../../../../../features/agents/agent-workspace.tsx#L388>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1972,23 +1716,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setAdvanced — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:430](<../../../../../../features/agents/agent-workspace.tsx#L430>)
+- setAdvanced — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:388](<../../../../../../features/agents/agent-workspace.tsx#L388>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-fa03335f35248345"></a>
+<a id="s-f9587ff9b96da853"></a>
 
-## AgentWorkspace.&lt;anonymous@435:30&gt;
+## AgentWorkspace.&lt;anonymous@393:30&gt;
 
-[features/agents/agent-workspace.tsx:435](<../../../../../../features/agents/agent-workspace.tsx#L435>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:393](<../../../../../../features/agents/agent-workspace.tsx#L393>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2011,17 +1755,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-14fecba601604f3e"></a>
+<a id="s-f4336f67d48b517d"></a>
 
-## AgentWorkspace.&lt;anonymous@445:45&gt;
+## AgentWorkspace.&lt;anonymous@403:45&gt;
 
-[features/agents/agent-workspace.tsx:445](<../../../../../../features/agents/agent-workspace.tsx#L445>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:403](<../../../../../../features/agents/agent-workspace.tsx#L403>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2044,17 +1788,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-8daaa59a02c49466"></a>
+<a id="s-f477de482a9b86cd"></a>
 
-## AgentWorkspace.&lt;anonymous@503:23&gt;
+## AgentWorkspace.&lt;anonymous@452:23&gt;
 
-[features/agents/agent-workspace.tsx:503](<../../../../../../features/agents/agent-workspace.tsx#L503>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:452](<../../../../../../features/agents/agent-workspace.tsx#L452>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2072,23 +1816,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setAgentQuery — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:503](<../../../../../../features/agents/agent-workspace.tsx#L503>)
+- setAgentQuery — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:452](<../../../../../../features/agents/agent-workspace.tsx#L452>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-5d61aed789ebae89"></a>
+<a id="s-212afe2400fe2b67"></a>
 
-## AgentWorkspace.&lt;anonymous@512:15&gt;
+## AgentWorkspace.&lt;anonymous@461:15&gt;
 
-[features/agents/agent-workspace.tsx:512](<../../../../../../features/agents/agent-workspace.tsx#L512>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:461](<../../../../../../features/agents/agent-workspace.tsx#L461>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2106,23 +1850,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- rankedEntities.includes — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:514](<../../../../../../features/agents/agent-workspace.tsx#L514>)
+- rankedEntities.includes — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:463](<../../../../../../features/agents/agent-workspace.tsx#L463>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-c2097196ec834476"></a>
+<a id="s-e6c722a446ec71d8"></a>
 
-## AgentWorkspace.&lt;anonymous@516:19&gt;
+## AgentWorkspace.&lt;anonymous@465:19&gt;
 
-[features/agents/agent-workspace.tsx:516](<../../../../../../features/agents/agent-workspace.tsx#L516>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:465](<../../../../../../features/agents/agent-workspace.tsx#L465>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2141,24 +1885,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- rankedEntities.indexOf — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:519](<../../../../../../features/agents/agent-workspace.tsx#L519>)
-- rankedEntities.indexOf — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:520](<../../../../../../features/agents/agent-workspace.tsx#L520>)
+- rankedEntities.indexOf — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:468](<../../../../../../features/agents/agent-workspace.tsx#L468>)
+- rankedEntities.indexOf — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:469](<../../../../../../features/agents/agent-workspace.tsx#L469>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-1edb23eb3eebd2f8"></a>
+<a id="s-39bc5d733b3039e7"></a>
 
-## AgentWorkspace.&lt;anonymous@522:18&gt;
+## AgentWorkspace.&lt;anonymous@471:18&gt;
 
-[features/agents/agent-workspace.tsx:522](<../../../../../../features/agents/agent-workspace.tsx#L522>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:471](<../../../../../../features/agents/agent-workspace.tsx#L471>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2176,24 +1920,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- agentChat.agents.find — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:524](<../../../../../../features/agents/agent-workspace.tsx#L524>)
-- world?.chips.find — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:526](<../../../../../../features/agents/agent-workspace.tsx#L526>)
+- agentChat.agents.find — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:473](<../../../../../../features/agents/agent-workspace.tsx#L473>)
+- world?.chips.find — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:475](<../../../../../../features/agents/agent-workspace.tsx#L475>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-2b0a4f635956d222"></a>
+<a id="s-2a64519b7b9499f7"></a>
 
-## AgentWorkspace.&lt;anonymous@522:18&gt;.&lt;anonymous@524:41&gt;
+## AgentWorkspace.&lt;anonymous@471:18&gt;.&lt;anonymous@473:41&gt;
 
-[features/agents/agent-workspace.tsx:524](<../../../../../../features/agents/agent-workspace.tsx#L524>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:473](<../../../../../../features/agents/agent-workspace.tsx#L473>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@522:18&gt;](<agent-workspace.tsx.md#s-1edb23eb3eebd2f8>).
+Lexical owner: [AgentWorkspace.&lt;anonymous@471:18&gt;](<agent-workspace.tsx.md#s-39bc5d733b3039e7>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2216,17 +1960,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-a83dd4430517b6cc"></a>
+<a id="s-7cbcafe37c7992b8"></a>
 
-## AgentWorkspace.&lt;anonymous@522:18&gt;.&lt;anonymous@526:44&gt;
+## AgentWorkspace.&lt;anonymous@471:18&gt;.&lt;anonymous@475:44&gt;
 
-[features/agents/agent-workspace.tsx:526](<../../../../../../features/agents/agent-workspace.tsx#L526>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:475](<../../../../../../features/agents/agent-workspace.tsx#L475>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@522:18&gt;](<agent-workspace.tsx.md#s-1edb23eb3eebd2f8>).
+Lexical owner: [AgentWorkspace.&lt;anonymous@471:18&gt;](<agent-workspace.tsx.md#s-39bc5d733b3039e7>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2249,17 +1993,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-84c15b6a2a9c3be1"></a>
+<a id="s-2f690a9473a4b3d5"></a>
 
-## AgentWorkspace.&lt;anonymous@522:18&gt;.&lt;anonymous@534:30&gt;
+## AgentWorkspace.&lt;anonymous@471:18&gt;.&lt;anonymous@483:30&gt;
 
-[features/agents/agent-workspace.tsx:534](<../../../../../../features/agents/agent-workspace.tsx#L534>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:483](<../../../../../../features/agents/agent-workspace.tsx#L483>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@522:18&gt;](<agent-workspace.tsx.md#s-1edb23eb3eebd2f8>).
+Lexical owner: [AgentWorkspace.&lt;anonymous@471:18&gt;](<agent-workspace.tsx.md#s-39bc5d733b3039e7>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2269,7 +2013,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [AgentWorkspace.perform](<agent-workspace.tsx.md#s-8a0d887dd8b0e42e>) — [features/agents/agent-workspace.tsx:535](<../../../../../../features/agents/agent-workspace.tsx#L535>)
+- [AgentWorkspace.perform](<agent-workspace.tsx.md#s-10902fd68c4a4709>) — [features/agents/agent-workspace.tsx:484](<../../../../../../features/agents/agent-workspace.tsx#L484>)
 
 **Called by (statically resolved):**
 
@@ -2282,17 +2026,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-6fbaaba76aee5b89"></a>
+<a id="s-bb20621498d566a9"></a>
 
-## AgentWorkspace.&lt;anonymous@522:18&gt;.&lt;anonymous@534:30&gt;.&lt;anonymous@535:36&gt;
+## AgentWorkspace.&lt;anonymous@471:18&gt;.&lt;anonymous@483:30&gt;.&lt;anonymous@484:36&gt;
 
-[features/agents/agent-workspace.tsx:535](<../../../../../../features/agents/agent-workspace.tsx#L535>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:484](<../../../../../../features/agents/agent-workspace.tsx#L484>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@522:18&gt;.&lt;anonymous@534:30&gt;](<agent-workspace.tsx.md#s-84c15b6a2a9c3be1>).
+Lexical owner: [AgentWorkspace.&lt;anonymous@471:18&gt;.&lt;anonymous@483:30&gt;](<agent-workspace.tsx.md#s-2f690a9473a4b3d5>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2310,24 +2054,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- agentChat.changeAgentAvatar — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:538](<../../../../../../features/agents/agent-workspace.tsx#L538>)
-- Error — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:540](<../../../../../../features/agents/agent-workspace.tsx#L540>)
+- agentChat.changeAgentAvatar — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:487](<../../../../../../features/agents/agent-workspace.tsx#L487>)
+- Error — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:489](<../../../../../../features/agents/agent-workspace.tsx#L489>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-b0013442203f2df9"></a>
+<a id="s-84d6b4ac21042862"></a>
 
-## AgentWorkspace.&lt;anonymous@522:18&gt;.&lt;anonymous@550:30&gt;
+## AgentWorkspace.&lt;anonymous@471:18&gt;.&lt;anonymous@499:30&gt;
 
-[features/agents/agent-workspace.tsx:550](<../../../../../../features/agents/agent-workspace.tsx#L550>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:499](<../../../../../../features/agents/agent-workspace.tsx#L499>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@522:18&gt;](<agent-workspace.tsx.md#s-1edb23eb3eebd2f8>).
+Lexical owner: [AgentWorkspace.&lt;anonymous@471:18&gt;](<agent-workspace.tsx.md#s-39bc5d733b3039e7>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2337,7 +2081,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [AgentWorkspace.open](<agent-workspace.tsx.md#s-925e3962589ec50b>) — [features/agents/agent-workspace.tsx:550](<../../../../../../features/agents/agent-workspace.tsx#L550>)
+- [AgentWorkspace.open](<agent-workspace.tsx.md#s-8a0d887dd8b0e42e>) — [features/agents/agent-workspace.tsx:499](<../../../../../../features/agents/agent-workspace.tsx#L499>)
 
 **Called by (statically resolved):**
 
@@ -2350,17 +2094,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-847046be32b99810"></a>
+<a id="s-f5b87ef5f98780de"></a>
 
-## AgentWorkspace.&lt;anonymous@522:18&gt;.&lt;anonymous@566:30&gt;
+## AgentWorkspace.&lt;anonymous@471:18&gt;.&lt;anonymous@515:30&gt;
 
-[features/agents/agent-workspace.tsx:566](<../../../../../../features/agents/agent-workspace.tsx#L566>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:515](<../../../../../../features/agents/agent-workspace.tsx#L515>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@522:18&gt;](<agent-workspace.tsx.md#s-1edb23eb3eebd2f8>).
+Lexical owner: [AgentWorkspace.&lt;anonymous@471:18&gt;](<agent-workspace.tsx.md#s-39bc5d733b3039e7>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2370,7 +2114,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [AgentWorkspace.deleteAgent](<agent-workspace.tsx.md#s-6a45ab670a828049>) — [features/agents/agent-workspace.tsx:567](<../../../../../../features/agents/agent-workspace.tsx#L567>)
+- [AgentWorkspace.deleteAgent](<agent-workspace.tsx.md#s-6cc8c803df866a51>) — [features/agents/agent-workspace.tsx:516](<../../../../../../features/agents/agent-workspace.tsx#L516>)
 
 **Called by (statically resolved):**
 
@@ -2383,17 +2127,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-b86507c42abdf9de"></a>
+<a id="s-4eb764179ffe8de7"></a>
 
-## AgentWorkspace.&lt;anonymous@579:31&gt;
+## AgentWorkspace.&lt;anonymous@528:31&gt;
 
-[features/agents/agent-workspace.tsx:579](<../../../../../../features/agents/agent-workspace.tsx#L579>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:528](<../../../../../../features/agents/agent-workspace.tsx#L528>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2411,23 +2155,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- rankedEntities.includes — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:580](<../../../../../../features/agents/agent-workspace.tsx#L580>)
+- rankedEntities.includes — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:529](<../../../../../../features/agents/agent-workspace.tsx#L529>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-9fe79de7b21ac576"></a>
+<a id="s-1144919c3a843a18"></a>
 
-## AgentWorkspace.&lt;anonymous@596:23&gt;
+## AgentWorkspace.&lt;anonymous@545:23&gt;
 
-[features/agents/agent-workspace.tsx:596](<../../../../../../features/agents/agent-workspace.tsx#L596>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:545](<../../../../../../features/agents/agent-workspace.tsx#L545>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2445,23 +2189,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setQuery — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:596](<../../../../../../features/agents/agent-workspace.tsx#L596>)
+- setQuery — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:545](<../../../../../../features/agents/agent-workspace.tsx#L545>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-3df783d616b43435"></a>
+<a id="s-63a6c77e3851ae54"></a>
 
-## AgentWorkspace.&lt;anonymous@599:21&gt;
+## AgentWorkspace.&lt;anonymous@548:21&gt;
 
-[features/agents/agent-workspace.tsx:599](<../../../../../../features/agents/agent-workspace.tsx#L599>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:548](<../../../../../../features/agents/agent-workspace.tsx#L548>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2479,25 +2223,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 3.
 
-- c.title.toLowerCase().includes — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:599](<../../../../../../features/agents/agent-workspace.tsx#L599>)
-- c.title.toLowerCase — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:599](<../../../../../../features/agents/agent-workspace.tsx#L599>)
-- query.toLowerCase — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:599](<../../../../../../features/agents/agent-workspace.tsx#L599>)
+- c.title.toLowerCase().includes — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:548](<../../../../../../features/agents/agent-workspace.tsx#L548>)
+- c.title.toLowerCase — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:548](<../../../../../../features/agents/agent-workspace.tsx#L548>)
+- query.toLowerCase — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:548](<../../../../../../features/agents/agent-workspace.tsx#L548>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-0979eb2a0cc17933"></a>
+<a id="s-c0c656e8c602aed4"></a>
 
-## AgentWorkspace.&lt;anonymous@600:18&gt;
+## AgentWorkspace.&lt;anonymous@549:18&gt;
 
-[features/agents/agent-workspace.tsx:600](<../../../../../../features/agents/agent-workspace.tsx#L600>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:549](<../../../../../../features/agents/agent-workspace.tsx#L549>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2515,24 +2259,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- new Date(c.updatedAt).toLocaleString — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:631](<../../../../../../features/agents/agent-workspace.tsx#L631>)
-- Date — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:631](<../../../../../../features/agents/agent-workspace.tsx#L631>)
+- new Date(c.updatedAt).toLocaleString — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:580](<../../../../../../features/agents/agent-workspace.tsx#L580>)
+- Date — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:580](<../../../../../../features/agents/agent-workspace.tsx#L580>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-58b36c7a40744f71"></a>
+<a id="s-4ac766c213b0092d"></a>
 
-## AgentWorkspace.&lt;anonymous@600:18&gt;.&lt;anonymous@604:32&gt;
+## AgentWorkspace.&lt;anonymous@549:18&gt;.&lt;anonymous@553:32&gt;
 
-[features/agents/agent-workspace.tsx:604](<../../../../../../features/agents/agent-workspace.tsx#L604>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:553](<../../../../../../features/agents/agent-workspace.tsx#L553>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@600:18&gt;](<agent-workspace.tsx.md#s-0979eb2a0cc17933>).
+Lexical owner: [AgentWorkspace.&lt;anonymous@549:18&gt;](<agent-workspace.tsx.md#s-c0c656e8c602aed4>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2550,24 +2294,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- event.preventDefault — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:605](<../../../../../../features/agents/agent-workspace.tsx#L605>)
-- setMenu — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:607](<../../../../../../features/agents/agent-workspace.tsx#L607>)
+- event.preventDefault — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:554](<../../../../../../features/agents/agent-workspace.tsx#L554>)
+- setMenu — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:556](<../../../../../../features/agents/agent-workspace.tsx#L556>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-f9ec8bb4b29591fd"></a>
+<a id="s-67db6f17d6d9c69c"></a>
 
-## AgentWorkspace.&lt;anonymous@600:18&gt;.&lt;anonymous@619:28&gt;
+## AgentWorkspace.&lt;anonymous@549:18&gt;.&lt;anonymous@568:28&gt;
 
-[features/agents/agent-workspace.tsx:619](<../../../../../../features/agents/agent-workspace.tsx#L619>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:568](<../../../../../../features/agents/agent-workspace.tsx#L568>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@600:18&gt;](<agent-workspace.tsx.md#s-0979eb2a0cc17933>).
+Lexical owner: [AgentWorkspace.&lt;anonymous@549:18&gt;](<agent-workspace.tsx.md#s-c0c656e8c602aed4>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2585,26 +2329,26 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 4.
 
-- setSelected — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:620](<../../../../../../features/agents/agent-workspace.tsx#L620>)
-- setInspected — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:621](<../../../../../../features/agents/agent-workspace.tsx#L621>)
-- setLegacyMode — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:623](<../../../../../../features/agents/agent-workspace.tsx#L623>)
-- (legacy ? agentChat : gatewayChat).selectChat — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:624](<../../../../../../features/agents/agent-workspace.tsx#L624>)
+- setSelected — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:569](<../../../../../../features/agents/agent-workspace.tsx#L569>)
+- setInspected — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:570](<../../../../../../features/agents/agent-workspace.tsx#L570>)
+- setLegacyMode — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:572](<../../../../../../features/agents/agent-workspace.tsx#L572>)
+- (legacy ? agentChat : gatewayChat).selectChat — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:573](<../../../../../../features/agents/agent-workspace.tsx#L573>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-2dd27905dd2fc54f"></a>
+<a id="s-bff031aad5615ddb"></a>
 
-## AgentWorkspace.&lt;anonymous@600:18&gt;.&lt;anonymous@643:31&gt;
+## AgentWorkspace.&lt;anonymous@549:18&gt;.&lt;anonymous@592:31&gt;
 
-[features/agents/agent-workspace.tsx:643](<../../../../../../features/agents/agent-workspace.tsx#L643>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:592](<../../../../../../features/agents/agent-workspace.tsx#L592>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@600:18&gt;](<agent-workspace.tsx.md#s-0979eb2a0cc17933>).
+Lexical owner: [AgentWorkspace.&lt;anonymous@549:18&gt;](<agent-workspace.tsx.md#s-c0c656e8c602aed4>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2614,7 +2358,7 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [AgentWorkspace.perform](<agent-workspace.tsx.md#s-8a0d887dd8b0e42e>) — [features/agents/agent-workspace.tsx:645](<../../../../../../features/agents/agent-workspace.tsx#L645>)
+- [AgentWorkspace.perform](<agent-workspace.tsx.md#s-10902fd68c4a4709>) — [features/agents/agent-workspace.tsx:594](<../../../../../../features/agents/agent-workspace.tsx#L594>)
 
 **Called by (statically resolved):**
 
@@ -2622,23 +2366,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- event.preventDefault — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:644](<../../../../../../features/agents/agent-workspace.tsx#L644>)
+- event.preventDefault — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:593](<../../../../../../features/agents/agent-workspace.tsx#L593>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-3578489dc2df0e38"></a>
+<a id="s-b9301e3f9154903e"></a>
 
-## AgentWorkspace.&lt;anonymous@600:18&gt;.&lt;anonymous@643:31&gt;.&lt;anonymous@645:36&gt;
+## AgentWorkspace.&lt;anonymous@549:18&gt;.&lt;anonymous@592:31&gt;.&lt;anonymous@594:36&gt;
 
-[features/agents/agent-workspace.tsx:645](<../../../../../../features/agents/agent-workspace.tsx#L645>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:594](<../../../../../../features/agents/agent-workspace.tsx#L594>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@600:18&gt;.&lt;anonymous@643:31&gt;](<agent-workspace.tsx.md#s-2dd27905dd2fc54f>).
+Lexical owner: [AgentWorkspace.&lt;anonymous@549:18&gt;.&lt;anonymous@592:31&gt;](<agent-workspace.tsx.md#s-bff031aad5615ddb>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2656,26 +2400,26 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 4.
 
-- gatewayChat.rename — signature-only-candidate; [features/agents/agent-workspace.tsx:647](<../../../../../../features/agents/agent-workspace.tsx#L647>)
-- renameTitle.trim — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:647](<../../../../../../features/agents/agent-workspace.tsx#L647>)
-- Error — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:649](<../../../../../../features/agents/agent-workspace.tsx#L649>)
-- setRenaming — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:650](<../../../../../../features/agents/agent-workspace.tsx#L650>)
+- gatewayChat.rename — signature-only-candidate; [features/agents/agent-workspace.tsx:596](<../../../../../../features/agents/agent-workspace.tsx#L596>)
+- renameTitle.trim — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:596](<../../../../../../features/agents/agent-workspace.tsx#L596>)
+- Error — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:598](<../../../../../../features/agents/agent-workspace.tsx#L598>)
+- setRenaming — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:599](<../../../../../../features/agents/agent-workspace.tsx#L599>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-fabbf40239ffaa7a"></a>
+<a id="s-0506098fa8bd546a"></a>
 
-## AgentWorkspace.&lt;anonymous@600:18&gt;.&lt;anonymous@660:33&gt;
+## AgentWorkspace.&lt;anonymous@549:18&gt;.&lt;anonymous@609:33&gt;
 
-[features/agents/agent-workspace.tsx:660](<../../../../../../features/agents/agent-workspace.tsx#L660>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:609](<../../../../../../features/agents/agent-workspace.tsx#L609>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@600:18&gt;](<agent-workspace.tsx.md#s-0979eb2a0cc17933>).
+Lexical owner: [AgentWorkspace.&lt;anonymous@549:18&gt;](<agent-workspace.tsx.md#s-c0c656e8c602aed4>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2693,23 +2437,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setRenameTitle — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:660](<../../../../../../features/agents/agent-workspace.tsx#L660>)
+- setRenameTitle — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:609](<../../../../../../features/agents/agent-workspace.tsx#L609>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-6d46c0dc1f2e951d"></a>
+<a id="s-13fb376cd191ee59"></a>
 
-## AgentWorkspace.&lt;anonymous@600:18&gt;.&lt;anonymous@661:34&gt;
+## AgentWorkspace.&lt;anonymous@549:18&gt;.&lt;anonymous@610:34&gt;
 
-[features/agents/agent-workspace.tsx:661](<../../../../../../features/agents/agent-workspace.tsx#L661>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:610](<../../../../../../features/agents/agent-workspace.tsx#L610>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@600:18&gt;](<agent-workspace.tsx.md#s-0979eb2a0cc17933>).
+Lexical owner: [AgentWorkspace.&lt;anonymous@549:18&gt;](<agent-workspace.tsx.md#s-c0c656e8c602aed4>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2727,23 +2471,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setRenaming — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:662](<../../../../../../features/agents/agent-workspace.tsx#L662>)
+- setRenaming — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:611](<../../../../../../features/agents/agent-workspace.tsx#L611>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-32a93df84bc87e37"></a>
+<a id="s-71f48002a24734a1"></a>
 
-## AgentWorkspace.&lt;anonymous@600:18&gt;.&lt;anonymous@666:52&gt;
+## AgentWorkspace.&lt;anonymous@549:18&gt;.&lt;anonymous@615:52&gt;
 
-[features/agents/agent-workspace.tsx:666](<../../../../../../features/agents/agent-workspace.tsx#L666>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:615](<../../../../../../features/agents/agent-workspace.tsx#L615>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@600:18&gt;](<agent-workspace.tsx.md#s-0979eb2a0cc17933>).
+Lexical owner: [AgentWorkspace.&lt;anonymous@549:18&gt;](<agent-workspace.tsx.md#s-c0c656e8c602aed4>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2761,23 +2505,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setRenaming — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:666](<../../../../../../features/agents/agent-workspace.tsx#L666>)
+- setRenaming — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:615](<../../../../../../features/agents/agent-workspace.tsx#L615>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-73513cce5db77d67"></a>
+<a id="s-2668d92127931c02"></a>
 
-## AgentWorkspace.&lt;anonymous@600:18&gt;.&lt;anonymous@674:28&gt;
+## AgentWorkspace.&lt;anonymous@549:18&gt;.&lt;anonymous@623:28&gt;
 
-[features/agents/agent-workspace.tsx:674](<../../../../../../features/agents/agent-workspace.tsx#L674>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:623](<../../../../../../features/agents/agent-workspace.tsx#L623>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@600:18&gt;](<agent-workspace.tsx.md#s-0979eb2a0cc17933>).
+Lexical owner: [AgentWorkspace.&lt;anonymous@549:18&gt;](<agent-workspace.tsx.md#s-c0c656e8c602aed4>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2795,24 +2539,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- event.currentTarget.getBoundingClientRect — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:675](<../../../../../../features/agents/agent-workspace.tsx#L675>)
-- setMenu — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:676](<../../../../../../features/agents/agent-workspace.tsx#L676>)
+- event.currentTarget.getBoundingClientRect — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:624](<../../../../../../features/agents/agent-workspace.tsx#L624>)
+- setMenu — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:625](<../../../../../../features/agents/agent-workspace.tsx#L625>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-6e375369b3a03db1"></a>
+<a id="s-4a0337c5d6a4537f"></a>
 
-## AgentWorkspace.&lt;anonymous@600:18&gt;.&lt;anonymous@691:28&gt;
+## AgentWorkspace.&lt;anonymous@549:18&gt;.&lt;anonymous@640:28&gt;
 
-[features/agents/agent-workspace.tsx:691](<../../../../../../features/agents/agent-workspace.tsx#L691>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:640](<../../../../../../features/agents/agent-workspace.tsx#L640>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@600:18&gt;](<agent-workspace.tsx.md#s-0979eb2a0cc17933>).
+Lexical owner: [AgentWorkspace.&lt;anonymous@549:18&gt;](<agent-workspace.tsx.md#s-c0c656e8c602aed4>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2822,7 +2566,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [AgentWorkspace.deleteChat](<agent-workspace.tsx.md#s-65b1ea4ee51bc479>) — [features/agents/agent-workspace.tsx:691](<../../../../../../features/agents/agent-workspace.tsx#L691>)
+- [AgentWorkspace.deleteChat](<agent-workspace.tsx.md#s-bc14e954e4f5cb57>) — [features/agents/agent-workspace.tsx:640](<../../../../../../features/agents/agent-workspace.tsx#L640>)
 
 **Called by (statically resolved):**
 
@@ -2835,17 +2579,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-ac11fd9049b39073"></a>
+<a id="s-aae13ce1c3f49162"></a>
 
-## AgentWorkspace.&lt;anonymous@705:20&gt;
+## AgentWorkspace.&lt;anonymous@654:20&gt;
 
-[features/agents/agent-workspace.tsx:705](<../../../../../../features/agents/agent-workspace.tsx#L705>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:654](<../../../../../../features/agents/agent-workspace.tsx#L654>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2863,23 +2607,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setAdvanced — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:705](<../../../../../../features/agents/agent-workspace.tsx#L705>)
+- setAdvanced — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:654](<../../../../../../features/agents/agent-workspace.tsx#L654>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-82b2ccd07c0fbcf1"></a>
+<a id="s-eab5c1e67f125f99"></a>
 
-## AgentWorkspace.&lt;anonymous@724:31&gt;
+## AgentWorkspace.&lt;anonymous@673:31&gt;
 
-[features/agents/agent-workspace.tsx:724](<../../../../../../features/agents/agent-workspace.tsx#L724>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:673](<../../../../../../features/agents/agent-workspace.tsx#L673>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -2902,9 +2646,114 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-9dac18ae3ebc48ce"></a>
+<a id="s-3698c85e55937e7b"></a>
 
-## AgentWorkspace.&lt;anonymous@727:24&gt;
+## AgentWorkspace.&lt;anonymous@676:24&gt;
+
+[features/agents/agent-workspace.tsx:676](<../../../../../../features/agents/agent-workspace.tsx#L676>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| (none) | — | source syntax | — |
+
+Returns: void (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+- [AgentWorkspace.changeSidebar](<agent-workspace.tsx.md#s-9145f592c38b2c3c>) — [features/agents/agent-workspace.tsx:676](<../../../../../../features/agents/agent-workspace.tsx#L676>)
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-9677261a5507895a"></a>
+
+## AgentWorkspace.&lt;anonymous@677:20&gt;
+
+[features/agents/agent-workspace.tsx:677](<../../../../../../features/agents/agent-workspace.tsx#L677>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| event | any | compiler-inferred | required |
+
+Returns: void (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+- [AgentWorkspace.changeSidebar](<agent-workspace.tsx.md#s-9145f592c38b2c3c>) — [features/agents/agent-workspace.tsx:684](<../../../../../../features/agents/agent-workspace.tsx#L684>)
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 4.
+
+- &#91;"ArrowLeft", "ArrowRight", "Home", "End"&#93;.includes — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:678](<../../../../../../features/agents/agent-workspace.tsx#L678>)
+- event.preventDefault — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:679](<../../../../../../features/agents/agent-workspace.tsx#L679>)
+- gateway.current ?.querySelector(".gateway-sidebar") ?.getBoundingClientRect — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:681](<../../../../../../features/agents/agent-workspace.tsx#L681>)
+- gateway.current ?.querySelector — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:681](<../../../../../../features/agents/agent-workspace.tsx#L681>)
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-ab6efc8608520fbc"></a>
+
+## AgentWorkspace.&lt;anonymous@712:26&gt;
+
+[features/agents/agent-workspace.tsx:712](<../../../../../../features/agents/agent-workspace.tsx#L712>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| (none) | — | source syntax | — |
+
+Returns: void (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 2.
+
+- setLegacyMode — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:713](<../../../../../../features/agents/agent-workspace.tsx#L713>)
+- setSelected — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:714](<../../../../../../features/agents/agent-workspace.tsx#L714>)
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-18d3de531792b8fa"></a>
+
+## AgentWorkspace.&lt;anonymous@727:17&gt;
 
 [features/agents/agent-workspace.tsx:727](<../../../../../../features/agents/agent-workspace.tsx#L727>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
@@ -2912,112 +2761,7 @@ No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: void (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [AgentWorkspace.changeSidebar](<agent-workspace.tsx.md#s-5c002e4f81cf849a>) — [features/agents/agent-workspace.tsx:727](<../../../../../../features/agents/agent-workspace.tsx#L727>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-376a82f2e2c93830"></a>
-
-## AgentWorkspace.&lt;anonymous@728:20&gt;
-
-[features/agents/agent-workspace.tsx:728](<../../../../../../features/agents/agent-workspace.tsx#L728>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| event | any | compiler-inferred | required |
-
-Returns: void (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [AgentWorkspace.changeSidebar](<agent-workspace.tsx.md#s-5c002e4f81cf849a>) — [features/agents/agent-workspace.tsx:735](<../../../../../../features/agents/agent-workspace.tsx#L735>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 4.
-
-- &#91;"ArrowLeft", "ArrowRight", "Home", "End"&#93;.includes — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:729](<../../../../../../features/agents/agent-workspace.tsx#L729>)
-- event.preventDefault — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:730](<../../../../../../features/agents/agent-workspace.tsx#L730>)
-- gateway.current ?.querySelector(".gateway-sidebar") ?.getBoundingClientRect — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:732](<../../../../../../features/agents/agent-workspace.tsx#L732>)
-- gateway.current ?.querySelector — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:732](<../../../../../../features/agents/agent-workspace.tsx#L732>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-6d23dbbd8e02707b"></a>
-
-## AgentWorkspace.&lt;anonymous@763:26&gt;
-
-[features/agents/agent-workspace.tsx:763](<../../../../../../features/agents/agent-workspace.tsx#L763>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: void (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 2.
-
-- setLegacyMode — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:764](<../../../../../../features/agents/agent-workspace.tsx#L764>)
-- setSelected — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:765](<../../../../../../features/agents/agent-workspace.tsx#L765>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-c61ba84495ab532f"></a>
-
-## AgentWorkspace.&lt;anonymous@778:17&gt;
-
-[features/agents/agent-workspace.tsx:778](<../../../../../../features/agents/agent-workspace.tsx#L778>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3040,17 +2784,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-36a81ea81b1c3b6c"></a>
+<a id="s-4719ec20fcd52f4d"></a>
 
-## AgentWorkspace.&lt;anonymous@781:22&gt;
+## AgentWorkspace.&lt;anonymous@730:22&gt;
 
-[features/agents/agent-workspace.tsx:781](<../../../../../../features/agents/agent-workspace.tsx#L781>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:730](<../../../../../../features/agents/agent-workspace.tsx#L730>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3068,23 +2812,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setInspected — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:781](<../../../../../../features/agents/agent-workspace.tsx#L781>)
+- setInspected — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:730](<../../../../../../features/agents/agent-workspace.tsx#L730>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-81cf5005834c449a"></a>
+<a id="s-d1ef0a6df951236a"></a>
 
-## AgentWorkspace.&lt;anonymous@782:22&gt;
+## AgentWorkspace.&lt;anonymous@731:22&gt;
 
-[features/agents/agent-workspace.tsx:782](<../../../../../../features/agents/agent-workspace.tsx#L782>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:731](<../../../../../../features/agents/agent-workspace.tsx#L731>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3094,7 +2838,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [AgentWorkspace.deleteAssignedChat](<agent-workspace.tsx.md#s-c8dacb368ba0d363>) — [features/agents/agent-workspace.tsx:782](<../../../../../../features/agents/agent-workspace.tsx#L782>)
+- [AgentWorkspace.deleteAssignedChat](<agent-workspace.tsx.md#s-4e99604bc5f82fb1>) — [features/agents/agent-workspace.tsx:731](<../../../../../../features/agents/agent-workspace.tsx#L731>)
 
 **Called by (statically resolved):**
 
@@ -3107,17 +2851,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-0846a9d0b00702e7"></a>
+<a id="s-b2a86b10f40f2560"></a>
 
-## AgentWorkspace.&lt;anonymous@783:23&gt;
+## AgentWorkspace.&lt;anonymous@732:23&gt;
 
-[features/agents/agent-workspace.tsx:783](<../../../../../../features/agents/agent-workspace.tsx#L783>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:732](<../../../../../../features/agents/agent-workspace.tsx#L732>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3135,26 +2879,26 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 4.
 
-- setSelected — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:786](<../../../../../../features/agents/agent-workspace.tsx#L786>)
-- setLegacyMode — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:787](<../../../../../../features/agents/agent-workspace.tsx#L787>)
-- setDraft — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:788](<../../../../../../features/agents/agent-workspace.tsx#L788>)
-- setInspected — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:789](<../../../../../../features/agents/agent-workspace.tsx#L789>)
+- setSelected — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:735](<../../../../../../features/agents/agent-workspace.tsx#L735>)
+- setLegacyMode — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:736](<../../../../../../features/agents/agent-workspace.tsx#L736>)
+- setDraft — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:737](<../../../../../../features/agents/agent-workspace.tsx#L737>)
+- setInspected — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:738](<../../../../../../features/agents/agent-workspace.tsx#L738>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-63585c54969217b8"></a>
+<a id="s-5b0fff2554e23071"></a>
 
-## AgentWorkspace.&lt;anonymous@791:26&gt;
+## AgentWorkspace.&lt;anonymous@740:26&gt;
 
-[features/agents/agent-workspace.tsx:791](<../../../../../../features/agents/agent-workspace.tsx#L791>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:740](<../../../../../../features/agents/agent-workspace.tsx#L740>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3172,15 +2916,149 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- props.onWorkbench — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:792](<../../../../../../features/agents/agent-workspace.tsx#L792>)
+- props.onWorkbench — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:741](<../../../../../../features/agents/agent-workspace.tsx#L741>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-9feee4c4c692a568"></a>
+<a id="s-61c623d7d218c54a"></a>
 
-## AgentWorkspace.&lt;anonymous@803:30&gt;
+## AgentWorkspace.&lt;anonymous@752:30&gt;
+
+[features/agents/agent-workspace.tsx:752](<../../../../../../features/agents/agent-workspace.tsx#L752>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| (none) | — | source syntax | — |
+
+Returns: any (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 1.
+
+- setSelected — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:752](<../../../../../../features/agents/agent-workspace.tsx#L752>)
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-f806eed66fefa6f8"></a>
+
+## AgentWorkspace.&lt;anonymous@757:24&gt;
+
+[features/agents/agent-workspace.tsx:757](<../../../../../../features/agents/agent-workspace.tsx#L757>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| (none) | — | source syntax | — |
+
+Returns: any (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+- [AgentWorkspace.deleteAssignedChat](<agent-workspace.tsx.md#s-4e99604bc5f82fb1>) — [features/agents/agent-workspace.tsx:757](<../../../../../../features/agents/agent-workspace.tsx#L757>)
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-3563cd78813a6d82"></a>
+
+## AgentWorkspace.&lt;anonymous@768:24&gt;
+
+[features/agents/agent-workspace.tsx:768](<../../../../../../features/agents/agent-workspace.tsx#L768>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| (none) | — | source syntax | — |
+
+Returns: any (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+- [AgentWorkspace.perform](<agent-workspace.tsx.md#s-10902fd68c4a4709>) — [features/agents/agent-workspace.tsx:769](<../../../../../../features/agents/agent-workspace.tsx#L769>)
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-965a38a973098f57"></a>
+
+## AgentWorkspace.&lt;anonymous@768:24&gt;.&lt;anonymous@769:30&gt;
+
+[features/agents/agent-workspace.tsx:769](<../../../../../../features/agents/agent-workspace.tsx#L769>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [AgentWorkspace.&lt;anonymous@768:24&gt;](<agent-workspace.tsx.md#s-3563cd78813a6d82>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| (none) | — | source syntax | — |
+
+Returns: any (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 1.
+
+- props.onWorkbench — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:770](<../../../../../../features/agents/agent-workspace.tsx#L770>)
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-52a73c823194ec33"></a>
+
+## AgentWorkspace.&lt;anonymous@803:41&gt;
 
 [features/agents/agent-workspace.tsx:803](<../../../../../../features/agents/agent-workspace.tsx#L803>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
@@ -3188,141 +3066,7 @@ No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 1.
-
-- setSelected — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:803](<../../../../../../features/agents/agent-workspace.tsx#L803>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-eab1ee7b63d45fa6"></a>
-
-## AgentWorkspace.&lt;anonymous@808:24&gt;
-
-[features/agents/agent-workspace.tsx:808](<../../../../../../features/agents/agent-workspace.tsx#L808>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [AgentWorkspace.deleteAssignedChat](<agent-workspace.tsx.md#s-c8dacb368ba0d363>) — [features/agents/agent-workspace.tsx:808](<../../../../../../features/agents/agent-workspace.tsx#L808>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-e5073d923a8bff8f"></a>
-
-## AgentWorkspace.&lt;anonymous@819:24&gt;
-
-[features/agents/agent-workspace.tsx:819](<../../../../../../features/agents/agent-workspace.tsx#L819>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [AgentWorkspace.perform](<agent-workspace.tsx.md#s-8a0d887dd8b0e42e>) — [features/agents/agent-workspace.tsx:820](<../../../../../../features/agents/agent-workspace.tsx#L820>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-a36f7fd2d8a65a16"></a>
-
-## AgentWorkspace.&lt;anonymous@819:24&gt;.&lt;anonymous@820:30&gt;
-
-[features/agents/agent-workspace.tsx:820](<../../../../../../features/agents/agent-workspace.tsx#L820>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [AgentWorkspace.&lt;anonymous@819:24&gt;](<agent-workspace.tsx.md#s-e5073d923a8bff8f>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 1.
-
-- props.onWorkbench — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:821](<../../../../../../features/agents/agent-workspace.tsx#L821>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-b8717a8f1744e26a"></a>
-
-## AgentWorkspace.&lt;anonymous@854:41&gt;
-
-[features/agents/agent-workspace.tsx:854](<../../../../../../features/agents/agent-workspace.tsx#L854>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3340,23 +3084,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- m.references.map — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:881](<../../../../../../features/agents/agent-workspace.tsx#L881>)
+- m.references.map — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:830](<../../../../../../features/agents/agent-workspace.tsx#L830>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-025c3661fa9ab15f"></a>
+<a id="s-df4b518a76034c4a"></a>
 
-## AgentWorkspace.&lt;anonymous@854:41&gt;.&lt;anonymous@868:32&gt;
+## AgentWorkspace.&lt;anonymous@803:41&gt;.&lt;anonymous@817:32&gt;
 
-[features/agents/agent-workspace.tsx:868](<../../../../../../features/agents/agent-workspace.tsx#L868>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:817](<../../../../../../features/agents/agent-workspace.tsx#L817>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@854:41&gt;](<agent-workspace.tsx.md#s-b8717a8f1744e26a>).
+Lexical owner: [AgentWorkspace.&lt;anonymous@803:41&gt;](<agent-workspace.tsx.md#s-52a73c823194ec33>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3374,24 +3118,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- navigator.clipboard .writeText(m.content) .catch — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:869](<../../../../../../features/agents/agent-workspace.tsx#L869>)
-- navigator.clipboard .writeText — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:869](<../../../../../../features/agents/agent-workspace.tsx#L869>)
+- navigator.clipboard .writeText(m.content) .catch — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:818](<../../../../../../features/agents/agent-workspace.tsx#L818>)
+- navigator.clipboard .writeText — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:818](<../../../../../../features/agents/agent-workspace.tsx#L818>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-e93aa8cfe576edc3"></a>
+<a id="s-13920dcc1dd21afe"></a>
 
-## AgentWorkspace.&lt;anonymous@854:41&gt;.&lt;anonymous@868:32&gt;.&lt;anonymous@871:34&gt;
+## AgentWorkspace.&lt;anonymous@803:41&gt;.&lt;anonymous@817:32&gt;.&lt;anonymous@820:34&gt;
 
-[features/agents/agent-workspace.tsx:871](<../../../../../../features/agents/agent-workspace.tsx#L871>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:820](<../../../../../../features/agents/agent-workspace.tsx#L820>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@854:41&gt;.&lt;anonymous@868:32&gt;](<agent-workspace.tsx.md#s-025c3661fa9ab15f>).
+Lexical owner: [AgentWorkspace.&lt;anonymous@803:41&gt;.&lt;anonymous@817:32&gt;](<agent-workspace.tsx.md#s-df4b518a76034c4a>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3409,23 +3153,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setError — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:871](<../../../../../../features/agents/agent-workspace.tsx#L871>)
+- setError — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:820](<../../../../../../features/agents/agent-workspace.tsx#L820>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-f975a699840c55fd"></a>
+<a id="s-13d54d2134561c99"></a>
 
-## AgentWorkspace.&lt;anonymous@854:41&gt;.&lt;anonymous@881:43&gt;
+## AgentWorkspace.&lt;anonymous@803:41&gt;.&lt;anonymous@830:43&gt;
 
-[features/agents/agent-workspace.tsx:881](<../../../../../../features/agents/agent-workspace.tsx#L881>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:830](<../../../../../../features/agents/agent-workspace.tsx#L830>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@854:41&gt;](<agent-workspace.tsx.md#s-b8717a8f1744e26a>).
+Lexical owner: [AgentWorkspace.&lt;anonymous@803:41&gt;](<agent-workspace.tsx.md#s-52a73c823194ec33>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3443,23 +3187,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- r.headingPath.join — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:883](<../../../../../../features/agents/agent-workspace.tsx#L883>)
+- r.headingPath.join — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:832](<../../../../../../features/agents/agent-workspace.tsx#L832>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-f38a14a14c9f3a0a"></a>
+<a id="s-2c66352d8b606679"></a>
 
-## AgentWorkspace.&lt;anonymous@903:33&gt;
+## AgentWorkspace.&lt;anonymous@852:33&gt;
 
-[features/agents/agent-workspace.tsx:903](<../../../../../../features/agents/agent-workspace.tsx#L903>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:852](<../../../../../../features/agents/agent-workspace.tsx#L852>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3475,41 +3219,6 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 2.
-
-- task.executionIds.join — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:932](<../../../../../../features/agents/agent-workspace.tsx#L932>)
-- task.pendingRequests?.map — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:935](<../../../../../../features/agents/agent-workspace.tsx#L935>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-d6a7dd1bb0b5e42f"></a>
-
-## AgentWorkspace.&lt;anonymous@903:33&gt;.&lt;anonymous@935:52&gt;
-
-[features/agents/agent-workspace.tsx:935](<../../../../../../features/agents/agent-workspace.tsx#L935>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [AgentWorkspace.&lt;anonymous@903:33&gt;](<agent-workspace.tsx.md#s-f38a14a14c9f3a0a>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| request | any | compiler-inferred | required |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
 Unresolved / external call sites: 0.
 
 
@@ -3517,252 +3226,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-e89277a36bca65b1"></a>
+<a id="s-ed9bd305936ae00a"></a>
 
-## AgentWorkspace.&lt;anonymous@903:33&gt;.&lt;anonymous@935:52&gt;.&lt;anonymous@949:44&gt;
+## AgentWorkspace.&lt;anonymous@889:30&gt;
 
-[features/agents/agent-workspace.tsx:949](<../../../../../../features/agents/agent-workspace.tsx#L949>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [AgentWorkspace.&lt;anonymous@903:33&gt;.&lt;anonymous@935:52&gt;](<agent-workspace.tsx.md#s-d6a7dd1bb0b5e42f>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [AgentWorkspace.decideGatewayRequest](<agent-workspace.tsx.md#s-1eaf5d6d20dec7c5>) — [features/agents/agent-workspace.tsx:950](<../../../../../../features/agents/agent-workspace.tsx#L950>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-43aae5c7d72acbf2"></a>
-
-## AgentWorkspace.&lt;anonymous@903:33&gt;.&lt;anonymous@935:52&gt;.&lt;anonymous@959:44&gt;
-
-[features/agents/agent-workspace.tsx:959](<../../../../../../features/agents/agent-workspace.tsx#L959>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:889](<../../../../../../features/agents/agent-workspace.tsx#L889>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@903:33&gt;.&lt;anonymous@935:52&gt;](<agent-workspace.tsx.md#s-d6a7dd1bb0b5e42f>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [AgentWorkspace.decideGatewayRequest](<agent-workspace.tsx.md#s-1eaf5d6d20dec7c5>) — [features/agents/agent-workspace.tsx:960](<../../../../../../features/agents/agent-workspace.tsx#L960>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-ede7426a10694272"></a>
-
-## AgentWorkspace.&lt;anonymous@986:25&gt;
-
-[features/agents/agent-workspace.tsx:986](<../../../../../../features/agents/agent-workspace.tsx#L986>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| r | any | compiler-inferred | required |
-
-Returns: boolean (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-8bd0f77a18bf0cdf"></a>
-
-## AgentWorkspace.&lt;anonymous@987:22&gt;
-
-[features/agents/agent-workspace.tsx:987](<../../../../../../features/agents/agent-workspace.tsx#L987>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| r | any | compiler-inferred | required |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 1.
-
-- &#91;true, false&#93;.map — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:992](<../../../../../../features/agents/agent-workspace.tsx#L992>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-1df285cfd2f4766f"></a>
-
-## AgentWorkspace.&lt;anonymous@987:22&gt;.&lt;anonymous@992:40&gt;
-
-[features/agents/agent-workspace.tsx:992](<../../../../../../features/agents/agent-workspace.tsx#L992>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [AgentWorkspace.&lt;anonymous@987:22&gt;](<agent-workspace.tsx.md#s-8bd0f77a18bf0cdf>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| approved | any | compiler-inferred | required |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 1.
-
-- String — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:994](<../../../../../../features/agents/agent-workspace.tsx#L994>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-5d2d43c63ecd3b57"></a>
-
-## AgentWorkspace.&lt;anonymous@987:22&gt;.&lt;anonymous@992:40&gt;.&lt;anonymous@996:34&gt;
-
-[features/agents/agent-workspace.tsx:996](<../../../../../../features/agents/agent-workspace.tsx#L996>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [AgentWorkspace.&lt;anonymous@987:22&gt;.&lt;anonymous@992:40&gt;](<agent-workspace.tsx.md#s-1df285cfd2f4766f>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [AgentWorkspace.perform](<agent-workspace.tsx.md#s-8a0d887dd8b0e42e>) — [features/agents/agent-workspace.tsx:997](<../../../../../../features/agents/agent-workspace.tsx#L997>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-a06f987c37b038ff"></a>
-
-## AgentWorkspace.&lt;anonymous@987:22&gt;.&lt;anonymous@992:40&gt;.&lt;anonymous@996:34&gt;.&lt;anonymous@997:40&gt;
-
-[features/agents/agent-workspace.tsx:997](<../../../../../../features/agents/agent-workspace.tsx#L997>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [AgentWorkspace.&lt;anonymous@987:22&gt;.&lt;anonymous@992:40&gt;.&lt;anonymous@996:34&gt;](<agent-workspace.tsx.md#s-5d2d43c63ecd3b57>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 2.
-
-- api!.decideEntityAgentRequest — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:999](<../../../../../../features/agents/agent-workspace.tsx#L999>)
-- setSelected — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1006](<../../../../../../features/agents/agent-workspace.tsx#L1006>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-32a1f67053e8ec1d"></a>
-
-## AgentWorkspace.&lt;anonymous@1022:30&gt;
-
-[features/agents/agent-workspace.tsx:1022](<../../../../../../features/agents/agent-workspace.tsx#L1022>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3780,23 +3254,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setPanel — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1022](<../../../../../../features/agents/agent-workspace.tsx#L1022>)
+- setPanel — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:889](<../../../../../../features/agents/agent-workspace.tsx#L889>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-c901e538c3e1b150"></a>
+<a id="s-c6b8ed0d185ecbfe"></a>
 
-## AgentWorkspace.&lt;anonymous@1029:45&gt;
+## AgentWorkspace.&lt;anonymous@896:45&gt;
 
-[features/agents/agent-workspace.tsx:1029](<../../../../../../features/agents/agent-workspace.tsx#L1029>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:896](<../../../../../../features/agents/agent-workspace.tsx#L896>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3819,17 +3293,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-31b408dd289181fc"></a>
+<a id="s-5a892a4293e68ec2"></a>
 
-## AgentWorkspace.&lt;anonymous@1029:45&gt;.&lt;anonymous@1033:36&gt;
+## AgentWorkspace.&lt;anonymous@896:45&gt;.&lt;anonymous@900:36&gt;
 
-[features/agents/agent-workspace.tsx:1033](<../../../../../../features/agents/agent-workspace.tsx#L1033>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:900](<../../../../../../features/agents/agent-workspace.tsx#L900>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@1029:45&gt;](<agent-workspace.tsx.md#s-c901e538c3e1b150>).
+Lexical owner: [AgentWorkspace.&lt;anonymous@896:45&gt;](<agent-workspace.tsx.md#s-c6b8ed0d185ecbfe>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3839,7 +3313,7 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [AgentWorkspace.open](<agent-workspace.tsx.md#s-925e3962589ec50b>) — [features/agents/agent-workspace.tsx:1037](<../../../../../../features/agents/agent-workspace.tsx#L1037>)
+- [AgentWorkspace.open](<agent-workspace.tsx.md#s-8a0d887dd8b0e42e>) — [features/agents/agent-workspace.tsx:904](<../../../../../../features/agents/agent-workspace.tsx#L904>)
 
 **Called by (statically resolved):**
 
@@ -3847,25 +3321,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 3.
 
-- assignments.find — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1034](<../../../../../../features/agents/agent-workspace.tsx#L1034>)
-- setPanel — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1039](<../../../../../../features/agents/agent-workspace.tsx#L1039>)
-- props.onSettings — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1040](<../../../../../../features/agents/agent-workspace.tsx#L1040>)
+- assignments.find — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:901](<../../../../../../features/agents/agent-workspace.tsx#L901>)
+- setPanel — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:906](<../../../../../../features/agents/agent-workspace.tsx#L906>)
+- props.onSettings — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:907](<../../../../../../features/agents/agent-workspace.tsx#L907>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-7e59bdb2c48376c2"></a>
+<a id="s-95cccb77a569d2b3"></a>
 
-## AgentWorkspace.&lt;anonymous@1029:45&gt;.&lt;anonymous@1033:36&gt;.&lt;anonymous@1035:31&gt;
+## AgentWorkspace.&lt;anonymous@896:45&gt;.&lt;anonymous@900:36&gt;.&lt;anonymous@902:31&gt;
 
-[features/agents/agent-workspace.tsx:1035](<../../../../../../features/agents/agent-workspace.tsx#L1035>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:902](<../../../../../../features/agents/agent-workspace.tsx#L902>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@1029:45&gt;.&lt;anonymous@1033:36&gt;](<agent-workspace.tsx.md#s-31b408dd289181fc>).
+Lexical owner: [AgentWorkspace.&lt;anonymous@896:45&gt;.&lt;anonymous@900:36&gt;](<agent-workspace.tsx.md#s-5a892a4293e68ec2>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3888,17 +3362,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-86f259f9da3274f7"></a>
+<a id="s-92c7941802f86d9f"></a>
 
-## AgentWorkspace.&lt;anonymous@1047:40&gt;
+## AgentWorkspace.&lt;anonymous@914:40&gt;
 
-[features/agents/agent-workspace.tsx:1047](<../../../../../../features/agents/agent-workspace.tsx#L1047>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:914](<../../../../../../features/agents/agent-workspace.tsx#L914>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3916,56 +3390,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setAdding — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1047](<../../../../../../features/agents/agent-workspace.tsx#L1047>)
+- setAdding — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:914](<../../../../../../features/agents/agent-workspace.tsx#L914>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-9524710765bf2d08"></a>
+<a id="s-93e216119d8e0976"></a>
 
-## AgentWorkspace.&lt;anonymous@1055:54&gt;
+## AgentWorkspace.&lt;anonymous@932:27&gt;
 
-[features/agents/agent-workspace.tsx:1055](<../../../../../../features/agents/agent-workspace.tsx#L1055>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| e | any | compiler-inferred | required |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-da5cf6e436a4ecde"></a>
-
-## AgentWorkspace.&lt;anonymous@1085:27&gt;
-
-[features/agents/agent-workspace.tsx:1085](<../../../../../../features/agents/agent-workspace.tsx#L1085>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:932](<../../../../../../features/agents/agent-workspace.tsx#L932>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -3975,7 +3416,7 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [AgentWorkspace.send](<agent-workspace.tsx.md#s-2ec973fd6a5f24a9>) — [features/agents/agent-workspace.tsx:1087](<../../../../../../features/agents/agent-workspace.tsx#L1087>)
+- [AgentWorkspace.send](<agent-workspace.tsx.md#s-f8725a259daf2960>) — [features/agents/agent-workspace.tsx:934](<../../../../../../features/agents/agent-workspace.tsx#L934>)
 
 **Called by (statically resolved):**
 
@@ -3983,23 +3424,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- e.preventDefault — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1086](<../../../../../../features/agents/agent-workspace.tsx#L1086>)
+- e.preventDefault — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:933](<../../../../../../features/agents/agent-workspace.tsx#L933>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-b446583be10cbd39"></a>
+<a id="s-b0e3a9a57916d286"></a>
 
-## AgentWorkspace.&lt;anonymous@1095:29&gt;
+## AgentWorkspace.&lt;anonymous@942:29&gt;
 
-[features/agents/agent-workspace.tsx:1095](<../../../../../../features/agents/agent-workspace.tsx#L1095>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:942](<../../../../../../features/agents/agent-workspace.tsx#L942>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -4017,24 +3458,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- setDraft — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1097](<../../../../../../features/agents/agent-workspace.tsx#L1097>)
-- chat.setDraft — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1098](<../../../../../../features/agents/agent-workspace.tsx#L1098>)
+- setDraft — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:944](<../../../../../../features/agents/agent-workspace.tsx#L944>)
+- chat.setDraft — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:945](<../../../../../../features/agents/agent-workspace.tsx#L945>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-3280e41d20613c34"></a>
+<a id="s-02f1d81918a25ac8"></a>
 
-## AgentWorkspace.&lt;anonymous@1100:30&gt;
+## AgentWorkspace.&lt;anonymous@947:30&gt;
 
-[features/agents/agent-workspace.tsx:1100](<../../../../../../features/agents/agent-workspace.tsx#L1100>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:947](<../../../../../../features/agents/agent-workspace.tsx#L947>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -4044,7 +3485,7 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [AgentWorkspace.send](<agent-workspace.tsx.md#s-2ec973fd6a5f24a9>) — [features/agents/agent-workspace.tsx:1112](<../../../../../../features/agents/agent-workspace.tsx#L1112>)
+- [AgentWorkspace.send](<agent-workspace.tsx.md#s-f8725a259daf2960>) — [features/agents/agent-workspace.tsx:959](<../../../../../../features/agents/agent-workspace.tsx#L959>)
 
 **Called by (statically resolved):**
 
@@ -4052,24 +3493,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- e.preventDefault — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1106](<../../../../../../features/agents/agent-workspace.tsx#L1106>)
-- value.trim — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1109](<../../../../../../features/agents/agent-workspace.tsx#L1109>)
+- e.preventDefault — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:953](<../../../../../../features/agents/agent-workspace.tsx#L953>)
+- value.trim — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:956](<../../../../../../features/agents/agent-workspace.tsx#L956>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-7b76b963e9825cb0"></a>
+<a id="s-39623825c387afba"></a>
 
-## AgentWorkspace.&lt;anonymous@1122:30&gt;
+## AgentWorkspace.&lt;anonymous@969:30&gt;
 
-[features/agents/agent-workspace.tsx:1122](<../../../../../../features/agents/agent-workspace.tsx#L1122>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:969](<../../../../../../features/agents/agent-workspace.tsx#L969>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -4087,23 +3528,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setAdding — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1122](<../../../../../../features/agents/agent-workspace.tsx#L1122>)
+- setAdding — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:969](<../../../../../../features/agents/agent-workspace.tsx#L969>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-9aba46958dff89e7"></a>
+<a id="s-ffb863861e29216b"></a>
 
-## AgentWorkspace.&lt;anonymous@1126:55&gt;
+## AgentWorkspace.&lt;anonymous@973:46&gt;
 
-[features/agents/agent-workspace.tsx:1126](<../../../../../../features/agents/agent-workspace.tsx#L1126>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:973](<../../../../../../features/agents/agent-workspace.tsx#L973>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -4121,24 +3562,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- kind&#91;0&#93;.toUpperCase — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1135](<../../../../../../features/agents/agent-workspace.tsx#L1135>)
-- kind.slice — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1135](<../../../../../../features/agents/agent-workspace.tsx#L1135>)
+- kind&#91;0&#93;.toUpperCase — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:982](<../../../../../../features/agents/agent-workspace.tsx#L982>)
+- kind.slice — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:982](<../../../../../../features/agents/agent-workspace.tsx#L982>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-ffc8dd0624685c82"></a>
+<a id="s-d07853f23b484ab8"></a>
 
-## AgentWorkspace.&lt;anonymous@1126:55&gt;.&lt;anonymous@1132:32&gt;
+## AgentWorkspace.&lt;anonymous@973:46&gt;.&lt;anonymous@979:32&gt;
 
-[features/agents/agent-workspace.tsx:1132](<../../../../../../features/agents/agent-workspace.tsx#L1132>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:979](<../../../../../../features/agents/agent-workspace.tsx#L979>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace.&lt;anonymous@1126:55&gt;](<agent-workspace.tsx.md#s-9aba46958dff89e7>).
+Lexical owner: [AgentWorkspace.&lt;anonymous@973:46&gt;](<agent-workspace.tsx.md#s-ffb863861e29216b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -4156,23 +3597,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setPanel — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1132](<../../../../../../features/agents/agent-workspace.tsx#L1132>)
+- setPanel — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:979](<../../../../../../features/agents/agent-workspace.tsx#L979>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-79d7862c3dc11837"></a>
+<a id="s-9e005a436d9ee708"></a>
 
-## AgentWorkspace.&lt;anonymous@1160:51&gt;
+## AgentWorkspace.&lt;anonymous@1007:51&gt;
 
-[features/agents/agent-workspace.tsx:1160](<../../../../../../features/agents/agent-workspace.tsx#L1160>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:1007](<../../../../../../features/agents/agent-workspace.tsx#L1007>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -4190,23 +3631,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setAdding — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1160](<../../../../../../features/agents/agent-workspace.tsx#L1160>)
+- setAdding — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1007](<../../../../../../features/agents/agent-workspace.tsx#L1007>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-206f07837359bcea"></a>
+<a id="s-04078b5d0906b221"></a>
 
-## AgentWorkspace.&lt;anonymous@1177:24&gt;
+## AgentWorkspace.&lt;anonymous@1024:24&gt;
 
-[features/agents/agent-workspace.tsx:1177](<../../../../../../features/agents/agent-workspace.tsx#L1177>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:1024](<../../../../../../features/agents/agent-workspace.tsx#L1024>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -4224,25 +3665,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 3.
 
-- setRenaming — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1178](<../../../../../../features/agents/agent-workspace.tsx#L1178>)
-- setRenameTitle — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1179](<../../../../../../features/agents/agent-workspace.tsx#L1179>)
-- setMenu — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1180](<../../../../../../features/agents/agent-workspace.tsx#L1180>)
+- setRenaming — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1025](<../../../../../../features/agents/agent-workspace.tsx#L1025>)
+- setRenameTitle — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1026](<../../../../../../features/agents/agent-workspace.tsx#L1026>)
+- setMenu — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1027](<../../../../../../features/agents/agent-workspace.tsx#L1027>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-b79676de28b1913b"></a>
+<a id="s-83dfb519e8ebfddf"></a>
 
-## AgentWorkspace.&lt;anonymous@1187:24&gt;
+## AgentWorkspace.&lt;anonymous@1034:24&gt;
 
-[features/agents/agent-workspace.tsx:1187](<../../../../../../features/agents/agent-workspace.tsx#L1187>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:1034](<../../../../../../features/agents/agent-workspace.tsx#L1034>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-370d4fa7b9e322b3>).
+Lexical owner: [AgentWorkspace](<agent-workspace.tsx.md#s-8f9158359b7a94cc>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -4252,7 +3693,7 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [AgentWorkspace.deleteChat](<agent-workspace.tsx.md#s-65b1ea4ee51bc479>) — [features/agents/agent-workspace.tsx:1190](<../../../../../../features/agents/agent-workspace.tsx#L1190>)
+- [AgentWorkspace.deleteChat](<agent-workspace.tsx.md#s-bc14e954e4f5cb57>) — [features/agents/agent-workspace.tsx:1037](<../../../../../../features/agents/agent-workspace.tsx#L1037>)
 
 **Called by (statically resolved):**
 
@@ -4260,17 +3701,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- setMenu — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1189](<../../../../../../features/agents/agent-workspace.tsx#L1189>)
+- setMenu — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1036](<../../../../../../features/agents/agent-workspace.tsx#L1036>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-db67c7bff0bd4bbf"></a>
+<a id="s-71bc713175675859"></a>
 
 ## AgentInspection
 
-[features/agents/agent-workspace.tsx:1204](<../../../../../../features/agents/agent-workspace.tsx#L1204>) · FunctionDeclaration · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:1051](<../../../../../../features/agents/agent-workspace.tsx#L1051>) · FunctionDeclaration · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 Shows worker details and preserved transcripts; new requests always return through Gateway dispatch.
 
@@ -4292,28 +3733,27 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 4.
+Unresolved / external call sites: 3.
 
-- useRef — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1219](<../../../../../../features/agents/agent-workspace.tsx#L1219>)
-- useEffect — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1220](<../../../../../../features/agents/agent-workspace.tsx#L1220>)
-- state.context.engines.map — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1249](<../../../../../../features/agents/agent-workspace.tsx#L1249>)
-- state.session.messages.map — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1263](<../../../../../../features/agents/agent-workspace.tsx#L1263>)
+- useRef — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1066](<../../../../../../features/agents/agent-workspace.tsx#L1066>)
+- useEffect — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1067](<../../../../../../features/agents/agent-workspace.tsx#L1067>)
+- state.session.messages.map — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1104](<../../../../../../features/agents/agent-workspace.tsx#L1104>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-e380d8f65b7e3cb6"></a>
+<a id="s-bc8e049324a4ec5e"></a>
 
-## AgentInspection.&lt;anonymous@1214:12&gt;
+## AgentInspection.&lt;anonymous@1061:12&gt;
 
-[features/agents/agent-workspace.tsx:1214](<../../../../../../features/agents/agent-workspace.tsx#L1214>) · FunctionType · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:1061](<../../../../../../features/agents/agent-workspace.tsx#L1061>) · FunctionType · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentInspection](<agent-workspace.tsx.md#s-db67c7bff0bd4bbf>).
+Lexical owner: [AgentInspection](<agent-workspace.tsx.md#s-71bc713175675859>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -4336,17 +3776,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-72694ff3f47cd967"></a>
+<a id="s-6cf24539882e5a8c"></a>
 
-## AgentInspection.&lt;anonymous@1215:13&gt;
+## AgentInspection.&lt;anonymous@1062:13&gt;
 
-[features/agents/agent-workspace.tsx:1215](<../../../../../../features/agents/agent-workspace.tsx#L1215>) · FunctionType · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:1062](<../../../../../../features/agents/agent-workspace.tsx#L1062>) · FunctionType · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentInspection](<agent-workspace.tsx.md#s-db67c7bff0bd4bbf>).
+Lexical owner: [AgentInspection](<agent-workspace.tsx.md#s-71bc713175675859>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -4369,17 +3809,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-8c42cc3142d64f11"></a>
+<a id="s-0e094a945c413be0"></a>
 
-## AgentInspection.&lt;anonymous@1216:12&gt;
+## AgentInspection.&lt;anonymous@1063:12&gt;
 
-[features/agents/agent-workspace.tsx:1216](<../../../../../../features/agents/agent-workspace.tsx#L1216>) · FunctionType · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:1063](<../../../../../../features/agents/agent-workspace.tsx#L1063>) · FunctionType · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentInspection](<agent-workspace.tsx.md#s-db67c7bff0bd4bbf>).
+Lexical owner: [AgentInspection](<agent-workspace.tsx.md#s-71bc713175675859>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -4402,17 +3842,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-b1252cd4f49002e3"></a>
+<a id="s-73e84f7d6c9fd0bc"></a>
 
-## AgentInspection.&lt;anonymous@1217:16&gt;
+## AgentInspection.&lt;anonymous@1064:16&gt;
 
-[features/agents/agent-workspace.tsx:1217](<../../../../../../features/agents/agent-workspace.tsx#L1217>) · FunctionType · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:1064](<../../../../../../features/agents/agent-workspace.tsx#L1064>) · FunctionType · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentInspection](<agent-workspace.tsx.md#s-db67c7bff0bd4bbf>).
+Lexical owner: [AgentInspection](<agent-workspace.tsx.md#s-71bc713175675859>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -4435,17 +3875,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-d0733e19ec9c8c79"></a>
+<a id="s-4c8edb940f4f90e9"></a>
 
-## AgentInspection.&lt;anonymous@1220:13&gt;
+## AgentInspection.&lt;anonymous@1067:13&gt;
 
-[features/agents/agent-workspace.tsx:1220](<../../../../../../features/agents/agent-workspace.tsx#L1220>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:1067](<../../../../../../features/agents/agent-workspace.tsx#L1067>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentInspection](<agent-workspace.tsx.md#s-db67c7bff0bd4bbf>).
+Lexical owner: [AgentInspection](<agent-workspace.tsx.md#s-71bc713175675859>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -4463,23 +3903,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- dialog.current?.showModal — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1222](<../../../../../../features/agents/agent-workspace.tsx#L1222>)
+- dialog.current?.showModal — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1069](<../../../../../../features/agents/agent-workspace.tsx#L1069>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-0a23cbcaf7c4e3eb"></a>
+<a id="s-5598c3c2fffbfc49"></a>
 
-## AgentInspection.&lt;anonymous@1220:13&gt;.&lt;anonymous@1223:12&gt;
+## AgentInspection.&lt;anonymous@1067:13&gt;.&lt;anonymous@1070:12&gt;
 
-[features/agents/agent-workspace.tsx:1223](<../../../../../../features/agents/agent-workspace.tsx#L1223>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:1070](<../../../../../../features/agents/agent-workspace.tsx#L1070>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentInspection.&lt;anonymous@1220:13&gt;](<agent-workspace.tsx.md#s-d0733e19ec9c8c79>).
+Lexical owner: [AgentInspection.&lt;anonymous@1067:13&gt;](<agent-workspace.tsx.md#s-4c8edb940f4f90e9>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -4497,24 +3937,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- dialog.current?.close — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1224](<../../../../../../features/agents/agent-workspace.tsx#L1224>)
-- previous.focus — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1226](<../../../../../../features/agents/agent-workspace.tsx#L1226>)
+- dialog.current?.close — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1071](<../../../../../../features/agents/agent-workspace.tsx#L1071>)
+- previous.focus — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1073](<../../../../../../features/agents/agent-workspace.tsx#L1073>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-a2991bad4e10197f"></a>
+<a id="s-6c7c55907be71a62"></a>
 
-## AgentInspection.&lt;anonymous@1234:17&gt;
+## AgentInspection.&lt;anonymous@1081:17&gt;
 
-[features/agents/agent-workspace.tsx:1234](<../../../../../../features/agents/agent-workspace.tsx#L1234>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:1081](<../../../../../../features/agents/agent-workspace.tsx#L1081>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentInspection](<agent-workspace.tsx.md#s-db67c7bff0bd4bbf>).
+Lexical owner: [AgentInspection](<agent-workspace.tsx.md#s-71bc713175675859>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -4532,57 +3972,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- event.preventDefault — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1235](<../../../../../../features/agents/agent-workspace.tsx#L1235>)
-- onClose — declaration-without-runtime-body; [features/agents/agent-workspace.tsx:1236](<../../../../../../features/agents/agent-workspace.tsx#L1236>)
+- event.preventDefault — external-or-dynamic-dispatch; [features/agents/agent-workspace.tsx:1082](<../../../../../../features/agents/agent-workspace.tsx#L1082>)
+- onClose — declaration-without-runtime-body; [features/agents/agent-workspace.tsx:1083](<../../../../../../features/agents/agent-workspace.tsx#L1083>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-ddc64b0638d1141c"></a>
+<a id="s-34e2fd92c1625efa"></a>
 
-## AgentInspection.&lt;anonymous@1249:34&gt;
+## AgentInspection.&lt;anonymous@1104:37&gt;
 
-[features/agents/agent-workspace.tsx:1249](<../../../../../../features/agents/agent-workspace.tsx#L1249>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [AgentInspection](<agent-workspace.tsx.md#s-db67c7bff0bd4bbf>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| engine | any | compiler-inferred | required |
-
-Returns: any (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-ce27d53e4aecff71"></a>
-
-## AgentInspection.&lt;anonymous@1263:37&gt;
-
-[features/agents/agent-workspace.tsx:1263](<../../../../../../features/agents/agent-workspace.tsx#L1263>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
+[features/agents/agent-workspace.tsx:1104](<../../../../../../features/agents/agent-workspace.tsx#L1104>) · ArrowFunction · production · [Agent workspace and construction (Portal)](<../../../../modules/portal-agents.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [AgentInspection](<agent-workspace.tsx.md#s-db67c7bff0bd4bbf>).
+Lexical owner: [AgentInspection](<agent-workspace.tsx.md#s-71bc713175675859>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |

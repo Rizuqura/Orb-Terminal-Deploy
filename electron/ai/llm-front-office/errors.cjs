@@ -6,8 +6,7 @@ const messages = {
   MODEL_TIMEOUT: "The total experiment deadline was reached.",
   REMOTE_TIMEOUT:
     "The provider timed out. Retry explicitly or adjust the deadline.",
-  AUTH_REQUIRED:
-    "Configure the selected provider or local gateway credential in Settings.",
+  AUTH_REQUIRED: "Configure the selected provider credential in Settings.",
   AUTH_INVALID:
     "The provider rejected authentication. Check the key and account access.",
   AUTH_STORAGE_UNAVAILABLE: "OS-backed credential storage is unavailable.",
@@ -28,7 +27,7 @@ const messages = {
     "Could not save the local experiment. Check vault access and disk space.",
   REMOTE_SERVER_ERROR:
     "The provider reported a server error; bounded attempts were exhausted or partial output prevented retry.",
-  PROVIDER_OFFLINE: "Cannot connect to the provider or local gateway.",
+  PROVIDER_OFFLINE: "Cannot connect to the selected provider.",
 };
 /** Never copy an arbitrary error message/body/header into a trace, export or renderer. */
 function publicError(error) {

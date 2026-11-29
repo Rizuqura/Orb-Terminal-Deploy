@@ -12,27 +12,27 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 - [BaselineTrace](<front-office.ts.md#s-443e5faa2a971bcd>) (TypeAliasDeclaration)
 - [MetadataSource](<front-office.ts.md#s-4792acdf12c0d2be>) (TypeAliasDeclaration)
 - [ExperimentConfig](<front-office.ts.md#s-264ca6a16295a13e>) (TypeAliasDeclaration)
-- [ReliabilityEvidence](<front-office.ts.md#s-f3847a52cccc1b67>) (TypeAliasDeclaration)
-- [ModelProfile](<front-office.ts.md#s-9f2b629462b9b9c6>) (TypeAliasDeclaration)
-- [ExperimentConversation](<front-office.ts.md#s-f05e251fa18e224e>) (TypeAliasDeclaration)
-- [FrontOfficeState](<front-office.ts.md#s-920373899ff254f3>) (TypeAliasDeclaration)
-- [ExperimentEvent](<front-office.ts.md#s-422aa0234ddd0c7a>) (TypeAliasDeclaration)
-- [ExperimentResult](<front-office.ts.md#s-81925523b516135a>) (TypeAliasDeclaration)
-- [ExperimentTask](<front-office.ts.md#s-0caa72f2546f1d25>) (TypeAliasDeclaration)
-- [NormalizedChatRequest](<front-office.ts.md#s-01141f50880128c3>) (TypeAliasDeclaration)
-- [TaskRequirements](<front-office.ts.md#s-3d0bc99da1818f6c>) (TypeAliasDeclaration)
-- [BudgetDecision](<front-office.ts.md#s-7363ae216c65f36a>) (TypeAliasDeclaration)
-- [RoutingCandidate](<front-office.ts.md#s-242d0d960b29ae79>) (TypeAliasDeclaration)
-- [RoutingPlan](<front-office.ts.md#s-a51a2ba3b22d89b0>) (TypeAliasDeclaration)
-- [LLMResponse](<front-office.ts.md#s-da7580f3b672f305>) (TypeAliasDeclaration)
-- [LLMRequest](<front-office.ts.md#s-eaf02be8eac249a4>) (TypeAliasDeclaration)
-- [LLMRequest.&lt;anonymous@298:13&gt;](<front-office.ts.md#s-d8f75cb9bab4214a>) (FunctionType)
-- [LLMRequest.&lt;anonymous@310:15&gt;](<front-office.ts.md#s-63b7def1d6d8d5f0>) (FunctionType)
-- [LLMRequest.&lt;anonymous@311:25&gt;](<front-office.ts.md#s-8f346fde649ad985>) (FunctionType)
-- [LLMClient](<front-office.ts.md#s-d5238236b54f947c>) (InterfaceDeclaration)
-- [LLMClient.complete](<front-office.ts.md#s-888681107fb53008>) (MethodSignature)
-- [RequestStageName](<front-office.ts.md#s-ee77e7034d6490ec>) (TypeAliasDeclaration)
-- [RequestStage](<front-office.ts.md#s-52a778d0fdf131d5>) (TypeAliasDeclaration)
+- [ReliabilityEvidence](<front-office.ts.md#s-a286a7d339b0eb1a>) (TypeAliasDeclaration)
+- [ModelProfile](<front-office.ts.md#s-fd4a75accf9b05fa>) (TypeAliasDeclaration)
+- [ExperimentConversation](<front-office.ts.md#s-6fcb3b0774017863>) (TypeAliasDeclaration)
+- [FrontOfficeState](<front-office.ts.md#s-8fb95c2bc55609e5>) (TypeAliasDeclaration)
+- [ExperimentEvent](<front-office.ts.md#s-d281d888d3bb2165>) (TypeAliasDeclaration)
+- [ExperimentResult](<front-office.ts.md#s-88c05cc12b7c2c0a>) (TypeAliasDeclaration)
+- [ExperimentTask](<front-office.ts.md#s-67972402de0554d9>) (TypeAliasDeclaration)
+- [NormalizedChatRequest](<front-office.ts.md#s-0caa72f2546f1d25>) (TypeAliasDeclaration)
+- [TaskRequirements](<front-office.ts.md#s-3dea6e0ffaab4765>) (TypeAliasDeclaration)
+- [BudgetDecision](<front-office.ts.md#s-8684fc34b622cdbe>) (TypeAliasDeclaration)
+- [RoutingCandidate](<front-office.ts.md#s-8df4cca70462c4e2>) (TypeAliasDeclaration)
+- [RoutingPlan](<front-office.ts.md#s-f4f6f0bcede67c8a>) (TypeAliasDeclaration)
+- [LLMResponse](<front-office.ts.md#s-1ff024739834355f>) (TypeAliasDeclaration)
+- [LLMRequest](<front-office.ts.md#s-e223afa5beb43db9>) (TypeAliasDeclaration)
+- [LLMRequest.&lt;anonymous@294:13&gt;](<front-office.ts.md#s-a9fcdd1dc78fc6f4>) (FunctionType)
+- [LLMRequest.&lt;anonymous@306:15&gt;](<front-office.ts.md#s-cb0e3825540d2e76>) (FunctionType)
+- [LLMRequest.&lt;anonymous@307:25&gt;](<front-office.ts.md#s-3fb64e5bc03c1b8b>) (FunctionType)
+- [LLMClient](<front-office.ts.md#s-0ba703477555dcc0>) (InterfaceDeclaration)
+- [LLMClient.complete](<front-office.ts.md#s-82b48ffdaead7133>) (MethodSignature)
+- [RequestStageName](<front-office.ts.md#s-5d6ebd640b850747>) (TypeAliasDeclaration)
+- [RequestStage](<front-office.ts.md#s-eb240d59cdd8378d>) (TypeAliasDeclaration)
 
 <a id="s-e4b4a3f50946e6e8"></a>
 
@@ -214,11 +214,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-f3847a52cccc1b67"></a>
+<a id="s-a286a7d339b0eb1a"></a>
 
 ## ReliabilityEvidence
 
-[types/front-office.ts:125](<../../../../../types/front-office.ts#L125>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
+[types/front-office.ts:124](<../../../../../types/front-office.ts#L124>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -245,11 +245,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-9f2b629462b9b9c6"></a>
+<a id="s-fd4a75accf9b05fa"></a>
 
 ## ModelProfile
 
-[types/front-office.ts:136](<../../../../../types/front-office.ts#L136>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
+[types/front-office.ts:135](<../../../../../types/front-office.ts#L135>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -276,11 +276,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-f05e251fa18e224e"></a>
+<a id="s-6fcb3b0774017863"></a>
 
 ## ExperimentConversation
 
-[types/front-office.ts:162](<../../../../../types/front-office.ts#L162>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
+[types/front-office.ts:161](<../../../../../types/front-office.ts#L161>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -307,11 +307,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-920373899ff254f3"></a>
+<a id="s-8fb95c2bc55609e5"></a>
 
 ## FrontOfficeState
 
-[types/front-office.ts:179](<../../../../../types/front-office.ts#L179>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
+[types/front-office.ts:178](<../../../../../types/front-office.ts#L178>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -338,11 +338,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-422aa0234ddd0c7a"></a>
+<a id="s-d281d888d3bb2165"></a>
 
 ## ExperimentEvent
 
-[types/front-office.ts:191](<../../../../../types/front-office.ts#L191>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
+[types/front-office.ts:189](<../../../../../types/front-office.ts#L189>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -369,11 +369,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-81925523b516135a"></a>
+<a id="s-88c05cc12b7c2c0a"></a>
 
 ## ExperimentResult
 
-[types/front-office.ts:214](<../../../../../types/front-office.ts#L214>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
+[types/front-office.ts:212](<../../../../../types/front-office.ts#L212>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -400,11 +400,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-0caa72f2546f1d25"></a>
+<a id="s-67972402de0554d9"></a>
 
 ## ExperimentTask
 
-[types/front-office.ts:226](<../../../../../types/front-office.ts#L226>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
+[types/front-office.ts:224](<../../../../../types/front-office.ts#L224>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -431,11 +431,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-01141f50880128c3"></a>
+<a id="s-0caa72f2546f1d25"></a>
 
 ## NormalizedChatRequest
 
-[types/front-office.ts:228](<../../../../../types/front-office.ts#L228>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
+[types/front-office.ts:226](<../../../../../types/front-office.ts#L226>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -462,11 +462,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-3d0bc99da1818f6c"></a>
+<a id="s-3dea6e0ffaab4765"></a>
 
 ## TaskRequirements
 
-[types/front-office.ts:236](<../../../../../types/front-office.ts#L236>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
+[types/front-office.ts:233](<../../../../../types/front-office.ts#L233>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -493,11 +493,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-7363ae216c65f36a"></a>
+<a id="s-8684fc34b622cdbe"></a>
 
 ## BudgetDecision
 
-[types/front-office.ts:251](<../../../../../types/front-office.ts#L251>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
+[types/front-office.ts:247](<../../../../../types/front-office.ts#L247>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -524,11 +524,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-242d0d960b29ae79"></a>
+<a id="s-8df4cca70462c4e2"></a>
 
 ## RoutingCandidate
 
-[types/front-office.ts:263](<../../../../../types/front-office.ts#L263>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
+[types/front-office.ts:259](<../../../../../types/front-office.ts#L259>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -555,11 +555,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-a51a2ba3b22d89b0"></a>
+<a id="s-f4f6f0bcede67c8a"></a>
 
 ## RoutingPlan
 
-[types/front-office.ts:271](<../../../../../types/front-office.ts#L271>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
+[types/front-office.ts:267](<../../../../../types/front-office.ts#L267>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -586,11 +586,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-da7580f3b672f305"></a>
+<a id="s-1ff024739834355f"></a>
 
 ## LLMResponse
 
-[types/front-office.ts:281](<../../../../../types/front-office.ts#L281>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
+[types/front-office.ts:277](<../../../../../types/front-office.ts#L277>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -617,11 +617,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-eaf02be8eac249a4"></a>
+<a id="s-e223afa5beb43db9"></a>
 
 ## LLMRequest
 
-[types/front-office.ts:294](<../../../../../types/front-office.ts#L294>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
+[types/front-office.ts:290](<../../../../../types/front-office.ts#L290>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -648,17 +648,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-d8f75cb9bab4214a"></a>
+<a id="s-a9fcdd1dc78fc6f4"></a>
 
-## LLMRequest.&lt;anonymous@298:13&gt;
+## LLMRequest.&lt;anonymous@294:13&gt;
 
-[types/front-office.ts:298](<../../../../../types/front-office.ts#L298>) · FunctionType · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
+[types/front-office.ts:294](<../../../../../types/front-office.ts#L294>) · FunctionType · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [LLMRequest](<front-office.ts.md#s-eaf02be8eac249a4>).
+Lexical owner: [LLMRequest](<front-office.ts.md#s-e223afa5beb43db9>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -683,17 +683,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-63b7def1d6d8d5f0"></a>
+<a id="s-cb0e3825540d2e76"></a>
 
-## LLMRequest.&lt;anonymous@310:15&gt;
+## LLMRequest.&lt;anonymous@306:15&gt;
 
-[types/front-office.ts:310](<../../../../../types/front-office.ts#L310>) · FunctionType · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
+[types/front-office.ts:306](<../../../../../types/front-office.ts#L306>) · FunctionType · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [LLMRequest](<front-office.ts.md#s-eaf02be8eac249a4>).
+Lexical owner: [LLMRequest](<front-office.ts.md#s-e223afa5beb43db9>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -716,17 +716,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-8f346fde649ad985"></a>
+<a id="s-3fb64e5bc03c1b8b"></a>
 
-## LLMRequest.&lt;anonymous@311:25&gt;
+## LLMRequest.&lt;anonymous@307:25&gt;
 
-[types/front-office.ts:311](<../../../../../types/front-office.ts#L311>) · FunctionType · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
+[types/front-office.ts:307](<../../../../../types/front-office.ts#L307>) · FunctionType · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [LLMRequest](<front-office.ts.md#s-eaf02be8eac249a4>).
+Lexical owner: [LLMRequest](<front-office.ts.md#s-e223afa5beb43db9>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -749,11 +749,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-d5238236b54f947c"></a>
+<a id="s-0ba703477555dcc0"></a>
 
 ## LLMClient
 
-[types/front-office.ts:313](<../../../../../types/front-office.ts#L313>) · InterfaceDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
+[types/front-office.ts:309](<../../../../../types/front-office.ts#L309>) · InterfaceDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -780,17 +780,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-888681107fb53008"></a>
+<a id="s-82b48ffdaead7133"></a>
 
 ## LLMClient.complete
 
-[types/front-office.ts:314](<../../../../../types/front-office.ts#L314>) · MethodSignature · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
+[types/front-office.ts:310](<../../../../../types/front-office.ts#L310>) · MethodSignature · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [LLMClient](<front-office.ts.md#s-d5238236b54f947c>).
+Lexical owner: [LLMClient](<front-office.ts.md#s-0ba703477555dcc0>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -813,11 +813,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-ee77e7034d6490ec"></a>
+<a id="s-5d6ebd640b850747"></a>
 
 ## RequestStageName
 
-[types/front-office.ts:316](<../../../../../types/front-office.ts#L316>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
+[types/front-office.ts:312](<../../../../../types/front-office.ts#L312>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -844,11 +844,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-52a778d0fdf131d5"></a>
+<a id="s-eb240d59cdd8378d"></a>
 
 ## RequestStage
 
-[types/front-office.ts:329](<../../../../../types/front-office.ts#L329>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
+[types/front-office.ts:325](<../../../../../types/front-office.ts#L325>) · TypeAliasDeclaration · declaration · [Cross-boundary TypeScript contracts](<../../../modules/contracts.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 

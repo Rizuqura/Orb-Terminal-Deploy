@@ -68,7 +68,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 - [useChatRuntime.&lt;anonymous@297:13&gt;.&lt;anonymous@332:14&gt;](<use-chat-runtime.ts.md#s-1ce04e20514c170f>) — [features/chat/use-chat-runtime.ts:333](<../../../../../../features/chat/use-chat-runtime.ts#L333>)
 - [useChatRuntime.&lt;anonymous@402:5&gt;](<use-chat-runtime.ts.md#s-4b5d6c5479dcf66e>) — [features/chat/use-chat-runtime.ts:462](<../../../../../../features/chat/use-chat-runtime.ts#L462>)
 - [useChatRuntime.&lt;anonymous@402:5&gt;](<use-chat-runtime.ts.md#s-4b5d6c5479dcf66e>) — [features/chat/use-chat-runtime.ts:484](<../../../../../../features/chat/use-chat-runtime.ts#L484>)
-- [useChatRuntime.saveConstruction](<use-chat-runtime.ts.md#s-cbacc0c16758914c>) — [features/chat/use-chat-runtime.ts:1109](<../../../../../../features/chat/use-chat-runtime.ts#L1109>)
+- [useChatRuntime.saveConstruction](<use-chat-runtime.ts.md#s-10f692a014eeb127>) — [features/chat/use-chat-runtime.ts:1104](<../../../../../../features/chat/use-chat-runtime.ts#L1104>)
 
 Unresolved / external call sites: 1.
 
