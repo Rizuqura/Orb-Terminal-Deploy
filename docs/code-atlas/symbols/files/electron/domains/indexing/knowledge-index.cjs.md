@@ -67,12 +67,12 @@ Returns: { menus: {}; errors: {}; } (compiler-inferred). Implementation present.
 **Called by (statically resolved):**
 
 - [readRecord](<../knowledge/knowledge-source-access.cjs.md#s-9e369167fc59d0c0>) — [electron/domains/knowledge/knowledge-source-access.cjs:63](<../../../../../../../electron/domains/knowledge/knowledge-source-access.cjs#L63>)
-- [validateKnowledgeIndex](<../knowledge/knowledge-store.cjs.md#s-1a5da3a57f3f493c>) — [electron/domains/knowledge/knowledge-store.cjs:36](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L36>)
-- [&lt;anonymous@62:67&gt;](<../knowledge/knowledge-store.test.cjs.md#s-b9ca9bf54e21c548>) — [electron/domains/knowledge/knowledge-store.test.cjs:63](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L63>)
-- [&lt;anonymous@62:67&gt;](<../knowledge/knowledge-store.test.cjs.md#s-b9ca9bf54e21c548>) — [electron/domains/knowledge/knowledge-store.test.cjs:76](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L76>)
-- [&lt;anonymous@62:67&gt;](<../knowledge/knowledge-store.test.cjs.md#s-b9ca9bf54e21c548>) — [electron/domains/knowledge/knowledge-store.test.cjs:88](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L88>)
-- [&lt;anonymous@62:67&gt;](<../knowledge/knowledge-store.test.cjs.md#s-b9ca9bf54e21c548>) — [electron/domains/knowledge/knowledge-store.test.cjs:90](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L90>)
-- [&lt;anonymous@62:67&gt;](<../knowledge/knowledge-store.test.cjs.md#s-b9ca9bf54e21c548>) — [electron/domains/knowledge/knowledge-store.test.cjs:94](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L94>)
+- [validateKnowledgeIndex](<../knowledge/knowledge-store.cjs.md#s-82f2f84482bd8c4d>) — [electron/domains/knowledge/knowledge-store.cjs:38](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L38>)
+- [&lt;anonymous@63:67&gt;](<../knowledge/knowledge-store.test.cjs.md#s-c8328145e5bbfe1b>) — [electron/domains/knowledge/knowledge-store.test.cjs:64](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L64>)
+- [&lt;anonymous@63:67&gt;](<../knowledge/knowledge-store.test.cjs.md#s-c8328145e5bbfe1b>) — [electron/domains/knowledge/knowledge-store.test.cjs:77](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L77>)
+- [&lt;anonymous@63:67&gt;](<../knowledge/knowledge-store.test.cjs.md#s-c8328145e5bbfe1b>) — [electron/domains/knowledge/knowledge-store.test.cjs:89](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L89>)
+- [&lt;anonymous@63:67&gt;](<../knowledge/knowledge-store.test.cjs.md#s-c8328145e5bbfe1b>) — [electron/domains/knowledge/knowledge-store.test.cjs:91](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L91>)
+- [&lt;anonymous@63:67&gt;](<../knowledge/knowledge-store.test.cjs.md#s-c8328145e5bbfe1b>) — [electron/domains/knowledge/knowledge-store.test.cjs:95](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L95>)
 
 Unresolved / external call sites: 46.
 
@@ -88,11 +88,11 @@ Unresolved / external call sites: 46.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/domains/knowledge/knowledge-store.test.cjs:63](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L63>) — static-call-site; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:76](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L76>) — static-call-site; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:88](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L88>) — static-call-site; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:90](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L90>) — static-call-site; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:94](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L94>) — static-call-site; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:64](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L64>) — static-call-site; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:77](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L77>) — static-call-site; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:89](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L89>) — static-call-site; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:91](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L91>) — static-call-site; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:95](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L95>) — static-call-site; coverage not established.
 - [electron/domains/knowledge/knowledge-store.test.cjs:6](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L6>) — file-import-only; coverage not established.
 
 <a id="s-308cbd04960be915"></a>

@@ -8,24 +8,24 @@ The later [Entity domain implementation](ENTITY_DOMAIN_OOP.md) supplies metadata
 
 Baseline commit: `afe2f803b87fb87d0f5a921a6a3fd1247cb699f5`. Baseline suite: 531 tests discovered, 529 passed, two optional skips.
 
-Existing persistence combines Entity metadata and placement in `.wonnyy/worldview/entities/<id>.md` (schema version 1). Relationships are independent JSON files under `.wonnyy/worldview/connectors/`. The current application has one implicit WorldView per Universe, no persisted WorldView ID/revision/configuration file, and geometric `north/east/south/west` ports with directed/undirected relationship semantics.
+Existing persistence combines Entity metadata and placement in `.wonnyy/worldview/entities/<id>.md` (schema version 1). Relationships are independent JSON files under `.wonnyy/worldview/connectors/`. The current application has one implicit WorldView per Universe, no persisted WorldView ID/revision/configuration file, and semantic `output` to `input` connections with directed/undirected relationship semantics. Old compass-anchor records are normalized and atomically migrated by the connection storage adapter.
 
 The new aggregate owns only membership references, placement and connections. It contains no Entity names, sources, knowledge, Backend Identity, model settings, camera, selection or dialogs. Entity-owned fields remain with the existing Entity adapter; the service does not reinterpret connection metadata as authority.
 
 ## Files and interfaces
 
-| File | Responsibility / public interface |
-| --- | --- |
-| [WorldView.cjs](../../electron/domains/worldview/model/WorldView.cjs) | `WorldView(snapshot)`, `addEntity`, `moveEntity`, `removeEntity`, `connect`, `disconnect`, `updateConnection`, `getDirectConnections`, `getSnapshot`, `revision` |
-| [Connection.cjs](../../electron/domains/worldview/model/Connection.cjs) | Validated immutable relationship value; `fromLegacy`, `toLegacy`, `withMetadata`, `getSnapshot` |
-| [WorldViewService.cjs](../../electron/domains/worldview/services/WorldViewService.cjs) | Host-authorized `load`, compatible `saveChip`, `removeEntity`, `createConnection`, `updateConnection`, `disconnect`, internal read-only `listDirectConnections` |
-| [WorldViewRepository.cjs](../../electron/domains/worldview/repositories/WorldViewRepository.cjs) | Existing storage adapter, DTO reconstruction, affected-endpoint lookup and protected persistence delegates |
-| [legacy-connection-store.cjs](../../electron/domains/worldview/repositories/legacy-connection-store.cjs) | Existing connection persistence implementation, relocated under its WorldView owner |
-| [worldview-schema.cjs](../../electron/domains/worldview/contracts/worldview-schema.cjs) | Canonical endpoints/placement plus unchanged legacy relationship validation |
-| [worldview-errors.cjs](../../electron/domains/worldview/contracts/worldview-errors.cjs) | Classified invariant/access failures; malformed contracts also retain Zod validation errors |
-| [connection-queries.cjs](../../electron/domains/worldview/queries/connection-queries.cjs) | Detached one-hop metadata filtering; no recursive traversal or knowledge retrieval |
-| [index.cjs](../../electron/domains/worldview/index.cjs) | Backend-only public exports; instances never cross IPC |
-| [worldview-domain.test.cjs](../../electron/domains/worldview/tests/worldview-domain.test.cjs) | Synthetic invariant, permission, storage and IPC regression tests |
+| File                                                                                                     | Responsibility / public interface                                                                                                                                |
+| -------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [WorldView.cjs](../../electron/domains/worldview/model/WorldView.cjs)                                    | `WorldView(snapshot)`, `addEntity`, `moveEntity`, `removeEntity`, `connect`, `disconnect`, `updateConnection`, `getDirectConnections`, `getSnapshot`, `revision` |
+| [Connection.cjs](../../electron/domains/worldview/model/Connection.cjs)                                  | Validated immutable relationship value; `fromRecord`, `toRecord`, `withMetadata`, `getSnapshot`                                                                  |
+| [WorldViewService.cjs](../../electron/domains/worldview/services/WorldViewService.cjs)                   | Host-authorized `load`, compatible `saveChip`, `removeEntity`, `createConnection`, `updateConnection`, `disconnect`, internal read-only `listDirectConnections`  |
+| [WorldViewRepository.cjs](../../electron/domains/worldview/repositories/WorldViewRepository.cjs)         | Existing storage adapter, DTO reconstruction, affected-endpoint lookup and protected persistence delegates                                                       |
+| [legacy-connection-store.cjs](../../electron/domains/worldview/repositories/legacy-connection-store.cjs) | Existing connection persistence implementation, relocated under its WorldView owner                                                                              |
+| [worldview-schema.cjs](../../electron/domains/worldview/contracts/worldview-schema.cjs)                  | Canonical endpoints/placement plus unchanged legacy relationship validation                                                                                      |
+| [worldview-errors.cjs](../../electron/domains/worldview/contracts/worldview-errors.cjs)                  | Classified invariant/access failures; malformed contracts also retain Zod validation errors                                                                      |
+| [connection-queries.cjs](../../electron/domains/worldview/queries/connection-queries.cjs)                | Detached one-hop metadata filtering; no recursive traversal or knowledge retrieval                                                                               |
+| [index.cjs](../../electron/domains/worldview/index.cjs)                                                  | Backend-only public exports; instances never cross IPC                                                                                                           |
+| [worldview-domain.test.cjs](../../electron/domains/worldview/tests/worldview-domain.test.cjs)            | Synthetic invariant, permission, storage and IPC regression tests                                                                                                |
 
 Existing files modified: [WorldView IPC](../../electron/core/ipc/worldview-ipc.cjs), [connector compatibility entry](../../electron/domains/entity/connector-store.cjs), and Code Atlas generator ownership/graph/narrative mappings. The physical connection implementation moved; its established functions remain available through the exact legacy import path. Entity store, Backend Identity compiler/runtime, renderer and Agent implementation were not refactored.
 
@@ -40,8 +40,9 @@ The service coordinates the model and repository; the model never performs persi
 ## Compatibility decisions
 
 - `worldview:load`, `save`, `delete`, `connector-create`, `connector-update` and `connector-delete` retain channel names, payloads and plain DTO shapes. No domain instance is returned through preload.
-- Canonical connections validate a source **Output** and target **Input** role. The adapter retains each original geometric attachment as `anchorId`; all 16 existing anchor combinations remain supported. It does not rename stored ports or change the visual interface.
-- Undirected relationships retain their meaning and appear in both directional queries. Existing multiple relationships on one geometric port remain supported. The long-term Input/Output port cardinality remains unresolved; this refactor does not decide it.
+- Every Entity has exactly one semantic **Input** port and one **Output** port. Connections validate an Output source and Input target; each port may be shared by any number of connections.
+- Old stored compass anchors are treated only as a legacy persistence format. Reads map them to `output`/`input` and atomically rewrite the record; new storage and IPC records use semantic port IDs only. Compass directions do not define connection identity or UI geometry.
+- Undirected relationships retain their meaning and appear in both directional queries. Connection count is not limited by port count.
 - Existing save is an Entity metadata/placement upsert. `saveChip` validates WorldView placement and delegates Entity-owned validation/writes. It is not a newly exposed independent membership API.
 - Pure `WorldView.removeEntity` removes incident edges from its snapshot. Existing IPC deletion still deletes the Entity index through its established adapter and retains stored relationship records. Dangling records stay in legacy DTOs but are excluded from the valid aggregate. No orphan cleanup, destructive migration or silent repair occurs.
 - `default` identifies the current implicit WorldView **within the supplied Universe context**. Multiple persisted WorldViews, new map settings/visibility files and independent membership persistence require separately designed contracts; none are silently introduced here.

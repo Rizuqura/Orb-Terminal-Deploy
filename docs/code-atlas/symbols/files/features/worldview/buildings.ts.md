@@ -395,9 +395,9 @@ Returns: string (annotation). Implementation present.
 - [&lt;anonymous@149:77&gt;](<buildings.test.cjs.md#s-7a761d09fd819fda>) — [features/worldview/buildings.test.cjs:165](<../../../../../../features/worldview/buildings.test.cjs#L165>)
 - [&lt;anonymous@149:77&gt;](<buildings.test.cjs.md#s-7a761d09fd819fda>) — [features/worldview/buildings.test.cjs:178](<../../../../../../features/worldview/buildings.test.cjs#L178>)
 - [&lt;anonymous@149:77&gt;](<buildings.test.cjs.md#s-7a761d09fd819fda>) — [features/worldview/buildings.test.cjs:179](<../../../../../../features/worldview/buildings.test.cjs#L179>)
-- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-c9cbc6a06e08fe3f>) — [features/worldview/worldview.tsx:607](<../../../../../../features/worldview/worldview.tsx#L607>)
-- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-c9cbc6a06e08fe3f>) — [features/worldview/worldview.tsx:613](<../../../../../../features/worldview/worldview.tsx#L613>)
-- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-c9cbc6a06e08fe3f>) — [features/worldview/worldview.tsx:619](<../../../../../../features/worldview/worldview.tsx#L619>)
+- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-93026c2bf7149d63>) — [features/worldview/worldview.tsx:607](<../../../../../../features/worldview/worldview.tsx#L607>)
+- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-93026c2bf7149d63>) — [features/worldview/worldview.tsx:613](<../../../../../../features/worldview/worldview.tsx#L613>)
+- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-93026c2bf7149d63>) — [features/worldview/worldview.tsx:619](<../../../../../../features/worldview/worldview.tsx#L619>)
 - [WorldView.accessibleBuildings.buildingButton](<worldview.tsx.md#s-e775827c34ea0743>) — [features/worldview/worldview.tsx:1374](<../../../../../../features/worldview/worldview.tsx#L1374>)
 
 Unresolved / external call sites: 8.

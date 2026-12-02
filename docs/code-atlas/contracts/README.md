@@ -124,9 +124,10 @@ TypeScript interfaces, aliases and enums are verified declarations. Zod bindings
 | [schema](<../symbols/files/electron/domains/universe/vault-settings.cjs.md#s-b7629a374ead0bc3>) | vault | zod-syntax-candidate | local |
 | [identifier](<../symbols/files/electron/domains/worldview/contracts/worldview-schema.cjs.md#s-598890728e7c0496>) | worldview-domain | zod-syntax-candidate | yes |
 | [position](<../symbols/files/electron/domains/worldview/contracts/worldview-schema.cjs.md#s-f1f6beb42086c656>) | worldview-domain | zod-syntax-candidate | yes |
-| [anchor](<../symbols/files/electron/domains/worldview/contracts/worldview-schema.cjs.md#s-af952350ce556ea7>) | worldview-domain | zod-syntax-candidate | local |
-| [legacyConnectorSchema](<../symbols/files/electron/domains/worldview/contracts/worldview-schema.cjs.md#s-ff3a4088d19f3491>) | worldview-domain | zod-syntax-candidate | yes |
-| [connectionSchema](<../symbols/files/electron/domains/worldview/contracts/worldview-schema.cjs.md#s-137dc81503c843ff>) | worldview-domain | zod-syntax-candidate | yes |
+| [legacyAnchorId](<../symbols/files/electron/domains/worldview/contracts/worldview-schema.cjs.md#s-af952350ce556ea7>) | worldview-domain | zod-syntax-candidate | local |
+| [connectorFields](<../symbols/files/electron/domains/worldview/contracts/worldview-schema.cjs.md#s-7bd584e74e482321>) | worldview-domain | zod-syntax-candidate | local |
+| [connectorSchema](<../symbols/files/electron/domains/worldview/contracts/worldview-schema.cjs.md#s-248eb30c7aedaa55>) | worldview-domain | zod-syntax-candidate | yes |
+| [connectionSchema](<../symbols/files/electron/domains/worldview/contracts/worldview-schema.cjs.md#s-845f213f77cfdabd>) | worldview-domain | zod-syntax-candidate | yes |
 | [scopeSchema](<../symbols/files/electron/engines/backend-identity/identity-runtime.cjs.md#s-cb16f882fe7b60d6>) | identity | zod-syntax-candidate | local |
 | [createIdentityRuntime.searchChunks.{       query = "",       offset = 0,       limit = 10,     }](<../symbols/files/electron/engines/backend-identity/identity-runtime.cjs.md#s-d786cad21d488cd8>) | identity | zod-syntax-candidate | local |
 | [createIdentityRuntime.listTopics.{ offset = 0, limit = 100 }](<../symbols/files/electron/engines/backend-identity/identity-runtime.cjs.md#s-b0a182287303d229>) | identity | zod-syntax-candidate | local |
@@ -134,15 +135,18 @@ TypeScript interfaces, aliases and enums are verified declarations. Zod bindings
 | [hash](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-d1d72cee1bd5a7d9>) | identity | zod-syntax-candidate | local |
 | [sourceId](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-deebf62f18607b91>) | identity | zod-syntax-candidate | local |
 | [connectionSchema](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-1fd2e5bacacc138b>) | identity | zod-syntax-candidate | local |
-| [chunkReference](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-d9f24fb24a86fa17>) | identity | zod-syntax-candidate | local |
-| [chunkSchema](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-48c4773c98dcb0b6>) | identity | zod-syntax-candidate | local |
-| [sourceSchema](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-a34443dcbf098579>) | identity | zod-syntax-candidate | local |
-| [capabilitySchema](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-536b8e5354ed62f7>) | identity | zod-syntax-candidate | local |
-| [logSchema](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-fe81b4b135922b2c>) | identity | zod-syntax-candidate | local |
-| [manifestSchema](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-19a6d9f8e49548b2>) | identity | zod-syntax-candidate | local |
-| [pointerSchema](<../symbols/files/electron/engines/backend-identity/snapshot-store.cjs.md#s-3d698d57fbf15c48>) | identity | zod-syntax-candidate | local |
-| [attemptSchema](<../symbols/files/electron/engines/backend-identity/snapshot-store.cjs.md#s-94998d70a14c0291>) | identity | zod-syntax-candidate | local |
-| [index.schema](<../symbols/files/electron/engines/backend-identity/snapshot-store.cjs.md#s-f94bcd088de6429f>) | identity | zod-syntax-candidate | local |
+| [historicalConnectionSchema](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-df6e5783b8f39962>) | identity | zod-syntax-candidate | local |
+| [storedConnectionSchema.current](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-91841d8ba84f39e4>) | identity | zod-syntax-candidate | local |
+| [storedConnectionSchema.historical](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-e25da7a5d56a0de2>) | identity | zod-syntax-candidate | local |
+| [chunkReference](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-7ebc09bd775b4690>) | identity | zod-syntax-candidate | local |
+| [chunkSchema](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-f0f76f989914bc85>) | identity | zod-syntax-candidate | local |
+| [sourceSchema](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-7cf1cf91443f7b03>) | identity | zod-syntax-candidate | local |
+| [capabilitySchema](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-951458099c264c47>) | identity | zod-syntax-candidate | local |
+| [logSchema](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-603ee83497cdb137>) | identity | zod-syntax-candidate | local |
+| [manifestSchema](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-7c2508329d2eb74e>) | identity | zod-syntax-candidate | local |
+| [pointerSchema](<../symbols/files/electron/engines/backend-identity/snapshot-store.cjs.md#s-54b13e0b708e3a62>) | identity | zod-syntax-candidate | local |
+| [attemptSchema](<../symbols/files/electron/engines/backend-identity/snapshot-store.cjs.md#s-81c22d420ab24fb4>) | identity | zod-syntax-candidate | local |
+| [index.schema](<../symbols/files/electron/engines/backend-identity/snapshot-store.cjs.md#s-00137ee6382cfaef>) | identity | zod-syntax-candidate | local |
 | [AgentWidths](<../symbols/files/features/agents/agent-layout.ts.md#s-1eb4579a93d42a90>) | portal-agents | typescript-declaration | yes |
 | [Props](<../symbols/files/features/agents/agent-workspace.tsx.md#s-b1ad1f23d5bd765b>) | portal-agents | typescript-declaration | local |
 | [Node](<../symbols/files/features/agents/construction-source-picker.tsx.md#s-2d4729e1b9d6978e>) | portal-agents | typescript-declaration | local |
@@ -173,10 +177,10 @@ TypeScript interfaces, aliases and enums are verified declarations. Zod bindings
 | [ChipDraft](<../symbols/files/features/worldview/chips.ts.md#s-3ca855fdb9262384>) | portal-worldview | typescript-declaration | yes |
 | [LabelBounds](<../symbols/files/features/worldview/connector-labels.ts.md#s-28a7dcc25f63169d>) | portal-worldview | typescript-declaration | yes |
 | [ConnectorLabel](<../symbols/files/features/worldview/connector-labels.ts.md#s-20aabd872854399d>) | portal-worldview | typescript-declaration | yes |
-| [PortId](<../symbols/files/features/worldview/connectors.ts.md#s-8ac01197ce06983d>) | portal-worldview | typescript-declaration | yes |
-| [PortEndpoint](<../symbols/files/features/worldview/connectors.ts.md#s-7a3c6d8de74c83c6>) | portal-worldview | typescript-declaration | yes |
-| [WorldConnector](<../symbols/files/features/worldview/connectors.ts.md#s-7b635637bc37cc5b>) | portal-worldview | typescript-declaration | yes |
-| [ConnectorRoute](<../symbols/files/features/worldview/connectors.ts.md#s-db80914ecaecf914>) | portal-worldview | typescript-declaration | yes |
+| [PortId](<../symbols/files/features/worldview/connectors.ts.md#s-f14dd57b04d4cebf>) | portal-worldview | typescript-declaration | yes |
+| [PortEndpoint](<../symbols/files/features/worldview/connectors.ts.md#s-88bde4c8ec88b515>) | portal-worldview | typescript-declaration | yes |
+| [WorldConnector](<../symbols/files/features/worldview/connectors.ts.md#s-8ac01197ce06983d>) | portal-worldview | typescript-declaration | yes |
+| [ConnectorRoute](<../symbols/files/features/worldview/connectors.ts.md#s-7b083e4b2fc48815>) | portal-worldview | typescript-declaration | yes |
 | [Point](<../symbols/files/features/worldview/coordinates.ts.md#s-800323051b9a9472>) | portal-worldview | typescript-declaration | yes |
 | [Viewport](<../symbols/files/features/worldview/coordinates.ts.md#s-b71ed1f5e0db0cdf>) | portal-worldview | typescript-declaration | yes |
 | [WorldCamera](<../symbols/files/features/worldview/coordinates.ts.md#s-e5b574f359851c86>) | portal-worldview | typescript-declaration | yes |

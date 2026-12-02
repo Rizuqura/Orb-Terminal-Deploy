@@ -7,19 +7,19 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 ## Declarations
 
 - [electron/domains/worldview/services/WorldViewService.cjs](<WorldViewService.cjs.md#s-0339137873bf49c0>) (Module)
-- [WorldViewService](<WorldViewService.cjs.md#s-f5924f19d9b6d22d>) (ClassDeclaration)
-- [WorldViewService.constructor](<WorldViewService.cjs.md#s-1e8ff3665f91cbf2>) (Constructor)
-- [WorldViewService.constructor.&lt;anonymous@14:21&gt;](<WorldViewService.cjs.md#s-ed3908f0640765af>) (ArrowFunction)
-- [WorldViewService.permit](<WorldViewService.cjs.md#s-5697cb02709ef464>) (MethodDeclaration)
-- [WorldViewService.load](<WorldViewService.cjs.md#s-9a49a0d9bfeaa0c2>) (MethodDeclaration)
-- [WorldViewService.saveChip](<WorldViewService.cjs.md#s-6cf167a187c419b7>) (MethodDeclaration)
-- [WorldViewService.removeEntity](<WorldViewService.cjs.md#s-b2761547de1733a5>) (MethodDeclaration)
-- [WorldViewService.createConnection](<WorldViewService.cjs.md#s-59ad55cf2312518c>) (MethodDeclaration)
-- [WorldViewService.updateConnection](<WorldViewService.cjs.md#s-bf9efb3d2453cacd>) (MethodDeclaration)
-- [WorldViewService.updateConnection.&lt;anonymous@85:46&gt;](<WorldViewService.cjs.md#s-d56b724de3424a2b>) (ArrowFunction)
-- [WorldViewService.disconnect](<WorldViewService.cjs.md#s-2486ee0c7a4665d4>) (MethodDeclaration)
-- [WorldViewService.listDirectConnections](<WorldViewService.cjs.md#s-49499fbc6b875b47>) (MethodDeclaration)
-- [WorldViewService.listDirectConnections.&lt;anonymous@115:27&gt;](<WorldViewService.cjs.md#s-7679707372763a3a>) (ArrowFunction)
+- [WorldViewService](<WorldViewService.cjs.md#s-805cc763e008fe57>) (ClassDeclaration)
+- [WorldViewService.constructor](<WorldViewService.cjs.md#s-681d336ec2e58fe6>) (Constructor)
+- [WorldViewService.constructor.&lt;anonymous@16:21&gt;](<WorldViewService.cjs.md#s-0c84d22007b1e5bb>) (ArrowFunction)
+- [WorldViewService.permit](<WorldViewService.cjs.md#s-c77a355bee05a0bd>) (MethodDeclaration)
+- [WorldViewService.load](<WorldViewService.cjs.md#s-47622285aaf93455>) (MethodDeclaration)
+- [WorldViewService.saveChip](<WorldViewService.cjs.md#s-9dac2f38bbf311a0>) (MethodDeclaration)
+- [WorldViewService.removeEntity](<WorldViewService.cjs.md#s-b52758d298009f14>) (MethodDeclaration)
+- [WorldViewService.createConnection](<WorldViewService.cjs.md#s-bf9efb3d2453cacd>) (MethodDeclaration)
+- [WorldViewService.updateConnection](<WorldViewService.cjs.md#s-761749547de19beb>) (MethodDeclaration)
+- [WorldViewService.updateConnection.&lt;anonymous@96:46&gt;](<WorldViewService.cjs.md#s-aa0a1b824a9bf063>) (ArrowFunction)
+- [WorldViewService.disconnect](<WorldViewService.cjs.md#s-49499fbc6b875b47>) (MethodDeclaration)
+- [WorldViewService.listDirectConnections](<WorldViewService.cjs.md#s-bec23f4e3c8fba0b>) (MethodDeclaration)
+- [WorldViewService.listDirectConnections.&lt;anonymous@126:27&gt;](<WorldViewService.cjs.md#s-f98c2261930365d0>) (ArrowFunction)
 
 <a id="s-0339137873bf49c0"></a>
 
@@ -39,23 +39,24 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 5.
+Unresolved / external call sites: 6.
 
 - require — module-loader; [electron/domains/worldview/services/WorldViewService.cjs:1](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L1>)
 - require — module-loader; [electron/domains/worldview/services/WorldViewService.cjs:2](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L2>)
 - require — module-loader; [electron/domains/worldview/services/WorldViewService.cjs:3](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L3>)
 - require — module-loader; [electron/domains/worldview/services/WorldViewService.cjs:4](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L4>)
 - require — module-loader; [electron/domains/worldview/services/WorldViewService.cjs:7](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L7>)
+- require — module-loader; [electron/domains/worldview/services/WorldViewService.cjs:9](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L9>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-f5924f19d9b6d22d"></a>
+<a id="s-805cc763e008fe57"></a>
 
 ## WorldViewService
 
-[electron/domains/worldview/services/WorldViewService.cjs:10](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L10>) · ClassDeclaration · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/services/WorldViewService.cjs:12](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L12>) · ClassDeclaration · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 Coordinates WorldView invariants with trusted host authorization and compatible persistence. Never invokes knowledge readers or inference.
 
@@ -80,17 +81,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-1e8ff3665f91cbf2"></a>
+<a id="s-681d336ec2e58fe6"></a>
 
 ## WorldViewService.constructor
 
-[electron/domains/worldview/services/WorldViewService.cjs:12](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L12>) · Constructor · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/services/WorldViewService.cjs:14](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L14>) · Constructor · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 Host supplies authority; absent/false/truthy non-boolean admission denies. Context must be constructed by trusted backend code.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [WorldViewService](<WorldViewService.cjs.md#s-f5924f19d9b6d22d>).
+Lexical owner: [WorldViewService](<WorldViewService.cjs.md#s-805cc763e008fe57>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -100,17 +101,17 @@ Returns: WorldViewService (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [WorldViewRepository.constructor](<../repositories/WorldViewRepository.cjs.md#s-daa329050e52f346>) — [electron/domains/worldview/services/WorldViewService.cjs:13](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L13>)
+- [WorldViewRepository.constructor](<../repositories/WorldViewRepository.cjs.md#s-daa329050e52f346>) — [electron/domains/worldview/services/WorldViewService.cjs:15](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L15>)
 
 **Called by (statically resolved):**
 
 - [registerWorldViewIpc](<../../../core/ipc/worldview-ipc.cjs.md#s-820a552f500a2bc1>) — [electron/core/ipc/worldview-ipc.cjs:10](<../../../../../../../../electron/core/ipc/worldview-ipc.cjs#L10>)
 - [&lt;anonymous@35:94&gt;](<../../entity/tests/entity-repository.test.cjs.md#s-f6295f2de7da93d4>) — [electron/domains/entity/tests/entity-repository.test.cjs:41](<../../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L41>)
 - [fixture](<../tests/worldview-domain.test.cjs.md#s-4337a6c8e6e4f156>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:61](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L61>)
-- [&lt;anonymous@186:97&gt;](<../tests/worldview-domain.test.cjs.md#s-4ddaa2cce846c1fa>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:200](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L200>)
-- [&lt;anonymous@223:99&gt;](<../tests/worldview-domain.test.cjs.md#s-bbf315728a031ceb>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:249](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L249>)
-- [&lt;anonymous@282:89&gt;](<../tests/worldview-domain.test.cjs.md#s-488c29ce8f9a0580>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:292](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L292>)
-- [&lt;anonymous@314:75&gt;](<../tests/worldview-domain.test.cjs.md#s-03349abb7988ac1b>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:316](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L316>)
+- [&lt;anonymous@200:97&gt;](<../tests/worldview-domain.test.cjs.md#s-1a305e164ba79f96>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:214](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L214>)
+- [&lt;anonymous@237:99&gt;](<../tests/worldview-domain.test.cjs.md#s-6a73c092e3fbb827>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:272](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L272>)
+- [&lt;anonymous@305:89&gt;](<../tests/worldview-domain.test.cjs.md#s-bb34dbfb7f74dcb0>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:315](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L315>)
+- [&lt;anonymous@337:75&gt;](<../tests/worldview-domain.test.cjs.md#s-2fb34cdd192a7221>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:339](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L339>)
 
 Unresolved / external call sites: 0.
 
@@ -119,22 +120,22 @@ Unresolved / external call sites: 0.
 
 - [electron/domains/entity/tests/entity-repository.test.cjs:41](<../../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L41>) — static-call-site; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:61](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L61>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:200](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L200>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:249](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L249>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:292](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L292>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:316](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L316>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:214](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L214>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:272](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L272>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:315](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L315>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:339](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L339>) — static-call-site; coverage not established.
 
-<a id="s-ed3908f0640765af"></a>
+<a id="s-0c84d22007b1e5bb"></a>
 
-## WorldViewService.constructor.&lt;anonymous@14:21&gt;
+## WorldViewService.constructor.&lt;anonymous@16:21&gt;
 
-[electron/domains/worldview/services/WorldViewService.cjs:14](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L14>) · ArrowFunction · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/services/WorldViewService.cjs:16](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L16>) · ArrowFunction · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [WorldViewService.constructor](<WorldViewService.cjs.md#s-1e8ff3665f91cbf2>).
+Lexical owner: [WorldViewService.constructor](<WorldViewService.cjs.md#s-681d336ec2e58fe6>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -157,17 +158,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-5697cb02709ef464"></a>
+<a id="s-c77a355bee05a0bd"></a>
 
 ## WorldViewService.permit
 
-[electron/domains/worldview/services/WorldViewService.cjs:20](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L20>) · MethodDeclaration · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/services/WorldViewService.cjs:22](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L22>) · MethodDeclaration · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 Requires literal-true admission for the operation and Entity scope; no renderer-supplied approval flags are interpreted here.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [WorldViewService](<WorldViewService.cjs.md#s-f5924f19d9b6d22d>).
+Lexical owner: [WorldViewService](<WorldViewService.cjs.md#s-805cc763e008fe57>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -179,44 +180,44 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [requireInvariant](<../contracts/worldview-errors.cjs.md#s-2dc3226dc732f323>) — [electron/domains/worldview/services/WorldViewService.cjs:21](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L21>)
+- [requireInvariant](<../contracts/worldview-errors.cjs.md#s-2dc3226dc732f323>) — [electron/domains/worldview/services/WorldViewService.cjs:23](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L23>)
 
 **Called by (statically resolved):**
 
-- [WorldViewService.load](<WorldViewService.cjs.md#s-9a49a0d9bfeaa0c2>) — [electron/domains/worldview/services/WorldViewService.cjs:29](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L29>)
-- [WorldViewService.load](<WorldViewService.cjs.md#s-9a49a0d9bfeaa0c2>) — [electron/domains/worldview/services/WorldViewService.cjs:31](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L31>)
-- [WorldViewService.saveChip](<WorldViewService.cjs.md#s-6cf167a187c419b7>) — [electron/domains/worldview/services/WorldViewService.cjs:36](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L36>)
-- [WorldViewService.saveChip](<WorldViewService.cjs.md#s-6cf167a187c419b7>) — [electron/domains/worldview/services/WorldViewService.cjs:49](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L49>)
-- [WorldViewService.removeEntity](<WorldViewService.cjs.md#s-b2761547de1733a5>) — [electron/domains/worldview/services/WorldViewService.cjs:55](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L55>)
-- [WorldViewService.removeEntity](<WorldViewService.cjs.md#s-b2761547de1733a5>) — [electron/domains/worldview/services/WorldViewService.cjs:60](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L60>)
-- [WorldViewService.createConnection](<WorldViewService.cjs.md#s-59ad55cf2312518c>) — [electron/domains/worldview/services/WorldViewService.cjs:68](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L68>)
-- [WorldViewService.createConnection](<WorldViewService.cjs.md#s-59ad55cf2312518c>) — [electron/domains/worldview/services/WorldViewService.cjs:71](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L71>)
-- [WorldViewService.updateConnection](<WorldViewService.cjs.md#s-bf9efb3d2453cacd>) — [electron/domains/worldview/services/WorldViewService.cjs:79](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L79>)
-- [WorldViewService.updateConnection](<WorldViewService.cjs.md#s-bf9efb3d2453cacd>) — [electron/domains/worldview/services/WorldViewService.cjs:87](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L87>)
-- [WorldViewService.disconnect](<WorldViewService.cjs.md#s-2486ee0c7a4665d4>) — [electron/domains/worldview/services/WorldViewService.cjs:97](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L97>)
-- [WorldViewService.disconnect](<WorldViewService.cjs.md#s-2486ee0c7a4665d4>) — [electron/domains/worldview/services/WorldViewService.cjs:102](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L102>)
-- [WorldViewService.listDirectConnections](<WorldViewService.cjs.md#s-49499fbc6b875b47>) — [electron/domains/worldview/services/WorldViewService.cjs:108](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L108>)
-- [WorldViewService.listDirectConnections](<WorldViewService.cjs.md#s-49499fbc6b875b47>) — [electron/domains/worldview/services/WorldViewService.cjs:120](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L120>)
+- [WorldViewService.load](<WorldViewService.cjs.md#s-47622285aaf93455>) — [electron/domains/worldview/services/WorldViewService.cjs:31](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L31>)
+- [WorldViewService.load](<WorldViewService.cjs.md#s-47622285aaf93455>) — [electron/domains/worldview/services/WorldViewService.cjs:33](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L33>)
+- [WorldViewService.saveChip](<WorldViewService.cjs.md#s-9dac2f38bbf311a0>) — [electron/domains/worldview/services/WorldViewService.cjs:38](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L38>)
+- [WorldViewService.saveChip](<WorldViewService.cjs.md#s-9dac2f38bbf311a0>) — [electron/domains/worldview/services/WorldViewService.cjs:51](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L51>)
+- [WorldViewService.removeEntity](<WorldViewService.cjs.md#s-b52758d298009f14>) — [electron/domains/worldview/services/WorldViewService.cjs:58](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L58>)
+- [WorldViewService.removeEntity](<WorldViewService.cjs.md#s-b52758d298009f14>) — [electron/domains/worldview/services/WorldViewService.cjs:66](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L66>)
+- [WorldViewService.createConnection](<WorldViewService.cjs.md#s-bf9efb3d2453cacd>) — [electron/domains/worldview/services/WorldViewService.cjs:79](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L79>)
+- [WorldViewService.createConnection](<WorldViewService.cjs.md#s-bf9efb3d2453cacd>) — [electron/domains/worldview/services/WorldViewService.cjs:82](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L82>)
+- [WorldViewService.updateConnection](<WorldViewService.cjs.md#s-761749547de19beb>) — [electron/domains/worldview/services/WorldViewService.cjs:90](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L90>)
+- [WorldViewService.updateConnection](<WorldViewService.cjs.md#s-761749547de19beb>) — [electron/domains/worldview/services/WorldViewService.cjs:98](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L98>)
+- [WorldViewService.disconnect](<WorldViewService.cjs.md#s-49499fbc6b875b47>) — [electron/domains/worldview/services/WorldViewService.cjs:108](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L108>)
+- [WorldViewService.disconnect](<WorldViewService.cjs.md#s-49499fbc6b875b47>) — [electron/domains/worldview/services/WorldViewService.cjs:113](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L113>)
+- [WorldViewService.listDirectConnections](<WorldViewService.cjs.md#s-bec23f4e3c8fba0b>) — [electron/domains/worldview/services/WorldViewService.cjs:119](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L119>)
+- [WorldViewService.listDirectConnections](<WorldViewService.cjs.md#s-bec23f4e3c8fba0b>) — [electron/domains/worldview/services/WorldViewService.cjs:131](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L131>)
 
 Unresolved / external call sites: 1.
 
-- this.authorization — signature-only-candidate; [electron/domains/worldview/services/WorldViewService.cjs:22](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L22>)
+- this.authorization — signature-only-candidate; [electron/domains/worldview/services/WorldViewService.cjs:24](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L24>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-9a49a0d9bfeaa0c2"></a>
+<a id="s-47622285aaf93455"></a>
 
 ## WorldViewService.load
 
-[electron/domains/worldview/services/WorldViewService.cjs:28](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L28>) · MethodDeclaration · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/services/WorldViewService.cjs:30](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L30>) · MethodDeclaration · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 Reads the existing DTO after host admission, then rechecks before disclosing it across IPC.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [WorldViewService](<WorldViewService.cjs.md#s-f5924f19d9b6d22d>).
+Lexical owner: [WorldViewService](<WorldViewService.cjs.md#s-805cc763e008fe57>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -226,16 +227,16 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [WorldViewService.permit](<WorldViewService.cjs.md#s-5697cb02709ef464>) — [electron/domains/worldview/services/WorldViewService.cjs:29](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L29>)
-- [WorldViewRepository.read](<../repositories/WorldViewRepository.cjs.md#s-91419ef7bf2fa99e>) — [electron/domains/worldview/services/WorldViewService.cjs:30](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L30>)
-- [WorldViewService.permit](<WorldViewService.cjs.md#s-5697cb02709ef464>) — [electron/domains/worldview/services/WorldViewService.cjs:31](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L31>)
+- [WorldViewService.permit](<WorldViewService.cjs.md#s-c77a355bee05a0bd>) — [electron/domains/worldview/services/WorldViewService.cjs:31](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L31>)
+- [WorldViewRepository.read](<../repositories/WorldViewRepository.cjs.md#s-91419ef7bf2fa99e>) — [electron/domains/worldview/services/WorldViewService.cjs:32](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L32>)
+- [WorldViewService.permit](<WorldViewService.cjs.md#s-c77a355bee05a0bd>) — [electron/domains/worldview/services/WorldViewService.cjs:33](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L33>)
 
 **Called by (statically resolved):**
 
 - [registerWorldViewIpc.load](<../../../core/ipc/worldview-ipc.cjs.md#s-162c399206d1a92a>) — [electron/core/ipc/worldview-ipc.cjs:43](<../../../../../../../../electron/core/ipc/worldview-ipc.cjs#L43>)
 - [&lt;anonymous@35:94&gt;](<../../entity/tests/entity-repository.test.cjs.md#s-f6295f2de7da93d4>) — [electron/domains/entity/tests/entity-repository.test.cjs:97](<../../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L97>)
-- [&lt;anonymous@186:97&gt;](<../tests/worldview-domain.test.cjs.md#s-4ddaa2cce846c1fa>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:202](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L202>)
-- [&lt;anonymous@314:75&gt;](<../tests/worldview-domain.test.cjs.md#s-03349abb7988ac1b>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:325](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L325>)
+- [&lt;anonymous@200:97&gt;](<../tests/worldview-domain.test.cjs.md#s-1a305e164ba79f96>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:216](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L216>)
+- [&lt;anonymous@337:75&gt;](<../tests/worldview-domain.test.cjs.md#s-2fb34cdd192a7221>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:348](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L348>)
 
 Unresolved / external call sites: 0.
 
@@ -243,20 +244,20 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [electron/domains/entity/tests/entity-repository.test.cjs:97](<../../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L97>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:202](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L202>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:325](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L325>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:216](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L216>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:348](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L348>) — static-call-site; coverage not established.
 
-<a id="s-6cf167a187c419b7"></a>
+<a id="s-9dac2f38bbf311a0"></a>
 
 ## WorldViewService.saveChip
 
-[electron/domains/worldview/services/WorldViewService.cjs:35](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L35>) · MethodDeclaration · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/services/WorldViewService.cjs:37](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L37>) · MethodDeclaration · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 Compatibility save for the existing combined metadata/placement IPC. Only placement/membership is modeled here; Entity validation/persistence stays in its adapter.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [WorldViewService](<WorldViewService.cjs.md#s-f5924f19d9b6d22d>).
+Lexical owner: [WorldViewService](<WorldViewService.cjs.md#s-805cc763e008fe57>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -267,11 +268,11 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [WorldViewService.permit](<WorldViewService.cjs.md#s-5697cb02709ef464>) — [electron/domains/worldview/services/WorldViewService.cjs:36](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L36>)
-- [WorldView.constructor](<../model/WorldView.cjs.md#s-eb02dd22cedad2c1>) — [electron/domains/worldview/services/WorldViewService.cjs:39](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L39>)
-- [WorldView.addEntity](<../model/WorldView.cjs.md#s-c66653250b4bea0a>) — [electron/domains/worldview/services/WorldViewService.cjs:41](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L41>)
-- [WorldViewService.permit](<WorldViewService.cjs.md#s-5697cb02709ef464>) — [electron/domains/worldview/services/WorldViewService.cjs:49](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L49>)
-- [WorldViewRepository.saveChip](<../repositories/WorldViewRepository.cjs.md#s-27f3832301869646>) — [electron/domains/worldview/services/WorldViewService.cjs:50](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L50>)
+- [WorldViewService.permit](<WorldViewService.cjs.md#s-c77a355bee05a0bd>) — [electron/domains/worldview/services/WorldViewService.cjs:38](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L38>)
+- [WorldView.constructor](<../model/WorldView.cjs.md#s-eb02dd22cedad2c1>) — [electron/domains/worldview/services/WorldViewService.cjs:41](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L41>)
+- [WorldView.addEntity](<../model/WorldView.cjs.md#s-c66653250b4bea0a>) — [electron/domains/worldview/services/WorldViewService.cjs:43](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L43>)
+- [WorldViewService.permit](<WorldViewService.cjs.md#s-c77a355bee05a0bd>) — [electron/domains/worldview/services/WorldViewService.cjs:51](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L51>)
+- [WorldViewRepository.saveChip](<../repositories/WorldViewRepository.cjs.md#s-27f3832301869646>) — [electron/domains/worldview/services/WorldViewService.cjs:52](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L52>)
 
 **Called by (statically resolved):**
 
@@ -279,30 +280,30 @@ Returns: unknown (compiler-inferred). Implementation present.
 - [&lt;anonymous@35:94&gt;](<../../entity/tests/entity-repository.test.cjs.md#s-f6295f2de7da93d4>) — [electron/domains/entity/tests/entity-repository.test.cjs:44](<../../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L44>)
 - [&lt;anonymous@35:94&gt;](<../../entity/tests/entity-repository.test.cjs.md#s-f6295f2de7da93d4>) — [electron/domains/entity/tests/entity-repository.test.cjs:45](<../../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L45>)
 - [&lt;anonymous@35:94&gt;](<../../entity/tests/entity-repository.test.cjs.md#s-f6295f2de7da93d4>) — [electron/domains/entity/tests/entity-repository.test.cjs:99](<../../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L99>)
-- [&lt;anonymous@186:97&gt;](<../tests/worldview-domain.test.cjs.md#s-4ddaa2cce846c1fa>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:206](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L206>)
+- [&lt;anonymous@200:97&gt;](<../tests/worldview-domain.test.cjs.md#s-1a305e164ba79f96>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:220](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L220>)
 
 Unresolved / external call sites: 1.
 
-- Error — external-or-dynamic-dispatch; [electron/domains/worldview/services/WorldViewService.cjs:46](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L46>)
+- Error — external-or-dynamic-dispatch; [electron/domains/worldview/services/WorldViewService.cjs:48](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L48>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/domains/entity/tests/entity-repository.test.cjs:44](<../../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L44>) — static-call-site; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:45](<../../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L45>) — static-call-site; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:99](<../../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L99>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:206](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L206>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:220](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L220>) — static-call-site; coverage not established.
 
-<a id="s-b2761547de1733a5"></a>
+<a id="s-b52758d298009f14"></a>
 
 ## WorldViewService.removeEntity
 
-[electron/domains/worldview/services/WorldViewService.cjs:53](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L53>) · MethodDeclaration · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/services/WorldViewService.cjs:56](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L56>) · MethodDeclaration · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 Removes membership via the existing deletion boundary. Physical dangling connections remain readable for legacy compatibility; no source is deleted.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [WorldViewService](<WorldViewService.cjs.md#s-f5924f19d9b6d22d>).
+Lexical owner: [WorldViewService](<WorldViewService.cjs.md#s-805cc763e008fe57>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -313,10 +314,11 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [WorldViewService.permit](<WorldViewService.cjs.md#s-5697cb02709ef464>) — [electron/domains/worldview/services/WorldViewService.cjs:55](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L55>)
-- [WorldViewRepository.read](<../repositories/WorldViewRepository.cjs.md#s-91419ef7bf2fa99e>) — [electron/domains/worldview/services/WorldViewService.cjs:56](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L56>)
-- [WorldViewService.permit](<WorldViewService.cjs.md#s-5697cb02709ef464>) — [electron/domains/worldview/services/WorldViewService.cjs:60](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L60>)
-- [WorldViewRepository.deleteChip](<../repositories/WorldViewRepository.cjs.md#s-aa8fb2db0a6612b2>) — [electron/domains/worldview/services/WorldViewService.cjs:61](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L61>)
+- [WorldViewService.permit](<WorldViewService.cjs.md#s-c77a355bee05a0bd>) — [electron/domains/worldview/services/WorldViewService.cjs:58](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L58>)
+- [WorldViewRepository.read](<../repositories/WorldViewRepository.cjs.md#s-91419ef7bf2fa99e>) — [electron/domains/worldview/services/WorldViewService.cjs:60](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L60>)
+- [WorldViewService.permit](<WorldViewService.cjs.md#s-c77a355bee05a0bd>) — [electron/domains/worldview/services/WorldViewService.cjs:66](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L66>)
+- [deleteKnowledgeIndex](<../../knowledge/knowledge-store.cjs.md#s-f40976755dc58de2>) — [electron/domains/worldview/services/WorldViewService.cjs:69](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L69>)
+- [WorldViewRepository.deleteChip](<../repositories/WorldViewRepository.cjs.md#s-aa8fb2db0a6612b2>) — [electron/domains/worldview/services/WorldViewService.cjs:71](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L71>)
 
 **Called by (statically resolved):**
 
@@ -324,24 +326,24 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 Unresolved / external call sites: 2.
 
-- identifier.parse — external-or-dynamic-dispatch; [electron/domains/worldview/services/WorldViewService.cjs:54](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L54>)
-- world.removeEntity — external-or-dynamic-dispatch; [electron/domains/worldview/services/WorldViewService.cjs:59](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L59>)
+- identifier.parse — external-or-dynamic-dispatch; [electron/domains/worldview/services/WorldViewService.cjs:57](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L57>)
+- world.removeEntity — external-or-dynamic-dispatch; [electron/domains/worldview/services/WorldViewService.cjs:64](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L64>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-59ad55cf2312518c"></a>
+<a id="s-bf9efb3d2453cacd"></a>
 
 ## WorldViewService.createConnection
 
-[electron/domains/worldview/services/WorldViewService.cjs:64](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L64>) · MethodDeclaration · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/services/WorldViewService.cjs:75](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L75>) · MethodDeclaration · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
-Validates logical endpoints and membership before compatible, queued creation. Exact retries are still accepted by storage.
+Validates semantic endpoints and membership before queued creation. Exact retries are still accepted by storage.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [WorldViewService](<WorldViewService.cjs.md#s-f5924f19d9b6d22d>).
+Lexical owner: [WorldViewService](<WorldViewService.cjs.md#s-805cc763e008fe57>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -352,40 +354,40 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [Connection.fromLegacy](<../model/Connection.cjs.md#s-8e5b9746944b56b7>) — [electron/domains/worldview/services/WorldViewService.cjs:65](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L65>)
-- [Connection.getSnapshot](<../model/Connection.cjs.md#s-17b741d9ec9a95f0>) — [electron/domains/worldview/services/WorldViewService.cjs:66](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L66>)
-- [WorldViewService.permit](<WorldViewService.cjs.md#s-5697cb02709ef464>) — [electron/domains/worldview/services/WorldViewService.cjs:68](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L68>)
-- [WorldViewRepository.endpointWorld](<../repositories/WorldViewRepository.cjs.md#s-29baed00af233aad>) — [electron/domains/worldview/services/WorldViewService.cjs:69](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L69>)
-- [WorldViewService.permit](<WorldViewService.cjs.md#s-5697cb02709ef464>) — [electron/domains/worldview/services/WorldViewService.cjs:71](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L71>)
-- [WorldViewRepository.createConnection](<../repositories/WorldViewRepository.cjs.md#s-a831539ba65e984b>) — [electron/domains/worldview/services/WorldViewService.cjs:72](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L72>)
-- [Connection.toLegacy](<../model/Connection.cjs.md#s-d4415a4694a242b0>) — [electron/domains/worldview/services/WorldViewService.cjs:72](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L72>)
+- [Connection.fromRecord](<../model/Connection.cjs.md#s-8e5b9746944b56b7>) — [electron/domains/worldview/services/WorldViewService.cjs:76](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L76>)
+- [Connection.getSnapshot](<../model/Connection.cjs.md#s-dd337b87b81c5953>) — [electron/domains/worldview/services/WorldViewService.cjs:77](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L77>)
+- [WorldViewService.permit](<WorldViewService.cjs.md#s-c77a355bee05a0bd>) — [electron/domains/worldview/services/WorldViewService.cjs:79](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L79>)
+- [WorldViewRepository.endpointWorld](<../repositories/WorldViewRepository.cjs.md#s-29baed00af233aad>) — [electron/domains/worldview/services/WorldViewService.cjs:80](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L80>)
+- [WorldViewService.permit](<WorldViewService.cjs.md#s-c77a355bee05a0bd>) — [electron/domains/worldview/services/WorldViewService.cjs:82](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L82>)
+- [WorldViewRepository.createConnection](<../repositories/WorldViewRepository.cjs.md#s-a831539ba65e984b>) — [electron/domains/worldview/services/WorldViewService.cjs:83](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L83>)
+- [Connection.toRecord](<../model/Connection.cjs.md#s-8ab560a684d6b70d>) — [electron/domains/worldview/services/WorldViewService.cjs:83](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L83>)
 
 **Called by (statically resolved):**
 
 - [registerWorldViewIpc."connector-create"](<../../../core/ipc/worldview-ipc.cjs.md#s-e0e88093d9e8f4f8>) — [electron/core/ipc/worldview-ipc.cjs:30](<../../../../../../../../electron/core/ipc/worldview-ipc.cjs#L30>)
 - [&lt;anonymous@35:94&gt;](<../../entity/tests/entity-repository.test.cjs.md#s-f6295f2de7da93d4>) — [electron/domains/entity/tests/entity-repository.test.cjs:56](<../../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L56>)
-- [&lt;anonymous@186:97&gt;](<../tests/worldview-domain.test.cjs.md#s-4ddaa2cce846c1fa>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:213](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L213>)
+- [&lt;anonymous@200:97&gt;](<../tests/worldview-domain.test.cjs.md#s-1a305e164ba79f96>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:227](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L227>)
 
 Unresolved / external call sites: 1.
 
-- world.connect — external-or-dynamic-dispatch; [electron/domains/worldview/services/WorldViewService.cjs:70](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L70>)
+- world.connect — external-or-dynamic-dispatch; [electron/domains/worldview/services/WorldViewService.cjs:81](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L81>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/domains/entity/tests/entity-repository.test.cjs:56](<../../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L56>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:213](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L213>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:227](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L227>) — static-call-site; coverage not established.
 
-<a id="s-bf9efb3d2453cacd"></a>
+<a id="s-761749547de19beb"></a>
 
 ## WorldViewService.updateConnection
 
-[electron/domains/worldview/services/WorldViewService.cjs:75](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L75>) · MethodDeclaration · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/services/WorldViewService.cjs:86](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L86>) · MethodDeclaration · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 Updates metadata through the existing expected-snapshot contract. Persistence rechecks endpoints and concurrent edits.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [WorldViewService](<WorldViewService.cjs.md#s-f5924f19d9b6d22d>).
+Lexical owner: [WorldViewService](<WorldViewService.cjs.md#s-805cc763e008fe57>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -397,13 +399,13 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [Connection.fromLegacy](<../model/Connection.cjs.md#s-8e5b9746944b56b7>) — [electron/domains/worldview/services/WorldViewService.cjs:76](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L76>)
-- [Connection.getSnapshot](<../model/Connection.cjs.md#s-17b741d9ec9a95f0>) — [electron/domains/worldview/services/WorldViewService.cjs:77](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L77>)
-- [WorldViewService.permit](<WorldViewService.cjs.md#s-5697cb02709ef464>) — [electron/domains/worldview/services/WorldViewService.cjs:79](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L79>)
-- [WorldViewRepository.read](<../repositories/WorldViewRepository.cjs.md#s-91419ef7bf2fa99e>) — [electron/domains/worldview/services/WorldViewService.cjs:80](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L80>)
-- [WorldViewService.permit](<WorldViewService.cjs.md#s-5697cb02709ef464>) — [electron/domains/worldview/services/WorldViewService.cjs:87](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L87>)
-- [WorldViewRepository.updateConnection](<../repositories/WorldViewRepository.cjs.md#s-e6def28894ad4362>) — [electron/domains/worldview/services/WorldViewService.cjs:88](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L88>)
-- [Connection.toLegacy](<../model/Connection.cjs.md#s-d4415a4694a242b0>) — [electron/domains/worldview/services/WorldViewService.cjs:90](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L90>)
+- [Connection.fromRecord](<../model/Connection.cjs.md#s-8e5b9746944b56b7>) — [electron/domains/worldview/services/WorldViewService.cjs:87](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L87>)
+- [Connection.getSnapshot](<../model/Connection.cjs.md#s-dd337b87b81c5953>) — [electron/domains/worldview/services/WorldViewService.cjs:88](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L88>)
+- [WorldViewService.permit](<WorldViewService.cjs.md#s-c77a355bee05a0bd>) — [electron/domains/worldview/services/WorldViewService.cjs:90](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L90>)
+- [WorldViewRepository.read](<../repositories/WorldViewRepository.cjs.md#s-91419ef7bf2fa99e>) — [electron/domains/worldview/services/WorldViewService.cjs:91](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L91>)
+- [WorldViewService.permit](<WorldViewService.cjs.md#s-c77a355bee05a0bd>) — [electron/domains/worldview/services/WorldViewService.cjs:98](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L98>)
+- [WorldViewRepository.updateConnection](<../repositories/WorldViewRepository.cjs.md#s-e6def28894ad4362>) — [electron/domains/worldview/services/WorldViewService.cjs:99](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L99>)
+- [Connection.toRecord](<../model/Connection.cjs.md#s-8ab560a684d6b70d>) — [electron/domains/worldview/services/WorldViewService.cjs:101](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L101>)
 
 **Called by (statically resolved):**
 
@@ -411,25 +413,25 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 Unresolved / external call sites: 3.
 
-- world.getSnapshot().connections.some — external-or-dynamic-dispatch; [electron/domains/worldview/services/WorldViewService.cjs:85](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L85>)
-- world.getSnapshot — external-or-dynamic-dispatch; [electron/domains/worldview/services/WorldViewService.cjs:85](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L85>)
-- world.updateConnection — external-or-dynamic-dispatch; [electron/domains/worldview/services/WorldViewService.cjs:86](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L86>)
+- world.getSnapshot().connections.some — external-or-dynamic-dispatch; [electron/domains/worldview/services/WorldViewService.cjs:96](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L96>)
+- world.getSnapshot — external-or-dynamic-dispatch; [electron/domains/worldview/services/WorldViewService.cjs:96](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L96>)
+- world.updateConnection — external-or-dynamic-dispatch; [electron/domains/worldview/services/WorldViewService.cjs:97](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L97>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-d56b724de3424a2b"></a>
+<a id="s-aa0a1b824a9bf063"></a>
 
-## WorldViewService.updateConnection.&lt;anonymous@85:46&gt;
+## WorldViewService.updateConnection.&lt;anonymous@96:46&gt;
 
-[electron/domains/worldview/services/WorldViewService.cjs:85](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L85>) · ArrowFunction · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/services/WorldViewService.cjs:96](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L96>) · ArrowFunction · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [WorldViewService.updateConnection](<WorldViewService.cjs.md#s-bf9efb3d2453cacd>).
+Lexical owner: [WorldViewService.updateConnection](<WorldViewService.cjs.md#s-761749547de19beb>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -452,17 +454,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-2486ee0c7a4665d4"></a>
+<a id="s-49499fbc6b875b47"></a>
 
 ## WorldViewService.disconnect
 
-[electron/domains/worldview/services/WorldViewService.cjs:95](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L95>) · MethodDeclaration · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/services/WorldViewService.cjs:106](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L106>) · MethodDeclaration · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 Deletes only a named connection after backend authorization; no Entity or knowledge mutation follows.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [WorldViewService](<WorldViewService.cjs.md#s-f5924f19d9b6d22d>).
+Lexical owner: [WorldViewService](<WorldViewService.cjs.md#s-805cc763e008fe57>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -473,37 +475,37 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [WorldViewService.permit](<WorldViewService.cjs.md#s-5697cb02709ef464>) — [electron/domains/worldview/services/WorldViewService.cjs:97](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L97>)
-- [WorldViewRepository.connectionEntities](<../repositories/WorldViewRepository.cjs.md#s-a43f5163c18edd36>) — [electron/domains/worldview/services/WorldViewService.cjs:98](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L98>)
-- [WorldViewService.permit](<WorldViewService.cjs.md#s-5697cb02709ef464>) — [electron/domains/worldview/services/WorldViewService.cjs:102](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L102>)
-- [WorldViewRepository.deleteConnection](<../repositories/WorldViewRepository.cjs.md#s-d80b86147b2451c3>) — [electron/domains/worldview/services/WorldViewService.cjs:103](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L103>)
+- [WorldViewService.permit](<WorldViewService.cjs.md#s-c77a355bee05a0bd>) — [electron/domains/worldview/services/WorldViewService.cjs:108](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L108>)
+- [WorldViewRepository.connectionEntities](<../repositories/WorldViewRepository.cjs.md#s-a43f5163c18edd36>) — [electron/domains/worldview/services/WorldViewService.cjs:109](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L109>)
+- [WorldViewService.permit](<WorldViewService.cjs.md#s-c77a355bee05a0bd>) — [electron/domains/worldview/services/WorldViewService.cjs:113](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L113>)
+- [WorldViewRepository.deleteConnection](<../repositories/WorldViewRepository.cjs.md#s-d80b86147b2451c3>) — [electron/domains/worldview/services/WorldViewService.cjs:114](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L114>)
 
 **Called by (statically resolved):**
 
 - [registerWorldViewIpc."connector-delete"](<../../../core/ipc/worldview-ipc.cjs.md#s-05b9cf7a96296d47>) — [electron/core/ipc/worldview-ipc.cjs:32](<../../../../../../../../electron/core/ipc/worldview-ipc.cjs#L32>)
-- [&lt;anonymous@186:97&gt;](<../tests/worldview-domain.test.cjs.md#s-4ddaa2cce846c1fa>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:217](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L217>)
-- [&lt;anonymous@223:99&gt;](<../tests/worldview-domain.test.cjs.md#s-bbf315728a031ceb>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:253](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L253>)
+- [&lt;anonymous@200:97&gt;](<../tests/worldview-domain.test.cjs.md#s-1a305e164ba79f96>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:231](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L231>)
+- [&lt;anonymous@237:99&gt;](<../tests/worldview-domain.test.cjs.md#s-6a73c092e3fbb827>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:276](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L276>)
 
 Unresolved / external call sites: 1.
 
-- identifier.parse — external-or-dynamic-dispatch; [electron/domains/worldview/services/WorldViewService.cjs:96](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L96>)
+- identifier.parse — external-or-dynamic-dispatch; [electron/domains/worldview/services/WorldViewService.cjs:107](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L107>)
 
 **Related tests / acceptance harnesses:**
 
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:217](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L217>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:253](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L253>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:231](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L231>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:276](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L276>) — static-call-site; coverage not established.
 
-<a id="s-49499fbc6b875b47"></a>
+<a id="s-bec23f4e3c8fba0b"></a>
 
 ## WorldViewService.listDirectConnections
 
-[electron/domains/worldview/services/WorldViewService.cjs:106](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L106>) · MethodDeclaration · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/services/WorldViewService.cjs:117](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L117>) · MethodDeclaration · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 Returns a one-hop metadata-only page for an admitted member. No neighbor knowledge, private Identity or onward traversal is requested.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [WorldViewService](<WorldViewService.cjs.md#s-f5924f19d9b6d22d>).
+Lexical owner: [WorldViewService](<WorldViewService.cjs.md#s-805cc763e008fe57>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -514,39 +516,39 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [WorldViewService.permit](<WorldViewService.cjs.md#s-5697cb02709ef464>) — [electron/domains/worldview/services/WorldViewService.cjs:108](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L108>)
-- [WorldViewRepository.read](<../repositories/WorldViewRepository.cjs.md#s-91419ef7bf2fa99e>) — [electron/domains/worldview/services/WorldViewService.cjs:109](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L109>)
-- [requireInvariant](<../contracts/worldview-errors.cjs.md#s-2dc3226dc732f323>) — [electron/domains/worldview/services/WorldViewService.cjs:112](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L112>)
-- [WorldViewService.permit](<WorldViewService.cjs.md#s-5697cb02709ef464>) — [electron/domains/worldview/services/WorldViewService.cjs:120](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L120>)
+- [WorldViewService.permit](<WorldViewService.cjs.md#s-c77a355bee05a0bd>) — [electron/domains/worldview/services/WorldViewService.cjs:119](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L119>)
+- [WorldViewRepository.read](<../repositories/WorldViewRepository.cjs.md#s-91419ef7bf2fa99e>) — [electron/domains/worldview/services/WorldViewService.cjs:120](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L120>)
+- [requireInvariant](<../contracts/worldview-errors.cjs.md#s-2dc3226dc732f323>) — [electron/domains/worldview/services/WorldViewService.cjs:123](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L123>)
+- [WorldViewService.permit](<WorldViewService.cjs.md#s-c77a355bee05a0bd>) — [electron/domains/worldview/services/WorldViewService.cjs:131](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L131>)
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@282:89&gt;](<../tests/worldview-domain.test.cjs.md#s-488c29ce8f9a0580>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:299](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L299>)
-- [&lt;anonymous@282:89&gt;](<../tests/worldview-domain.test.cjs.md#s-488c29ce8f9a0580>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:309](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L309>)
+- [&lt;anonymous@305:89&gt;](<../tests/worldview-domain.test.cjs.md#s-bb34dbfb7f74dcb0>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:322](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L322>)
+- [&lt;anonymous@305:89&gt;](<../tests/worldview-domain.test.cjs.md#s-bb34dbfb7f74dcb0>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:332](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L332>)
 
 Unresolved / external call sites: 4.
 
-- identifier.parse — external-or-dynamic-dispatch; [electron/domains/worldview/services/WorldViewService.cjs:107](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L107>)
-- world .getSnapshot() .memberships.some — external-or-dynamic-dispatch; [electron/domains/worldview/services/WorldViewService.cjs:113](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L113>)
-- world .getSnapshot — external-or-dynamic-dispatch; [electron/domains/worldview/services/WorldViewService.cjs:113](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L113>)
-- world.getDirectConnections — external-or-dynamic-dispatch; [electron/domains/worldview/services/WorldViewService.cjs:119](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L119>)
+- identifier.parse — external-or-dynamic-dispatch; [electron/domains/worldview/services/WorldViewService.cjs:118](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L118>)
+- world .getSnapshot() .memberships.some — external-or-dynamic-dispatch; [electron/domains/worldview/services/WorldViewService.cjs:124](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L124>)
+- world .getSnapshot — external-or-dynamic-dispatch; [electron/domains/worldview/services/WorldViewService.cjs:124](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L124>)
+- world.getDirectConnections — external-or-dynamic-dispatch; [electron/domains/worldview/services/WorldViewService.cjs:130](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L130>)
 
 **Related tests / acceptance harnesses:**
 
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:299](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L299>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:309](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L309>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:322](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L322>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:332](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L332>) — static-call-site; coverage not established.
 
-<a id="s-7679707372763a3a"></a>
+<a id="s-f98c2261930365d0"></a>
 
-## WorldViewService.listDirectConnections.&lt;anonymous@115:27&gt;
+## WorldViewService.listDirectConnections.&lt;anonymous@126:27&gt;
 
-[electron/domains/worldview/services/WorldViewService.cjs:115](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L115>) · ArrowFunction · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/services/WorldViewService.cjs:126](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L126>) · ArrowFunction · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [WorldViewService.listDirectConnections](<WorldViewService.cjs.md#s-49499fbc6b875b47>).
+Lexical owner: [WorldViewService.listDirectConnections](<WorldViewService.cjs.md#s-bec23f4e3c8fba0b>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |

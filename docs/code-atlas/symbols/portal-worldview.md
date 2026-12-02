@@ -22,7 +22,7 @@ Generated from AST declarations. Compiler-inferred contracts are approximate and
 - [features/worldview/chips.ts](<files/features/worldview/chips.ts.md#s-c1ef559792ae6ac3>) (production; 15 declarations)
 - [features/worldview/connector-dialog.tsx](<files/features/worldview/connector-dialog.tsx.md#s-61fca21b096c1275>) (production; 7 declarations)
 - [features/worldview/connector-labels.ts](<files/features/worldview/connector-labels.ts.md#s-2ba1339ac51b504d>) (production; 9 declarations)
-- [features/worldview/connectors.test.cjs](<files/features/worldview/connectors.test.cjs.md#s-484544b100649784>) (test; 11 declarations)
+- [features/worldview/connectors.test.cjs](<files/features/worldview/connectors.test.cjs.md#s-484544b100649784>) (test; 12 declarations)
 - [features/worldview/connectors.ts](<files/features/worldview/connectors.ts.md#s-dc4e788cfdd96e8b>) (production; 17 declarations)
 - [features/worldview/coordinates.test.cjs](<files/features/worldview/coordinates.test.cjs.md#s-80005c25ad606fd8>) (test; 5 declarations)
 - [features/worldview/coordinates.ts](<files/features/worldview/coordinates.ts.md#s-5beba825baeedb68>) (production; 19 declarations)

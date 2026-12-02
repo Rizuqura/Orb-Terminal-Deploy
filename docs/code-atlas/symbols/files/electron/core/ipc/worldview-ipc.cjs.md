@@ -91,14 +91,14 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [WorldViewService.constructor](<../../domains/worldview/services/WorldViewService.cjs.md#s-1e8ff3665f91cbf2>) — [electron/core/ipc/worldview-ipc.cjs:10](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L10>)
+- [WorldViewService.constructor](<../../domains/worldview/services/WorldViewService.cjs.md#s-681d336ec2e58fe6>) — [electron/core/ipc/worldview-ipc.cjs:10](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L10>)
 - [EntityService.constructor](<../../domains/entity/services/EntityService.cjs.md#s-a2eab88e993348f3>) — [electron/core/ipc/worldview-ipc.cjs:11](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L11>)
 
 **Called by (statically resolved):**
 
 - [&lt;anonymous@9:83&gt;](<worldview-ipc.test.cjs.md#s-5112391469c89162>) — [electron/core/ipc/worldview-ipc.test.cjs:15](<../../../../../../../electron/core/ipc/worldview-ipc.test.cjs#L15>)
 - [&lt;anonymous@156:82&gt;](<../../domains/entity/tests/entity-repository.test.cjs.md#s-dec0dca271c33e37>) — [electron/domains/entity/tests/entity-repository.test.cjs:161](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L161>)
-- [&lt;anonymous@328:92&gt;](<../../domains/worldview/tests/worldview-domain.test.cjs.md#s-a99f92d221b5ce7c>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:331](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L331>)
+- [&lt;anonymous@351:92&gt;](<../../domains/worldview/tests/worldview-domain.test.cjs.md#s-5c7ca3edeb158dae>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:354](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L354>)
 - [&lt;anonymous@163:22&gt;](<../../main.cjs.md#s-2232a6bfcb723f81>) — [electron/main.cjs:170](<../../../../../../../electron/main.cjs#L170>)
 
 Unresolved / external call sites: 2.
@@ -110,7 +110,7 @@ Unresolved / external call sites: 2.
 
 - [electron/core/ipc/worldview-ipc.test.cjs:15](<../../../../../../../electron/core/ipc/worldview-ipc.test.cjs#L15>) — static-call-site; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:161](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L161>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:331](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L331>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:354](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L354>) — static-call-site; coverage not established.
 - [electron/core/ipc/worldview-ipc.test.cjs:6](<../../../../../../../electron/core/ipc/worldview-ipc.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:9](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L9>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:14](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L14>) — file-import-only; coverage not established.
@@ -400,7 +400,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [saveKnowledgeNote](<../../domains/knowledge/knowledge-store.cjs.md#s-0374b9b66dbd945c>) — [electron/core/ipc/worldview-ipc.cjs:29](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L29>)
+- [saveKnowledgeNote](<../../domains/knowledge/knowledge-store.cjs.md#s-7d0e66742f83a900>) — [electron/core/ipc/worldview-ipc.cjs:29](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L29>)
 
 **Called by (statically resolved):**
 
@@ -436,7 +436,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [WorldViewService.createConnection](<../../domains/worldview/services/WorldViewService.cjs.md#s-59ad55cf2312518c>) — [electron/core/ipc/worldview-ipc.cjs:30](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L30>)
+- [WorldViewService.createConnection](<../../domains/worldview/services/WorldViewService.cjs.md#s-bf9efb3d2453cacd>) — [electron/core/ipc/worldview-ipc.cjs:30](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L30>)
 
 **Called by (statically resolved):**
 
@@ -472,7 +472,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [WorldViewService.updateConnection](<../../domains/worldview/services/WorldViewService.cjs.md#s-bf9efb3d2453cacd>) — [electron/core/ipc/worldview-ipc.cjs:31](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L31>)
+- [WorldViewService.updateConnection](<../../domains/worldview/services/WorldViewService.cjs.md#s-761749547de19beb>) — [electron/core/ipc/worldview-ipc.cjs:31](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L31>)
 
 **Called by (statically resolved):**
 
@@ -508,7 +508,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [WorldViewService.disconnect](<../../domains/worldview/services/WorldViewService.cjs.md#s-2486ee0c7a4665d4>) — [electron/core/ipc/worldview-ipc.cjs:32](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L32>)
+- [WorldViewService.disconnect](<../../domains/worldview/services/WorldViewService.cjs.md#s-49499fbc6b875b47>) — [electron/core/ipc/worldview-ipc.cjs:32](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L32>)
 
 **Called by (statically resolved):**
 
@@ -544,7 +544,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [readKnowledgeIndex](<../../domains/knowledge/knowledge-store.cjs.md#s-4c0c3edfce30b184>) — [electron/core/ipc/worldview-ipc.cjs:33](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L33>)
+- [readKnowledgeIndex](<../../domains/knowledge/knowledge-store.cjs.md#s-7395d24d20646c7a>) — [electron/core/ipc/worldview-ipc.cjs:33](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L33>)
 
 **Called by (statically resolved):**
 
@@ -580,7 +580,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [saveKnowledgeIndex](<../../domains/knowledge/knowledge-store.cjs.md#s-f5cf3fded367d084>) — [electron/core/ipc/worldview-ipc.cjs:34](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L34>)
+- [saveKnowledgeIndex](<../../domains/knowledge/knowledge-store.cjs.md#s-29d59ad484db0926>) — [electron/core/ipc/worldview-ipc.cjs:34](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L34>)
 
 **Called by (statically resolved):**
 
@@ -616,7 +616,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [validateKnowledgeIndex](<../../domains/knowledge/knowledge-store.cjs.md#s-1a5da3a57f3f493c>) — [electron/core/ipc/worldview-ipc.cjs:35](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L35>)
+- [validateKnowledgeIndex](<../../domains/knowledge/knowledge-store.cjs.md#s-82f2f84482bd8c4d>) — [electron/core/ipc/worldview-ipc.cjs:35](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L35>)
 
 **Called by (statically resolved):**
 
@@ -652,7 +652,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [saveKnowledgeIndex](<../../domains/knowledge/knowledge-store.cjs.md#s-f5cf3fded367d084>) — [electron/core/ipc/worldview-ipc.cjs:36](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L36>)
+- [saveKnowledgeIndex](<../../domains/knowledge/knowledge-store.cjs.md#s-29d59ad484db0926>) — [electron/core/ipc/worldview-ipc.cjs:36](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L36>)
 
 **Called by (statically resolved):**
 
@@ -688,7 +688,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [previewKnowledgeSource](<../../domains/knowledge/knowledge-store.cjs.md#s-a88534ef3749fde8>) — [electron/core/ipc/worldview-ipc.cjs:37](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L37>)
+- [previewKnowledgeSource](<../../domains/knowledge/knowledge-store.cjs.md#s-f5a258117f2bc1c2>) — [electron/core/ipc/worldview-ipc.cjs:37](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L37>)
 
 **Called by (statically resolved):**
 
@@ -761,7 +761,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [WorldViewService.load](<../../domains/worldview/services/WorldViewService.cjs.md#s-9a49a0d9bfeaa0c2>) — [electron/core/ipc/worldview-ipc.cjs:43](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L43>)
+- [WorldViewService.load](<../../domains/worldview/services/WorldViewService.cjs.md#s-47622285aaf93455>) — [electron/core/ipc/worldview-ipc.cjs:43](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L43>)
 
 **Called by (statically resolved):**
 
@@ -797,7 +797,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [WorldViewService.saveChip](<../../domains/worldview/services/WorldViewService.cjs.md#s-6cf167a187c419b7>) — [electron/core/ipc/worldview-ipc.cjs:44](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L44>)
+- [WorldViewService.saveChip](<../../domains/worldview/services/WorldViewService.cjs.md#s-9dac2f38bbf311a0>) — [electron/core/ipc/worldview-ipc.cjs:44](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L44>)
 
 **Called by (statically resolved):**
 
@@ -833,7 +833,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [WorldViewService.removeEntity](<../../domains/worldview/services/WorldViewService.cjs.md#s-b2761547de1733a5>) — [electron/core/ipc/worldview-ipc.cjs:45](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L45>)
+- [WorldViewService.removeEntity](<../../domains/worldview/services/WorldViewService.cjs.md#s-b52758d298009f14>) — [electron/core/ipc/worldview-ipc.cjs:45](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L45>)
 
 **Called by (statically resolved):**
 

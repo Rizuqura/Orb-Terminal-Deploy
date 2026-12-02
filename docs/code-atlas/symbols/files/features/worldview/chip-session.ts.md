@@ -107,7 +107,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 **Called by (statically resolved):**
 
 - [WorldView.connectWorldCanvas.paint](<worldview.tsx.md#s-f30798102198d6d1>) — [features/worldview/worldview.tsx:305](<../../../../../../features/worldview/worldview.tsx#L305>)
-- [WorldView.connectWorldCanvas.startDrag](<worldview.tsx.md#s-8232bd9f09185164>) — [features/worldview/worldview.tsx:521](<../../../../../../features/worldview/worldview.tsx#L521>)
+- [WorldView.connectWorldCanvas.startDrag](<worldview.tsx.md#s-8232bd9f09185164>) — [features/worldview/worldview.tsx:522](<../../../../../../features/worldview/worldview.tsx#L522>)
 
 Unresolved / external call sites: 0.
 
@@ -1238,9 +1238,9 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 - [WorldView.connectWorldCanvas.locateChip](<worldview.tsx.md#s-0f4652f862657c4e>) — [features/worldview/worldview.tsx:424](<../../../../../../features/worldview/worldview.tsx#L424>)
 - [WorldView.connectWorldCanvas.visiblePort](<worldview.tsx.md#s-503fa0e23a0b68cb>) — [features/worldview/worldview.tsx:454](<../../../../../../features/worldview/worldview.tsx#L454>)
 - [WorldView.connectWorldCanvas.visiblePort](<worldview.tsx.md#s-503fa0e23a0b68cb>) — [features/worldview/worldview.tsx:459](<../../../../../../features/worldview/worldview.tsx#L459>)
-- [WorldView.connectWorldCanvas.startDrag](<worldview.tsx.md#s-8232bd9f09185164>) — [features/worldview/worldview.tsx:493](<../../../../../../features/worldview/worldview.tsx#L493>)
-- [WorldView.connectWorldCanvas.startDrag](<worldview.tsx.md#s-8232bd9f09185164>) — [features/worldview/worldview.tsx:522](<../../../../../../features/worldview/worldview.tsx#L522>)
-- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-c9cbc6a06e08fe3f>) — [features/worldview/worldview.tsx:587](<../../../../../../features/worldview/worldview.tsx#L587>)
+- [WorldView.connectWorldCanvas.startDrag](<worldview.tsx.md#s-8232bd9f09185164>) — [features/worldview/worldview.tsx:494](<../../../../../../features/worldview/worldview.tsx#L494>)
+- [WorldView.connectWorldCanvas.startDrag](<worldview.tsx.md#s-8232bd9f09185164>) — [features/worldview/worldview.tsx:523](<../../../../../../features/worldview/worldview.tsx#L523>)
+- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-93026c2bf7149d63>) — [features/worldview/worldview.tsx:587](<../../../../../../features/worldview/worldview.tsx#L587>)
 - [WorldView.connectWorldCanvas.stopDrag](<worldview.tsx.md#s-416b42ba7224fd63>) — [features/worldview/worldview.tsx:680](<../../../../../../features/worldview/worldview.tsx#L680>)
 - [WorldView.connectWorldCanvas.createChip](<worldview.tsx.md#s-5eca98fe9e1f676c>) — [features/worldview/worldview.tsx:756](<../../../../../../features/worldview/worldview.tsx#L756>)
 - [WorldView.connectWorldCanvas.nudgeChip](<worldview.tsx.md#s-71368d37124fa960>) — [features/worldview/worldview.tsx:768](<../../../../../../features/worldview/worldview.tsx#L768>)

@@ -6,7 +6,7 @@ Edits Entity metadata, source assignments and navigation.
 
 Owns: features/entities/. This ownership is editorial; source locations and import edges below are generated facts.
 
-6 source files; 60 callable declarations; 0 contract declarations.
+6 source files; 61 callable declarations; 0 contract declarations.
 
 ## Entry points and exported symbols
 
@@ -42,7 +42,7 @@ No TypeScript/Zod contract declaration indexed here. Function signatures and IPC
 | File | Role | Declarations |
 | --- | --- | --- |
 | [features/entities/assign-files-dialog.tsx:1](<../../../features/entities/assign-files-dialog.tsx#L1>) | production | 15 |
-| [features/entities/chip-dialog.tsx:1](<../../../features/entities/chip-dialog.tsx#L1>) | production | 13 |
+| [features/entities/chip-dialog.tsx:1](<../../../features/entities/chip-dialog.tsx#L1>) | production | 14 |
 | [features/entities/chip-icon.ts:1](<../../../features/entities/chip-icon.ts#L1>) | production | 1 |
 | [features/entities/color-wheel.tsx:1](<../../../features/entities/color-wheel.tsx#L1>) | production | 10 |
 | [features/entities/entity-actions.tsx:1](<../../../features/entities/entity-actions.tsx#L1>) | production | 16 |

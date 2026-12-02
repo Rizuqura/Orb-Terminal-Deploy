@@ -6,7 +6,7 @@ Presents Entities, relationships, applied indexes, Knowledge Cards and data prev
 
 Owns: features/worldview/ and features/worldview/worldview.tsx. This ownership is editorial; source locations and import edges below are generated facts.
 
-23 source files; 347 callable declarations; 24 contract declarations.
+23 source files; 348 callable declarations; 24 contract declarations.
 
 ## Entry points and exported symbols
 
@@ -88,16 +88,16 @@ Candidates from compiler export tables and methods on exported classes. Registra
 | [connectorLabelLayouts](<../symbols/files/features/worldview/connector-labels.ts.md#s-08c0ed548feeee3e>) | [features/worldview/connector-labels.ts:32](<../../../features/worldview/connector-labels.ts#L32>) | FunctionDeclaration |
 | [updateConnectorLabels](<../symbols/files/features/worldview/connector-labels.ts.md#s-a3f6f9836f09105b>) | [features/worldview/connector-labels.ts:92](<../../../features/worldview/connector-labels.ts#L92>) | FunctionDeclaration |
 | [PORT_OFFSETS](<../symbols/files/features/worldview/connectors.ts.md#s-4aad5c86c4a6b1bd>) | [features/worldview/connectors.ts:11](<../../../features/worldview/connectors.ts#L11>) | VariableDeclaration |
-| [PortId](<../symbols/files/features/worldview/connectors.ts.md#s-8ac01197ce06983d>) | [features/worldview/connectors.ts:17](<../../../features/worldview/connectors.ts#L17>) | TypeAliasDeclaration |
-| [PortEndpoint](<../symbols/files/features/worldview/connectors.ts.md#s-7a3c6d8de74c83c6>) | [features/worldview/connectors.ts:18](<../../../features/worldview/connectors.ts#L18>) | TypeAliasDeclaration |
-| [WorldConnector](<../symbols/files/features/worldview/connectors.ts.md#s-7b635637bc37cc5b>) | [features/worldview/connectors.ts:19](<../../../features/worldview/connectors.ts#L19>) | TypeAliasDeclaration |
-| [ConnectorRoute](<../symbols/files/features/worldview/connectors.ts.md#s-db80914ecaecf914>) | [features/worldview/connectors.ts:29](<../../../features/worldview/connectors.ts#L29>) | TypeAliasDeclaration |
-| [portPoint](<../symbols/files/features/worldview/connectors.ts.md#s-6903675123075515>) | [features/worldview/connectors.ts:46](<../../../features/worldview/connectors.ts#L46>) | FunctionDeclaration |
-| [hitTestPort](<../symbols/files/features/worldview/connectors.ts.md#s-5dc2a0651adbdadf>) | [features/worldview/connectors.ts:63](<../../../features/worldview/connectors.ts#L63>) | FunctionDeclaration |
-| [connectorRoutes](<../symbols/files/features/worldview/connectors.ts.md#s-595e3c6abe032dbb>) | [features/worldview/connectors.ts:87](<../../../features/worldview/connectors.ts#L87>) | FunctionDeclaration |
-| [routePoint](<../symbols/files/features/worldview/connectors.ts.md#s-10a92d551da55140>) | [features/worldview/connectors.ts:224](<../../../features/worldview/connectors.ts#L224>) | FunctionDeclaration |
-| [hitTestConnectors](<../symbols/files/features/worldview/connectors.ts.md#s-c2b3a0c567f9a58d>) | [features/worldview/connectors.ts:252](<../../../features/worldview/connectors.ts#L252>) | FunctionDeclaration |
-| [drawConnectors](<../symbols/files/features/worldview/connectors.ts.md#s-955ac9872df84f59>) | [features/worldview/connectors.ts:314](<../../../features/worldview/connectors.ts#L314>) | FunctionDeclaration |
+| [PortId](<../symbols/files/features/worldview/connectors.ts.md#s-f14dd57b04d4cebf>) | [features/worldview/connectors.ts:15](<../../../features/worldview/connectors.ts#L15>) | TypeAliasDeclaration |
+| [PortEndpoint](<../symbols/files/features/worldview/connectors.ts.md#s-88bde4c8ec88b515>) | [features/worldview/connectors.ts:16](<../../../features/worldview/connectors.ts#L16>) | TypeAliasDeclaration |
+| [WorldConnector](<../symbols/files/features/worldview/connectors.ts.md#s-8ac01197ce06983d>) | [features/worldview/connectors.ts:17](<../../../features/worldview/connectors.ts#L17>) | TypeAliasDeclaration |
+| [ConnectorRoute](<../symbols/files/features/worldview/connectors.ts.md#s-7b083e4b2fc48815>) | [features/worldview/connectors.ts:27](<../../../features/worldview/connectors.ts#L27>) | TypeAliasDeclaration |
+| [portPoint](<../symbols/files/features/worldview/connectors.ts.md#s-32e67ae7c2583ec9>) | [features/worldview/connectors.ts:44](<../../../features/worldview/connectors.ts#L44>) | FunctionDeclaration |
+| [hitTestPort](<../symbols/files/features/worldview/connectors.ts.md#s-cf90d681ff29a73a>) | [features/worldview/connectors.ts:61](<../../../features/worldview/connectors.ts#L61>) | FunctionDeclaration |
+| [connectorRoutes](<../symbols/files/features/worldview/connectors.ts.md#s-aad5a88e48a402a8>) | [features/worldview/connectors.ts:85](<../../../features/worldview/connectors.ts#L85>) | FunctionDeclaration |
+| [routePoint](<../symbols/files/features/worldview/connectors.ts.md#s-feb92d4c7072f0da>) | [features/worldview/connectors.ts:210](<../../../features/worldview/connectors.ts#L210>) | FunctionDeclaration |
+| [hitTestConnectors](<../symbols/files/features/worldview/connectors.ts.md#s-2c1d529ddfb8853e>) | [features/worldview/connectors.ts:238](<../../../features/worldview/connectors.ts#L238>) | FunctionDeclaration |
+| [drawConnectors](<../symbols/files/features/worldview/connectors.ts.md#s-026eeb5f928cfde3>) | [features/worldview/connectors.ts:300](<../../../features/worldview/connectors.ts#L300>) | FunctionDeclaration |
 | [TILE_WIDTH](<../symbols/files/features/worldview/coordinates.ts.md#s-b13006f86e086a12>) | [features/worldview/coordinates.ts:2](<../../../features/worldview/coordinates.ts#L2>) | VariableDeclaration |
 | [TILE_HEIGHT](<../symbols/files/features/worldview/coordinates.ts.md#s-883288df25f0d88f>) | [features/worldview/coordinates.ts:3](<../../../features/worldview/coordinates.ts#L3>) | VariableDeclaration |
 | [MIN_ZOOM](<../symbols/files/features/worldview/coordinates.ts.md#s-8d87b906bd0e5cc2>) | [features/worldview/coordinates.ts:4](<../../../features/worldview/coordinates.ts#L4>) | VariableDeclaration |
@@ -152,10 +152,10 @@ Literal runtime production-file imports only; lazy imports are included. Type, t
 - [ChipDraft](<../symbols/files/features/worldview/chips.ts.md#s-3ca855fdb9262384>) — typescript-declaration; exported.
 - [LabelBounds](<../symbols/files/features/worldview/connector-labels.ts.md#s-28a7dcc25f63169d>) — typescript-declaration; exported.
 - [ConnectorLabel](<../symbols/files/features/worldview/connector-labels.ts.md#s-20aabd872854399d>) — typescript-declaration; exported.
-- [PortId](<../symbols/files/features/worldview/connectors.ts.md#s-8ac01197ce06983d>) — typescript-declaration; exported.
-- [PortEndpoint](<../symbols/files/features/worldview/connectors.ts.md#s-7a3c6d8de74c83c6>) — typescript-declaration; exported.
-- [WorldConnector](<../symbols/files/features/worldview/connectors.ts.md#s-7b635637bc37cc5b>) — typescript-declaration; exported.
-- [ConnectorRoute](<../symbols/files/features/worldview/connectors.ts.md#s-db80914ecaecf914>) — typescript-declaration; exported.
+- [PortId](<../symbols/files/features/worldview/connectors.ts.md#s-f14dd57b04d4cebf>) — typescript-declaration; exported.
+- [PortEndpoint](<../symbols/files/features/worldview/connectors.ts.md#s-88bde4c8ec88b515>) — typescript-declaration; exported.
+- [WorldConnector](<../symbols/files/features/worldview/connectors.ts.md#s-8ac01197ce06983d>) — typescript-declaration; exported.
+- [ConnectorRoute](<../symbols/files/features/worldview/connectors.ts.md#s-7b083e4b2fc48815>) — typescript-declaration; exported.
 - [Point](<../symbols/files/features/worldview/coordinates.ts.md#s-800323051b9a9472>) — typescript-declaration; exported.
 - [Viewport](<../symbols/files/features/worldview/coordinates.ts.md#s-b71ed1f5e0db0cdf>) — typescript-declaration; exported.
 - [WorldCamera](<../symbols/files/features/worldview/coordinates.ts.md#s-e5b574f359851c86>) — typescript-declaration; exported.
@@ -183,7 +183,7 @@ Literal runtime production-file imports only; lazy imports are included. Type, t
 | [features/worldview/chips.ts:1](<../../../features/worldview/chips.ts#L1>) | production | 15 |
 | [features/worldview/connector-dialog.tsx:1](<../../../features/worldview/connector-dialog.tsx#L1>) | production | 7 |
 | [features/worldview/connector-labels.ts:1](<../../../features/worldview/connector-labels.ts#L1>) | production | 9 |
-| [features/worldview/connectors.test.cjs:1](<../../../features/worldview/connectors.test.cjs#L1>) | test | 11 |
+| [features/worldview/connectors.test.cjs:1](<../../../features/worldview/connectors.test.cjs#L1>) | test | 12 |
 | [features/worldview/connectors.ts:1](<../../../features/worldview/connectors.ts#L1>) | production | 17 |
 | [features/worldview/coordinates.test.cjs:1](<../../../features/worldview/coordinates.test.cjs#L1>) | test | 5 |
 | [features/worldview/coordinates.ts:1](<../../../features/worldview/coordinates.ts#L1>) | production | 19 |

@@ -11,14 +11,18 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 - [hash](<schema.cjs.md#s-d1d72cee1bd5a7d9>) (SchemaBinding)
 - [sourceId](<schema.cjs.md#s-deebf62f18607b91>) (SchemaBinding)
 - [connectionSchema](<schema.cjs.md#s-1fd2e5bacacc138b>) (SchemaBinding)
-- [chunkReference](<schema.cjs.md#s-d9f24fb24a86fa17>) (SchemaBinding)
-- [chunkSchema](<schema.cjs.md#s-48c4773c98dcb0b6>) (SchemaBinding)
-- [sourceSchema](<schema.cjs.md#s-a34443dcbf098579>) (SchemaBinding)
-- [capabilitySchema](<schema.cjs.md#s-536b8e5354ed62f7>) (SchemaBinding)
-- [logSchema](<schema.cjs.md#s-fe81b4b135922b2c>) (SchemaBinding)
-- [manifestSchema](<schema.cjs.md#s-19a6d9f8e49548b2>) (SchemaBinding)
-- [manifestSchema.&lt;anonymous@198:16&gt;](<schema.cjs.md#s-84a403b736f4ea23>) (ArrowFunction)
-- [digest](<schema.cjs.md#s-8316a9ba320bcd76>) (FunctionDeclaration)
+- [historicalConnectionSchema](<schema.cjs.md#s-df6e5783b8f39962>) (SchemaBinding)
+- [storedConnectionSchema](<schema.cjs.md#s-f354b6beeab76947>) (FunctionDeclaration)
+- [storedConnectionSchema.current](<schema.cjs.md#s-91841d8ba84f39e4>) (SchemaBinding)
+- [storedConnectionSchema.historical](<schema.cjs.md#s-e25da7a5d56a0de2>) (SchemaBinding)
+- [chunkReference](<schema.cjs.md#s-7ebc09bd775b4690>) (SchemaBinding)
+- [chunkSchema](<schema.cjs.md#s-f0f76f989914bc85>) (SchemaBinding)
+- [sourceSchema](<schema.cjs.md#s-7cf1cf91443f7b03>) (SchemaBinding)
+- [capabilitySchema](<schema.cjs.md#s-951458099c264c47>) (SchemaBinding)
+- [logSchema](<schema.cjs.md#s-603ee83497cdb137>) (SchemaBinding)
+- [manifestSchema](<schema.cjs.md#s-7c2508329d2eb74e>) (SchemaBinding)
+- [manifestSchema.&lt;anonymous@210:16&gt;](<schema.cjs.md#s-d9103f2d52716aa8>) (ArrowFunction)
+- [digest](<schema.cjs.md#s-620d038ded8ed900>) (FunctionDeclaration)
 
 <a id="s-278f7199664f7a84"></a>
 
@@ -43,7 +47,7 @@ Unresolved / external call sites: 4.
 - require — module-loader; [electron/engines/backend-identity/schema.cjs:1](<../../../../../../../electron/engines/backend-identity/schema.cjs#L1>)
 - require — module-loader; [electron/engines/backend-identity/schema.cjs:2](<../../../../../../../electron/engines/backend-identity/schema.cjs#L2>)
 - Object.freeze — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:4](<../../../../../../../electron/engines/backend-identity/schema.cjs#L4>)
-- Object.freeze — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:224](<../../../../../../../electron/engines/backend-identity/schema.cjs#L224>)
+- Object.freeze — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:236](<../../../../../../../electron/engines/backend-identity/schema.cjs#L236>)
 
 **Related tests / acceptance harnesses:**
 
@@ -186,11 +190,145 @@ Unresolved / external call sites: 12.
 - [electron/backend-identity.test.cjs:22](<../../../../../../../electron/backend-identity.test.cjs#L22>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:34](<../../../../../../../electron/backend-identity.test.cjs#L34>) — file-import-only; coverage not established.
 
-<a id="s-d9f24fb24a86fa17"></a>
+<a id="s-df6e5783b8f39962"></a>
+
+## historicalConnectionSchema
+
+[electron/engines/backend-identity/schema.cjs:31](<../../../../../../../electron/engines/backend-identity/schema.cjs#L31>) · SchemaBinding · production · [Backend Identity](<../../../../../modules/identity.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [electron/engines/backend-identity/schema.cjs](<schema.cjs.md#s-278f7199664f7a84>).
+
+Contract evidence: zod-syntax-candidate. [Full declaration index](<../../../../../contracts/contract-index.json>).
+
+**Calls (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 4.
+
+- connectionSchema .extend({ sourcePortId: z.enum(&#91;"north", "east", "south", "west"&#93;), targetPortId: z.enum(&#91;"north", "east", "south", "west"&#93;), }) .strict — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:31](<../../../../../../../electron/engines/backend-identity/schema.cjs#L31>)
+- connectionSchema .extend — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:31](<../../../../../../../electron/engines/backend-identity/schema.cjs#L31>)
+- z.enum — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:33](<../../../../../../../electron/engines/backend-identity/schema.cjs#L33>)
+- z.enum — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:34](<../../../../../../../electron/engines/backend-identity/schema.cjs#L34>)
+
+**Related tests / acceptance harnesses:**
+
+- [electron/backend-identity.test.cjs:22](<../../../../../../../electron/backend-identity.test.cjs#L22>) — file-import-only; coverage not established.
+- [electron/backend-identity.test.cjs:34](<../../../../../../../electron/backend-identity.test.cjs#L34>) — file-import-only; coverage not established.
+
+<a id="s-f354b6beeab76947"></a>
+
+## storedConnectionSchema
+
+[electron/engines/backend-identity/schema.cjs:37](<../../../../../../../electron/engines/backend-identity/schema.cjs#L37>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [electron/engines/backend-identity/schema.cjs](<schema.cjs.md#s-278f7199664f7a84>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| type | any | compiler-inferred | required |
+
+Returns: any (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+**Called by (statically resolved):**
+
+- [manifestSchema](<schema.cjs.md#s-7c2508329d2eb74e>) — [electron/engines/backend-identity/schema.cjs:179](<../../../../../../../electron/engines/backend-identity/schema.cjs#L179>)
+- [manifestSchema](<schema.cjs.md#s-7c2508329d2eb74e>) — [electron/engines/backend-identity/schema.cjs:180](<../../../../../../../electron/engines/backend-identity/schema.cjs#L180>)
+
+Unresolved / external call sites: 1.
+
+- z.union — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:42](<../../../../../../../electron/engines/backend-identity/schema.cjs#L42>)
+
+**Related tests / acceptance harnesses:**
+
+- [electron/backend-identity.test.cjs:22](<../../../../../../../electron/backend-identity.test.cjs#L22>) — file-import-only; coverage not established.
+- [electron/backend-identity.test.cjs:34](<../../../../../../../electron/backend-identity.test.cjs#L34>) — file-import-only; coverage not established.
+
+<a id="s-91841d8ba84f39e4"></a>
+
+## storedConnectionSchema.current
+
+[electron/engines/backend-identity/schema.cjs:38](<../../../../../../../electron/engines/backend-identity/schema.cjs#L38>) · SchemaBinding · production · [Backend Identity](<../../../../../modules/identity.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [storedConnectionSchema](<schema.cjs.md#s-f354b6beeab76947>).
+
+Contract evidence: zod-syntax-candidate. [Full declaration index](<../../../../../contracts/contract-index.json>).
+
+**Calls (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 2.
+
+- connectionSchema.extend — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:38](<../../../../../../../electron/engines/backend-identity/schema.cjs#L38>)
+- z.literal — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:38](<../../../../../../../electron/engines/backend-identity/schema.cjs#L38>)
+
+**Related tests / acceptance harnesses:**
+
+- [electron/backend-identity.test.cjs:22](<../../../../../../../electron/backend-identity.test.cjs#L22>) — file-import-only; coverage not established.
+- [electron/backend-identity.test.cjs:34](<../../../../../../../electron/backend-identity.test.cjs#L34>) — file-import-only; coverage not established.
+
+<a id="s-e25da7a5d56a0de2"></a>
+
+## storedConnectionSchema.historical
+
+[electron/engines/backend-identity/schema.cjs:39](<../../../../../../../electron/engines/backend-identity/schema.cjs#L39>) · SchemaBinding · production · [Backend Identity](<../../../../../modules/identity.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [storedConnectionSchema](<schema.cjs.md#s-f354b6beeab76947>).
+
+Contract evidence: zod-syntax-candidate. [Full declaration index](<../../../../../contracts/contract-index.json>).
+
+**Calls (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 2.
+
+- historicalConnectionSchema.extend — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:39](<../../../../../../../electron/engines/backend-identity/schema.cjs#L39>)
+- z.literal — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:40](<../../../../../../../electron/engines/backend-identity/schema.cjs#L40>)
+
+**Related tests / acceptance harnesses:**
+
+- [electron/backend-identity.test.cjs:22](<../../../../../../../electron/backend-identity.test.cjs#L22>) — file-import-only; coverage not established.
+- [electron/backend-identity.test.cjs:34](<../../../../../../../electron/backend-identity.test.cjs#L34>) — file-import-only; coverage not established.
+
+<a id="s-7ebc09bd775b4690"></a>
 
 ## chunkReference
 
-[electron/engines/backend-identity/schema.cjs:30](<../../../../../../../electron/engines/backend-identity/schema.cjs#L30>) · SchemaBinding · production · [Backend Identity](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/schema.cjs:44](<../../../../../../../electron/engines/backend-identity/schema.cjs#L44>) · SchemaBinding · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -210,14 +348,14 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 23.
 
-- z .object({ chunkId: hash, entityId: id, sourceId, sourceVersion: hash, origin: z.enum(&#91;"source", "entity-note"&#93;), contentHash: hash, headingPath: z.array(z.string().max(512)).max( — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:30](<../../../../../../../electron/engines/backend-identity/schema.cjs#L30>)
-- z .object — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:30](<../../../../../../../electron/engines/backend-identity/schema.cjs#L30>)
-- z.enum — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:36](<../../../../../../../electron/engines/backend-identity/schema.cjs#L36>)
-- z.array(z.string().max(512)).max — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:38](<../../../../../../../electron/engines/backend-identity/schema.cjs#L38>)
-- z.array — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:38](<../../../../../../../electron/engines/backend-identity/schema.cjs#L38>)
-- z.string().max — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:38](<../../../../../../../electron/engines/backend-identity/schema.cjs#L38>)
-- z.string — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:38](<../../../../../../../electron/engines/backend-identity/schema.cjs#L38>)
-- z.number().int().nonnegative — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:39](<../../../../../../../electron/engines/backend-identity/schema.cjs#L39>)
+- z .object({ chunkId: hash, entityId: id, sourceId, sourceVersion: hash, origin: z.enum(&#91;"source", "entity-note"&#93;), contentHash: hash, headingPath: z.array(z.string().max(512)).max( — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:44](<../../../../../../../electron/engines/backend-identity/schema.cjs#L44>)
+- z .object — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:44](<../../../../../../../electron/engines/backend-identity/schema.cjs#L44>)
+- z.enum — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:50](<../../../../../../../electron/engines/backend-identity/schema.cjs#L50>)
+- z.array(z.string().max(512)).max — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:52](<../../../../../../../electron/engines/backend-identity/schema.cjs#L52>)
+- z.array — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:52](<../../../../../../../electron/engines/backend-identity/schema.cjs#L52>)
+- z.string().max — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:52](<../../../../../../../electron/engines/backend-identity/schema.cjs#L52>)
+- z.string — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:52](<../../../../../../../electron/engines/backend-identity/schema.cjs#L52>)
+- z.number().int().nonnegative — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:53](<../../../../../../../electron/engines/backend-identity/schema.cjs#L53>)
 - 15 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
@@ -225,11 +363,11 @@ Unresolved / external call sites: 23.
 - [electron/backend-identity.test.cjs:22](<../../../../../../../electron/backend-identity.test.cjs#L22>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:34](<../../../../../../../electron/backend-identity.test.cjs#L34>) — file-import-only; coverage not established.
 
-<a id="s-48c4773c98dcb0b6"></a>
+<a id="s-f0f76f989914bc85"></a>
 
 ## chunkSchema
 
-[electron/engines/backend-identity/schema.cjs:46](<../../../../../../../electron/engines/backend-identity/schema.cjs#L46>) · SchemaBinding · production · [Backend Identity](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/schema.cjs:60](<../../../../../../../electron/engines/backend-identity/schema.cjs#L60>) · SchemaBinding · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -249,22 +387,22 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 5.
 
-- chunkReference .extend({ content: z.string().max(LIMITS.chunkTokens * 3), trust: z.literal("untrusted-source"), }) .strict — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:46](<../../../../../../../electron/engines/backend-identity/schema.cjs#L46>)
-- chunkReference .extend — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:46](<../../../../../../../electron/engines/backend-identity/schema.cjs#L46>)
-- z.string().max — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:48](<../../../../../../../electron/engines/backend-identity/schema.cjs#L48>)
-- z.string — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:48](<../../../../../../../electron/engines/backend-identity/schema.cjs#L48>)
-- z.literal — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:49](<../../../../../../../electron/engines/backend-identity/schema.cjs#L49>)
+- chunkReference .extend({ content: z.string().max(LIMITS.chunkTokens * 3), trust: z.literal("untrusted-source"), }) .strict — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:60](<../../../../../../../electron/engines/backend-identity/schema.cjs#L60>)
+- chunkReference .extend — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:60](<../../../../../../../electron/engines/backend-identity/schema.cjs#L60>)
+- z.string().max — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:62](<../../../../../../../electron/engines/backend-identity/schema.cjs#L62>)
+- z.string — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:62](<../../../../../../../electron/engines/backend-identity/schema.cjs#L62>)
+- z.literal — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:63](<../../../../../../../electron/engines/backend-identity/schema.cjs#L63>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:22](<../../../../../../../electron/backend-identity.test.cjs#L22>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:34](<../../../../../../../electron/backend-identity.test.cjs#L34>) — file-import-only; coverage not established.
 
-<a id="s-a34443dcbf098579"></a>
+<a id="s-7cf1cf91443f7b03"></a>
 
 ## sourceSchema
 
-[electron/engines/backend-identity/schema.cjs:52](<../../../../../../../electron/engines/backend-identity/schema.cjs#L52>) · SchemaBinding · production · [Backend Identity](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/schema.cjs:66](<../../../../../../../electron/engines/backend-identity/schema.cjs#L66>) · SchemaBinding · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -284,14 +422,14 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 17.
 
-- z .object({ fingerprintMethod: z.enum(&#91;"sha256-content", "metadata-status"&#93;), noteVersion: hash.nullable(), sourceId, sourceRef: sourceId, filename: z.string(), extension: z.string — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:52](<../../../../../../../electron/engines/backend-identity/schema.cjs#L52>)
-- z .object — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:52](<../../../../../../../electron/engines/backend-identity/schema.cjs#L52>)
-- z.enum — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:54](<../../../../../../../electron/engines/backend-identity/schema.cjs#L54>)
-- hash.nullable — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:55](<../../../../../../../electron/engines/backend-identity/schema.cjs#L55>)
-- z.string — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:58](<../../../../../../../electron/engines/backend-identity/schema.cjs#L58>)
-- z.string — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:59](<../../../../../../../electron/engines/backend-identity/schema.cjs#L59>)
-- z.string().datetime().nullable — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:61](<../../../../../../../electron/engines/backend-identity/schema.cjs#L61>)
-- z.string().datetime — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:61](<../../../../../../../electron/engines/backend-identity/schema.cjs#L61>)
+- z .object({ fingerprintMethod: z.enum(&#91;"sha256-content", "metadata-status"&#93;), noteVersion: hash.nullable(), sourceId, sourceRef: sourceId, filename: z.string(), extension: z.string — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:66](<../../../../../../../electron/engines/backend-identity/schema.cjs#L66>)
+- z .object — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:66](<../../../../../../../electron/engines/backend-identity/schema.cjs#L66>)
+- z.enum — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:68](<../../../../../../../electron/engines/backend-identity/schema.cjs#L68>)
+- hash.nullable — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:69](<../../../../../../../electron/engines/backend-identity/schema.cjs#L69>)
+- z.string — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:72](<../../../../../../../electron/engines/backend-identity/schema.cjs#L72>)
+- z.string — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:73](<../../../../../../../electron/engines/backend-identity/schema.cjs#L73>)
+- z.string().datetime().nullable — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:75](<../../../../../../../electron/engines/backend-identity/schema.cjs#L75>)
+- z.string().datetime — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:75](<../../../../../../../electron/engines/backend-identity/schema.cjs#L75>)
 - 9 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
@@ -299,11 +437,11 @@ Unresolved / external call sites: 17.
 - [electron/backend-identity.test.cjs:22](<../../../../../../../electron/backend-identity.test.cjs#L22>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:34](<../../../../../../../electron/backend-identity.test.cjs#L34>) — file-import-only; coverage not established.
 
-<a id="s-536b8e5354ed62f7"></a>
+<a id="s-951458099c264c47"></a>
 
 ## capabilitySchema
 
-[electron/engines/backend-identity/schema.cjs:74](<../../../../../../../electron/engines/backend-identity/schema.cjs#L74>) · SchemaBinding · production · [Backend Identity](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/schema.cjs:88](<../../../../../../../electron/engines/backend-identity/schema.cjs#L88>) · SchemaBinding · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -323,14 +461,14 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 20.
 
-- z .object({ capabilityId: hash, entityId: id, engineId: z.enum(&#91;"daily-price", "yahoo-financials"&#93;), version: z.string(), operation: z.enum(&#91;"price", "financials", "earnings"&#93;), de — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:74](<../../../../../../../electron/engines/backend-identity/schema.cjs#L74>)
-- z .object — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:74](<../../../../../../../electron/engines/backend-identity/schema.cjs#L74>)
-- z.enum — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:78](<../../../../../../../electron/engines/backend-identity/schema.cjs#L78>)
-- z.string — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:79](<../../../../../../../electron/engines/backend-identity/schema.cjs#L79>)
-- z.enum — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:80](<../../../../../../../electron/engines/backend-identity/schema.cjs#L80>)
-- z.string — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:81](<../../../../../../../electron/engines/backend-identity/schema.cjs#L81>)
-- z.record — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:82](<../../../../../../../electron/engines/backend-identity/schema.cjs#L82>)
-- z.string — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:82](<../../../../../../../electron/engines/backend-identity/schema.cjs#L82>)
+- z .object({ capabilityId: hash, entityId: id, engineId: z.enum(&#91;"daily-price", "yahoo-financials"&#93;), version: z.string(), operation: z.enum(&#91;"price", "financials", "earnings"&#93;), de — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:88](<../../../../../../../electron/engines/backend-identity/schema.cjs#L88>)
+- z .object — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:88](<../../../../../../../electron/engines/backend-identity/schema.cjs#L88>)
+- z.enum — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:92](<../../../../../../../electron/engines/backend-identity/schema.cjs#L92>)
+- z.string — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:93](<../../../../../../../electron/engines/backend-identity/schema.cjs#L93>)
+- z.enum — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:94](<../../../../../../../electron/engines/backend-identity/schema.cjs#L94>)
+- z.string — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:95](<../../../../../../../electron/engines/backend-identity/schema.cjs#L95>)
+- z.record — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:96](<../../../../../../../electron/engines/backend-identity/schema.cjs#L96>)
+- z.string — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:96](<../../../../../../../electron/engines/backend-identity/schema.cjs#L96>)
 - 12 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
@@ -338,11 +476,11 @@ Unresolved / external call sites: 20.
 - [electron/backend-identity.test.cjs:22](<../../../../../../../electron/backend-identity.test.cjs#L22>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:34](<../../../../../../../electron/backend-identity.test.cjs#L34>) — file-import-only; coverage not established.
 
-<a id="s-fe81b4b135922b2c"></a>
+<a id="s-603ee83497cdb137"></a>
 
 ## logSchema
 
-[electron/engines/backend-identity/schema.cjs:94](<../../../../../../../electron/engines/backend-identity/schema.cjs#L94>) · SchemaBinding · production · [Backend Identity](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/schema.cjs:108](<../../../../../../../electron/engines/backend-identity/schema.cjs#L108>) · SchemaBinding · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -362,25 +500,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 8.
 
-- z .array( z .object({ level: z.enum(&#91;"info", "warning", "error"&#93;), code: z.string(), message: z.string(), sourceId: sourceId.optional(), }) .strict(), ) .max — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:94](<../../../../../../../electron/engines/backend-identity/schema.cjs#L94>)
-- z .array — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:94](<../../../../../../../electron/engines/backend-identity/schema.cjs#L94>)
-- z .object({ level: z.enum(&#91;"info", "warning", "error"&#93;), code: z.string(), message: z.string(), sourceId: sourceId.optional(), }) .strict — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:96](<../../../../../../../electron/engines/backend-identity/schema.cjs#L96>)
-- z .object — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:96](<../../../../../../../electron/engines/backend-identity/schema.cjs#L96>)
-- z.enum — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:98](<../../../../../../../electron/engines/backend-identity/schema.cjs#L98>)
-- z.string — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:99](<../../../../../../../electron/engines/backend-identity/schema.cjs#L99>)
-- z.string — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:100](<../../../../../../../electron/engines/backend-identity/schema.cjs#L100>)
-- sourceId.optional — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:101](<../../../../../../../electron/engines/backend-identity/schema.cjs#L101>)
+- z .array( z .object({ level: z.enum(&#91;"info", "warning", "error"&#93;), code: z.string(), message: z.string(), sourceId: sourceId.optional(), }) .strict(), ) .max — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:108](<../../../../../../../electron/engines/backend-identity/schema.cjs#L108>)
+- z .array — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:108](<../../../../../../../electron/engines/backend-identity/schema.cjs#L108>)
+- z .object({ level: z.enum(&#91;"info", "warning", "error"&#93;), code: z.string(), message: z.string(), sourceId: sourceId.optional(), }) .strict — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:110](<../../../../../../../electron/engines/backend-identity/schema.cjs#L110>)
+- z .object — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:110](<../../../../../../../electron/engines/backend-identity/schema.cjs#L110>)
+- z.enum — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:112](<../../../../../../../electron/engines/backend-identity/schema.cjs#L112>)
+- z.string — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:113](<../../../../../../../electron/engines/backend-identity/schema.cjs#L113>)
+- z.string — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:114](<../../../../../../../electron/engines/backend-identity/schema.cjs#L114>)
+- sourceId.optional — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:115](<../../../../../../../electron/engines/backend-identity/schema.cjs#L115>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:22](<../../../../../../../electron/backend-identity.test.cjs#L22>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:34](<../../../../../../../electron/backend-identity.test.cjs#L34>) — file-import-only; coverage not established.
 
-<a id="s-19a6d9f8e49548b2"></a>
+<a id="s-7c2508329d2eb74e"></a>
 
 ## manifestSchema
 
-[electron/engines/backend-identity/schema.cjs:106](<../../../../../../../electron/engines/backend-identity/schema.cjs#L106>) · SchemaBinding · production · [Backend Identity](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/schema.cjs:120](<../../../../../../../electron/engines/backend-identity/schema.cjs#L120>) · SchemaBinding · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -392,40 +530,41 @@ Contract evidence: zod-syntax-candidate. [Full declaration index](<../../../../.
 
 **Calls (statically resolved):**
 
-No resolved sites. This does not prove absence of runtime callers or callees.
+- [storedConnectionSchema](<schema.cjs.md#s-f354b6beeab76947>) — [electron/engines/backend-identity/schema.cjs:179](<../../../../../../../electron/engines/backend-identity/schema.cjs#L179>)
+- [storedConnectionSchema](<schema.cjs.md#s-f354b6beeab76947>) — [electron/engines/backend-identity/schema.cjs:180](<../../../../../../../electron/engines/backend-identity/schema.cjs#L180>)
 
 **Called by (statically resolved):**
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 65.
+Unresolved / external call sites: 61.
 
-- z .object({ schemaVersion: z.literal(1), compilerVersion: z.string().regex(/^\\d+\\.\\d+\\.\\d+$/), entityId: id, identityVersion: hash, sourceFingerprint: hash, compiledAt: z.string(). — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:106](<../../../../../../../electron/engines/backend-identity/schema.cjs#L106>)
-- z .object({ schemaVersion: z.literal(1), compilerVersion: z.string().regex(/^\\d+\\.\\d+\\.\\d+$/), entityId: id, identityVersion: hash, sourceFingerprint: hash, compiledAt: z.string(). — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:106](<../../../../../../../electron/engines/backend-identity/schema.cjs#L106>)
-- z .object — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:106](<../../../../../../../electron/engines/backend-identity/schema.cjs#L106>)
-- z.literal — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:108](<../../../../../../../electron/engines/backend-identity/schema.cjs#L108>)
-- z.string().regex — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:109](<../../../../../../../electron/engines/backend-identity/schema.cjs#L109>)
-- z.string — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:109](<../../../../../../../electron/engines/backend-identity/schema.cjs#L109>)
-- z.string().datetime — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:113](<../../../../../../../electron/engines/backend-identity/schema.cjs#L113>)
-- z.string — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:113](<../../../../../../../electron/engines/backend-identity/schema.cjs#L113>)
-- 57 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
+- z .object({ schemaVersion: z.literal(1), compilerVersion: z.string().regex(/^\\d+\\.\\d+\\.\\d+$/), entityId: id, identityVersion: hash, sourceFingerprint: hash, compiledAt: z.string(). — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:120](<../../../../../../../electron/engines/backend-identity/schema.cjs#L120>)
+- z .object({ schemaVersion: z.literal(1), compilerVersion: z.string().regex(/^\\d+\\.\\d+\\.\\d+$/), entityId: id, identityVersion: hash, sourceFingerprint: hash, compiledAt: z.string(). — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:120](<../../../../../../../electron/engines/backend-identity/schema.cjs#L120>)
+- z .object — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:120](<../../../../../../../electron/engines/backend-identity/schema.cjs#L120>)
+- z.literal — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:122](<../../../../../../../electron/engines/backend-identity/schema.cjs#L122>)
+- z.string().regex — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:123](<../../../../../../../electron/engines/backend-identity/schema.cjs#L123>)
+- z.string — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:123](<../../../../../../../electron/engines/backend-identity/schema.cjs#L123>)
+- z.string().datetime — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:127](<../../../../../../../electron/engines/backend-identity/schema.cjs#L127>)
+- z.string — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:127](<../../../../../../../electron/engines/backend-identity/schema.cjs#L127>)
+- 53 additional sites in [symbol-index.json](<../../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:22](<../../../../../../../electron/backend-identity.test.cjs#L22>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:34](<../../../../../../../electron/backend-identity.test.cjs#L34>) — file-import-only; coverage not established.
 
-<a id="s-84a403b736f4ea23"></a>
+<a id="s-d9103f2d52716aa8"></a>
 
-## manifestSchema.&lt;anonymous@198:16&gt;
+## manifestSchema.&lt;anonymous@210:16&gt;
 
-[electron/engines/backend-identity/schema.cjs:198](<../../../../../../../electron/engines/backend-identity/schema.cjs#L198>) · ArrowFunction · production · [Backend Identity](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/schema.cjs:210](<../../../../../../../electron/engines/backend-identity/schema.cjs#L210>) · ArrowFunction · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [manifestSchema](<schema.cjs.md#s-19a6d9f8e49548b2>).
+Lexical owner: [manifestSchema](<schema.cjs.md#s-7c2508329d2eb74e>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -444,22 +583,22 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 5.
 
-- Object.entries — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:199](<../../../../../../../electron/engines/backend-identity/schema.cjs#L199>)
-- Array.isArray — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:202](<../../../../../../../electron/engines/backend-identity/schema.cjs#L202>)
-- connections.entries — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:203](<../../../../../../../electron/engines/backend-identity/schema.cjs#L203>)
-- &#91;connection.sourceEntityId, connection.targetEntityId&#93;.includes — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:212](<../../../../../../../electron/engines/backend-identity/schema.cjs#L212>)
-- context.addIssue — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:216](<../../../../../../../electron/engines/backend-identity/schema.cjs#L216>)
+- Object.entries — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:211](<../../../../../../../electron/engines/backend-identity/schema.cjs#L211>)
+- Array.isArray — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:214](<../../../../../../../electron/engines/backend-identity/schema.cjs#L214>)
+- connections.entries — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:215](<../../../../../../../electron/engines/backend-identity/schema.cjs#L215>)
+- &#91;connection.sourceEntityId, connection.targetEntityId&#93;.includes — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:224](<../../../../../../../electron/engines/backend-identity/schema.cjs#L224>)
+- context.addIssue — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:228](<../../../../../../../electron/engines/backend-identity/schema.cjs#L228>)
 
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:22](<../../../../../../../electron/backend-identity.test.cjs#L22>) — file-import-only; coverage not established.
 - [electron/backend-identity.test.cjs:34](<../../../../../../../electron/backend-identity.test.cjs#L34>) — file-import-only; coverage not established.
 
-<a id="s-8316a9ba320bcd76"></a>
+<a id="s-620d038ded8ed900"></a>
 
 ## digest
 
-[electron/engines/backend-identity/schema.cjs:240](<../../../../../../../electron/engines/backend-identity/schema.cjs#L240>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
+[electron/engines/backend-identity/schema.cjs:252](<../../../../../../../electron/engines/backend-identity/schema.cjs#L252>) · FunctionDeclaration · production · [Backend Identity](<../../../../../modules/identity.md>)
 
 Hashes bytes or canonical caller-ordered structured data without retaining source text in manifests.
 
@@ -483,11 +622,11 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 5.
 
-- createHash("sha256") .update( typeof value === "string" &#124;&#124; Buffer.isBuffer(value) ? value : JSON.stringify(value), ) .digest — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:241](<../../../../../../../electron/engines/backend-identity/schema.cjs#L241>)
-- createHash("sha256") .update — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:241](<../../../../../../../electron/engines/backend-identity/schema.cjs#L241>)
-- createHash — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:241](<../../../../../../../electron/engines/backend-identity/schema.cjs#L241>)
-- Buffer.isBuffer — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:243](<../../../../../../../electron/engines/backend-identity/schema.cjs#L243>)
-- JSON.stringify — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:245](<../../../../../../../electron/engines/backend-identity/schema.cjs#L245>)
+- createHash("sha256") .update( typeof value === "string" &#124;&#124; Buffer.isBuffer(value) ? value : JSON.stringify(value), ) .digest — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:253](<../../../../../../../electron/engines/backend-identity/schema.cjs#L253>)
+- createHash("sha256") .update — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:253](<../../../../../../../electron/engines/backend-identity/schema.cjs#L253>)
+- createHash — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:253](<../../../../../../../electron/engines/backend-identity/schema.cjs#L253>)
+- Buffer.isBuffer — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:255](<../../../../../../../electron/engines/backend-identity/schema.cjs#L255>)
+- JSON.stringify — external-or-dynamic-dispatch; [electron/engines/backend-identity/schema.cjs:257](<../../../../../../../electron/engines/backend-identity/schema.cjs#L257>)
 
 **Related tests / acceptance harnesses:**
 

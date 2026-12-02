@@ -14,9 +14,9 @@ import "./knowledge-content.css";
 import "./backend-identity.css";
 
 export const metadata: Metadata = {
-  title: "ORB Terminal",
+  title: "ORB Terminal - 1.0.0 Alpha",
   description:
-    "Orbistry Victoria — your knowledge, context and conversations in one workspace.",
+    "Orbistry — your knowledge, context and conversations in one workspace.",
 };
 
 export default function RootLayout({

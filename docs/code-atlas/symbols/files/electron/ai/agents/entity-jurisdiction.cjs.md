@@ -350,7 +350,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [loadConnectors](<../../domains/worldview/repositories/legacy-connection-store.cjs.md#s-2937b562dd1ce8b4>) — [electron/ai/agents/entity-jurisdiction.cjs:103](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L103>)
+- [loadConnectors](<../../domains/worldview/repositories/legacy-connection-store.cjs.md#s-b0d61ea194bcf31c>) — [electron/ai/agents/entity-jurisdiction.cjs:103](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L103>)
 - [ModelRuntimeError.constructor](<../../shared/runtime-errors.cjs.md#s-66422d0cde496ce3>) — [electron/ai/agents/entity-jurisdiction.cjs:105](<../../../../../../../electron/ai/agents/entity-jurisdiction.cjs#L105>)
 
 **Called by (statically resolved):**

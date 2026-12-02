@@ -10,7 +10,8 @@ const {
 } = require("../../entity/worldview-store.cjs");
 const {
   identifier,
-  legacyConnectorSchema: connectorSchema,
+  connectorSchema,
+  legacyConnectorSchema,
 } = require("../contracts/worldview-schema.cjs");
 
 /** Resolves a protected relationship record inside the existing WorldView metadata namespace. Invalid IDs/links throw. */
@@ -34,13 +35,27 @@ async function readConnector(root, id) {
   if (!stats.isFile() || stats.size > 128 * 1024)
     throw new Error("Invalid relationship metadata size.");
   const original = await fs.readFile(target, "utf8");
-  const connector = connectorSchema.parse(JSON.parse(original));
+  const parsed = JSON.parse(original);
+  const legacy = legacyConnectorSchema.safeParse(parsed);
+  const connector = legacy.success
+    ? connectorSchema.parse({
+        ...legacy.data,
+        sourcePortId: "output",
+        targetPortId: "input",
+      })
+    : connectorSchema.parse(parsed);
   if (connector.id !== id)
     throw new Error("Relationship identity does not match its record.");
-  return { connector, original, target };
+  const serialized = `${JSON.stringify(connector, null, 2)}\n`;
+  if (legacy.success) await writeTextAtomic(target, serialized, original);
+  return {
+    connector,
+    original: legacy.success ? serialized : original,
+    target,
+  };
 }
 
-/** Loads every independent relationship, isolating damaged records without imposing collection capacity or endpoint occupancy. */
+/** Loads every independent relationship, migrating old anchors without imposing a per-port connection cap. */
 async function loadConnectors(root) {
   /** Reads a consistent relationship collection using the existing Universe mutation queue. */
   return withWorldViewMutation(root, async function readRelationships() {
@@ -99,7 +114,7 @@ async function updateConnector(root, input, previousInput) {
   const previous = connectorSchema.parse(previousInput);
   if (connector.id !== previous.id)
     throw new Error("Connection identity cannot be changed.");
-  /** Serializes the edit with entity/relationship mutations and preserves the saved geometric attachment points. */
+  /** Serializes the edit with entity/relationship mutations and preserves semantic endpoints. */
   return withWorldViewMutation(root, async function editRelationship() {
     const existing = await readConnector(root, connector.id);
     for (const field of [

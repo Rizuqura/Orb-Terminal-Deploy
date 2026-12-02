@@ -123,9 +123,9 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [fixture](<../../backend-identity.test.cjs.md#s-6f27c967fea62906>) — [electron/backend-identity.test.cjs:254](<../../../../../../../electron/backend-identity.test.cjs#L254>)
-- [&lt;anonymous@463:102&gt;.&lt;anonymous@464:11&gt;.&lt;anonymous@465:19&gt;](<../../backend-identity.test.cjs.md#s-15aba4af88b55028>) — [electron/backend-identity.test.cjs:465](<../../../../../../../electron/backend-identity.test.cjs#L465>)
-- [&lt;anonymous@511:116&gt;.&lt;anonymous@512:11&gt;](<../../backend-identity.test.cjs.md#s-68e80af340531b53>) — [electron/backend-identity.test.cjs:544](<../../../../../../../electron/backend-identity.test.cjs#L544>)
+- [fixture](<../../backend-identity.test.cjs.md#s-3198c2fec87bc451>) — [electron/backend-identity.test.cjs:336](<../../../../../../../electron/backend-identity.test.cjs#L336>)
+- [&lt;anonymous@545:102&gt;.&lt;anonymous@546:11&gt;.&lt;anonymous@547:19&gt;](<../../backend-identity.test.cjs.md#s-f5044db7a8ad9a96>) — [electron/backend-identity.test.cjs:547](<../../../../../../../electron/backend-identity.test.cjs#L547>)
+- [&lt;anonymous@593:116&gt;.&lt;anonymous@594:11&gt;](<../../backend-identity.test.cjs.md#s-6360dcc0635f9f15>) — [electron/backend-identity.test.cjs:626](<../../../../../../../electron/backend-identity.test.cjs#L626>)
 - [inspect](<../../domains/knowledge/backend-identity-service.cjs.md#s-ce9a187a9463c465>) — [electron/domains/knowledge/backend-identity-service.cjs:26](<../../../../../../../electron/domains/knowledge/backend-identity-service.cjs#L26>)
 - [main](<../../../scripts/acceptance/electron-entity-runtime-live.cjs.md#s-3663b4aaa801fb5b>) — [scripts/acceptance/electron-entity-runtime-live.cjs:43](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L43>)
 
@@ -136,9 +136,9 @@ Unresolved / external call sites: 2.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/backend-identity.test.cjs:254](<../../../../../../../electron/backend-identity.test.cjs#L254>) — static-call-site; coverage not established.
-- [electron/backend-identity.test.cjs:465](<../../../../../../../electron/backend-identity.test.cjs#L465>) — static-call-site; coverage not established.
-- [electron/backend-identity.test.cjs:544](<../../../../../../../electron/backend-identity.test.cjs#L544>) — static-call-site; coverage not established.
+- [electron/backend-identity.test.cjs:336](<../../../../../../../electron/backend-identity.test.cjs#L336>) — static-call-site; coverage not established.
+- [electron/backend-identity.test.cjs:547](<../../../../../../../electron/backend-identity.test.cjs#L547>) — static-call-site; coverage not established.
+- [electron/backend-identity.test.cjs:626](<../../../../../../../electron/backend-identity.test.cjs#L626>) — static-call-site; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live.cjs:43](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L43>) — static-call-site; coverage not established.
 - [electron/backend-identity.test.cjs:21](<../../../../../../../electron/backend-identity.test.cjs#L21>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live.cjs:14](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L14>) — file-import-only; coverage not established.
@@ -375,8 +375,8 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 - [createIdentityRuntime.permit](<identity-runtime.cjs.md#s-f16fca26720e18a2>) — [electron/engines/backend-identity/identity-runtime.cjs:76](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L76>)
 - [createIdentityRuntime.fresh](<identity-runtime.cjs.md#s-49e3b9293e066309>) — [electron/engines/backend-identity/identity-runtime.cjs:77](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L77>)
-- [index](<snapshot-store.cjs.md#s-0306e55cc435f9ec>) — [electron/engines/backend-identity/identity-runtime.cjs:78](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L78>)
-- [getChunk](<snapshot-store.cjs.md#s-4d5e1ea6610b8273>) — [electron/engines/backend-identity/identity-runtime.cjs:82](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L82>)
+- [index](<snapshot-store.cjs.md#s-96f36b0a631c8e86>) — [electron/engines/backend-identity/identity-runtime.cjs:78](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L78>)
+- [getChunk](<snapshot-store.cjs.md#s-b1a942f95dc3351a>) — [electron/engines/backend-identity/identity-runtime.cjs:82](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L82>)
 - [createIdentityRuntime.finish](<identity-runtime.cjs.md#s-694fc813c960c284>) — [electron/engines/backend-identity/identity-runtime.cjs:83](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L83>)
 
 **Called by (statically resolved):**
@@ -452,9 +452,9 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 - [createIdentityRuntime.permit](<identity-runtime.cjs.md#s-f16fca26720e18a2>) — [electron/engines/backend-identity/identity-runtime.cjs:99](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L99>)
 - [createIdentityRuntime.fresh](<identity-runtime.cjs.md#s-49e3b9293e066309>) — [electron/engines/backend-identity/identity-runtime.cjs:100](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L100>)
-- [index](<snapshot-store.cjs.md#s-0306e55cc435f9ec>) — [electron/engines/backend-identity/identity-runtime.cjs:101](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L101>)
-- [getChunk](<snapshot-store.cjs.md#s-4d5e1ea6610b8273>) — [electron/engines/backend-identity/identity-runtime.cjs:113](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L113>)
-- [getChunk](<snapshot-store.cjs.md#s-4d5e1ea6610b8273>) — [electron/engines/backend-identity/identity-runtime.cjs:132](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L132>)
+- [index](<snapshot-store.cjs.md#s-96f36b0a631c8e86>) — [electron/engines/backend-identity/identity-runtime.cjs:101](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L101>)
+- [getChunk](<snapshot-store.cjs.md#s-b1a942f95dc3351a>) — [electron/engines/backend-identity/identity-runtime.cjs:113](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L113>)
+- [getChunk](<snapshot-store.cjs.md#s-b1a942f95dc3351a>) — [electron/engines/backend-identity/identity-runtime.cjs:132](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L132>)
 - [createIdentityRuntime.finish](<identity-runtime.cjs.md#s-694fc813c960c284>) — [electron/engines/backend-identity/identity-runtime.cjs:134](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L134>)
 
 **Called by (statically resolved):**
@@ -615,7 +615,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 - [createIdentityRuntime.permit](<identity-runtime.cjs.md#s-f16fca26720e18a2>) — [electron/engines/backend-identity/identity-runtime.cjs:152](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L152>)
 - [createIdentityRuntime.fresh](<identity-runtime.cjs.md#s-49e3b9293e066309>) — [electron/engines/backend-identity/identity-runtime.cjs:153](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L153>)
-- [index](<snapshot-store.cjs.md#s-0306e55cc435f9ec>) — [electron/engines/backend-identity/identity-runtime.cjs:154](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L154>)
+- [index](<snapshot-store.cjs.md#s-96f36b0a631c8e86>) — [electron/engines/backend-identity/identity-runtime.cjs:154](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L154>)
 - [createIdentityRuntime.finish](<identity-runtime.cjs.md#s-694fc813c960c284>) — [electron/engines/backend-identity/identity-runtime.cjs:175](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L175>)
 
 **Called by (statically resolved):**
@@ -700,7 +700,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 - [createIdentityRuntime.permit](<identity-runtime.cjs.md#s-f16fca26720e18a2>) — [electron/engines/backend-identity/identity-runtime.cjs:187](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L187>)
 - [createIdentityRuntime.fresh](<identity-runtime.cjs.md#s-49e3b9293e066309>) — [electron/engines/backend-identity/identity-runtime.cjs:188](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L188>)
-- [index](<snapshot-store.cjs.md#s-0306e55cc435f9ec>) — [electron/engines/backend-identity/identity-runtime.cjs:189](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L189>)
+- [index](<snapshot-store.cjs.md#s-96f36b0a631c8e86>) — [electron/engines/backend-identity/identity-runtime.cjs:189](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L189>)
 - [createIdentityRuntime.finish](<identity-runtime.cjs.md#s-694fc813c960c284>) — [electron/engines/backend-identity/identity-runtime.cjs:194](<../../../../../../../electron/engines/backend-identity/identity-runtime.cjs#L194>)
 
 **Called by (statically resolved):**

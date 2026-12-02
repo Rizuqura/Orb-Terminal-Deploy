@@ -135,8 +135,8 @@ Returns: void (compiler-inferred). Implementation present.
 - [WorldView.connect](<../model/WorldView.cjs.md#s-eb2c0a1c8b491b24>) — [electron/domains/worldview/model/WorldView.cjs:55](<../../../../../../../../electron/domains/worldview/model/WorldView.cjs#L55>)
 - [WorldView.updateConnection](<../model/WorldView.cjs.md#s-756603622bedfc0c>) — [electron/domains/worldview/model/WorldView.cjs:71](<../../../../../../../../electron/domains/worldview/model/WorldView.cjs#L71>)
 - [directConnections](<../queries/connection-queries.cjs.md#s-a2c4c119e7dfa264>) — [electron/domains/worldview/queries/connection-queries.cjs:7](<../../../../../../../../electron/domains/worldview/queries/connection-queries.cjs#L7>)
-- [WorldViewService.permit](<../services/WorldViewService.cjs.md#s-5697cb02709ef464>) — [electron/domains/worldview/services/WorldViewService.cjs:21](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L21>)
-- [WorldViewService.listDirectConnections](<../services/WorldViewService.cjs.md#s-49499fbc6b875b47>) — [electron/domains/worldview/services/WorldViewService.cjs:112](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L112>)
+- [WorldViewService.permit](<../services/WorldViewService.cjs.md#s-c77a355bee05a0bd>) — [electron/domains/worldview/services/WorldViewService.cjs:23](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L23>)
+- [WorldViewService.listDirectConnections](<../services/WorldViewService.cjs.md#s-bec23f4e3c8fba0b>) — [electron/domains/worldview/services/WorldViewService.cjs:123](<../../../../../../../../electron/domains/worldview/services/WorldViewService.cjs#L123>)
 
 Unresolved / external call sites: 0.
 

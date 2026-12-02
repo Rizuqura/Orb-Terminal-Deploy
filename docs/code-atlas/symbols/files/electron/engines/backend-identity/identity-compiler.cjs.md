@@ -207,10 +207,10 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [readKnowledgeIndex](<../../domains/knowledge/knowledge-store.cjs.md#s-4c0c3edfce30b184>) — [electron/engines/backend-identity/identity-compiler.cjs:153](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L153>)
+- [readKnowledgeIndex](<../../domains/knowledge/knowledge-store.cjs.md#s-7395d24d20646c7a>) — [electron/engines/backend-identity/identity-compiler.cjs:153](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L153>)
 - [inspectSource](<identity-compiler.cjs.md#s-93b9911298f38ef7>) — [electron/engines/backend-identity/identity-compiler.cjs:181](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L181>)
 - [discoverCapabilities](<capability-registry.cjs.md#s-68c0a769302d6068>) — [electron/engines/backend-identity/identity-compiler.cjs:219](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L219>)
-- [loadConnectors](<../../domains/worldview/repositories/legacy-connection-store.cjs.md#s-2937b562dd1ce8b4>) — [electron/engines/backend-identity/identity-compiler.cjs:220](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L220>)
+- [loadConnectors](<../../domains/worldview/repositories/legacy-connection-store.cjs.md#s-b0d61ea194bcf31c>) — [electron/engines/backend-identity/identity-compiler.cjs:220](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L220>)
 - [encodeConnections](<connector-encoder.cjs.md#s-4cb717248b131954>) — [electron/engines/backend-identity/identity-compiler.cjs:221](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L221>)
 - [describePackageSources](<package-sources.cjs.md#s-c0728523774959cf>) — [electron/engines/backend-identity/identity-compiler.cjs:227](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L227>)
 
@@ -511,11 +511,11 @@ Returns: unknown (compiler-inferred). Implementation present.
 **Calls (statically resolved):**
 
 - [capture](<identity-compiler.cjs.md#s-1f99e7da5df73158>) — [electron/engines/backend-identity/identity-compiler.cjs:265](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L265>)
-- [readVersion](<snapshot-store.cjs.md#s-a51351659d223525>) — [electron/engines/backend-identity/identity-compiler.cjs:335](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L335>)
+- [readVersion](<snapshot-store.cjs.md#s-bf113fde6aa08bd0>) — [electron/engines/backend-identity/identity-compiler.cjs:335](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L335>)
 - [capture](<identity-compiler.cjs.md#s-1f99e7da5df73158>) — [electron/engines/backend-identity/identity-compiler.cjs:336](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L336>)
-- [publish](<snapshot-store.cjs.md#s-aad15ef56f75a7c7>) — [electron/engines/backend-identity/identity-compiler.cjs:403](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L403>)
-- [recordAttempt](<snapshot-store.cjs.md#s-ae275b9de6284ebc>) — [electron/engines/backend-identity/identity-compiler.cjs:410](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L410>)
-- [recordAttempt](<snapshot-store.cjs.md#s-ae275b9de6284ebc>) — [electron/engines/backend-identity/identity-compiler.cjs:423](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L423>)
+- [publish](<snapshot-store.cjs.md#s-820d46294866145e>) — [electron/engines/backend-identity/identity-compiler.cjs:403](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L403>)
+- [recordAttempt](<snapshot-store.cjs.md#s-e76f6c9bde9d35ab>) — [electron/engines/backend-identity/identity-compiler.cjs:410](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L410>)
+- [recordAttempt](<snapshot-store.cjs.md#s-e76f6c9bde9d35ab>) — [electron/engines/backend-identity/identity-compiler.cjs:423](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L423>)
 
 **Called by (statically resolved):**
 
@@ -559,7 +559,7 @@ Returns: any (compiler-inferred). Implementation present.
 **Calls (statically resolved):**
 
 - [chunkMarkdown](<markdown-chunker.cjs.md#s-647ff3dd5dad92e8>) — [electron/engines/backend-identity/identity-compiler.cjs:294](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L294>)
-- [putChunk](<snapshot-store.cjs.md#s-ed9516fc7e10fb38>) — [electron/engines/backend-identity/identity-compiler.cjs:305](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L305>)
+- [putChunk](<snapshot-store.cjs.md#s-ffdd018c5d7fbd65>) — [electron/engines/backend-identity/identity-compiler.cjs:305](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L305>)
 
 **Called by (statically resolved):**
 
@@ -809,8 +809,8 @@ Returns: unknown (compiler-inferred). Implementation present.
 **Calls (statically resolved):**
 
 - [capture](<identity-compiler.cjs.md#s-1f99e7da5df73158>) — [electron/engines/backend-identity/identity-compiler.cjs:443](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L443>)
-- [current](<snapshot-store.cjs.md#s-1b3b25fe1054f619>) — [electron/engines/backend-identity/identity-compiler.cjs:444](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L444>)
-- [lastAttempt](<snapshot-store.cjs.md#s-739f94fed52517ad>) — [electron/engines/backend-identity/identity-compiler.cjs:454](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L454>)
+- [current](<snapshot-store.cjs.md#s-6d2922d2d787c59a>) — [electron/engines/backend-identity/identity-compiler.cjs:444](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L444>)
+- [lastAttempt](<snapshot-store.cjs.md#s-8fb02e949871697f>) — [electron/engines/backend-identity/identity-compiler.cjs:454](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L454>)
 
 **Called by (statically resolved):**
 

@@ -53,9 +53,9 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 - [WorldView.connectWorldCanvas.visiblePort](<worldview.tsx.md#s-503fa0e23a0b68cb>) (FunctionDeclaration)
 - [WorldView.connectWorldCanvas.visiblePort.&lt;anonymous@455:77&gt;](<worldview.tsx.md#s-410befe566215369>) (ArrowFunction)
 - [WorldView.connectWorldCanvas.startDrag](<worldview.tsx.md#s-8232bd9f09185164>) (FunctionDeclaration)
-- [WorldView.connectWorldCanvas.startDrag.&lt;anonymous@503:13&gt;](<worldview.tsx.md#s-d487f2d9ef42d8e5>) (ArrowFunction)
-- [WorldView.connectWorldCanvas.startDrag.&lt;anonymous@528:32&gt;](<worldview.tsx.md#s-70e1b00933497a3f>) (ArrowFunction)
-- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-c9cbc6a06e08fe3f>) (FunctionDeclaration)
+- [WorldView.connectWorldCanvas.startDrag.&lt;anonymous@504:13&gt;](<worldview.tsx.md#s-8ddcd168daa59e47>) (ArrowFunction)
+- [WorldView.connectWorldCanvas.startDrag.&lt;anonymous@529:32&gt;](<worldview.tsx.md#s-f51c317f13682d42>) (ArrowFunction)
+- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-93026c2bf7149d63>) (FunctionDeclaration)
 - [WorldView.connectWorldCanvas.stopDrag](<worldview.tsx.md#s-416b42ba7224fd63>) (FunctionDeclaration)
 - [WorldView.connectWorldCanvas.blurCanvas](<worldview.tsx.md#s-34cce63641549c78>) (FunctionDeclaration)
 - [WorldView.connectWorldCanvas.clearHover](<worldview.tsx.md#s-4927f28b963928b6>) (FunctionDeclaration)
@@ -1217,18 +1217,18 @@ Returns: void (annotation). Implementation present.
 - [drawWorldGrid](<grid.ts.md#s-a64710dd27741096>) — [features/worldview/worldview.tsx:285](<../../../../../../features/worldview/worldview.tsx#L285>)
 - [updateChipLabels](<chip-labels.ts.md#s-06a874e07ffa5d87>) — [features/worldview/worldview.tsx:297](<../../../../../../features/worldview/worldview.tsx#L297>)
 - [getSessionChips](<chip-session.ts.md#s-4bccdef1d4d202d5>) — [features/worldview/worldview.tsx:299](<../../../../../../features/worldview/worldview.tsx#L299>)
-- [connectorRoutes](<connectors.ts.md#s-595e3c6abe032dbb>) — [features/worldview/worldview.tsx:304](<../../../../../../features/worldview/worldview.tsx#L304>)
+- [connectorRoutes](<connectors.ts.md#s-aad5a88e48a402a8>) — [features/worldview/worldview.tsx:304](<../../../../../../features/worldview/worldview.tsx#L304>)
 - [getSessionConnectors](<chip-session.ts.md#s-9c92b48ec18e1929>) — [features/worldview/worldview.tsx:305](<../../../../../../features/worldview/worldview.tsx#L305>)
 - [getSessionChips](<chip-session.ts.md#s-4bccdef1d4d202d5>) — [features/worldview/worldview.tsx:306](<../../../../../../features/worldview/worldview.tsx#L306>)
-- [drawConnectors](<connectors.ts.md#s-955ac9872df84f59>) — [features/worldview/worldview.tsx:311](<../../../../../../features/worldview/worldview.tsx#L311>)
+- [drawConnectors](<connectors.ts.md#s-026eeb5f928cfde3>) — [features/worldview/worldview.tsx:311](<../../../../../../features/worldview/worldview.tsx#L311>)
 - [updateConnectorLabels](<connector-labels.ts.md#s-a3f6f9836f09105b>) — [features/worldview/worldview.tsx:312](<../../../../../../features/worldview/worldview.tsx#L312>)
 - [getSessionChips](<chip-session.ts.md#s-4bccdef1d4d202d5>) — [features/worldview/worldview.tsx:316](<../../../../../../features/worldview/worldview.tsx#L316>)
 - [drawWorldChips](<chip-renderer.ts.md#s-2b109a269a813bfa>) — [features/worldview/worldview.tsx:321](<../../../../../../features/worldview/worldview.tsx#L321>)
 - [getSessionChips](<chip-session.ts.md#s-4bccdef1d4d202d5>) — [features/worldview/worldview.tsx:323](<../../../../../../features/worldview/worldview.tsx#L323>)
 - [getSessionChips](<chip-session.ts.md#s-4bccdef1d4d202d5>) — [features/worldview/worldview.tsx:335](<../../../../../../features/worldview/worldview.tsx#L335>)
 - [getSessionChips](<chip-session.ts.md#s-4bccdef1d4d202d5>) — [features/worldview/worldview.tsx:338](<../../../../../../features/worldview/worldview.tsx#L338>)
-- [portPoint](<connectors.ts.md#s-6903675123075515>) — [features/worldview/worldview.tsx:342](<../../../../../../features/worldview/worldview.tsx#L342>)
-- [portPoint](<connectors.ts.md#s-6903675123075515>) — [features/worldview/worldview.tsx:350](<../../../../../../features/worldview/worldview.tsx#L350>)
+- [portPoint](<connectors.ts.md#s-32e67ae7c2583ec9>) — [features/worldview/worldview.tsx:342](<../../../../../../features/worldview/worldview.tsx#L342>)
+- [portPoint](<connectors.ts.md#s-32e67ae7c2583ec9>) — [features/worldview/worldview.tsx:350](<../../../../../../features/worldview/worldview.tsx#L350>)
 
 **Called by (statically resolved):**
 
@@ -1345,10 +1345,10 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 - [WorldView.connectWorldCanvas.selectChip](<worldview.tsx.md#s-3ded0573219b4387>) — [features/worldview/worldview.tsx:411](<../../../../../../features/worldview/worldview.tsx#L411>)
 - [WorldView.connectWorldCanvas.selectConnector](<worldview.tsx.md#s-fc563b9fd16ea2df>) — [features/worldview/worldview.tsx:419](<../../../../../../features/worldview/worldview.tsx#L419>)
 - [WorldView.connectWorldCanvas.inspectBuilding](<worldview.tsx.md#s-e85d58746957b491>) — [features/worldview/worldview.tsx:445](<../../../../../../features/worldview/worldview.tsx#L445>)
-- [WorldView.connectWorldCanvas.startDrag](<worldview.tsx.md#s-8232bd9f09185164>) — [features/worldview/worldview.tsx:490](<../../../../../../features/worldview/worldview.tsx#L490>)
-- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-c9cbc6a06e08fe3f>) — [features/worldview/worldview.tsx:582](<../../../../../../features/worldview/worldview.tsx#L582>)
-- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-c9cbc6a06e08fe3f>) — [features/worldview/worldview.tsx:601](<../../../../../../features/worldview/worldview.tsx#L601>)
-- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-c9cbc6a06e08fe3f>) — [features/worldview/worldview.tsx:638](<../../../../../../features/worldview/worldview.tsx#L638>)
+- [WorldView.connectWorldCanvas.startDrag](<worldview.tsx.md#s-8232bd9f09185164>) — [features/worldview/worldview.tsx:491](<../../../../../../features/worldview/worldview.tsx#L491>)
+- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-93026c2bf7149d63>) — [features/worldview/worldview.tsx:581](<../../../../../../features/worldview/worldview.tsx#L581>)
+- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-93026c2bf7149d63>) — [features/worldview/worldview.tsx:601](<../../../../../../features/worldview/worldview.tsx#L601>)
+- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-93026c2bf7149d63>) — [features/worldview/worldview.tsx:638](<../../../../../../features/worldview/worldview.tsx#L638>)
 - [WorldView.connectWorldCanvas.stopDrag](<worldview.tsx.md#s-416b42ba7224fd63>) — [features/worldview/worldview.tsx:665](<../../../../../../features/worldview/worldview.tsx#L665>)
 - [WorldView.connectWorldCanvas.stopDrag](<worldview.tsx.md#s-416b42ba7224fd63>) — [features/worldview/worldview.tsx:685](<../../../../../../features/worldview/worldview.tsx#L685>)
 - [WorldView.connectWorldCanvas.clearHover](<worldview.tsx.md#s-4927f28b963928b6>) — [features/worldview/worldview.tsx:701](<../../../../../../features/worldview/worldview.tsx#L701>)
@@ -1423,7 +1423,7 @@ Returns: void (annotation). Implementation present.
 **Called by (statically resolved):**
 
 - [WorldView.connectWorldCanvas.locateChip](<worldview.tsx.md#s-0f4652f862657c4e>) — [features/worldview/worldview.tsx:435](<../../../../../../features/worldview/worldview.tsx#L435>)
-- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-c9cbc6a06e08fe3f>) — [features/worldview/worldview.tsx:641](<../../../../../../features/worldview/worldview.tsx#L641>)
+- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-93026c2bf7149d63>) — [features/worldview/worldview.tsx:641](<../../../../../../features/worldview/worldview.tsx#L641>)
 - [WorldView.connectWorldCanvas.wheelZoom](<worldview.tsx.md#s-c4026cd518550174>) — [features/worldview/worldview.tsx:716](<../../../../../../features/worldview/worldview.tsx#L716>)
 - [WorldView.connectWorldCanvas.zoomBy](<worldview.tsx.md#s-8d17221d15a10a02>) — [features/worldview/worldview.tsx:729](<../../../../../../features/worldview/worldview.tsx#L729>)
 - [WorldView.connectWorldCanvas.resetCamera](<worldview.tsx.md#s-04994262b926f645>) — [features/worldview/worldview.tsx:742](<../../../../../../features/worldview/worldview.tsx#L742>)
@@ -1462,7 +1462,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 **Called by (statically resolved):**
 
 - [WorldView.connectWorldCanvas.startDrag](<worldview.tsx.md#s-8232bd9f09185164>) — [features/worldview/worldview.tsx:479](<../../../../../../features/worldview/worldview.tsx#L479>)
-- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-c9cbc6a06e08fe3f>) — [features/worldview/worldview.tsx:574](<../../../../../../features/worldview/worldview.tsx#L574>)
+- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-93026c2bf7149d63>) — [features/worldview/worldview.tsx:575](<../../../../../../features/worldview/worldview.tsx#L575>)
 - [WorldView.connectWorldCanvas.wheelZoom](<worldview.tsx.md#s-c4026cd518550174>) — [features/worldview/worldview.tsx:720](<../../../../../../features/worldview/worldview.tsx#L720>)
 
 Unresolved / external call sites: 1.
@@ -1500,9 +1500,9 @@ Returns: void (annotation). Implementation present.
 - [WorldView.connectWorldCanvas.selectConnector](<worldview.tsx.md#s-fc563b9fd16ea2df>) — [features/worldview/worldview.tsx:416](<../../../../../../features/worldview/worldview.tsx#L416>)
 - [WorldView.connectWorldCanvas.locateChip](<worldview.tsx.md#s-0f4652f862657c4e>) — [features/worldview/worldview.tsx:434](<../../../../../../features/worldview/worldview.tsx#L434>)
 - [WorldView.connectWorldCanvas.inspectBuilding](<worldview.tsx.md#s-e85d58746957b491>) — [features/worldview/worldview.tsx:441](<../../../../../../features/worldview/worldview.tsx#L441>)
-- [WorldView.connectWorldCanvas.startDrag](<worldview.tsx.md#s-8232bd9f09185164>) — [features/worldview/worldview.tsx:482](<../../../../../../features/worldview/worldview.tsx#L482>)
-- [WorldView.connectWorldCanvas.startDrag](<worldview.tsx.md#s-8232bd9f09185164>) — [features/worldview/worldview.tsx:515](<../../../../../../features/worldview/worldview.tsx#L515>)
-- [WorldView.connectWorldCanvas.startDrag](<worldview.tsx.md#s-8232bd9f09185164>) — [features/worldview/worldview.tsx:550](<../../../../../../features/worldview/worldview.tsx#L550>)
+- [WorldView.connectWorldCanvas.startDrag](<worldview.tsx.md#s-8232bd9f09185164>) — [features/worldview/worldview.tsx:483](<../../../../../../features/worldview/worldview.tsx#L483>)
+- [WorldView.connectWorldCanvas.startDrag](<worldview.tsx.md#s-8232bd9f09185164>) — [features/worldview/worldview.tsx:516](<../../../../../../features/worldview/worldview.tsx#L516>)
+- [WorldView.connectWorldCanvas.startDrag](<worldview.tsx.md#s-8232bd9f09185164>) — [features/worldview/worldview.tsx:551](<../../../../../../features/worldview/worldview.tsx#L551>)
 - [WorldView.connectWorldCanvas.createChip](<worldview.tsx.md#s-5eca98fe9e1f676c>) — [features/worldview/worldview.tsx:759](<../../../../../../features/worldview/worldview.tsx#L759>)
 - [WorldView.connectWorldCanvas.nudgeChip](<worldview.tsx.md#s-71368d37124fa960>) — [features/worldview/worldview.tsx:779](<../../../../../../features/worldview/worldview.tsx#L779>)
 - [WorldView.connectWorldCanvas.removeChip](<worldview.tsx.md#s-82b9bbd91c87a612>) — [features/worldview/worldview.tsx:788](<../../../../../../features/worldview/worldview.tsx#L788>)
@@ -1545,7 +1545,7 @@ Returns: void (annotation). Implementation present.
 
 **Called by (statically resolved):**
 
-- [WorldView.connectWorldCanvas.startDrag](<worldview.tsx.md#s-8232bd9f09185164>) — [features/worldview/worldview.tsx:538](<../../../../../../features/worldview/worldview.tsx#L538>)
+- [WorldView.connectWorldCanvas.startDrag](<worldview.tsx.md#s-8232bd9f09185164>) — [features/worldview/worldview.tsx:539](<../../../../../../features/worldview/worldview.tsx#L539>)
 
 Unresolved / external call sites: 1.
 
@@ -1654,7 +1654,7 @@ Returns: void (annotation). Implementation present.
 
 **Called by (statically resolved):**
 
-- [WorldView.connectWorldCanvas.startDrag](<worldview.tsx.md#s-8232bd9f09185164>) — [features/worldview/worldview.tsx:544](<../../../../../../features/worldview/worldview.tsx#L544>)
+- [WorldView.connectWorldCanvas.startDrag](<worldview.tsx.md#s-8232bd9f09185164>) — [features/worldview/worldview.tsx:545](<../../../../../../features/worldview/worldview.tsx#L545>)
 
 Unresolved / external call sites: 2.
 
@@ -1689,13 +1689,13 @@ Returns: PortEndpoint &#124; null (annotation). Implementation present.
 - [getSessionChips](<chip-session.ts.md#s-4bccdef1d4d202d5>) — [features/worldview/worldview.tsx:454](<../../../../../../features/worldview/worldview.tsx#L454>)
 - [getSessionChips](<chip-session.ts.md#s-4bccdef1d4d202d5>) — [features/worldview/worldview.tsx:459](<../../../../../../features/worldview/worldview.tsx#L459>)
 - [hitTestWorld](<chip-renderer.ts.md#s-9f8923f1efd018f7>) — [features/worldview/worldview.tsx:460](<../../../../../../features/worldview/worldview.tsx#L460>)
-- [hitTestPort](<connectors.ts.md#s-5dc2a0651adbdadf>) — [features/worldview/worldview.tsx:461](<../../../../../../features/worldview/worldview.tsx#L461>)
+- [hitTestPort](<connectors.ts.md#s-cf90d681ff29a73a>) — [features/worldview/worldview.tsx:461](<../../../../../../features/worldview/worldview.tsx#L461>)
 
 **Called by (statically resolved):**
 
 - [WorldView.connectWorldCanvas.startDrag](<worldview.tsx.md#s-8232bd9f09185164>) — [features/worldview/worldview.tsx:480](<../../../../../../features/worldview/worldview.tsx#L480>)
-- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-c9cbc6a06e08fe3f>) — [features/worldview/worldview.tsx:578](<../../../../../../features/worldview/worldview.tsx#L578>)
-- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-c9cbc6a06e08fe3f>) — [features/worldview/worldview.tsx:586](<../../../../../../features/worldview/worldview.tsx#L586>)
+- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-93026c2bf7149d63>) — [features/worldview/worldview.tsx:579](<../../../../../../features/worldview/worldview.tsx#L579>)
+- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-93026c2bf7149d63>) — [features/worldview/worldview.tsx:586](<../../../../../../features/worldview/worldview.tsx#L586>)
 
 Unresolved / external call sites: 1.
 
@@ -1762,19 +1762,19 @@ Returns: void (annotation). Implementation present.
 - [WorldView.connectWorldCanvas.clearHover](<worldview.tsx.md#s-4927f28b963928b6>) — [features/worldview/worldview.tsx:476](<../../../../../../features/worldview/worldview.tsx#L476>)
 - [WorldView.connectWorldCanvas.localPoint](<worldview.tsx.md#s-35b072d304cbdd89>) — [features/worldview/worldview.tsx:479](<../../../../../../features/worldview/worldview.tsx#L479>)
 - [WorldView.connectWorldCanvas.visiblePort](<worldview.tsx.md#s-503fa0e23a0b68cb>) — [features/worldview/worldview.tsx:480](<../../../../../../features/worldview/worldview.tsx#L480>)
-- [WorldView.connectWorldCanvas.selectChip](<worldview.tsx.md#s-3ded0573219b4387>) — [features/worldview/worldview.tsx:482](<../../../../../../features/worldview/worldview.tsx#L482>)
-- [WorldView.connectWorldCanvas.schedulePaint](<worldview.tsx.md#s-be39bb9f0bda51ac>) — [features/worldview/worldview.tsx:490](<../../../../../../features/worldview/worldview.tsx#L490>)
-- [hitTestWorld](<chip-renderer.ts.md#s-9f8923f1efd018f7>) — [features/worldview/worldview.tsx:493](<../../../../../../features/worldview/worldview.tsx#L493>)
-- [getSessionChips](<chip-session.ts.md#s-4bccdef1d4d202d5>) — [features/worldview/worldview.tsx:493](<../../../../../../features/worldview/worldview.tsx#L493>)
-- [WorldView.connectWorldCanvas.selectChip](<worldview.tsx.md#s-3ded0573219b4387>) — [features/worldview/worldview.tsx:515](<../../../../../../features/worldview/worldview.tsx#L515>)
-- [hitTestConnectors](<connectors.ts.md#s-c2b3a0c567f9a58d>) — [features/worldview/worldview.tsx:518](<../../../../../../features/worldview/worldview.tsx#L518>)
-- [connectorRoutes](<connectors.ts.md#s-595e3c6abe032dbb>) — [features/worldview/worldview.tsx:520](<../../../../../../features/worldview/worldview.tsx#L520>)
-- [getSessionConnectors](<chip-session.ts.md#s-9c92b48ec18e1929>) — [features/worldview/worldview.tsx:521](<../../../../../../features/worldview/worldview.tsx#L521>)
-- [getSessionChips](<chip-session.ts.md#s-4bccdef1d4d202d5>) — [features/worldview/worldview.tsx:522](<../../../../../../features/worldview/worldview.tsx#L522>)
-- [WorldView.connectWorldCanvas.selectConnector](<worldview.tsx.md#s-fc563b9fd16ea2df>) — [features/worldview/worldview.tsx:538](<../../../../../../features/worldview/worldview.tsx#L538>)
-- [WorldView.connectWorldCanvas.inspectBuilding](<worldview.tsx.md#s-e85d58746957b491>) — [features/worldview/worldview.tsx:544](<../../../../../../features/worldview/worldview.tsx#L544>)
-- [WorldView.connectWorldCanvas.selectChip](<worldview.tsx.md#s-3ded0573219b4387>) — [features/worldview/worldview.tsx:550](<../../../../../../features/worldview/worldview.tsx#L550>)
-- [screenToWorld](<coordinates.ts.md#s-c7c956b865bb27e7>) — [features/worldview/worldview.tsx:552](<../../../../../../features/worldview/worldview.tsx#L552>)
+- [WorldView.connectWorldCanvas.selectChip](<worldview.tsx.md#s-3ded0573219b4387>) — [features/worldview/worldview.tsx:483](<../../../../../../features/worldview/worldview.tsx#L483>)
+- [WorldView.connectWorldCanvas.schedulePaint](<worldview.tsx.md#s-be39bb9f0bda51ac>) — [features/worldview/worldview.tsx:491](<../../../../../../features/worldview/worldview.tsx#L491>)
+- [hitTestWorld](<chip-renderer.ts.md#s-9f8923f1efd018f7>) — [features/worldview/worldview.tsx:494](<../../../../../../features/worldview/worldview.tsx#L494>)
+- [getSessionChips](<chip-session.ts.md#s-4bccdef1d4d202d5>) — [features/worldview/worldview.tsx:494](<../../../../../../features/worldview/worldview.tsx#L494>)
+- [WorldView.connectWorldCanvas.selectChip](<worldview.tsx.md#s-3ded0573219b4387>) — [features/worldview/worldview.tsx:516](<../../../../../../features/worldview/worldview.tsx#L516>)
+- [hitTestConnectors](<connectors.ts.md#s-2c1d529ddfb8853e>) — [features/worldview/worldview.tsx:519](<../../../../../../features/worldview/worldview.tsx#L519>)
+- [connectorRoutes](<connectors.ts.md#s-aad5a88e48a402a8>) — [features/worldview/worldview.tsx:521](<../../../../../../features/worldview/worldview.tsx#L521>)
+- [getSessionConnectors](<chip-session.ts.md#s-9c92b48ec18e1929>) — [features/worldview/worldview.tsx:522](<../../../../../../features/worldview/worldview.tsx#L522>)
+- [getSessionChips](<chip-session.ts.md#s-4bccdef1d4d202d5>) — [features/worldview/worldview.tsx:523](<../../../../../../features/worldview/worldview.tsx#L523>)
+- [WorldView.connectWorldCanvas.selectConnector](<worldview.tsx.md#s-fc563b9fd16ea2df>) — [features/worldview/worldview.tsx:539](<../../../../../../features/worldview/worldview.tsx#L539>)
+- [WorldView.connectWorldCanvas.inspectBuilding](<worldview.tsx.md#s-e85d58746957b491>) — [features/worldview/worldview.tsx:545](<../../../../../../features/worldview/worldview.tsx#L545>)
+- [WorldView.connectWorldCanvas.selectChip](<worldview.tsx.md#s-3ded0573219b4387>) — [features/worldview/worldview.tsx:551](<../../../../../../features/worldview/worldview.tsx#L551>)
+- [screenToWorld](<coordinates.ts.md#s-c7c956b865bb27e7>) — [features/worldview/worldview.tsx:553](<../../../../../../features/worldview/worldview.tsx#L553>)
 
 **Called by (statically resolved):**
 
@@ -1784,23 +1784,23 @@ Unresolved / external call sites: 13.
 
 - event.preventDefault — external-or-dynamic-dispatch; [features/worldview/worldview.tsx:477](<../../../../../../features/worldview/worldview.tsx#L477>)
 - canvas!.focus — external-or-dynamic-dispatch; [features/worldview/worldview.tsx:478](<../../../../../../features/worldview/worldview.tsx#L478>)
-- canvas!.setPointerCapture — external-or-dynamic-dispatch; [features/worldview/worldview.tsx:489](<../../../../../../features/worldview/worldview.tsx#L489>)
-- Array.from( chipLabelsRef.current?.querySelectorAll&lt;HTMLButtonElement&gt;( "&#91;data-chip-id&#93;", ) ?? &#91;&#93;, ) .reverse() .find — external-or-dynamic-dispatch; [features/worldview/worldview.tsx:495](<../../../../../../features/worldview/worldview.tsx#L495>)
-- Array.from( chipLabelsRef.current?.querySelectorAll&lt;HTMLButtonElement&gt;( "&#91;data-chip-id&#93;", ) ?? &#91;&#93;, ) .reverse — external-or-dynamic-dispatch; [features/worldview/worldview.tsx:495](<../../../../../../features/worldview/worldview.tsx#L495>)
-- Array.from — external-or-dynamic-dispatch; [features/worldview/worldview.tsx:495](<../../../../../../features/worldview/worldview.tsx#L495>)
-- chipLabelsRef.current?.querySelectorAll — external-or-dynamic-dispatch; [features/worldview/worldview.tsx:496](<../../../../../../features/worldview/worldview.tsx#L496>)
-- hits.map — external-or-dynamic-dispatch; [features/worldview/worldview.tsx:528](<../../../../../../features/worldview/worldview.tsx#L528>)
+- canvas!.setPointerCapture — external-or-dynamic-dispatch; [features/worldview/worldview.tsx:490](<../../../../../../features/worldview/worldview.tsx#L490>)
+- Array.from( chipLabelsRef.current?.querySelectorAll&lt;HTMLButtonElement&gt;( "&#91;data-chip-id&#93;", ) ?? &#91;&#93;, ) .reverse() .find — external-or-dynamic-dispatch; [features/worldview/worldview.tsx:496](<../../../../../../features/worldview/worldview.tsx#L496>)
+- Array.from( chipLabelsRef.current?.querySelectorAll&lt;HTMLButtonElement&gt;( "&#91;data-chip-id&#93;", ) ?? &#91;&#93;, ) .reverse — external-or-dynamic-dispatch; [features/worldview/worldview.tsx:496](<../../../../../../features/worldview/worldview.tsx#L496>)
+- Array.from — external-or-dynamic-dispatch; [features/worldview/worldview.tsx:496](<../../../../../../features/worldview/worldview.tsx#L496>)
+- chipLabelsRef.current?.querySelectorAll — external-or-dynamic-dispatch; [features/worldview/worldview.tsx:497](<../../../../../../features/worldview/worldview.tsx#L497>)
+- hits.map — external-or-dynamic-dispatch; [features/worldview/worldview.tsx:529](<../../../../../../features/worldview/worldview.tsx#L529>)
 - 5 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-d487f2d9ef42d8e5"></a>
+<a id="s-8ddcd168daa59e47"></a>
 
-## WorldView.connectWorldCanvas.startDrag.&lt;anonymous@503:13&gt;
+## WorldView.connectWorldCanvas.startDrag.&lt;anonymous@504:13&gt;
 
-[features/worldview/worldview.tsx:503](<../../../../../../features/worldview/worldview.tsx#L503>) · ArrowFunction · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
+[features/worldview/worldview.tsx:504](<../../../../../../features/worldview/worldview.tsx#L504>) · ArrowFunction · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
 
 Recognizes a visible floating name only when no physical chip or port occupies the pointer.
 
@@ -1824,17 +1824,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- element.getBoundingClientRect — external-or-dynamic-dispatch; [features/worldview/worldview.tsx:505](<../../../../../../features/worldview/worldview.tsx#L505>)
+- element.getBoundingClientRect — external-or-dynamic-dispatch; [features/worldview/worldview.tsx:506](<../../../../../../features/worldview/worldview.tsx#L506>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-70e1b00933497a3f"></a>
+<a id="s-f51c317f13682d42"></a>
 
-## WorldView.connectWorldCanvas.startDrag.&lt;anonymous@528:32&gt;
+## WorldView.connectWorldCanvas.startDrag.&lt;anonymous@529:32&gt;
 
-[features/worldview/worldview.tsx:528](<../../../../../../features/worldview/worldview.tsx#L528>) · ArrowFunction · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
+[features/worldview/worldview.tsx:529](<../../../../../../features/worldview/worldview.tsx#L529>) · ArrowFunction · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1863,11 +1863,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-c9cbc6a06e08fe3f"></a>
+<a id="s-93026c2bf7149d63"></a>
 
 ## WorldView.connectWorldCanvas.moveDrag
 
-[features/worldview/worldview.tsx:573](<../../../../../../features/worldview/worldview.tsx#L573>) · FunctionDeclaration · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
+[features/worldview/worldview.tsx:574](<../../../../../../features/worldview/worldview.tsx#L574>) · FunctionDeclaration · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
 
 Updates free connection previews or existing chip/camera drags; idle hover reports metadata and port affordances.
 
@@ -1883,9 +1883,9 @@ Returns: void (annotation). Implementation present.
 
 **Calls (statically resolved):**
 
-- [WorldView.connectWorldCanvas.localPoint](<worldview.tsx.md#s-35b072d304cbdd89>) — [features/worldview/worldview.tsx:574](<../../../../../../features/worldview/worldview.tsx#L574>)
-- [WorldView.connectWorldCanvas.visiblePort](<worldview.tsx.md#s-503fa0e23a0b68cb>) — [features/worldview/worldview.tsx:578](<../../../../../../features/worldview/worldview.tsx#L578>)
-- [WorldView.connectWorldCanvas.schedulePaint](<worldview.tsx.md#s-be39bb9f0bda51ac>) — [features/worldview/worldview.tsx:582](<../../../../../../features/worldview/worldview.tsx#L582>)
+- [WorldView.connectWorldCanvas.localPoint](<worldview.tsx.md#s-35b072d304cbdd89>) — [features/worldview/worldview.tsx:575](<../../../../../../features/worldview/worldview.tsx#L575>)
+- [WorldView.connectWorldCanvas.visiblePort](<worldview.tsx.md#s-503fa0e23a0b68cb>) — [features/worldview/worldview.tsx:579](<../../../../../../features/worldview/worldview.tsx#L579>)
+- [WorldView.connectWorldCanvas.schedulePaint](<worldview.tsx.md#s-be39bb9f0bda51ac>) — [features/worldview/worldview.tsx:581](<../../../../../../features/worldview/worldview.tsx#L581>)
 - [WorldView.connectWorldCanvas.visiblePort](<worldview.tsx.md#s-503fa0e23a0b68cb>) — [features/worldview/worldview.tsx:586](<../../../../../../features/worldview/worldview.tsx#L586>)
 - [hitTestWorld](<chip-renderer.ts.md#s-9f8923f1efd018f7>) — [features/worldview/worldview.tsx:587](<../../../../../../features/worldview/worldview.tsx#L587>)
 - [getSessionChips](<chip-session.ts.md#s-4bccdef1d4d202d5>) — [features/worldview/worldview.tsx:587](<../../../../../../features/worldview/worldview.tsx#L587>)
@@ -1935,9 +1935,9 @@ Returns: void (annotation). Implementation present.
 
 **Calls (statically resolved):**
 
-- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-c9cbc6a06e08fe3f>) — [features/worldview/worldview.tsx:653](<../../../../../../features/worldview/worldview.tsx#L653>)
+- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-93026c2bf7149d63>) — [features/worldview/worldview.tsx:653](<../../../../../../features/worldview/worldview.tsx#L653>)
 - [WorldView.connectWorldCanvas.schedulePaint](<worldview.tsx.md#s-be39bb9f0bda51ac>) — [features/worldview/worldview.tsx:665](<../../../../../../features/worldview/worldview.tsx#L665>)
-- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-c9cbc6a06e08fe3f>) — [features/worldview/worldview.tsx:669](<../../../../../../features/worldview/worldview.tsx#L669>)
+- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-93026c2bf7149d63>) — [features/worldview/worldview.tsx:669](<../../../../../../features/worldview/worldview.tsx#L669>)
 - [findAvailableChipPosition](<chips.ts.md#s-98577f9be7d02bb8>) — [features/worldview/worldview.tsx:678](<../../../../../../features/worldview/worldview.tsx#L678>)
 - [getSessionChips](<chip-session.ts.md#s-4bccdef1d4d202d5>) — [features/worldview/worldview.tsx:680](<../../../../../../features/worldview/worldview.tsx#L680>)
 - [moveSessionChip](<chip-session.ts.md#s-ca7fa5bab39f79d9>) — [features/worldview/worldview.tsx:683](<../../../../../../features/worldview/worldview.tsx#L683>)

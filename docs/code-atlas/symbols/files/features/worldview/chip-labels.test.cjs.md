@@ -8,10 +8,10 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 
 - [features/worldview/chip-labels.test.cjs](<chip-labels.test.cjs.md#s-f90f79ec0e2b0469>) (Module)
 - [resolve](<chip-labels.test.cjs.md#s-954780c62fc93395>) (MethodDeclaration)
-- [&lt;anonymous@25:80&gt;](<chip-labels.test.cjs.md#s-7da6c7fcbc76f655>) (ArrowFunction)
-- [&lt;anonymous@39:95&gt;](<chip-labels.test.cjs.md#s-554d690bc54a95e7>) (ArrowFunction)
-- [&lt;anonymous@62:66&gt;](<chip-labels.test.cjs.md#s-fefc609890b3cde2>) (ArrowFunction)
-- [&lt;anonymous@62:66&gt;.&lt;anonymous@66:41&gt;](<chip-labels.test.cjs.md#s-fd2ff9715a3b712b>) (ArrowFunction)
+- [&lt;anonymous@26:80&gt;](<chip-labels.test.cjs.md#s-e0bf8118dcc0c063>) (ArrowFunction)
+- [&lt;anonymous@40:84&gt;](<chip-labels.test.cjs.md#s-02d846ceee61c81d>) (ArrowFunction)
+- [&lt;anonymous@58:66&gt;](<chip-labels.test.cjs.md#s-e0956a45ad668607>) (ArrowFunction)
+- [&lt;anonymous@58:66&gt;.&lt;anonymous@62:41&gt;](<chip-labels.test.cjs.md#s-8b8e96d5857a1b76>) (ArrowFunction)
 
 <a id="s-f90f79ec0e2b0469"></a>
 
@@ -31,7 +31,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 11.
+Unresolved / external call sites: 12.
 
 - require — module-loader; [features/worldview/chip-labels.test.cjs:1](<../../../../../../features/worldview/chip-labels.test.cjs#L1>)
 - require — module-loader; [features/worldview/chip-labels.test.cjs:2](<../../../../../../features/worldview/chip-labels.test.cjs#L2>)
@@ -40,8 +40,8 @@ Unresolved / external call sites: 11.
 - require — module-loader; [features/worldview/chip-labels.test.cjs:19](<../../../../../../features/worldview/chip-labels.test.cjs#L19>)
 - require — module-loader; [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>)
 - require — module-loader; [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>)
-- hooks.deregister — external-or-dynamic-dispatch; [features/worldview/chip-labels.test.cjs:22](<../../../../../../features/worldview/chip-labels.test.cjs#L22>)
-- 3 additional sites in [symbol-index.json](<../../../symbol-index.json>).
+- require — module-loader; [features/worldview/chip-labels.test.cjs:22](<../../../../../../features/worldview/chip-labels.test.cjs#L22>)
+- 4 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
@@ -85,11 +85,11 @@ Unresolved / external call sites: 3.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-7da6c7fcbc76f655"></a>
+<a id="s-e0bf8118dcc0c063"></a>
 
-## &lt;anonymous@25:80&gt;
+## &lt;anonymous@26:80&gt;
 
-[features/worldview/chip-labels.test.cjs:25](<../../../../../../features/worldview/chip-labels.test.cjs#L25>) · ArrowFunction · test · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
+[features/worldview/chip-labels.test.cjs:26](<../../../../../../features/worldview/chip-labels.test.cjs#L26>) · ArrowFunction · test · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -105,9 +105,9 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [chipAgentAnchor](<chip-labels.ts.md#s-099d940751a1951f>) — [features/worldview/chip-labels.test.cjs:30](<../../../../../../features/worldview/chip-labels.test.cjs#L30>)
-- [chipAgentControlClear](<chip-labels.ts.md#s-56440dd4a16ca4bb>) — [features/worldview/chip-labels.test.cjs:31](<../../../../../../features/worldview/chip-labels.test.cjs#L31>)
-- [chipAgentControlClear](<chip-labels.ts.md#s-56440dd4a16ca4bb>) — [features/worldview/chip-labels.test.cjs:33](<../../../../../../features/worldview/chip-labels.test.cjs#L33>)
+- [chipAgentAnchor](<chip-labels.ts.md#s-099d940751a1951f>) — [features/worldview/chip-labels.test.cjs:31](<../../../../../../features/worldview/chip-labels.test.cjs#L31>)
+- [chipAgentControlClear](<chip-labels.ts.md#s-56440dd4a16ca4bb>) — [features/worldview/chip-labels.test.cjs:32](<../../../../../../features/worldview/chip-labels.test.cjs#L32>)
+- [chipAgentControlClear](<chip-labels.ts.md#s-56440dd4a16ca4bb>) — [features/worldview/chip-labels.test.cjs:34](<../../../../../../features/worldview/chip-labels.test.cjs#L34>)
 
 **Called by (statically resolved):**
 
@@ -115,18 +115,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- assert.equal — external-or-dynamic-dispatch; [features/worldview/chip-labels.test.cjs:31](<../../../../../../features/worldview/chip-labels.test.cjs#L31>)
 - assert.equal — external-or-dynamic-dispatch; [features/worldview/chip-labels.test.cjs:32](<../../../../../../features/worldview/chip-labels.test.cjs#L32>)
+- assert.equal — external-or-dynamic-dispatch; [features/worldview/chip-labels.test.cjs:33](<../../../../../../features/worldview/chip-labels.test.cjs#L33>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-554d690bc54a95e7"></a>
+<a id="s-02d846ceee61c81d"></a>
 
-## &lt;anonymous@39:95&gt;
+## &lt;anonymous@40:84&gt;
 
-[features/worldview/chip-labels.test.cjs:39](<../../../../../../features/worldview/chip-labels.test.cjs#L39>) · ArrowFunction · test · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
+[features/worldview/chip-labels.test.cjs:40](<../../../../../../features/worldview/chip-labels.test.cjs#L40>) · ArrowFunction · test · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -142,8 +142,8 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [worldToScreen](<coordinates.ts.md#s-3ab4b3de6a773d84>) — [features/worldview/chip-labels.test.cjs:46](<../../../../../../features/worldview/chip-labels.test.cjs#L46>)
-- [chipAgentAnchor](<chip-labels.ts.md#s-099d940751a1951f>) — [features/worldview/chip-labels.test.cjs:51](<../../../../../../features/worldview/chip-labels.test.cjs#L51>)
+- [portPoint](<connectors.ts.md#s-32e67ae7c2583ec9>) — [features/worldview/chip-labels.test.cjs:46](<../../../../../../features/worldview/chip-labels.test.cjs#L46>)
+- [chipAgentAnchor](<chip-labels.ts.md#s-099d940751a1951f>) — [features/worldview/chip-labels.test.cjs:47](<../../../../../../features/worldview/chip-labels.test.cjs#L47>)
 
 **Called by (statically resolved):**
 
@@ -151,18 +151,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- assert.equal — external-or-dynamic-dispatch; [features/worldview/chip-labels.test.cjs:52](<../../../../../../features/worldview/chip-labels.test.cjs#L52>)
-- assert.ok — external-or-dynamic-dispatch; [features/worldview/chip-labels.test.cjs:53](<../../../../../../features/worldview/chip-labels.test.cjs#L53>)
+- assert.equal — external-or-dynamic-dispatch; [features/worldview/chip-labels.test.cjs:48](<../../../../../../features/worldview/chip-labels.test.cjs#L48>)
+- assert.ok — external-or-dynamic-dispatch; [features/worldview/chip-labels.test.cjs:49](<../../../../../../features/worldview/chip-labels.test.cjs#L49>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-fefc609890b3cde2"></a>
+<a id="s-e0956a45ad668607"></a>
 
-## &lt;anonymous@62:66&gt;
+## &lt;anonymous@58:66&gt;
 
-[features/worldview/chip-labels.test.cjs:62](<../../../../../../features/worldview/chip-labels.test.cjs#L62>) · ArrowFunction · test · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
+[features/worldview/chip-labels.test.cjs:58](<../../../../../../features/worldview/chip-labels.test.cjs#L58>) · ArrowFunction · test · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -178,10 +178,10 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [worldToScreen](<coordinates.ts.md#s-3ab4b3de6a773d84>) — [features/worldview/chip-labels.test.cjs:80](<../../../../../../features/worldview/chip-labels.test.cjs#L80>)
-- [chipLabelAnchor](<chip-labels.ts.md#s-d95382b476d6da70>) — [features/worldview/chip-labels.test.cjs:81](<../../../../../../features/worldview/chip-labels.test.cjs#L81>)
-- [worldToScreen](<coordinates.ts.md#s-3ab4b3de6a773d84>) — [features/worldview/chip-labels.test.cjs:86](<../../../../../../features/worldview/chip-labels.test.cjs#L86>)
-- [chipLabelAnchor](<chip-labels.ts.md#s-d95382b476d6da70>) — [features/worldview/chip-labels.test.cjs:87](<../../../../../../features/worldview/chip-labels.test.cjs#L87>)
+- [worldToScreen](<coordinates.ts.md#s-3ab4b3de6a773d84>) — [features/worldview/chip-labels.test.cjs:76](<../../../../../../features/worldview/chip-labels.test.cjs#L76>)
+- [chipLabelAnchor](<chip-labels.ts.md#s-d95382b476d6da70>) — [features/worldview/chip-labels.test.cjs:77](<../../../../../../features/worldview/chip-labels.test.cjs#L77>)
+- [worldToScreen](<coordinates.ts.md#s-3ab4b3de6a773d84>) — [features/worldview/chip-labels.test.cjs:82](<../../../../../../features/worldview/chip-labels.test.cjs#L82>)
+- [chipLabelAnchor](<chip-labels.ts.md#s-d95382b476d6da70>) — [features/worldview/chip-labels.test.cjs:83](<../../../../../../features/worldview/chip-labels.test.cjs#L83>)
 
 **Called by (statically resolved):**
 
@@ -189,25 +189,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 3.
 
-- Array.from — external-or-dynamic-dispatch; [features/worldview/chip-labels.test.cjs:66](<../../../../../../features/worldview/chip-labels.test.cjs#L66>)
-- assert.deepEqual — external-or-dynamic-dispatch; [features/worldview/chip-labels.test.cjs:81](<../../../../../../features/worldview/chip-labels.test.cjs#L81>)
-- assert.deepEqual — external-or-dynamic-dispatch; [features/worldview/chip-labels.test.cjs:88](<../../../../../../features/worldview/chip-labels.test.cjs#L88>)
+- Array.from — external-or-dynamic-dispatch; [features/worldview/chip-labels.test.cjs:62](<../../../../../../features/worldview/chip-labels.test.cjs#L62>)
+- assert.deepEqual — external-or-dynamic-dispatch; [features/worldview/chip-labels.test.cjs:77](<../../../../../../features/worldview/chip-labels.test.cjs#L77>)
+- assert.deepEqual — external-or-dynamic-dispatch; [features/worldview/chip-labels.test.cjs:84](<../../../../../../features/worldview/chip-labels.test.cjs#L84>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-fd2ff9715a3b712b"></a>
+<a id="s-8b8e96d5857a1b76"></a>
 
-## &lt;anonymous@62:66&gt;.&lt;anonymous@66:41&gt;
+## &lt;anonymous@58:66&gt;.&lt;anonymous@62:41&gt;
 
-[features/worldview/chip-labels.test.cjs:66](<../../../../../../features/worldview/chip-labels.test.cjs#L66>) · ArrowFunction · test · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
+[features/worldview/chip-labels.test.cjs:62](<../../../../../../features/worldview/chip-labels.test.cjs#L62>) · ArrowFunction · test · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@62:66&gt;](<chip-labels.test.cjs.md#s-fefc609890b3cde2>).
+Lexical owner: [&lt;anonymous@58:66&gt;](<chip-labels.test.cjs.md#s-e0956a45ad668607>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |

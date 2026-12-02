@@ -22,7 +22,7 @@ export function TopBar({
           width={96}
           height={32}
         />
-        <span className="version">{`Victoria ${version} (Beta)`}</span>
+        <span className="version">{version.replace(/-alpha$/i, " Alpha")}</span>
       </div>
       <nav className="top-nav" aria-label="Primary">
         <button

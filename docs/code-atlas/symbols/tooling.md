@@ -53,7 +53,7 @@ Generated from AST declarations. Compiler-inferred contracts are approximate and
 - [scripts/acceptance/worldview-phase03-check.cjs](<files/scripts/acceptance/worldview-phase03-check.cjs.md#s-36dad12ea65771c9>) (tooling; 30 declarations)
 - [scripts/acceptance/worldview-phase04-check.cjs](<files/scripts/acceptance/worldview-phase04-check.cjs.md#s-b2715adb48392f65>) (tooling; 10 declarations)
 - [scripts/acceptance/worldview-phase05-check.cjs](<files/scripts/acceptance/worldview-phase05-check.cjs.md#s-e6a3574251d31d48>) (tooling; 23 declarations)
-- [scripts/acceptance/worldview-phase06-check.cjs](<files/scripts/acceptance/worldview-phase06-check.cjs.md#s-d7f23762ef6dc9a1>) (tooling; 37 declarations)
+- [scripts/acceptance/worldview-phase06-check.cjs](<files/scripts/acceptance/worldview-phase06-check.cjs.md#s-d7f23762ef6dc9a1>) (tooling; 39 declarations)
 - [scripts/acceptance/worldview-phase07-check.cjs](<files/scripts/acceptance/worldview-phase07-check.cjs.md#s-406c9f9967a8d6b8>) (tooling; 20 declarations)
 - [scripts/acceptance/worldview-phase08-check.cjs](<files/scripts/acceptance/worldview-phase08-check.cjs.md#s-24a5b253cd9a2490>) (tooling; 15 declarations)
 - [scripts/acceptance/worldview-price-check.cjs](<files/scripts/acceptance/worldview-price-check.cjs.md#s-627d9ee6ec79cefd>) (tooling; 4 declarations)

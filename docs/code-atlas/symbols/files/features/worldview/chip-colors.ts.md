@@ -96,7 +96,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [ChipDialog.saveChip](<../entities/chip-dialog.tsx.md#s-0d625644ee855d05>) — [features/entities/chip-dialog.tsx:71](<../../../../../../features/entities/chip-dialog.tsx#L71>)
+- [ChipDialog.handleSubmit](<../entities/chip-dialog.tsx.md#s-b9e45d6ee1c716ee>) — [features/entities/chip-dialog.tsx:102](<../../../../../../features/entities/chip-dialog.tsx#L102>)
 - [&lt;anonymous@34:78&gt;](<chip-colors.test.cjs.md#s-323d0dc1e4d963dd>) — [features/worldview/chip-colors.test.cjs:35](<../../../../../../features/worldview/chip-colors.test.cjs#L35>)
 - [&lt;anonymous@34:78&gt;.&lt;anonymous@37:19&gt;](<chip-colors.test.cjs.md#s-3c1c670010a57609>) — [features/worldview/chip-colors.test.cjs:37](<../../../../../../features/worldview/chip-colors.test.cjs#L37>)
 - [hexToHsv](<chip-colors.ts.md#s-fd4070793e1cb6e8>) — [features/worldview/chip-colors.ts:40](<../../../../../../features/worldview/chip-colors.ts#L40>)

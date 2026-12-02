@@ -56,9 +56,9 @@ export type IdentityConnection = Readonly<{
   description: string;
   direction: "directed" | "undirected";
   sourceEntityId: string;
-  sourcePortId: "north" | "east" | "south" | "west";
+  sourcePortId: "output";
   targetEntityId: string;
-  targetPortId: "north" | "east" | "south" | "west";
+  targetPortId: "input";
   trust: "untrusted-relationship";
 }>;
 export type IdentityManifest = Readonly<{

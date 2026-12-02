@@ -98,9 +98,9 @@ async function main() {
         await createConnector(root, {
           id: "identity-output",
           sourceEntityId: id,
-          sourcePortId: "west",
+          sourcePortId: "output",
           targetEntityId: "identity-peer",
-          targetPortId: "east",
+          targetPortId: "input",
           name: "Supplies materials",
           definition: "Sends materials to Identity Peer.",
           direction: "directed",
@@ -108,9 +108,9 @@ async function main() {
         await createConnector(root, {
           id: "identity-input",
           sourceEntityId: "identity-peer",
-          sourcePortId: "north",
+          sourcePortId: "output",
           targetEntityId: id,
-          targetPortId: "north",
+          targetPortId: "input",
           name: "Receives research",
           definition: "Receives research from Identity Peer.",
           direction: "directed",

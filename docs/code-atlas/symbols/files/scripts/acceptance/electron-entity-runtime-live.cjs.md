@@ -64,7 +64,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [saveKnowledgeIndex](<../../electron/domains/knowledge/knowledge-store.cjs.md#s-f5cf3fded367d084>) — [scripts/acceptance/electron-entity-runtime-live.cjs:36](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L36>)
+- [saveKnowledgeIndex](<../../electron/domains/knowledge/knowledge-store.cjs.md#s-29d59ad484db0926>) — [scripts/acceptance/electron-entity-runtime-live.cjs:36](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L36>)
 - [createIdentityRuntime](<../../electron/engines/backend-identity/identity-runtime.cjs.md#s-f3672ac091501d51>) — [scripts/acceptance/electron-entity-runtime-live.cjs:43](<../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L43>)
 
 **Called by (statically resolved):**

@@ -13,14 +13,14 @@ const entities = require("../../entity/worldview-store.cjs");
 const legacy = require("../../entity/connector-store.cjs");
 const { registerWorldViewIpc } = require("../../../core/ipc/worldview-ipc.cjs");
 
-/** Supplies synthetic legacy metadata with no source or external-provider dependency. */
+/** Supplies a canonical semantic connection record with no source or provider dependency. */
 function edge(id = "ab", source = "a", target = "b") {
   return {
     id,
     sourceEntityId: source,
-    sourcePortId: "north",
+    sourcePortId: "output",
     targetEntityId: target,
-    targetPortId: "west",
+    targetPortId: "input",
     name: id,
     definition: "Relationship metadata only",
     direction: "directed",
@@ -88,22 +88,24 @@ test("WorldView owns unique membership/placement and exports isolated determinis
   ]);
 });
 
-test("Connection validates logical roles, keeps stable identity and round-trips every legacy anchor pair", () => {
-  for (const sourcePortId of ["north", "east", "south", "west"])
-    for (const targetPortId of ["north", "east", "south", "west"]) {
-      const value = { ...edge(), sourcePortId, targetPortId };
-      const connection = Connection.fromLegacy(value);
-      assert.equal(connection.getSnapshot().source.portId, "output");
-      assert.equal(connection.getSnapshot().target.portId, "input");
-      assert.deepEqual(connection.toLegacy(), value);
-      const edited = connection.withMetadata({
-        name: "Updated",
-        purpose: "Meaning",
-      });
-      assert.equal(edited.getSnapshot().id, value.id);
-      assert.equal(connection.getSnapshot().metadata.name, value.name);
-    }
-  const snapshot = Connection.fromLegacy(edge()).getSnapshot();
+test("Connection validates semantic roles and round-trips the canonical record", () => {
+  const value = edge();
+  const connection = Connection.fromRecord(value);
+  assert.deepEqual(connection.getSnapshot(), {
+    id: value.id,
+    source: { entityId: value.sourceEntityId, portId: "output" },
+    target: { entityId: value.targetEntityId, portId: "input" },
+    metadata: { name: value.name, purpose: value.definition },
+    direction: value.direction,
+  });
+  assert.deepEqual(connection.toRecord(), value);
+  const edited = connection.withMetadata({
+    name: "Updated",
+    purpose: "Meaning",
+  });
+  assert.equal(edited.getSnapshot().id, value.id);
+  assert.equal(connection.getSnapshot().metadata.name, value.name);
+  const snapshot = connection.getSnapshot();
   assert.throws(
     () =>
       new Connection({
@@ -119,7 +121,10 @@ test("Connection validates logical roles, keeps stable identity and round-trips 
       }),
   );
   assert.throws(() =>
-    Connection.fromLegacy({ ...edge(), sourcePortId: "input" }),
+    Connection.fromRecord({ ...edge(), sourcePortId: "input" }),
+  );
+  assert.throws(() =>
+    Connection.fromRecord({ ...edge(), sourcePortId: "north" }),
   );
   assert.throws(
     () =>
@@ -133,13 +138,22 @@ test("Connection validates logical roles, keeps stable identity and round-trips 
 
 test("WorldView rejects missing/duplicate endpoints without changing cardinality or metadata identity", () => {
   const model = world();
-  model.connect(Connection.fromLegacy(edge()));
-  assert.throws(() => model.connect(Connection.fromLegacy(edge())), /identity/);
+  model.connect(Connection.fromRecord(edge()));
+  assert.throws(() => model.connect(Connection.fromRecord(edge())), /identity/);
   assert.throws(
-    () => model.connect(Connection.fromLegacy(edge("missing", "a", "unknown"))),
+    () => model.connect(Connection.fromRecord(edge("missing", "a", "unknown"))),
     /endpoints/,
   );
-  model.connect(Connection.fromLegacy(edge("parallel")));
+  model.connect(Connection.fromRecord(edge("parallel")));
+  assert.ok(
+    model
+      .getDirectConnections("a")
+      .every(
+        (connection) =>
+          connection.source.portId === "output" &&
+          connection.target.portId === "input",
+      ),
+  );
   model.updateConnection(
     "ab",
     { name: "Changed", purpose: "New purpose" },
@@ -157,8 +171,8 @@ test("WorldView rejects missing/duplicate endpoints without changing cardinality
 
 test("direct queries filter one hop/direction and do not traverse the next Entity", () => {
   const model = world();
-  model.connect(Connection.fromLegacy(edge()));
-  model.connect(Connection.fromLegacy(edge("bc", "b", "c")));
+  model.connect(Connection.fromRecord(edge()));
+  model.connect(Connection.fromRecord(edge("bc", "b", "c")));
   assert.deepEqual(
     model.getDirectConnections("a").map((item) => item.id),
     ["ab"],
@@ -228,6 +242,15 @@ test("repository preserves physical formats, unknown Entity metadata and stale-u
   await service.createConnection(context, edge());
   await service.createConnection(context, edge());
   assert.equal(await fs.readFile(file, "utf8"), initial);
+  assert.deepEqual(
+    JSON.parse(
+      await fs.readFile(
+        path.join(root, ".wonnyy", "worldview", "connectors", "ab.json"),
+        "utf8",
+      ),
+    ),
+    edge(),
+  );
   const edited = { ...edge(), name: "Edited" };
   await service.updateConnection(context, edited, edge());
   await service.updateConnection(context, edited, edge());
@@ -281,8 +304,8 @@ test("repository preserves physical formats, unknown Entity metadata and stale-u
 
 test("metadata query never loads neighbor knowledge/Identity or executes capabilities", async () => {
   const model = world();
-  model.connect(Connection.fromLegacy(edge()));
-  model.connect(Connection.fromLegacy(edge("bc", "b", "c")));
+  model.connect(Connection.fromRecord(edge()));
+  model.connect(Connection.fromRecord(edge("bc", "b", "c")));
   const repository = {
     read: async (root, options) => {
       assert.equal(options.metadataOnly, true);

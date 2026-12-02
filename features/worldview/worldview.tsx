@@ -656,9 +656,9 @@ export function WorldView({
         if (finished.target && event?.type === "pointerup")
           setConnectorEndpoints({
             sourceEntityId: finished.origin.entityId,
-            sourcePortId: "south",
+            sourcePortId: "output",
             targetEntityId: finished.target.entityId,
-            targetPortId: "north",
+            targetPortId: "input",
           });
         if (canvas!.hasPointerCapture(finished.pointerId))
           canvas!.releasePointerCapture(finished.pointerId);

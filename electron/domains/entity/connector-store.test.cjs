@@ -11,8 +11,8 @@ const {
   deleteConnector,
 } = require("./connector-store.cjs");
 
-/** Exercises unrestricted endpoints, atomic semantic edits, conflicts, retries and isolated corrupt records using synthetic metadata. */
-test("all ports support independent unlimited relationships without overwriting identities", async () => {
+/** Exercises unlimited relationships on the single semantic port pair, atomic edits and retries. */
+test("one semantic input/output pair supports unlimited independent relationships", async () => {
   const root = await fs.mkdtemp(path.join(os.tmpdir(), "orbistry-connectors-"));
   try {
     for (const id of ["a", "b"])
@@ -28,27 +28,16 @@ test("all ports support independent unlimited relationships without overwriting 
       path.join(root, ".wonnyy/worldview/entities/a.md"),
       "utf8",
     );
-    const connectors = [];
-    for (const sourcePortId of ["north", "east", "south", "west"]) {
-      for (const targetPortId of ["north", "east", "south", "west"]) {
-        connectors.push({
-          id: `${sourcePortId}-${targetPortId}`,
-          sourceEntityId: "a",
-          sourcePortId,
-          targetEntityId: "b",
-          targetPortId,
-          name: `${sourcePortId} to ${targetPortId}`,
-          definition: `Definition ${sourcePortId}-${targetPortId}`,
-          direction: targetPortId === "north" ? "undirected" : "directed",
-        });
-      }
-    }
-    for (let index = 0; index < 100; index++)
-      connectors.push({
-        ...connectors[0],
-        id: `shared-${index}`,
-        name: `Independent ${index}`,
-      });
+    const connectors = Array.from({ length: 116 }, (_, index) => ({
+      id: `shared-${index}`,
+      sourceEntityId: "a",
+      sourcePortId: "output",
+      targetEntityId: "b",
+      targetPortId: "input",
+      name: `Independent ${index}`,
+      definition: `Definition ${index}`,
+      direction: index % 2 ? "undirected" : "directed",
+    }));
     await Promise.all(
       connectors.map((connector) => createConnector(root, connector)),
     );
@@ -57,6 +46,13 @@ test("all ports support independent unlimited relationships without overwriting 
         a.id.localeCompare(b.id),
       ),
       connectors.sort((a, b) => a.id.localeCompare(b.id)),
+    );
+    assert.ok(
+      connectors.every(
+        (connector) =>
+          connector.sourcePortId === "output" &&
+          connector.targetPortId === "input",
+      ),
     );
     await createConnector(root, connectors[0]);
     await assert.rejects(
@@ -67,7 +63,14 @@ test("all ports support independent unlimited relationships without overwriting 
       createConnector(root, {
         ...connectors[0],
         id: "invalid-port",
-        sourcePortId: "input",
+        sourcePortId: "north",
+      }),
+    );
+    await assert.rejects(
+      createConnector(root, {
+        ...connectors[0],
+        id: "invalid-target-port",
+        targetPortId: "output",
       }),
     );
     await assert.rejects(
@@ -120,7 +123,8 @@ test("all ports support independent unlimited relationships without overwriting 
         root,
         {
           ...edited,
-          sourcePortId: edited.sourcePortId === "north" ? "south" : "north",
+          sourceEntityId: "b",
+          targetEntityId: "a",
         },
         edited,
       ),
@@ -184,6 +188,59 @@ test("all ports support independent unlimited relationships without overwriting 
       await fs.readFile(path.join(directory, "broken.json"), "utf8"),
       "broken",
     );
+  } finally {
+    assert.ok(
+      path.resolve(root).startsWith(path.resolve(os.tmpdir()) + path.sep),
+    );
+    await fs.rm(root, { recursive: true, force: true });
+  }
+});
+
+test("legacy compass anchors migrate to canonical semantic ports when loaded", async () => {
+  const root = await fs.mkdtemp(path.join(os.tmpdir(), "orbistry-connectors-"));
+  try {
+    for (const id of ["a", "b"])
+      await saveWorldViewChip(root, {
+        id,
+        name: id,
+        icon: "",
+        color: "#262b30",
+        tags: [],
+        position: { x: 0, y: 0 },
+      });
+    const directory = path.join(root, ".wonnyy", "worldview", "connectors");
+    await fs.mkdir(directory, { recursive: true });
+    const anchors = ["north", "east", "south", "west"];
+    for (const sourcePortId of anchors)
+      for (const targetPortId of anchors) {
+        const connector = {
+          id: `${sourcePortId}-${targetPortId}`,
+          sourceEntityId: "a",
+          sourcePortId,
+          targetEntityId: "b",
+          targetPortId,
+          name: `${sourcePortId} to ${targetPortId}`,
+          definition: "Historical geometric endpoints",
+          direction: "directed",
+        };
+        await fs.writeFile(
+          path.join(directory, `${connector.id}.json`),
+          `${JSON.stringify(connector, null, 2)}\n`,
+        );
+      }
+
+    const loaded = await loadConnectors(root);
+    assert.equal(loaded.issues.length, 0);
+    assert.equal(loaded.connectors.length, 16);
+    for (const connector of loaded.connectors) {
+      assert.equal(connector.sourcePortId, "output");
+      assert.equal(connector.targetPortId, "input");
+      const persisted = JSON.parse(
+        await fs.readFile(path.join(directory, `${connector.id}.json`), "utf8"),
+      );
+      assert.equal(persisted.sourcePortId, "output");
+      assert.equal(persisted.targetPortId, "input");
+    }
   } finally {
     assert.ok(
       path.resolve(root).startsWith(path.resolve(os.tmpdir()) + path.sep),

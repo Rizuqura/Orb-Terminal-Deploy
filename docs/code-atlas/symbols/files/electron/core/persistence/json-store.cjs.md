@@ -209,9 +209,10 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 - [deleteWorldViewChip.deleteIndex](<../../domains/entity/worldview-store.cjs.md#s-b60cf8fc21009244>) — [electron/domains/entity/worldview-store.cjs:371](<../../../../../../../electron/domains/entity/worldview-store.cjs#L371>)
 - [knowledgePath](<../../domains/knowledge/knowledge-source-access.cjs.md#s-a59b66a0a3d42c60>) — [electron/domains/knowledge/knowledge-source-access.cjs:16](<../../../../../../../electron/domains/knowledge/knowledge-source-access.cjs#L16>)
 - [knowledgePath](<../../domains/knowledge/knowledge-source-access.cjs.md#s-a59b66a0a3d42c60>) — [electron/domains/knowledge/knowledge-source-access.cjs:19](<../../../../../../../electron/domains/knowledge/knowledge-source-access.cjs#L19>)
-- [connectorPath](<../../domains/worldview/repositories/legacy-connection-store.cjs.md#s-d166b7a4f9c51c75>) — [electron/domains/worldview/repositories/legacy-connection-store.cjs:22](<../../../../../../../electron/domains/worldview/repositories/legacy-connection-store.cjs#L22>)
-- [connectorPath](<../../domains/worldview/repositories/legacy-connection-store.cjs.md#s-d166b7a4f9c51c75>) — [electron/domains/worldview/repositories/legacy-connection-store.cjs:26](<../../../../../../../electron/domains/worldview/repositories/legacy-connection-store.cjs#L26>)
-- [location](<../../engines/backend-identity/snapshot-store.cjs.md#s-d045ef361cdcece4>) — [electron/engines/backend-identity/snapshot-store.cjs:42](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L42>)
+- [deleteKnowledgeRecord](<../../domains/knowledge/knowledge-source-access.cjs.md#s-0f864e45cb803b0d>) — [electron/domains/knowledge/knowledge-source-access.cjs:107](<../../../../../../../electron/domains/knowledge/knowledge-source-access.cjs#L107>)
+- [connectorPath](<../../domains/worldview/repositories/legacy-connection-store.cjs.md#s-cf9d4412174455f8>) — [electron/domains/worldview/repositories/legacy-connection-store.cjs:23](<../../../../../../../electron/domains/worldview/repositories/legacy-connection-store.cjs#L23>)
+- [connectorPath](<../../domains/worldview/repositories/legacy-connection-store.cjs.md#s-cf9d4412174455f8>) — [electron/domains/worldview/repositories/legacy-connection-store.cjs:27](<../../../../../../../electron/domains/worldview/repositories/legacy-connection-store.cjs#L27>)
+- [location](<../../engines/backend-identity/snapshot-store.cjs.md#s-7a0279f7b55844de>) — [electron/engines/backend-identity/snapshot-store.cjs:43](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L43>)
 
 Unresolved / external call sites: 3.
 
@@ -383,13 +384,13 @@ Returns: any (compiler-inferred). Implementation present.
 - [recordTrace](<../../ai/llm-front-office/telemetry-store.cjs.md#s-42b043391a6c38c4>) — [electron/ai/llm-front-office/telemetry-store.cjs:41](<../../../../../../../electron/ai/llm-front-office/telemetry-store.cjs#L41>)
 - [ModelRegistry.save.&lt;anonymous@140:23&gt;](<../../ai/model-registry.cjs.md#s-cfa467e587954c2f>) — [electron/ai/model-registry.cjs:148](<../../../../../../../electron/ai/model-registry.cjs#L148>)
 - [saveVault](<../../domains/universe/vault-settings.cjs.md#s-52abb0192c9554e9>) — [electron/domains/universe/vault-settings.cjs:38](<../../../../../../../electron/domains/universe/vault-settings.cjs#L38>)
-- [putChunk](<../../engines/backend-identity/snapshot-store.cjs.md#s-ed9516fc7e10fb38>) — [electron/engines/backend-identity/snapshot-store.cjs:156](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L156>)
-- [publish](<../../engines/backend-identity/snapshot-store.cjs.md#s-aad15ef56f75a7c7>) — [electron/engines/backend-identity/snapshot-store.cjs:179](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L179>)
-- [publish](<../../engines/backend-identity/snapshot-store.cjs.md#s-aad15ef56f75a7c7>) — [electron/engines/backend-identity/snapshot-store.cjs:180](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L180>)
-- [publish](<../../engines/backend-identity/snapshot-store.cjs.md#s-aad15ef56f75a7c7>) — [electron/engines/backend-identity/snapshot-store.cjs:184](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L184>)
-- [publish](<../../engines/backend-identity/snapshot-store.cjs.md#s-aad15ef56f75a7c7>) — [electron/engines/backend-identity/snapshot-store.cjs:214](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L214>)
-- [publish](<../../engines/backend-identity/snapshot-store.cjs.md#s-aad15ef56f75a7c7>) — [electron/engines/backend-identity/snapshot-store.cjs:222](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L222>)
-- [recordAttempt](<../../engines/backend-identity/snapshot-store.cjs.md#s-ae275b9de6284ebc>) — [electron/engines/backend-identity/snapshot-store.cjs:235](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L235>)
+- [putChunk](<../../engines/backend-identity/snapshot-store.cjs.md#s-ffdd018c5d7fbd65>) — [electron/engines/backend-identity/snapshot-store.cjs:173](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L173>)
+- [publish](<../../engines/backend-identity/snapshot-store.cjs.md#s-820d46294866145e>) — [electron/engines/backend-identity/snapshot-store.cjs:199](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L199>)
+- [publish](<../../engines/backend-identity/snapshot-store.cjs.md#s-820d46294866145e>) — [electron/engines/backend-identity/snapshot-store.cjs:200](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L200>)
+- [publish](<../../engines/backend-identity/snapshot-store.cjs.md#s-820d46294866145e>) — [electron/engines/backend-identity/snapshot-store.cjs:204](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L204>)
+- [publish](<../../engines/backend-identity/snapshot-store.cjs.md#s-820d46294866145e>) — [electron/engines/backend-identity/snapshot-store.cjs:234](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L234>)
+- [publish](<../../engines/backend-identity/snapshot-store.cjs.md#s-820d46294866145e>) — [electron/engines/backend-identity/snapshot-store.cjs:242](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L242>)
+- [recordAttempt](<../../engines/backend-identity/snapshot-store.cjs.md#s-e76f6c9bde9d35ab>) — [electron/engines/backend-identity/snapshot-store.cjs:255](<../../../../../../../electron/engines/backend-identity/snapshot-store.cjs#L255>)
 
 Unresolved / external call sites: 10.
 
@@ -475,10 +476,11 @@ Returns: any (compiler-inferred). Implementation present.
 - [unassignWorldViewFile.unassignFile](<../../domains/entity/worldview-store.cjs.md#s-207b02cadaf17fb3>) — [electron/domains/entity/worldview-store.cjs:355](<../../../../../../../electron/domains/entity/worldview-store.cjs#L355>)
 - [patchEntityMetadata.writeMetadataPatch](<../../domains/entity/worldview-store.cjs.md#s-7893d386a67f06d9>) — [electron/domains/entity/worldview-store.cjs:406](<../../../../../../../electron/domains/entity/worldview-store.cjs#L406>)
 - [&lt;anonymous@119:92&gt;.&lt;anonymous@120:22&gt;](<../../domains/entity/worldview-store.test.cjs.md#s-91055c56747f2e19>) — [electron/domains/entity/worldview-store.test.cjs:127](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L127>)
-- [saveKnowledgeIndex.writeIndex](<../../domains/knowledge/knowledge-store.cjs.md#s-ab21395f497a6f7a>) — [electron/domains/knowledge/knowledge-store.cjs:101](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L101>)
-- [saveKnowledgeNote.saveSourceNote](<../../domains/knowledge/knowledge-store.cjs.md#s-4291ad6c43deafce>) — [electron/domains/knowledge/knowledge-store.cjs:150](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L150>)
-- [createConnector.writeRelationship](<../../domains/worldview/repositories/legacy-connection-store.cjs.md#s-46615bffd58cc088>) — [electron/domains/worldview/repositories/legacy-connection-store.cjs:87](<../../../../../../../electron/domains/worldview/repositories/legacy-connection-store.cjs#L87>)
-- [updateConnector.editRelationship](<../../domains/worldview/repositories/legacy-connection-store.cjs.md#s-cdb4ffc076e40381>) — [electron/domains/worldview/repositories/legacy-connection-store.cjs:121](<../../../../../../../electron/domains/worldview/repositories/legacy-connection-store.cjs#L121>)
+- [saveKnowledgeIndex.writeIndex](<../../domains/knowledge/knowledge-store.cjs.md#s-45acb8de03a75926>) — [electron/domains/knowledge/knowledge-store.cjs:103](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L103>)
+- [saveKnowledgeNote.saveSourceNote](<../../domains/knowledge/knowledge-store.cjs.md#s-5138d1a0fb5520db>) — [electron/domains/knowledge/knowledge-store.cjs:160](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L160>)
+- [readConnector](<../../domains/worldview/repositories/legacy-connection-store.cjs.md#s-a8c99af572bece9f>) — [electron/domains/worldview/repositories/legacy-connection-store.cjs:50](<../../../../../../../electron/domains/worldview/repositories/legacy-connection-store.cjs#L50>)
+- [createConnector.writeRelationship](<../../domains/worldview/repositories/legacy-connection-store.cjs.md#s-c1afdb07a6dc6411>) — [electron/domains/worldview/repositories/legacy-connection-store.cjs:102](<../../../../../../../electron/domains/worldview/repositories/legacy-connection-store.cjs#L102>)
+- [updateConnector.editRelationship](<../../domains/worldview/repositories/legacy-connection-store.cjs.md#s-c219f8da2bbc5cb7>) — [electron/domains/worldview/repositories/legacy-connection-store.cjs:136](<../../../../../../../electron/domains/worldview/repositories/legacy-connection-store.cjs#L136>)
 
 Unresolved / external call sites: 10.
 

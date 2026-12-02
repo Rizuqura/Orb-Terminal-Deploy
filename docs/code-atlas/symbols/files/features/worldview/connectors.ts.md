@@ -8,22 +8,22 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 
 - [features/worldview/connectors.ts](<connectors.ts.md#s-dc4e788cfdd96e8b>) (Module)
 - [PORT_OFFSETS](<connectors.ts.md#s-4aad5c86c4a6b1bd>) (VariableDeclaration)
-- [PortId](<connectors.ts.md#s-8ac01197ce06983d>) (TypeAliasDeclaration)
-- [PortEndpoint](<connectors.ts.md#s-7a3c6d8de74c83c6>) (TypeAliasDeclaration)
-- [WorldConnector](<connectors.ts.md#s-7b635637bc37cc5b>) (TypeAliasDeclaration)
-- [ConnectorRoute](<connectors.ts.md#s-db80914ecaecf914>) (TypeAliasDeclaration)
-- [connectorSeed](<connectors.ts.md#s-266bf01176637f98>) (FunctionDeclaration)
-- [portPoint](<connectors.ts.md#s-6903675123075515>) (FunctionDeclaration)
-- [hitTestPort](<connectors.ts.md#s-5dc2a0651adbdadf>) (FunctionDeclaration)
-- [connectorRoutes](<connectors.ts.md#s-595e3c6abe032dbb>) (FunctionDeclaration)
-- [connectorRoutes.&lt;anonymous@96:67&gt;](<connectors.ts.md#s-1784bc628c425a01>) (ArrowFunction)
-- [connectorRoutes.&lt;anonymous@114:76&gt;](<connectors.ts.md#s-9bea48c0d39ad2dd>) (ArrowFunction)
-- [connectorRoutes.&lt;anonymous@120:84&gt;](<connectors.ts.md#s-2ad7b5fa25b21317>) (ArrowFunction)
-- [routePoint](<connectors.ts.md#s-10a92d551da55140>) (FunctionDeclaration)
-- [hitTestConnectors](<connectors.ts.md#s-c2b3a0c567f9a58d>) (FunctionDeclaration)
-- [hitTestConnectors.&lt;anonymous@303:7&gt;](<connectors.ts.md#s-841ff8d21a250f2a>) (ArrowFunction)
-- [hitTestConnectors.&lt;anonymous@307:78&gt;](<connectors.ts.md#s-f9575d90409ba2db>) (ArrowFunction)
-- [drawConnectors](<connectors.ts.md#s-955ac9872df84f59>) (FunctionDeclaration)
+- [PortId](<connectors.ts.md#s-f14dd57b04d4cebf>) (TypeAliasDeclaration)
+- [PortEndpoint](<connectors.ts.md#s-88bde4c8ec88b515>) (TypeAliasDeclaration)
+- [WorldConnector](<connectors.ts.md#s-8ac01197ce06983d>) (TypeAliasDeclaration)
+- [ConnectorRoute](<connectors.ts.md#s-7b083e4b2fc48815>) (TypeAliasDeclaration)
+- [connectorSeed](<connectors.ts.md#s-7efd7c713529bd0b>) (FunctionDeclaration)
+- [portPoint](<connectors.ts.md#s-32e67ae7c2583ec9>) (FunctionDeclaration)
+- [hitTestPort](<connectors.ts.md#s-cf90d681ff29a73a>) (FunctionDeclaration)
+- [connectorRoutes](<connectors.ts.md#s-aad5a88e48a402a8>) (FunctionDeclaration)
+- [connectorRoutes.&lt;anonymous@94:67&gt;](<connectors.ts.md#s-09d01b237a70d286>) (ArrowFunction)
+- [connectorRoutes.&lt;anonymous@112:76&gt;](<connectors.ts.md#s-d9c0a44a68799ab5>) (ArrowFunction)
+- [connectorRoutes.&lt;anonymous@118:84&gt;](<connectors.ts.md#s-42216095fbb947f7>) (ArrowFunction)
+- [routePoint](<connectors.ts.md#s-feb92d4c7072f0da>) (FunctionDeclaration)
+- [hitTestConnectors](<connectors.ts.md#s-2c1d529ddfb8853e>) (FunctionDeclaration)
+- [hitTestConnectors.&lt;anonymous@289:7&gt;](<connectors.ts.md#s-4319ee5c980ddbee>) (ArrowFunction)
+- [hitTestConnectors.&lt;anonymous@293:78&gt;](<connectors.ts.md#s-d959b6f0b261e3b9>) (ArrowFunction)
+- [drawConnectors](<connectors.ts.md#s-026eeb5f928cfde3>) (FunctionDeclaration)
 
 <a id="s-dc4e788cfdd96e8b"></a>
 
@@ -48,6 +48,7 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
+- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:23](<../../../../../../features/worldview/connectors.test.cjs#L23>) — file-import-only; coverage not established.
 - [scripts/acceptance/worldview-phase06-check.cjs:16](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L16>) — file-import-only; coverage not established.
 
@@ -78,14 +79,15 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
+- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:23](<../../../../../../features/worldview/connectors.test.cjs#L23>) — file-import-only; coverage not established.
 - [scripts/acceptance/worldview-phase06-check.cjs:16](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L16>) — file-import-only; coverage not established.
 
-<a id="s-8ac01197ce06983d"></a>
+<a id="s-f14dd57b04d4cebf"></a>
 
 ## PortId
 
-[features/worldview/connectors.ts:17](<../../../../../../features/worldview/connectors.ts#L17>) · TypeAliasDeclaration · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
+[features/worldview/connectors.ts:15](<../../../../../../features/worldview/connectors.ts#L15>) · TypeAliasDeclaration · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -110,14 +112,15 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
+- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:23](<../../../../../../features/worldview/connectors.test.cjs#L23>) — file-import-only; coverage not established.
 - [scripts/acceptance/worldview-phase06-check.cjs:16](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L16>) — file-import-only; coverage not established.
 
-<a id="s-7a3c6d8de74c83c6"></a>
+<a id="s-88bde4c8ec88b515"></a>
 
 ## PortEndpoint
 
-[features/worldview/connectors.ts:18](<../../../../../../features/worldview/connectors.ts#L18>) · TypeAliasDeclaration · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
+[features/worldview/connectors.ts:16](<../../../../../../features/worldview/connectors.ts#L16>) · TypeAliasDeclaration · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -142,14 +145,15 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
+- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:23](<../../../../../../features/worldview/connectors.test.cjs#L23>) — file-import-only; coverage not established.
 - [scripts/acceptance/worldview-phase06-check.cjs:16](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L16>) — file-import-only; coverage not established.
 
-<a id="s-7b635637bc37cc5b"></a>
+<a id="s-8ac01197ce06983d"></a>
 
 ## WorldConnector
 
-[features/worldview/connectors.ts:19](<../../../../../../features/worldview/connectors.ts#L19>) · TypeAliasDeclaration · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
+[features/worldview/connectors.ts:17](<../../../../../../features/worldview/connectors.ts#L17>) · TypeAliasDeclaration · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -174,14 +178,15 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
+- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:23](<../../../../../../features/worldview/connectors.test.cjs#L23>) — file-import-only; coverage not established.
 - [scripts/acceptance/worldview-phase06-check.cjs:16](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L16>) — file-import-only; coverage not established.
 
-<a id="s-db80914ecaecf914"></a>
+<a id="s-7b083e4b2fc48815"></a>
 
 ## ConnectorRoute
 
-[features/worldview/connectors.ts:29](<../../../../../../features/worldview/connectors.ts#L29>) · TypeAliasDeclaration · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
+[features/worldview/connectors.ts:27](<../../../../../../features/worldview/connectors.ts#L27>) · TypeAliasDeclaration · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -206,14 +211,15 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
+- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:23](<../../../../../../features/worldview/connectors.test.cjs#L23>) — file-import-only; coverage not established.
 - [scripts/acceptance/worldview-phase06-check.cjs:16](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L16>) — file-import-only; coverage not established.
 
-<a id="s-266bf01176637f98"></a>
+<a id="s-7efd7c713529bd0b"></a>
 
 ## connectorSeed
 
-[features/worldview/connectors.ts:38](<../../../../../../features/worldview/connectors.ts#L38>) · FunctionDeclaration · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
+[features/worldview/connectors.ts:36](<../../../../../../features/worldview/connectors.ts#L36>) · FunctionDeclaration · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
 
 Derives a repeatable unsigned seed from a relationship's saved identity so curves survive redraws and reloads. Pure.
 
@@ -233,25 +239,26 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [connectorRoutes.&lt;anonymous@120:84&gt;](<connectors.ts.md#s-2ad7b5fa25b21317>) — [features/worldview/connectors.ts:143](<../../../../../../features/worldview/connectors.ts#L143>)
+- [connectorRoutes.&lt;anonymous@118:84&gt;](<connectors.ts.md#s-42216095fbb947f7>) — [features/worldview/connectors.ts:129](<../../../../../../features/worldview/connectors.ts#L129>)
 
 Unresolved / external call sites: 2.
 
-- Math.imul — external-or-dynamic-dispatch; [features/worldview/connectors.ts:41](<../../../../../../features/worldview/connectors.ts#L41>)
-- id.charCodeAt — external-or-dynamic-dispatch; [features/worldview/connectors.ts:41](<../../../../../../features/worldview/connectors.ts#L41>)
+- Math.imul — external-or-dynamic-dispatch; [features/worldview/connectors.ts:39](<../../../../../../features/worldview/connectors.ts#L39>)
+- id.charCodeAt — external-or-dynamic-dispatch; [features/worldview/connectors.ts:39](<../../../../../../features/worldview/connectors.ts#L39>)
 
 **Related tests / acceptance harnesses:**
 
+- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:23](<../../../../../../features/worldview/connectors.test.cjs#L23>) — file-import-only; coverage not established.
 - [scripts/acceptance/worldview-phase06-check.cjs:16](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L16>) — file-import-only; coverage not established.
 
-<a id="s-6903675123075515"></a>
+<a id="s-32e67ae7c2583ec9"></a>
 
 ## portPoint
 
-[features/worldview/connectors.ts:46](<../../../../../../features/worldview/connectors.ts#L46>) · FunctionDeclaration · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
+[features/worldview/connectors.ts:44](<../../../../../../features/worldview/connectors.ts#L44>) · FunctionDeclaration · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
 
-Projects an anchor using the same world transform and optional live chip preview as the platforms.
+Projects the semantic input/output port using the same transform as the chip.
 
 Purpose evidence: jsdoc.
 
@@ -271,16 +278,19 @@ Returns: Point (annotation). Implementation present.
 
 **Calls (statically resolved):**
 
-- [worldToScreen](<coordinates.ts.md#s-3ab4b3de6a773d84>) — [features/worldview/connectors.ts:55](<../../../../../../features/worldview/connectors.ts#L55>)
+- [worldToScreen](<coordinates.ts.md#s-3ab4b3de6a773d84>) — [features/worldview/connectors.ts:53](<../../../../../../features/worldview/connectors.ts#L53>)
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@34:87&gt;](<connectors.test.cjs.md#s-abb7c7c3bdee9247>) — [features/worldview/connectors.test.cjs:64](<../../../../../../features/worldview/connectors.test.cjs#L64>)
-- [&lt;anonymous@34:87&gt;](<connectors.test.cjs.md#s-abb7c7c3bdee9247>) — [features/worldview/connectors.test.cjs:74](<../../../../../../features/worldview/connectors.test.cjs#L74>)
-- [&lt;anonymous@34:87&gt;](<connectors.test.cjs.md#s-abb7c7c3bdee9247>) — [features/worldview/connectors.test.cjs:97](<../../../../../../features/worldview/connectors.test.cjs#L97>)
-- [hitTestPort](<connectors.ts.md#s-5dc2a0651adbdadf>) — [features/worldview/connectors.ts:75](<../../../../../../features/worldview/connectors.ts#L75>)
-- [connectorRoutes.&lt;anonymous@120:84&gt;](<connectors.ts.md#s-2ad7b5fa25b21317>) — [features/worldview/connectors.ts:127](<../../../../../../features/worldview/connectors.ts#L127>)
-- [connectorRoutes.&lt;anonymous@120:84&gt;](<connectors.ts.md#s-2ad7b5fa25b21317>) — [features/worldview/connectors.ts:134](<../../../../../../features/worldview/connectors.ts#L134>)
+- [&lt;anonymous@40:84&gt;](<chip-labels.test.cjs.md#s-02d846ceee61c81d>) — [features/worldview/chip-labels.test.cjs:46](<../../../../../../features/worldview/chip-labels.test.cjs#L46>)
+- [&lt;anonymous@34:71&gt;](<connectors.test.cjs.md#s-3ca20eafb25a7971>) — [features/worldview/connectors.test.cjs:58](<../../../../../../features/worldview/connectors.test.cjs#L58>)
+- [&lt;anonymous@34:71&gt;](<connectors.test.cjs.md#s-3ca20eafb25a7971>) — [features/worldview/connectors.test.cjs:62](<../../../../../../features/worldview/connectors.test.cjs#L62>)
+- [&lt;anonymous@34:71&gt;](<connectors.test.cjs.md#s-3ca20eafb25a7971>) — [features/worldview/connectors.test.cjs:81](<../../../../../../features/worldview/connectors.test.cjs#L81>)
+- [&lt;anonymous@34:71&gt;](<connectors.test.cjs.md#s-3ca20eafb25a7971>) — [features/worldview/connectors.test.cjs:82](<../../../../../../features/worldview/connectors.test.cjs#L82>)
+- [&lt;anonymous@34:71&gt;](<connectors.test.cjs.md#s-3ca20eafb25a7971>) — [features/worldview/connectors.test.cjs:88](<../../../../../../features/worldview/connectors.test.cjs#L88>)
+- [hitTestPort](<connectors.ts.md#s-cf90d681ff29a73a>) — [features/worldview/connectors.ts:73](<../../../../../../features/worldview/connectors.ts#L73>)
+- [connectorRoutes.&lt;anonymous@118:84&gt;](<connectors.ts.md#s-42216095fbb947f7>) — [features/worldview/connectors.ts:125](<../../../../../../features/worldview/connectors.ts#L125>)
+- [connectorRoutes.&lt;anonymous@118:84&gt;](<connectors.ts.md#s-42216095fbb947f7>) — [features/worldview/connectors.ts:126](<../../../../../../features/worldview/connectors.ts#L126>)
 - [WorldView.connectWorldCanvas.paint](<worldview.tsx.md#s-f30798102198d6d1>) — [features/worldview/worldview.tsx:342](<../../../../../../features/worldview/worldview.tsx#L342>)
 - [WorldView.connectWorldCanvas.paint](<worldview.tsx.md#s-f30798102198d6d1>) — [features/worldview/worldview.tsx:350](<../../../../../../features/worldview/worldview.tsx#L350>)
 
@@ -289,17 +299,21 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/connectors.test.cjs:64](<../../../../../../features/worldview/connectors.test.cjs#L64>) — static-call-site; coverage not established.
-- [features/worldview/connectors.test.cjs:74](<../../../../../../features/worldview/connectors.test.cjs#L74>) — static-call-site; coverage not established.
-- [features/worldview/connectors.test.cjs:97](<../../../../../../features/worldview/connectors.test.cjs#L97>) — static-call-site; coverage not established.
+- [features/worldview/chip-labels.test.cjs:46](<../../../../../../features/worldview/chip-labels.test.cjs#L46>) — static-call-site; coverage not established.
+- [features/worldview/connectors.test.cjs:58](<../../../../../../features/worldview/connectors.test.cjs#L58>) — static-call-site; coverage not established.
+- [features/worldview/connectors.test.cjs:62](<../../../../../../features/worldview/connectors.test.cjs#L62>) — static-call-site; coverage not established.
+- [features/worldview/connectors.test.cjs:81](<../../../../../../features/worldview/connectors.test.cjs#L81>) — static-call-site; coverage not established.
+- [features/worldview/connectors.test.cjs:82](<../../../../../../features/worldview/connectors.test.cjs#L82>) — static-call-site; coverage not established.
+- [features/worldview/connectors.test.cjs:88](<../../../../../../features/worldview/connectors.test.cjs#L88>) — static-call-site; coverage not established.
+- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:23](<../../../../../../features/worldview/connectors.test.cjs#L23>) — file-import-only; coverage not established.
 - [scripts/acceptance/worldview-phase06-check.cjs:16](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L16>) — file-import-only; coverage not established.
 
-<a id="s-5dc2a0651adbdadf"></a>
+<a id="s-cf90d681ff29a73a"></a>
 
 ## hitTestPort
 
-[features/worldview/connectors.ts:63](<../../../../../../features/worldview/connectors.ts#L63>) · FunctionDeclaration · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
+[features/worldview/connectors.ts:61](<../../../../../../features/worldview/connectors.ts#L61>) · FunctionDeclaration · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
 
 Finds any visible anchor within a constant CSS-pixel hit radius, irrespective of existing connections.
 
@@ -321,34 +335,35 @@ Returns: PortEndpoint &#124; null (annotation). Implementation present.
 
 **Calls (statically resolved):**
 
-- [portPoint](<connectors.ts.md#s-6903675123075515>) — [features/worldview/connectors.ts:75](<../../../../../../features/worldview/connectors.ts#L75>)
+- [portPoint](<connectors.ts.md#s-32e67ae7c2583ec9>) — [features/worldview/connectors.ts:73](<../../../../../../features/worldview/connectors.ts#L73>)
 
 **Called by (statically resolved):**
 
 - [chipAgentControlClear](<chip-labels.ts.md#s-56440dd4a16ca4bb>) — [features/worldview/chip-labels.ts:44](<../../../../../../features/worldview/chip-labels.ts#L44>)
-- [&lt;anonymous@34:87&gt;](<connectors.test.cjs.md#s-abb7c7c3bdee9247>) — [features/worldview/connectors.test.cjs:98](<../../../../../../features/worldview/connectors.test.cjs#L98>)
-- [&lt;anonymous@34:87&gt;](<connectors.test.cjs.md#s-abb7c7c3bdee9247>) — [features/worldview/connectors.test.cjs:102](<../../../../../../features/worldview/connectors.test.cjs#L102>)
+- [&lt;anonymous@34:71&gt;](<connectors.test.cjs.md#s-3ca20eafb25a7971>) — [features/worldview/connectors.test.cjs:89](<../../../../../../features/worldview/connectors.test.cjs#L89>)
+- [&lt;anonymous@34:71&gt;](<connectors.test.cjs.md#s-3ca20eafb25a7971>) — [features/worldview/connectors.test.cjs:93](<../../../../../../features/worldview/connectors.test.cjs#L93>)
 - [WorldView.connectWorldCanvas.visiblePort](<worldview.tsx.md#s-503fa0e23a0b68cb>) — [features/worldview/worldview.tsx:461](<../../../../../../features/worldview/worldview.tsx#L461>)
 
 Unresolved / external call sites: 2.
 
-- Object.keys — external-or-dynamic-dispatch; [features/worldview/connectors.ts:74](<../../../../../../features/worldview/connectors.ts#L74>)
-- Math.hypot — external-or-dynamic-dispatch; [features/worldview/connectors.ts:76](<../../../../../../features/worldview/connectors.ts#L76>)
+- Object.keys — external-or-dynamic-dispatch; [features/worldview/connectors.ts:72](<../../../../../../features/worldview/connectors.ts#L72>)
+- Math.hypot — external-or-dynamic-dispatch; [features/worldview/connectors.ts:74](<../../../../../../features/worldview/connectors.ts#L74>)
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/connectors.test.cjs:98](<../../../../../../features/worldview/connectors.test.cjs#L98>) — static-call-site; coverage not established.
-- [features/worldview/connectors.test.cjs:102](<../../../../../../features/worldview/connectors.test.cjs#L102>) — static-call-site; coverage not established.
+- [features/worldview/connectors.test.cjs:89](<../../../../../../features/worldview/connectors.test.cjs#L89>) — static-call-site; coverage not established.
+- [features/worldview/connectors.test.cjs:93](<../../../../../../features/worldview/connectors.test.cjs#L93>) — static-call-site; coverage not established.
+- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:23](<../../../../../../features/worldview/connectors.test.cjs#L23>) — file-import-only; coverage not established.
 - [scripts/acceptance/worldview-phase06-check.cjs:16](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L16>) — file-import-only; coverage not established.
 
-<a id="s-595e3c6abe032dbb"></a>
+<a id="s-aad5a88e48a402a8"></a>
 
 ## connectorRoutes
 
-[features/worldview/connectors.ts:87](<../../../../../../features/worldview/connectors.ts#L87>) · FunctionDeclaration · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
+[features/worldview/connectors.ts:85](<../../../../../../features/worldview/connectors.ts#L85>) · FunctionDeclaration · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
 
-Routes independent relationships as identity-seeded cubic curves and coincident-anchor loops. Camera transforms preserve their shapes and exact ports. Pure.
+Routes saved relationships between the current output/input ports with independent identity-seeded curves. Pure.
 
 Purpose evidence: jsdoc.
 
@@ -372,55 +387,56 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@34:87&gt;](<connectors.test.cjs.md#s-abb7c7c3bdee9247>) — [features/worldview/connectors.test.cjs:53](<../../../../../../features/worldview/connectors.test.cjs#L53>)
-- [&lt;anonymous@34:87&gt;](<connectors.test.cjs.md#s-abb7c7c3bdee9247>) — [features/worldview/connectors.test.cjs:104](<../../../../../../features/worldview/connectors.test.cjs#L104>)
-- [&lt;anonymous@34:87&gt;](<connectors.test.cjs.md#s-abb7c7c3bdee9247>) — [features/worldview/connectors.test.cjs:144](<../../../../../../features/worldview/connectors.test.cjs#L144>)
-- [&lt;anonymous@167:76&gt;](<connectors.test.cjs.md#s-77689194805bf6f3>) — [features/worldview/connectors.test.cjs:179](<../../../../../../features/worldview/connectors.test.cjs#L179>)
-- [&lt;anonymous@167:76&gt;](<connectors.test.cjs.md#s-77689194805bf6f3>) — [features/worldview/connectors.test.cjs:191](<../../../../../../features/worldview/connectors.test.cjs#L191>)
-- [&lt;anonymous@167:76&gt;](<connectors.test.cjs.md#s-77689194805bf6f3>) — [features/worldview/connectors.test.cjs:200](<../../../../../../features/worldview/connectors.test.cjs#L200>)
-- [&lt;anonymous@167:76&gt;](<connectors.test.cjs.md#s-77689194805bf6f3>) — [features/worldview/connectors.test.cjs:210](<../../../../../../features/worldview/connectors.test.cjs#L210>)
+- [&lt;anonymous@34:71&gt;](<connectors.test.cjs.md#s-3ca20eafb25a7971>) — [features/worldview/connectors.test.cjs:47](<../../../../../../features/worldview/connectors.test.cjs#L47>)
+- [&lt;anonymous@34:71&gt;](<connectors.test.cjs.md#s-3ca20eafb25a7971>) — [features/worldview/connectors.test.cjs:95](<../../../../../../features/worldview/connectors.test.cjs#L95>)
+- [&lt;anonymous@34:71&gt;](<connectors.test.cjs.md#s-3ca20eafb25a7971>) — [features/worldview/connectors.test.cjs:135](<../../../../../../features/worldview/connectors.test.cjs#L135>)
+- [&lt;anonymous@158:76&gt;](<connectors.test.cjs.md#s-b119299ca2b60fee>) — [features/worldview/connectors.test.cjs:170](<../../../../../../features/worldview/connectors.test.cjs#L170>)
+- [&lt;anonymous@158:76&gt;](<connectors.test.cjs.md#s-b119299ca2b60fee>) — [features/worldview/connectors.test.cjs:182](<../../../../../../features/worldview/connectors.test.cjs#L182>)
+- [&lt;anonymous@158:76&gt;](<connectors.test.cjs.md#s-b119299ca2b60fee>) — [features/worldview/connectors.test.cjs:191](<../../../../../../features/worldview/connectors.test.cjs#L191>)
+- [&lt;anonymous@158:76&gt;](<connectors.test.cjs.md#s-b119299ca2b60fee>) — [features/worldview/connectors.test.cjs:201](<../../../../../../features/worldview/connectors.test.cjs#L201>)
 - [WorldView.connectWorldCanvas.paint](<worldview.tsx.md#s-f30798102198d6d1>) — [features/worldview/worldview.tsx:304](<../../../../../../features/worldview/worldview.tsx#L304>)
-- [WorldView.connectWorldCanvas.startDrag](<worldview.tsx.md#s-8232bd9f09185164>) — [features/worldview/worldview.tsx:520](<../../../../../../features/worldview/worldview.tsx#L520>)
-- [verifyUniversalConnectors](<../../scripts/acceptance/worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:309](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L309>)
-- [verifyUniversalConnectors](<../../scripts/acceptance/worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:407](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L407>)
+- [WorldView.connectWorldCanvas.startDrag](<worldview.tsx.md#s-8232bd9f09185164>) — [features/worldview/worldview.tsx:521](<../../../../../../features/worldview/worldview.tsx#L521>)
+- [verifyUniversalConnectors](<../../scripts/acceptance/worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:303](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L303>)
+- [verifyUniversalConnectors](<../../scripts/acceptance/worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:401](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L401>)
 
 Unresolved / external call sites: 11.
 
-- Map — external-or-dynamic-dispatch; [features/worldview/connectors.ts:94](<../../../../../../features/worldview/connectors.ts#L94>)
-- chips.map — external-or-dynamic-dispatch; [features/worldview/connectors.ts:95](<../../../../../../features/worldview/connectors.ts#L95>)
-- Map — external-or-dynamic-dispatch; [features/worldview/connectors.ts:102](<../../../../../../features/worldview/connectors.ts#L102>)
-- JSON.stringify — external-or-dynamic-dispatch; [features/worldview/connectors.ts:104](<../../../../../../features/worldview/connectors.ts#L104>)
-- &#91;connector.sourceEntityId, connector.targetEntityId&#93;.sort — external-or-dynamic-dispatch; [features/worldview/connectors.ts:105](<../../../../../../features/worldview/connectors.ts#L105>)
-- groups.get — external-or-dynamic-dispatch; [features/worldview/connectors.ts:107](<../../../../../../features/worldview/connectors.ts#L107>)
-- group.push — external-or-dynamic-dispatch; [features/worldview/connectors.ts:108](<../../../../../../features/worldview/connectors.ts#L108>)
-- groups.set — external-or-dynamic-dispatch; [features/worldview/connectors.ts:109](<../../../../../../features/worldview/connectors.ts#L109>)
+- Map — external-or-dynamic-dispatch; [features/worldview/connectors.ts:92](<../../../../../../features/worldview/connectors.ts#L92>)
+- chips.map — external-or-dynamic-dispatch; [features/worldview/connectors.ts:93](<../../../../../../features/worldview/connectors.ts#L93>)
+- Map — external-or-dynamic-dispatch; [features/worldview/connectors.ts:100](<../../../../../../features/worldview/connectors.ts#L100>)
+- JSON.stringify — external-or-dynamic-dispatch; [features/worldview/connectors.ts:102](<../../../../../../features/worldview/connectors.ts#L102>)
+- &#91;connector.sourceEntityId, connector.targetEntityId&#93;.sort — external-or-dynamic-dispatch; [features/worldview/connectors.ts:103](<../../../../../../features/worldview/connectors.ts#L103>)
+- groups.get — external-or-dynamic-dispatch; [features/worldview/connectors.ts:105](<../../../../../../features/worldview/connectors.ts#L105>)
+- group.push — external-or-dynamic-dispatch; [features/worldview/connectors.ts:106](<../../../../../../features/worldview/connectors.ts#L106>)
+- groups.set — external-or-dynamic-dispatch; [features/worldview/connectors.ts:107](<../../../../../../features/worldview/connectors.ts#L107>)
 - 3 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/connectors.test.cjs:53](<../../../../../../features/worldview/connectors.test.cjs#L53>) — static-call-site; coverage not established.
-- [features/worldview/connectors.test.cjs:104](<../../../../../../features/worldview/connectors.test.cjs#L104>) — static-call-site; coverage not established.
-- [features/worldview/connectors.test.cjs:144](<../../../../../../features/worldview/connectors.test.cjs#L144>) — static-call-site; coverage not established.
-- [features/worldview/connectors.test.cjs:179](<../../../../../../features/worldview/connectors.test.cjs#L179>) — static-call-site; coverage not established.
+- [features/worldview/connectors.test.cjs:47](<../../../../../../features/worldview/connectors.test.cjs#L47>) — static-call-site; coverage not established.
+- [features/worldview/connectors.test.cjs:95](<../../../../../../features/worldview/connectors.test.cjs#L95>) — static-call-site; coverage not established.
+- [features/worldview/connectors.test.cjs:135](<../../../../../../features/worldview/connectors.test.cjs#L135>) — static-call-site; coverage not established.
+- [features/worldview/connectors.test.cjs:170](<../../../../../../features/worldview/connectors.test.cjs#L170>) — static-call-site; coverage not established.
+- [features/worldview/connectors.test.cjs:182](<../../../../../../features/worldview/connectors.test.cjs#L182>) — static-call-site; coverage not established.
 - [features/worldview/connectors.test.cjs:191](<../../../../../../features/worldview/connectors.test.cjs#L191>) — static-call-site; coverage not established.
-- [features/worldview/connectors.test.cjs:200](<../../../../../../features/worldview/connectors.test.cjs#L200>) — static-call-site; coverage not established.
-- [features/worldview/connectors.test.cjs:210](<../../../../../../features/worldview/connectors.test.cjs#L210>) — static-call-site; coverage not established.
-- [scripts/acceptance/worldview-phase06-check.cjs:309](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L309>) — static-call-site; coverage not established.
-- [scripts/acceptance/worldview-phase06-check.cjs:407](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L407>) — static-call-site; coverage not established.
+- [features/worldview/connectors.test.cjs:201](<../../../../../../features/worldview/connectors.test.cjs#L201>) — static-call-site; coverage not established.
+- [scripts/acceptance/worldview-phase06-check.cjs:303](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L303>) — static-call-site; coverage not established.
+- [scripts/acceptance/worldview-phase06-check.cjs:401](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L401>) — static-call-site; coverage not established.
+- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:23](<../../../../../../features/worldview/connectors.test.cjs#L23>) — file-import-only; coverage not established.
 - [scripts/acceptance/worldview-phase06-check.cjs:16](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L16>) — file-import-only; coverage not established.
 
-<a id="s-1784bc628c425a01"></a>
+<a id="s-09d01b237a70d286"></a>
 
-## connectorRoutes.&lt;anonymous@96:67&gt;
+## connectorRoutes.&lt;anonymous@94:67&gt;
 
-[features/worldview/connectors.ts:96](<../../../../../../features/worldview/connectors.ts#L96>) · ArrowFunction · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
+[features/worldview/connectors.ts:94](<../../../../../../features/worldview/connectors.ts#L94>) · ArrowFunction · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
 
 Indexes current entity positions by stable identity.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [connectorRoutes](<connectors.ts.md#s-595e3c6abe032dbb>).
+Lexical owner: [connectorRoutes](<connectors.ts.md#s-aad5a88e48a402a8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -441,20 +457,21 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
+- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:23](<../../../../../../features/worldview/connectors.test.cjs#L23>) — file-import-only; coverage not established.
 - [scripts/acceptance/worldview-phase06-check.cjs:16](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L16>) — file-import-only; coverage not established.
 
-<a id="s-9bea48c0d39ad2dd"></a>
+<a id="s-d9c0a44a68799ab5"></a>
 
-## connectorRoutes.&lt;anonymous@114:76&gt;
+## connectorRoutes.&lt;anonymous@112:76&gt;
 
-[features/worldview/connectors.ts:114](<../../../../../../features/worldview/connectors.ts#L114>) · ArrowFunction · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
+[features/worldview/connectors.ts:112](<../../../../../../features/worldview/connectors.ts#L112>) · ArrowFunction · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
 
 Keeps lane assignment deterministic for the saved collection.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [connectorRoutes](<connectors.ts.md#s-595e3c6abe032dbb>).
+Lexical owner: [connectorRoutes](<connectors.ts.md#s-aad5a88e48a402a8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -473,24 +490,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- a.id.localeCompare — external-or-dynamic-dispatch; [features/worldview/connectors.ts:117](<../../../../../../features/worldview/connectors.ts#L117>)
+- a.id.localeCompare — external-or-dynamic-dispatch; [features/worldview/connectors.ts:115](<../../../../../../features/worldview/connectors.ts#L115>)
 
 **Related tests / acceptance harnesses:**
 
+- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:23](<../../../../../../features/worldview/connectors.test.cjs#L23>) — file-import-only; coverage not established.
 - [scripts/acceptance/worldview-phase06-check.cjs:16](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L16>) — file-import-only; coverage not established.
 
-<a id="s-2ad7b5fa25b21317"></a>
+<a id="s-42216095fbb947f7"></a>
 
-## connectorRoutes.&lt;anonymous@120:84&gt;
+## connectorRoutes.&lt;anonymous@118:84&gt;
 
-[features/worldview/connectors.ts:120](<../../../../../../features/worldview/connectors.ts#L120>) · ArrowFunction · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
+[features/worldview/connectors.ts:118](<../../../../../../features/worldview/connectors.ts#L118>) · ArrowFunction · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
 
 Builds one independent lane while retaining its exact endpoint ports.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [connectorRoutes](<connectors.ts.md#s-595e3c6abe032dbb>).
+Lexical owner: [connectorRoutes](<connectors.ts.md#s-aad5a88e48a402a8>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -501,11 +519,11 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [portPoint](<connectors.ts.md#s-6903675123075515>) — [features/worldview/connectors.ts:127](<../../../../../../features/worldview/connectors.ts#L127>)
-- [portPoint](<connectors.ts.md#s-6903675123075515>) — [features/worldview/connectors.ts:134](<../../../../../../features/worldview/connectors.ts#L134>)
-- [connectorSeed](<connectors.ts.md#s-266bf01176637f98>) — [features/worldview/connectors.ts:143](<../../../../../../features/worldview/connectors.ts#L143>)
-- [worldToScreen](<coordinates.ts.md#s-3ab4b3de6a773d84>) — [features/worldview/connectors.ts:158](<../../../../../../features/worldview/connectors.ts#L158>)
-- [worldToScreen](<coordinates.ts.md#s-3ab4b3de6a773d84>) — [features/worldview/connectors.ts:163](<../../../../../../features/worldview/connectors.ts#L163>)
+- [portPoint](<connectors.ts.md#s-32e67ae7c2583ec9>) — [features/worldview/connectors.ts:125](<../../../../../../features/worldview/connectors.ts#L125>)
+- [portPoint](<connectors.ts.md#s-32e67ae7c2583ec9>) — [features/worldview/connectors.ts:126](<../../../../../../features/worldview/connectors.ts#L126>)
+- [connectorSeed](<connectors.ts.md#s-7efd7c713529bd0b>) — [features/worldview/connectors.ts:129](<../../../../../../features/worldview/connectors.ts#L129>)
+- [worldToScreen](<coordinates.ts.md#s-3ab4b3de6a773d84>) — [features/worldview/connectors.ts:144](<../../../../../../features/worldview/connectors.ts#L144>)
+- [worldToScreen](<coordinates.ts.md#s-3ab4b3de6a773d84>) — [features/worldview/connectors.ts:149](<../../../../../../features/worldview/connectors.ts#L149>)
 
 **Called by (statically resolved):**
 
@@ -513,26 +531,27 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 9.
 
-- entities.get — external-or-dynamic-dispatch; [features/worldview/connectors.ts:124](<../../../../../../features/worldview/connectors.ts#L124>)
-- entities.get — external-or-dynamic-dispatch; [features/worldview/connectors.ts:125](<../../../../../../features/worldview/connectors.ts#L125>)
-- Math.hypot — external-or-dynamic-dispatch; [features/worldview/connectors.ts:141](<../../../../../../features/worldview/connectors.ts#L141>)
-- Math.max — external-or-dynamic-dispatch; [features/worldview/connectors.ts:148](<../../../../../../features/worldview/connectors.ts#L148>)
-- Math.min — external-or-dynamic-dispatch; [features/worldview/connectors.ts:150](<../../../../../../features/worldview/connectors.ts#L150>)
-- Math.hypot — external-or-dynamic-dispatch; [features/worldview/connectors.ts:157](<../../../../../../features/worldview/connectors.ts#L157>)
-- Math.hypot — external-or-dynamic-dispatch; [features/worldview/connectors.ts:169](<../../../../../../features/worldview/connectors.ts#L169>)
-- routes.push — external-or-dynamic-dispatch; [features/worldview/connectors.ts:177](<../../../../../../features/worldview/connectors.ts#L177>)
+- entities.get — external-or-dynamic-dispatch; [features/worldview/connectors.ts:122](<../../../../../../features/worldview/connectors.ts#L122>)
+- entities.get — external-or-dynamic-dispatch; [features/worldview/connectors.ts:123](<../../../../../../features/worldview/connectors.ts#L123>)
+- Math.hypot — external-or-dynamic-dispatch; [features/worldview/connectors.ts:127](<../../../../../../features/worldview/connectors.ts#L127>)
+- Math.max — external-or-dynamic-dispatch; [features/worldview/connectors.ts:134](<../../../../../../features/worldview/connectors.ts#L134>)
+- Math.min — external-or-dynamic-dispatch; [features/worldview/connectors.ts:136](<../../../../../../features/worldview/connectors.ts#L136>)
+- Math.hypot — external-or-dynamic-dispatch; [features/worldview/connectors.ts:143](<../../../../../../features/worldview/connectors.ts#L143>)
+- Math.hypot — external-or-dynamic-dispatch; [features/worldview/connectors.ts:155](<../../../../../../features/worldview/connectors.ts#L155>)
+- routes.push — external-or-dynamic-dispatch; [features/worldview/connectors.ts:163](<../../../../../../features/worldview/connectors.ts#L163>)
 - 1 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
+- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:23](<../../../../../../features/worldview/connectors.test.cjs#L23>) — file-import-only; coverage not established.
 - [scripts/acceptance/worldview-phase06-check.cjs:16](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L16>) — file-import-only; coverage not established.
 
-<a id="s-10a92d551da55140"></a>
+<a id="s-feb92d4c7072f0da"></a>
 
 ## routePoint
 
-[features/worldview/connectors.ts:224](<../../../../../../features/worldview/connectors.ts#L224>) · FunctionDeclaration · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
+[features/worldview/connectors.ts:210](<../../../../../../features/worldview/connectors.ts#L210>) · FunctionDeclaration · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
 
 Evaluates a route in CSS pixels for rendering-independent selection and semantic arrow placement.
 
@@ -556,47 +575,48 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 **Called by (statically resolved):**
 
 - [updateConnectorLabels.&lt;anonymous@132:5&gt;](<connector-labels.ts.md#s-cdd1953d2a9a80dd>) — [features/worldview/connector-labels.ts:134](<../../../../../../features/worldview/connector-labels.ts#L134>)
-- [&lt;anonymous@34:87&gt;](<connectors.test.cjs.md#s-abb7c7c3bdee9247>) — [features/worldview/connectors.test.cjs:82](<../../../../../../features/worldview/connectors.test.cjs#L82>)
-- [&lt;anonymous@34:87&gt;.&lt;anonymous@91:30&gt;](<connectors.test.cjs.md#s-cb505851ac0d0f77>) — [features/worldview/connectors.test.cjs:91](<../../../../../../features/worldview/connectors.test.cjs#L91>)
-- [&lt;anonymous@34:87&gt;](<connectors.test.cjs.md#s-abb7c7c3bdee9247>) — [features/worldview/connectors.test.cjs:123](<../../../../../../features/worldview/connectors.test.cjs#L123>)
-- [&lt;anonymous@34:87&gt;.&lt;anonymous@146:23&gt;](<connectors.test.cjs.md#s-63ad2ad6710b0a6d>) — [features/worldview/connectors.test.cjs:146](<../../../../../../features/worldview/connectors.test.cjs#L146>)
-- [&lt;anonymous@34:87&gt;](<connectors.test.cjs.md#s-abb7c7c3bdee9247>) — [features/worldview/connectors.test.cjs:154](<../../../../../../features/worldview/connectors.test.cjs#L154>)
-- [&lt;anonymous@34:87&gt;](<connectors.test.cjs.md#s-abb7c7c3bdee9247>) — [features/worldview/connectors.test.cjs:155](<../../../../../../features/worldview/connectors.test.cjs#L155>)
-- [&lt;anonymous@34:87&gt;](<connectors.test.cjs.md#s-abb7c7c3bdee9247>) — [features/worldview/connectors.test.cjs:159](<../../../../../../features/worldview/connectors.test.cjs#L159>)
-- [&lt;anonymous@167:76&gt;](<connectors.test.cjs.md#s-77689194805bf6f3>) — [features/worldview/connectors.test.cjs:180](<../../../../../../features/worldview/connectors.test.cjs#L180>)
-- [&lt;anonymous@167:76&gt;](<connectors.test.cjs.md#s-77689194805bf6f3>) — [features/worldview/connectors.test.cjs:217](<../../../../../../features/worldview/connectors.test.cjs#L217>)
-- [&lt;anonymous@167:76&gt;](<connectors.test.cjs.md#s-77689194805bf6f3>) — [features/worldview/connectors.test.cjs:218](<../../../../../../features/worldview/connectors.test.cjs#L218>)
-- [hitTestConnectors](<connectors.ts.md#s-c2b3a0c567f9a58d>) — [features/worldview/connectors.ts:278](<../../../../../../features/worldview/connectors.ts#L278>)
-- [drawConnectors](<connectors.ts.md#s-955ac9872df84f59>) — [features/worldview/connectors.ts:345](<../../../../../../features/worldview/connectors.ts#L345>)
-- [drawConnectors](<connectors.ts.md#s-955ac9872df84f59>) — [features/worldview/connectors.ts:346](<../../../../../../features/worldview/connectors.ts#L346>)
-- [verifyUniversalConnectors](<../../scripts/acceptance/worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:321](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L321>)
-- [verifyUniversalConnectors](<../../scripts/acceptance/worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:424](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L424>)
+- [&lt;anonymous@34:71&gt;](<connectors.test.cjs.md#s-3ca20eafb25a7971>) — [features/worldview/connectors.test.cjs:65](<../../../../../../features/worldview/connectors.test.cjs#L65>)
+- [&lt;anonymous@34:71&gt;.&lt;anonymous@74:30&gt;](<connectors.test.cjs.md#s-858731807f19bf99>) — [features/worldview/connectors.test.cjs:74](<../../../../../../features/worldview/connectors.test.cjs#L74>)
+- [&lt;anonymous@34:71&gt;](<connectors.test.cjs.md#s-3ca20eafb25a7971>) — [features/worldview/connectors.test.cjs:114](<../../../../../../features/worldview/connectors.test.cjs#L114>)
+- [&lt;anonymous@34:71&gt;.&lt;anonymous@137:23&gt;](<connectors.test.cjs.md#s-d8476f49080abd7d>) — [features/worldview/connectors.test.cjs:137](<../../../../../../features/worldview/connectors.test.cjs#L137>)
+- [&lt;anonymous@34:71&gt;](<connectors.test.cjs.md#s-3ca20eafb25a7971>) — [features/worldview/connectors.test.cjs:145](<../../../../../../features/worldview/connectors.test.cjs#L145>)
+- [&lt;anonymous@34:71&gt;](<connectors.test.cjs.md#s-3ca20eafb25a7971>) — [features/worldview/connectors.test.cjs:146](<../../../../../../features/worldview/connectors.test.cjs#L146>)
+- [&lt;anonymous@34:71&gt;](<connectors.test.cjs.md#s-3ca20eafb25a7971>) — [features/worldview/connectors.test.cjs:150](<../../../../../../features/worldview/connectors.test.cjs#L150>)
+- [&lt;anonymous@158:76&gt;](<connectors.test.cjs.md#s-b119299ca2b60fee>) — [features/worldview/connectors.test.cjs:171](<../../../../../../features/worldview/connectors.test.cjs#L171>)
+- [&lt;anonymous@158:76&gt;](<connectors.test.cjs.md#s-b119299ca2b60fee>) — [features/worldview/connectors.test.cjs:208](<../../../../../../features/worldview/connectors.test.cjs#L208>)
+- [&lt;anonymous@158:76&gt;](<connectors.test.cjs.md#s-b119299ca2b60fee>) — [features/worldview/connectors.test.cjs:209](<../../../../../../features/worldview/connectors.test.cjs#L209>)
+- [hitTestConnectors](<connectors.ts.md#s-2c1d529ddfb8853e>) — [features/worldview/connectors.ts:264](<../../../../../../features/worldview/connectors.ts#L264>)
+- [drawConnectors](<connectors.ts.md#s-026eeb5f928cfde3>) — [features/worldview/connectors.ts:331](<../../../../../../features/worldview/connectors.ts#L331>)
+- [drawConnectors](<connectors.ts.md#s-026eeb5f928cfde3>) — [features/worldview/connectors.ts:332](<../../../../../../features/worldview/connectors.ts#L332>)
+- [verifyUniversalConnectors](<../../scripts/acceptance/worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:315](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L315>)
+- [verifyUniversalConnectors](<../../scripts/acceptance/worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:418](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L418>)
 
 Unresolved / external call sites: 0.
 
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/connectors.test.cjs:82](<../../../../../../features/worldview/connectors.test.cjs#L82>) — static-call-site; coverage not established.
-- [features/worldview/connectors.test.cjs:91](<../../../../../../features/worldview/connectors.test.cjs#L91>) — static-call-site; coverage not established.
-- [features/worldview/connectors.test.cjs:123](<../../../../../../features/worldview/connectors.test.cjs#L123>) — static-call-site; coverage not established.
+- [features/worldview/connectors.test.cjs:65](<../../../../../../features/worldview/connectors.test.cjs#L65>) — static-call-site; coverage not established.
+- [features/worldview/connectors.test.cjs:74](<../../../../../../features/worldview/connectors.test.cjs#L74>) — static-call-site; coverage not established.
+- [features/worldview/connectors.test.cjs:114](<../../../../../../features/worldview/connectors.test.cjs#L114>) — static-call-site; coverage not established.
+- [features/worldview/connectors.test.cjs:137](<../../../../../../features/worldview/connectors.test.cjs#L137>) — static-call-site; coverage not established.
+- [features/worldview/connectors.test.cjs:145](<../../../../../../features/worldview/connectors.test.cjs#L145>) — static-call-site; coverage not established.
 - [features/worldview/connectors.test.cjs:146](<../../../../../../features/worldview/connectors.test.cjs#L146>) — static-call-site; coverage not established.
-- [features/worldview/connectors.test.cjs:154](<../../../../../../features/worldview/connectors.test.cjs#L154>) — static-call-site; coverage not established.
-- [features/worldview/connectors.test.cjs:155](<../../../../../../features/worldview/connectors.test.cjs#L155>) — static-call-site; coverage not established.
-- [features/worldview/connectors.test.cjs:159](<../../../../../../features/worldview/connectors.test.cjs#L159>) — static-call-site; coverage not established.
-- [features/worldview/connectors.test.cjs:180](<../../../../../../features/worldview/connectors.test.cjs#L180>) — static-call-site; coverage not established.
-- [features/worldview/connectors.test.cjs:217](<../../../../../../features/worldview/connectors.test.cjs#L217>) — static-call-site; coverage not established.
-- [features/worldview/connectors.test.cjs:218](<../../../../../../features/worldview/connectors.test.cjs#L218>) — static-call-site; coverage not established.
-- [scripts/acceptance/worldview-phase06-check.cjs:321](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L321>) — static-call-site; coverage not established.
-- [scripts/acceptance/worldview-phase06-check.cjs:424](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L424>) — static-call-site; coverage not established.
+- [features/worldview/connectors.test.cjs:150](<../../../../../../features/worldview/connectors.test.cjs#L150>) — static-call-site; coverage not established.
+- [features/worldview/connectors.test.cjs:171](<../../../../../../features/worldview/connectors.test.cjs#L171>) — static-call-site; coverage not established.
+- [features/worldview/connectors.test.cjs:208](<../../../../../../features/worldview/connectors.test.cjs#L208>) — static-call-site; coverage not established.
+- [features/worldview/connectors.test.cjs:209](<../../../../../../features/worldview/connectors.test.cjs#L209>) — static-call-site; coverage not established.
+- [scripts/acceptance/worldview-phase06-check.cjs:315](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L315>) — static-call-site; coverage not established.
+- [scripts/acceptance/worldview-phase06-check.cjs:418](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L418>) — static-call-site; coverage not established.
+- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:23](<../../../../../../features/worldview/connectors.test.cjs#L23>) — file-import-only; coverage not established.
 - [scripts/acceptance/worldview-phase06-check.cjs:16](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L16>) — file-import-only; coverage not established.
 
-<a id="s-c2b3a0c567f9a58d"></a>
+<a id="s-2c1d529ddfb8853e"></a>
 
 ## hitTestConnectors
 
-[features/worldview/connectors.ts:252](<../../../../../../features/worldview/connectors.ts#L252>) · FunctionDeclaration · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
+[features/worldview/connectors.ts:238](<../../../../../../features/worldview/connectors.ts#L238>) · FunctionDeclaration · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
 
 Returns overlapping routes nearest-first. Curvature-based subdivision bounds chord error to 0.25 CSS pixels, including distant endpoints.
 
@@ -615,52 +635,53 @@ Returns: WorldConnector&#91;&#93; (annotation). Implementation present.
 
 **Calls (statically resolved):**
 
-- [routePoint](<connectors.ts.md#s-10a92d551da55140>) — [features/worldview/connectors.ts:278](<../../../../../../features/worldview/connectors.ts#L278>)
+- [routePoint](<connectors.ts.md#s-feb92d4c7072f0da>) — [features/worldview/connectors.ts:264](<../../../../../../features/worldview/connectors.ts#L264>)
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@34:87&gt;](<connectors.test.cjs.md#s-abb7c7c3bdee9247>) — [features/worldview/connectors.test.cjs:82](<../../../../../../features/worldview/connectors.test.cjs#L82>)
-- [&lt;anonymous@34:87&gt;](<connectors.test.cjs.md#s-abb7c7c3bdee9247>) — [features/worldview/connectors.test.cjs:123](<../../../../../../features/worldview/connectors.test.cjs#L123>)
-- [&lt;anonymous@34:87&gt;](<connectors.test.cjs.md#s-abb7c7c3bdee9247>) — [features/worldview/connectors.test.cjs:133](<../../../../../../features/worldview/connectors.test.cjs#L133>)
-- [&lt;anonymous@34:87&gt;](<connectors.test.cjs.md#s-abb7c7c3bdee9247>) — [features/worldview/connectors.test.cjs:159](<../../../../../../features/worldview/connectors.test.cjs#L159>)
-- [WorldView.connectWorldCanvas.startDrag](<worldview.tsx.md#s-8232bd9f09185164>) — [features/worldview/worldview.tsx:518](<../../../../../../features/worldview/worldview.tsx#L518>)
-- [verifyUniversalConnectors](<../../scripts/acceptance/worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:328](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L328>)
-- [verifyUniversalConnectors](<../../scripts/acceptance/worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:460](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L460>)
+- [&lt;anonymous@34:71&gt;](<connectors.test.cjs.md#s-3ca20eafb25a7971>) — [features/worldview/connectors.test.cjs:65](<../../../../../../features/worldview/connectors.test.cjs#L65>)
+- [&lt;anonymous@34:71&gt;](<connectors.test.cjs.md#s-3ca20eafb25a7971>) — [features/worldview/connectors.test.cjs:114](<../../../../../../features/worldview/connectors.test.cjs#L114>)
+- [&lt;anonymous@34:71&gt;](<connectors.test.cjs.md#s-3ca20eafb25a7971>) — [features/worldview/connectors.test.cjs:124](<../../../../../../features/worldview/connectors.test.cjs#L124>)
+- [&lt;anonymous@34:71&gt;](<connectors.test.cjs.md#s-3ca20eafb25a7971>) — [features/worldview/connectors.test.cjs:150](<../../../../../../features/worldview/connectors.test.cjs#L150>)
+- [WorldView.connectWorldCanvas.startDrag](<worldview.tsx.md#s-8232bd9f09185164>) — [features/worldview/worldview.tsx:519](<../../../../../../features/worldview/worldview.tsx#L519>)
+- [verifyUniversalConnectors](<../../scripts/acceptance/worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:322](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L322>)
+- [verifyUniversalConnectors](<../../scripts/acceptance/worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:454](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L454>)
 
 Unresolved / external call sites: 14.
 
+- Math.max — external-or-dynamic-dispatch; [features/worldview/connectors.ts:248](<../../../../../../features/worldview/connectors.ts#L248>)
+- Math.hypot — external-or-dynamic-dispatch; [features/worldview/connectors.ts:249](<../../../../../../features/worldview/connectors.ts#L249>)
+- Math.hypot — external-or-dynamic-dispatch; [features/worldview/connectors.ts:253](<../../../../../../features/worldview/connectors.ts#L253>)
+- Math.hypot — external-or-dynamic-dispatch; [features/worldview/connectors.ts:258](<../../../../../../features/worldview/connectors.ts#L258>)
 - Math.max — external-or-dynamic-dispatch; [features/worldview/connectors.ts:262](<../../../../../../features/worldview/connectors.ts#L262>)
-- Math.hypot — external-or-dynamic-dispatch; [features/worldview/connectors.ts:263](<../../../../../../features/worldview/connectors.ts#L263>)
-- Math.hypot — external-or-dynamic-dispatch; [features/worldview/connectors.ts:267](<../../../../../../features/worldview/connectors.ts#L267>)
-- Math.hypot — external-or-dynamic-dispatch; [features/worldview/connectors.ts:272](<../../../../../../features/worldview/connectors.ts#L272>)
-- Math.max — external-or-dynamic-dispatch; [features/worldview/connectors.ts:276](<../../../../../../features/worldview/connectors.ts#L276>)
-- Math.ceil — external-or-dynamic-dispatch; [features/worldview/connectors.ts:276](<../../../../../../features/worldview/connectors.ts#L276>)
-- Math.sqrt — external-or-dynamic-dispatch; [features/worldview/connectors.ts:276](<../../../../../../features/worldview/connectors.ts#L276>)
-- Math.max — external-or-dynamic-dispatch; [features/worldview/connectors.ts:281](<../../../../../../features/worldview/connectors.ts#L281>)
+- Math.ceil — external-or-dynamic-dispatch; [features/worldview/connectors.ts:262](<../../../../../../features/worldview/connectors.ts#L262>)
+- Math.sqrt — external-or-dynamic-dispatch; [features/worldview/connectors.ts:262](<../../../../../../features/worldview/connectors.ts#L262>)
+- Math.max — external-or-dynamic-dispatch; [features/worldview/connectors.ts:267](<../../../../../../features/worldview/connectors.ts#L267>)
 - 6 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/connectors.test.cjs:82](<../../../../../../features/worldview/connectors.test.cjs#L82>) — static-call-site; coverage not established.
-- [features/worldview/connectors.test.cjs:123](<../../../../../../features/worldview/connectors.test.cjs#L123>) — static-call-site; coverage not established.
-- [features/worldview/connectors.test.cjs:133](<../../../../../../features/worldview/connectors.test.cjs#L133>) — static-call-site; coverage not established.
-- [features/worldview/connectors.test.cjs:159](<../../../../../../features/worldview/connectors.test.cjs#L159>) — static-call-site; coverage not established.
-- [scripts/acceptance/worldview-phase06-check.cjs:328](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L328>) — static-call-site; coverage not established.
-- [scripts/acceptance/worldview-phase06-check.cjs:460](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L460>) — static-call-site; coverage not established.
+- [features/worldview/connectors.test.cjs:65](<../../../../../../features/worldview/connectors.test.cjs#L65>) — static-call-site; coverage not established.
+- [features/worldview/connectors.test.cjs:114](<../../../../../../features/worldview/connectors.test.cjs#L114>) — static-call-site; coverage not established.
+- [features/worldview/connectors.test.cjs:124](<../../../../../../features/worldview/connectors.test.cjs#L124>) — static-call-site; coverage not established.
+- [features/worldview/connectors.test.cjs:150](<../../../../../../features/worldview/connectors.test.cjs#L150>) — static-call-site; coverage not established.
+- [scripts/acceptance/worldview-phase06-check.cjs:322](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L322>) — static-call-site; coverage not established.
+- [scripts/acceptance/worldview-phase06-check.cjs:454](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L454>) — static-call-site; coverage not established.
+- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:23](<../../../../../../features/worldview/connectors.test.cjs#L23>) — file-import-only; coverage not established.
 - [scripts/acceptance/worldview-phase06-check.cjs:16](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L16>) — file-import-only; coverage not established.
 
-<a id="s-841ff8d21a250f2a"></a>
+<a id="s-4319ee5c980ddbee"></a>
 
-## hitTestConnectors.&lt;anonymous@303:7&gt;
+## hitTestConnectors.&lt;anonymous@289:7&gt;
 
-[features/worldview/connectors.ts:303](<../../../../../../features/worldview/connectors.ts#L303>) · ArrowFunction · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
+[features/worldview/connectors.ts:289](<../../../../../../features/worldview/connectors.ts#L289>) · ArrowFunction · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
 
 Prioritizes proximity with an identity tie-breaker for overlapping selection cycles.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [hitTestConnectors](<connectors.ts.md#s-c2b3a0c567f9a58d>).
+Lexical owner: [hitTestConnectors](<connectors.ts.md#s-2c1d529ddfb8853e>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -679,24 +700,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- a.connector.id.localeCompare — external-or-dynamic-dispatch; [features/worldview/connectors.ts:304](<../../../../../../features/worldview/connectors.ts#L304>)
+- a.connector.id.localeCompare — external-or-dynamic-dispatch; [features/worldview/connectors.ts:290](<../../../../../../features/worldview/connectors.ts#L290>)
 
 **Related tests / acceptance harnesses:**
 
+- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:23](<../../../../../../features/worldview/connectors.test.cjs#L23>) — file-import-only; coverage not established.
 - [scripts/acceptance/worldview-phase06-check.cjs:16](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L16>) — file-import-only; coverage not established.
 
-<a id="s-f9575d90409ba2db"></a>
+<a id="s-d959b6f0b261e3b9"></a>
 
-## hitTestConnectors.&lt;anonymous@307:78&gt;
+## hitTestConnectors.&lt;anonymous@293:78&gt;
 
-[features/worldview/connectors.ts:307](<../../../../../../features/worldview/connectors.ts#L307>) · ArrowFunction · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
+[features/worldview/connectors.ts:293](<../../../../../../features/worldview/connectors.ts#L293>) · ArrowFunction · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
 
 Exposes relationship identities without internal hit distances.
 
 Purpose evidence: jsdoc.
 
-Lexical owner: [hitTestConnectors](<connectors.ts.md#s-c2b3a0c567f9a58d>).
+Lexical owner: [hitTestConnectors](<connectors.ts.md#s-2c1d529ddfb8853e>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -717,14 +739,15 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
+- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:23](<../../../../../../features/worldview/connectors.test.cjs#L23>) — file-import-only; coverage not established.
 - [scripts/acceptance/worldview-phase06-check.cjs:16](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L16>) — file-import-only; coverage not established.
 
-<a id="s-955ac9872df84f59"></a>
+<a id="s-026eeb5f928cfde3"></a>
 
 ## drawConnectors
 
-[features/worldview/connectors.ts:314](<../../../../../../features/worldview/connectors.ts#L314>) · FunctionDeclaration · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
+[features/worldview/connectors.ts:300](<../../../../../../features/worldview/connectors.ts#L300>) · FunctionDeclaration · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
 
 Paints every relationship with direction determined solely by its semantic field.
 
@@ -744,8 +767,8 @@ Returns: void (annotation). Implementation present.
 
 **Calls (statically resolved):**
 
-- [routePoint](<connectors.ts.md#s-10a92d551da55140>) — [features/worldview/connectors.ts:345](<../../../../../../features/worldview/connectors.ts#L345>)
-- [routePoint](<connectors.ts.md#s-10a92d551da55140>) — [features/worldview/connectors.ts:346](<../../../../../../features/worldview/connectors.ts#L346>)
+- [routePoint](<connectors.ts.md#s-feb92d4c7072f0da>) — [features/worldview/connectors.ts:331](<../../../../../../features/worldview/connectors.ts#L331>)
+- [routePoint](<connectors.ts.md#s-feb92d4c7072f0da>) — [features/worldview/connectors.ts:332](<../../../../../../features/worldview/connectors.ts#L332>)
 
 **Called by (statically resolved):**
 
@@ -753,17 +776,18 @@ Returns: void (annotation). Implementation present.
 
 Unresolved / external call sites: 18.
 
-- context.save — external-or-dynamic-dispatch; [features/worldview/connectors.ts:319](<../../../../../../features/worldview/connectors.ts#L319>)
-- context.beginPath — external-or-dynamic-dispatch; [features/worldview/connectors.ts:325](<../../../../../../features/worldview/connectors.ts#L325>)
-- context.moveTo — external-or-dynamic-dispatch; [features/worldview/connectors.ts:326](<../../../../../../features/worldview/connectors.ts#L326>)
-- context.bezierCurveTo — external-or-dynamic-dispatch; [features/worldview/connectors.ts:328](<../../../../../../features/worldview/connectors.ts#L328>)
-- context.quadraticCurveTo — external-or-dynamic-dispatch; [features/worldview/connectors.ts:337](<../../../../../../features/worldview/connectors.ts#L337>)
-- context.stroke — external-or-dynamic-dispatch; [features/worldview/connectors.ts:343](<../../../../../../features/worldview/connectors.ts#L343>)
-- Math.atan2 — external-or-dynamic-dispatch; [features/worldview/connectors.ts:347](<../../../../../../features/worldview/connectors.ts#L347>)
-- context.beginPath — external-or-dynamic-dispatch; [features/worldview/connectors.ts:348](<../../../../../../features/worldview/connectors.ts#L348>)
+- context.save — external-or-dynamic-dispatch; [features/worldview/connectors.ts:305](<../../../../../../features/worldview/connectors.ts#L305>)
+- context.beginPath — external-or-dynamic-dispatch; [features/worldview/connectors.ts:311](<../../../../../../features/worldview/connectors.ts#L311>)
+- context.moveTo — external-or-dynamic-dispatch; [features/worldview/connectors.ts:312](<../../../../../../features/worldview/connectors.ts#L312>)
+- context.bezierCurveTo — external-or-dynamic-dispatch; [features/worldview/connectors.ts:314](<../../../../../../features/worldview/connectors.ts#L314>)
+- context.quadraticCurveTo — external-or-dynamic-dispatch; [features/worldview/connectors.ts:323](<../../../../../../features/worldview/connectors.ts#L323>)
+- context.stroke — external-or-dynamic-dispatch; [features/worldview/connectors.ts:329](<../../../../../../features/worldview/connectors.ts#L329>)
+- Math.atan2 — external-or-dynamic-dispatch; [features/worldview/connectors.ts:333](<../../../../../../features/worldview/connectors.ts#L333>)
+- context.beginPath — external-or-dynamic-dispatch; [features/worldview/connectors.ts:334](<../../../../../../features/worldview/connectors.ts#L334>)
 - 10 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
+- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:23](<../../../../../../features/worldview/connectors.test.cjs#L23>) — file-import-only; coverage not established.
 - [scripts/acceptance/worldview-phase06-check.cjs:16](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L16>) — file-import-only; coverage not established.

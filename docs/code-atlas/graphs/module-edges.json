@@ -1419,6 +1419,19 @@
     },
     {
       "from": "worldview-domain",
+      "to": "knowledge",
+      "sites": 1,
+      "evidence": [
+        {
+          "file": "electron/domains/worldview/services/WorldViewService.cjs",
+          "line": 9,
+          "target": "electron/domains/knowledge/knowledge-store.cjs",
+          "deferred": false
+        }
+      ]
+    },
+    {
+      "from": "worldview-domain",
       "to": "shared",
       "sites": 1,
       "evidence": [

@@ -13,15 +13,13 @@ export const PORT_OFFSETS = {
   output: { x: 1, y: 0 },
 } as const;
 export type PortId = keyof typeof PORT_OFFSETS;
-type LegacyAnchorId = "north" | "east" | "south" | "west";
 export type PortEndpoint = Readonly<{ entityId: string; portId: PortId }>;
-// Saved connectors retain their legacy geometric anchors; rendering uses PortId instead.
 export type WorldConnector = Readonly<{
   id: string;
   sourceEntityId: string;
-  sourcePortId: LegacyAnchorId;
+  sourcePortId: "output";
   targetEntityId: string;
-  targetPortId: LegacyAnchorId;
+  targetPortId: "input";
   name: string;
   definition: string;
   direction: "directed" | "undirected";

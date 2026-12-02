@@ -26,7 +26,7 @@ class WorldViewRepository {
           (edge) =>
             ids.has(edge.sourceEntityId) && ids.has(edge.targetEntityId),
         )
-        .map((edge) => Connection.fromLegacy(edge).getSnapshot()),
+        .map((edge) => Connection.fromRecord(edge).getSnapshot()),
     });
     return {
       world,

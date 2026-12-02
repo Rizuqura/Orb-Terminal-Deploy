@@ -30,24 +30,17 @@ const chips = [
 ];
 const viewport = { width: 1000, height: 700 };
 
-/** Verifies two visible ports, legacy-anchor compatibility, lane separation and crossing selection. */
-test("input and output ports retain their positions and legacy connections remain readable", () => {
+/** Verifies the two semantic ports, shared-port routing, lane separation and crossing selection. */
+test("one semantic input/output pair routes unlimited relationships", () => {
   const camera = { center: { x: 0, y: 0 }, zoom: 1 };
-  const legacyPortIds = ["north", "east", "south", "west"];
-  const connectors = [];
-  for (const sourcePortId of legacyPortIds)
-    for (const targetPortId of legacyPortIds) {
-      connectors.push({
-        id: `${sourcePortId}-${targetPortId}`,
-        sourceEntityId: "a",
-        sourcePortId,
-        targetEntityId: "b",
-        targetPortId,
-        direction: "directed",
-      });
-    }
-  for (let index = 0; index < 5; index++)
-    connectors.push({ ...connectors[0], id: `duplicate-${index}` });
+  const connectors = Array.from({ length: 21 }, (_, index) => ({
+    id: index < 16 ? `connection-${index}` : `duplicate-${index - 16}`,
+    sourceEntityId: "a",
+    sourcePortId: "output",
+    targetEntityId: "b",
+    targetPortId: "input",
+    direction: "directed",
+  }));
   for (const zoom of [0.25, 1, 3]) {
     const activeCamera = { center: { x: -3, y: 5 }, zoom };
     const preview = { id: "a", position: { x: -8, y: 2 } };
@@ -133,13 +126,13 @@ test("input and output ports retain their positions and legacy connections remai
     { id: "a", position: { x: 0, y: 0 } },
     { id: "b", position: { x: 2, y: 0 } },
   ];
-  const sharedAnchors = Array.from({ length: 5 }, (_, index) => ({
+  const sharedPorts = Array.from({ length: 5 }, (_, index) => ({
     ...connectors[0],
     id: `coincident-${index}`,
-    sourcePortId: "south",
-    targetPortId: "north",
+    sourcePortId: "output",
+    targetPortId: "input",
   }));
-  const loops = connectorRoutes(sharedAnchors, adjacent, camera, viewport);
+  const loops = connectorRoutes(sharedPorts, adjacent, camera, viewport);
   assert.equal(
     new Set(loops.map((route) => JSON.stringify(routePoint(route, 0.5)))).size,
     5,
@@ -166,9 +159,9 @@ test("organic curves retain their world shape and independent identities", () =>
   const relationship = {
     id: "natural-a",
     sourceEntityId: "a",
-    sourcePortId: "north",
+    sourcePortId: "output",
     targetEntityId: "b",
-    targetPortId: "south",
+    targetPortId: "input",
     name: "Supplies",
     definition: "Manufactures components",
     direction: "directed",

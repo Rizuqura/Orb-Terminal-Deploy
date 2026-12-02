@@ -1,6 +1,6 @@
 const {
   connectionSchema,
-  legacyConnectorSchema,
+  connectorSchema,
 } = require("../contracts/worldview-schema.cjs");
 const { requireInvariant } = require("../contracts/worldview-errors.cjs");
 
@@ -16,20 +16,18 @@ class Connection {
       "Choose another entity.",
     );
   }
-  /** Converts existing geometric-port DTOs into logical endpoints; preserves anchors and undirected semantics. */
-  static fromLegacy(record) {
-    const item = legacyConnectorSchema.parse(record);
+  /** Converts the flat semantic storage/IPC record into logical endpoints. */
+  static fromRecord(record) {
+    const item = connectorSchema.parse(record);
     return new Connection({
       id: item.id,
       source: {
         entityId: item.sourceEntityId,
-        portId: "output",
-        anchorId: item.sourcePortId,
+        portId: item.sourcePortId,
       },
       target: {
         entityId: item.targetEntityId,
-        portId: "input",
-        anchorId: item.targetPortId,
+        portId: item.targetPortId,
       },
       metadata: { name: item.name, purpose: item.definition },
       direction: item.direction,
@@ -43,15 +41,15 @@ class Connection {
   withMetadata(metadata, direction = this.#snapshot.direction) {
     return new Connection({ ...this.getSnapshot(), metadata, direction });
   }
-  /** Produces the original wire/storage shape. Missing visual anchors reject rather than inventing a placement. */
-  toLegacy() {
+  /** Produces the canonical flat semantic record used by IPC and persistence. */
+  toRecord() {
     const item = this.#snapshot;
-    return legacyConnectorSchema.parse({
+    return connectorSchema.parse({
       id: item.id,
       sourceEntityId: item.source.entityId,
-      sourcePortId: item.source.anchorId,
+      sourcePortId: item.source.portId,
       targetEntityId: item.target.entityId,
-      targetPortId: item.target.anchorId,
+      targetPortId: item.target.portId,
       name: item.metadata.name,
       definition: item.metadata.purpose,
       direction: item.direction,

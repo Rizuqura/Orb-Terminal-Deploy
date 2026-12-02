@@ -167,8 +167,8 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 **Called by (statically resolved):**
 
 - [updateConnectorLabels](<connector-labels.ts.md#s-a3f6f9836f09105b>) — [features/worldview/connector-labels.ts:184](<../../../../../../features/worldview/connector-labels.ts#L184>)
-- [&lt;anonymous@226:91&gt;](<connectors.test.cjs.md#s-f9307ddea7f2fdba>) — [features/worldview/connectors.test.cjs:234](<../../../../../../features/worldview/connectors.test.cjs#L234>)
-- [&lt;anonymous@226:91&gt;](<connectors.test.cjs.md#s-f9307ddea7f2fdba>) — [features/worldview/connectors.test.cjs:238](<../../../../../../features/worldview/connectors.test.cjs#L238>)
+- [&lt;anonymous@217:91&gt;](<connectors.test.cjs.md#s-1a2c297988a09b62>) — [features/worldview/connectors.test.cjs:225](<../../../../../../features/worldview/connectors.test.cjs#L225>)
+- [&lt;anonymous@217:91&gt;](<connectors.test.cjs.md#s-1a2c297988a09b62>) — [features/worldview/connectors.test.cjs:229](<../../../../../../features/worldview/connectors.test.cjs#L229>)
 
 Unresolved / external call sites: 16.
 
@@ -184,8 +184,8 @@ Unresolved / external call sites: 16.
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/connectors.test.cjs:234](<../../../../../../features/worldview/connectors.test.cjs#L234>) — static-call-site; coverage not established.
-- [features/worldview/connectors.test.cjs:238](<../../../../../../features/worldview/connectors.test.cjs#L238>) — static-call-site; coverage not established.
+- [features/worldview/connectors.test.cjs:225](<../../../../../../features/worldview/connectors.test.cjs#L225>) — static-call-site; coverage not established.
+- [features/worldview/connectors.test.cjs:229](<../../../../../../features/worldview/connectors.test.cjs#L229>) — static-call-site; coverage not established.
 - [features/worldview/connectors.test.cjs:24](<../../../../../../features/worldview/connectors.test.cjs#L24>) — file-import-only; coverage not established.
 
 <a id="s-2554f216f434790d"></a>
@@ -318,7 +318,7 @@ Returns: {} (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [routePoint](<connectors.ts.md#s-10a92d551da55140>) — [features/worldview/connector-labels.ts:134](<../../../../../../features/worldview/connector-labels.ts#L134>)
+- [routePoint](<connectors.ts.md#s-feb92d4c7072f0da>) — [features/worldview/connector-labels.ts:134](<../../../../../../features/worldview/connector-labels.ts#L134>)
 
 **Called by (statically resolved):**
 

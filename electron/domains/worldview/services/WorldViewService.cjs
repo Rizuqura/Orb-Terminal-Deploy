@@ -6,9 +6,7 @@ const {
   WorldViewRepository,
 } = require("../repositories/WorldViewRepository.cjs");
 
-const {
-  deleteKnowledgeIndex,
-} = require("../../knowledge/knowledge-store.cjs");
+const { deleteKnowledgeIndex } = require("../../knowledge/knowledge-store.cjs");
 
 /** Coordinates WorldView invariants with trusted host authorization and compatible persistence. Never invokes knowledge readers or inference. */
 class WorldViewService {
@@ -73,20 +71,20 @@ class WorldViewService {
     return this.repository.deleteChip(context.root, entityId);
   }
 
-  /** Validates logical endpoints and membership before compatible, queued creation. Exact retries are still accepted by storage. */
+  /** Validates semantic endpoints and membership before queued creation. Exact retries are still accepted by storage. */
   async createConnection(context, record) {
-    const value = Connection.fromLegacy(record),
+    const value = Connection.fromRecord(record),
       edge = value.getSnapshot(),
       ids = [edge.source.entityId, edge.target.entityId];
     await this.permit(context, "connect", ids);
     const world = await this.repository.endpointWorld(context.root, ids);
     world.connect(value);
     await this.permit(context, "connect", ids);
-    return this.repository.createConnection(context.root, value.toLegacy());
+    return this.repository.createConnection(context.root, value.toRecord());
   }
   /** Updates metadata through the existing expected-snapshot contract. Persistence rechecks endpoints and concurrent edits. */
   async updateConnection(context, record, previous) {
-    const value = Connection.fromLegacy(record),
+    const value = Connection.fromRecord(record),
       edge = value.getSnapshot(),
       ids = [edge.source.entityId, edge.target.entityId];
     await this.permit(context, "update-connection", ids);
@@ -100,7 +98,7 @@ class WorldViewService {
     await this.permit(context, "update-connection", ids);
     return this.repository.updateConnection(
       context.root,
-      value.toLegacy(),
+      value.toRecord(),
       previous,
     );
   }

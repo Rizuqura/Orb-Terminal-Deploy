@@ -13,6 +13,7 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 - [resolveKnowledgeSource.&lt;anonymous@87:24&gt;](<knowledge-source-access.cjs.md#s-0328591661d8c451>) (ArrowFunction)
 - [resolveKnowledgeSource.&lt;anonymous@87:24&gt;.&lt;anonymous@88:46&gt;](<knowledge-source-access.cjs.md#s-5bd175ceeb7f4140>) (ArrowFunction)
 - [resolveKnowledgeSource.&lt;anonymous@94:36&gt;](<knowledge-source-access.cjs.md#s-da82000a0e4a9d8f>) (ArrowFunction)
+- [deleteKnowledgeRecord](<knowledge-source-access.cjs.md#s-0f864e45cb803b0d>) (FunctionDeclaration)
 
 <a id="s-6adcb9bb250cbec8"></a>
 
@@ -73,6 +74,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 **Called by (statically resolved):**
 
 - [readRecord](<knowledge-source-access.cjs.md#s-9e369167fc59d0c0>) — [electron/domains/knowledge/knowledge-source-access.cjs:25](<../../../../../../../electron/domains/knowledge/knowledge-source-access.cjs#L25>)
+- [deleteKnowledgeRecord](<knowledge-source-access.cjs.md#s-0f864e45cb803b0d>) — [electron/domains/knowledge/knowledge-source-access.cjs:106](<../../../../../../../electron/domains/knowledge/knowledge-source-access.cjs#L106>)
 
 Unresolved / external call sites: 5.
 
@@ -115,12 +117,12 @@ Returns: unknown (compiler-inferred). Implementation present.
 **Called by (statically resolved):**
 
 - [resolveKnowledgeSource](<knowledge-source-access.cjs.md#s-533d0fd9803550f8>) — [electron/domains/knowledge/knowledge-source-access.cjs:83](<../../../../../../../electron/domains/knowledge/knowledge-source-access.cjs#L83>)
-- [readKnowledgeIndex](<knowledge-store.cjs.md#s-4c0c3edfce30b184>) — [electron/domains/knowledge/knowledge-store.cjs:31](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L31>)
-- [saveKnowledgeIndex.writeIndex](<knowledge-store.cjs.md#s-ab21395f497a6f7a>) — [electron/domains/knowledge/knowledge-store.cjs:77](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L77>)
-- [saveKnowledgeIndex.writeIndex](<knowledge-store.cjs.md#s-ab21395f497a6f7a>) — [electron/domains/knowledge/knowledge-store.cjs:102](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L102>)
-- [resolveKnowledgeCarousel](<knowledge-store.cjs.md#s-0a40595eebb2b005>) — [electron/domains/knowledge/knowledge-store.cjs:109](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L109>)
-- [saveKnowledgeNote.saveSourceNote](<knowledge-store.cjs.md#s-4291ad6c43deafce>) — [electron/domains/knowledge/knowledge-store.cjs:135](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L135>)
-- [saveKnowledgeNote.saveSourceNote](<knowledge-store.cjs.md#s-4291ad6c43deafce>) — [electron/domains/knowledge/knowledge-store.cjs:151](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L151>)
+- [readKnowledgeIndex](<knowledge-store.cjs.md#s-7395d24d20646c7a>) — [electron/domains/knowledge/knowledge-store.cjs:33](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L33>)
+- [saveKnowledgeIndex.writeIndex](<knowledge-store.cjs.md#s-45acb8de03a75926>) — [electron/domains/knowledge/knowledge-store.cjs:79](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L79>)
+- [saveKnowledgeIndex.writeIndex](<knowledge-store.cjs.md#s-45acb8de03a75926>) — [electron/domains/knowledge/knowledge-store.cjs:104](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L104>)
+- [resolveKnowledgeCarousel](<knowledge-store.cjs.md#s-98fa0b84abd08bc3>) — [electron/domains/knowledge/knowledge-store.cjs:119](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L119>)
+- [saveKnowledgeNote.saveSourceNote](<knowledge-store.cjs.md#s-5138d1a0fb5520db>) — [electron/domains/knowledge/knowledge-store.cjs:145](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L145>)
+- [saveKnowledgeNote.saveSourceNote](<knowledge-store.cjs.md#s-5138d1a0fb5520db>) — [electron/domains/knowledge/knowledge-store.cjs:161](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L161>)
 
 Unresolved / external call sites: 12.
 
@@ -167,9 +169,9 @@ Returns: unknown (compiler-inferred). Implementation present.
 **Called by (statically resolved):**
 
 - [registerWorldViewIpc."knowledge-reveal"](<../../core/ipc/worldview-ipc.cjs.md#s-d5a23fbe1c3ce54d>) — [electron/core/ipc/worldview-ipc.cjs:39](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L39>)
-- [previewKnowledgeSource](<knowledge-store.cjs.md#s-a88534ef3749fde8>) — [electron/domains/knowledge/knowledge-store.cjs:120](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L120>)
-- [previewKnowledgeSource.previewSource](<knowledge-store.cjs.md#s-7bbe281df15093b6>) — [electron/domains/knowledge/knowledge-store.cjs:124](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L124>)
-- [saveKnowledgeNote.saveSourceNote](<knowledge-store.cjs.md#s-4291ad6c43deafce>) — [electron/domains/knowledge/knowledge-store.cjs:134](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L134>)
+- [previewKnowledgeSource](<knowledge-store.cjs.md#s-f5a258117f2bc1c2>) — [electron/domains/knowledge/knowledge-store.cjs:130](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L130>)
+- [previewKnowledgeSource.previewSource](<knowledge-store.cjs.md#s-4291ad6c43deafce>) — [electron/domains/knowledge/knowledge-store.cjs:134](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L134>)
+- [saveKnowledgeNote.saveSourceNote](<knowledge-store.cjs.md#s-5138d1a0fb5520db>) — [electron/domains/knowledge/knowledge-store.cjs:144](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L144>)
 
 Unresolved / external call sites: 6.
 
@@ -280,6 +282,44 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 0.
 
+
+**Related tests / acceptance harnesses:**
+
+- [tests/integration/architecture-contract.test.cjs:253](<../../../../../../../tests/integration/architecture-contract.test.cjs#L253>) — file-import-only; coverage not established.
+
+<a id="s-0f864e45cb803b0d"></a>
+
+## deleteKnowledgeRecord
+
+[electron/domains/knowledge/knowledge-source-access.cjs:105](<../../../../../../../electron/domains/knowledge/knowledge-source-access.cjs#L105>) · FunctionDeclaration · production · [Knowledge indexing and source access](<../../../../../modules/knowledge.md>)
+
+Deletes an entity-specific Knowledge companion safely and idempotently.
+
+Purpose evidence: jsdoc.
+
+Exported as: deleteKnowledgeRecord ([electron/domains/knowledge/knowledge-source-access.cjs:1](<../../../../../../../electron/domains/knowledge/knowledge-source-access.cjs#L1>)).
+
+Lexical owner: [electron/domains/knowledge/knowledge-source-access.cjs](<knowledge-source-access.cjs.md#s-6adcb9bb250cbec8>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| rootPath | any | compiler-inferred | required |
+| id | any | compiler-inferred | required |
+
+Returns: any (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+- [knowledgePath](<knowledge-source-access.cjs.md#s-a59b66a0a3d42c60>) — [electron/domains/knowledge/knowledge-source-access.cjs:106](<../../../../../../../electron/domains/knowledge/knowledge-source-access.cjs#L106>)
+- [rejectSymlink](<../../core/persistence/json-store.cjs.md#s-aaddc8aab5c0d073>) — [electron/domains/knowledge/knowledge-source-access.cjs:107](<../../../../../../../electron/domains/knowledge/knowledge-source-access.cjs#L107>)
+
+**Called by (statically resolved):**
+
+- [deleteKnowledgeIndex.removeIndex](<knowledge-store.cjs.md#s-3670626750f80bbb>) — [electron/domains/knowledge/knowledge-store.cjs:112](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L112>)
+
+Unresolved / external call sites: 1.
+
+- fs.unlink — external-or-dynamic-dispatch; [electron/domains/knowledge/knowledge-source-access.cjs:109](<../../../../../../../electron/domains/knowledge/knowledge-source-access.cjs#L109>)
 
 **Related tests / acceptance harnesses:**
 

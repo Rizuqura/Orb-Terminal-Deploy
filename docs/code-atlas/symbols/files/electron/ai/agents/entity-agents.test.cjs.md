@@ -105,7 +105,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 - [AgentStore.constructor](<agent-store.cjs.md#s-61feae93fee7ec73>) — [electron/ai/agents/entity-agents.test.cjs:32](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L32>)
 - [AgentStore.create](<agent-store.cjs.md#s-a855b2d37033dc99>) — [electron/ai/agents/entity-agents.test.cjs:33](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L33>)
 - [AgentStore.saveConstruction](<agent-store.cjs.md#s-79e9bb1291ef0de1>) — [electron/ai/agents/entity-agents.test.cjs:46](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L46>)
-- [saveKnowledgeIndex](<../../domains/knowledge/knowledge-store.cjs.md#s-f5cf3fded367d084>) — [electron/ai/agents/entity-agents.test.cjs:74](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L74>)
+- [saveKnowledgeIndex](<../../domains/knowledge/knowledge-store.cjs.md#s-29d59ad484db0926>) — [electron/ai/agents/entity-agents.test.cjs:74](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L74>)
 - [generate](<../../engines/backend-identity/identity-compiler.cjs.md#s-f539d3e969846edf>) — [electron/ai/agents/entity-agents.test.cjs:81](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L81>)
 - [EntityAgentService.constructor](<entity-agents.cjs.md#s-dd8de82f9389f39f>) — [electron/ai/agents/entity-agents.test.cjs:104](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L104>)
 - [EntityAgentService.assign](<entity-agents.cjs.md#s-73bdd960fa718482>) — [electron/ai/agents/entity-agents.test.cjs:109](<../../../../../../../electron/ai/agents/entity-agents.test.cjs#L109>)

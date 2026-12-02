@@ -6,7 +6,7 @@ Owns CLI commands, package/build tooling, architecture checks, Atlas generation 
 
 Owns: scripts/. This ownership is editorial; source locations and import edges below are generated facts.
 
-95 source files; 1439 callable declarations; 0 contract declarations.
+95 source files; 1441 callable declarations; 0 contract declarations.
 
 ## Entry points and exported symbols
 
@@ -128,7 +128,7 @@ No TypeScript/Zod contract declaration indexed here. Function signatures and IPC
 | [scripts/acceptance/worldview-phase03-check.cjs:1](<../../../scripts/acceptance/worldview-phase03-check.cjs#L1>) | tooling | 30 |
 | [scripts/acceptance/worldview-phase04-check.cjs:1](<../../../scripts/acceptance/worldview-phase04-check.cjs#L1>) | tooling | 10 |
 | [scripts/acceptance/worldview-phase05-check.cjs:1](<../../../scripts/acceptance/worldview-phase05-check.cjs#L1>) | tooling | 23 |
-| [scripts/acceptance/worldview-phase06-check.cjs:1](<../../../scripts/acceptance/worldview-phase06-check.cjs#L1>) | tooling | 37 |
+| [scripts/acceptance/worldview-phase06-check.cjs:1](<../../../scripts/acceptance/worldview-phase06-check.cjs#L1>) | tooling | 39 |
 | [scripts/acceptance/worldview-phase07-check.cjs:1](<../../../scripts/acceptance/worldview-phase07-check.cjs#L1>) | tooling | 20 |
 | [scripts/acceptance/worldview-phase08-check.cjs:1](<../../../scripts/acceptance/worldview-phase08-check.cjs#L1>) | tooling | 15 |
 | [scripts/acceptance/worldview-price-check.cjs:1](<../../../scripts/acceptance/worldview-price-check.cjs#L1>) | tooling | 4 |

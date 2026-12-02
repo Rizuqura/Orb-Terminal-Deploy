@@ -64,7 +64,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 **Called by (statically resolved):**
 
 - [&lt;anonymous@36:127&gt;](<../../backend-identity.test.cjs.md#s-2487caf85af508d6>) — [electron/backend-identity.test.cjs:47](<../../../../../../../electron/backend-identity.test.cjs#L47>)
-- [&lt;anonymous@36:127&gt;](<../../backend-identity.test.cjs.md#s-2487caf85af508d6>) — [electron/backend-identity.test.cjs:76](<../../../../../../../electron/backend-identity.test.cjs#L76>)
+- [&lt;anonymous@36:127&gt;](<../../backend-identity.test.cjs.md#s-2487caf85af508d6>) — [electron/backend-identity.test.cjs:77](<../../../../../../../electron/backend-identity.test.cjs#L77>)
 - [capture](<identity-compiler.cjs.md#s-1f99e7da5df73158>) — [electron/engines/backend-identity/identity-compiler.cjs:221](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L221>)
 
 Unresolved / external call sites: 3.
@@ -76,7 +76,7 @@ Unresolved / external call sites: 3.
 **Related tests / acceptance harnesses:**
 
 - [electron/backend-identity.test.cjs:47](<../../../../../../../electron/backend-identity.test.cjs#L47>) — static-call-site; coverage not established.
-- [electron/backend-identity.test.cjs:76](<../../../../../../../electron/backend-identity.test.cjs#L76>) — static-call-site; coverage not established.
+- [electron/backend-identity.test.cjs:77](<../../../../../../../electron/backend-identity.test.cjs#L77>) — static-call-site; coverage not established.
 - [electron/backend-identity.test.cjs:33](<../../../../../../../electron/backend-identity.test.cjs#L33>) — file-import-only; coverage not established.
 
 <a id="s-4935688118947742"></a>

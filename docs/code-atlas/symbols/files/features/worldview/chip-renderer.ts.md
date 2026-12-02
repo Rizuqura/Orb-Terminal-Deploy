@@ -217,8 +217,8 @@ Returns: { chip: WorldViewChip; building: WorldBuilding &#124; null } &#124; nul
 - [chipAgentControlClear](<chip-labels.ts.md#s-56440dd4a16ca4bb>) — [features/worldview/chip-labels.ts:43](<../../../../../../features/worldview/chip-labels.ts#L43>)
 - [hitTestChip](<chip-renderer.ts.md#s-1e79741cd3746389>) — [features/worldview/chip-renderer.ts:59](<../../../../../../features/worldview/chip-renderer.ts#L59>)
 - [WorldView.connectWorldCanvas.visiblePort](<worldview.tsx.md#s-503fa0e23a0b68cb>) — [features/worldview/worldview.tsx:460](<../../../../../../features/worldview/worldview.tsx#L460>)
-- [WorldView.connectWorldCanvas.startDrag](<worldview.tsx.md#s-8232bd9f09185164>) — [features/worldview/worldview.tsx:493](<../../../../../../features/worldview/worldview.tsx#L493>)
-- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-c9cbc6a06e08fe3f>) — [features/worldview/worldview.tsx:587](<../../../../../../features/worldview/worldview.tsx#L587>)
+- [WorldView.connectWorldCanvas.startDrag](<worldview.tsx.md#s-8232bd9f09185164>) — [features/worldview/worldview.tsx:494](<../../../../../../features/worldview/worldview.tsx#L494>)
+- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-93026c2bf7149d63>) — [features/worldview/worldview.tsx:587](<../../../../../../features/worldview/worldview.tsx#L587>)
 
 Unresolved / external call sites: 1.
 
@@ -257,7 +257,7 @@ Returns: Point (annotation). Implementation present.
 
 **Called by (statically resolved):**
 
-- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-c9cbc6a06e08fe3f>) — [features/worldview/worldview.tsx:632](<../../../../../../features/worldview/worldview.tsx#L632>)
+- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-93026c2bf7149d63>) — [features/worldview/worldview.tsx:632](<../../../../../../features/worldview/worldview.tsx#L632>)
 
 Unresolved / external call sites: 0.
 

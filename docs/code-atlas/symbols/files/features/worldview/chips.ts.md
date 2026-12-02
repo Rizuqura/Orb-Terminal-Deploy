@@ -48,7 +48,7 @@ Unresolved / external call sites: 2.
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
 - [features/worldview/chips.test.cjs:9](<../../../../../../features/worldview/chips.test.cjs#L9>) — file-import-only; coverage not established.
 
 <a id="s-c3b21950bf8691fd"></a>
@@ -78,7 +78,7 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
 - [features/worldview/chips.test.cjs:9](<../../../../../../features/worldview/chips.test.cjs#L9>) — file-import-only; coverage not established.
 
 <a id="s-3b3982b1b41e667f"></a>
@@ -108,7 +108,7 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
 - [features/worldview/chips.test.cjs:9](<../../../../../../features/worldview/chips.test.cjs#L9>) — file-import-only; coverage not established.
 
 <a id="s-31ff695a4da9a779"></a>
@@ -138,7 +138,7 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
 - [features/worldview/chips.test.cjs:9](<../../../../../../features/worldview/chips.test.cjs#L9>) — file-import-only; coverage not established.
 
 <a id="s-931696b14db0973f"></a>
@@ -170,7 +170,7 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
 - [features/worldview/chips.test.cjs:9](<../../../../../../features/worldview/chips.test.cjs#L9>) — file-import-only; coverage not established.
 
 <a id="s-53d017d4c33fa989"></a>
@@ -200,7 +200,7 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
 - [features/worldview/chips.test.cjs:9](<../../../../../../features/worldview/chips.test.cjs#L9>) — file-import-only; coverage not established.
 
 <a id="s-f91cd7713285ce2d"></a>
@@ -232,7 +232,7 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
 - [features/worldview/chips.test.cjs:9](<../../../../../../features/worldview/chips.test.cjs#L9>) — file-import-only; coverage not established.
 
 <a id="s-3ca855fdb9262384"></a>
@@ -264,7 +264,7 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
 - [features/worldview/chips.test.cjs:9](<../../../../../../features/worldview/chips.test.cjs#L9>) — file-import-only; coverage not established.
 
 <a id="s-a72caab4e76458bd"></a>
@@ -298,7 +298,7 @@ Returns: string&#91;&#93; (annotation). Implementation present.
 
 **Called by (statically resolved):**
 
-- [ChipDialog.generateTags](<../entities/chip-dialog.tsx.md#s-b16fbb59179fd07b>) — [features/entities/chip-dialog.tsx:105](<../../../../../../features/entities/chip-dialog.tsx#L105>)
+- [ChipDialog.handleGenerateTags](<../entities/chip-dialog.tsx.md#s-e7101244b1168e73>) — [features/entities/chip-dialog.tsx:137](<../../../../../../features/entities/chip-dialog.tsx#L137>)
 - [&lt;anonymous@12:99&gt;](<chips.test.cjs.md#s-ba14d9a84de47ab8>) — [features/worldview/chips.test.cjs:14](<../../../../../../features/worldview/chips.test.cjs#L14>)
 - [&lt;anonymous@12:99&gt;](<chips.test.cjs.md#s-ba14d9a84de47ab8>) — [features/worldview/chips.test.cjs:30](<../../../../../../features/worldview/chips.test.cjs#L30>)
 - [&lt;anonymous@12:99&gt;](<chips.test.cjs.md#s-ba14d9a84de47ab8>) — [features/worldview/chips.test.cjs:31](<../../../../../../features/worldview/chips.test.cjs#L31>)
@@ -326,7 +326,7 @@ Unresolved / external call sites: 9.
 - [features/worldview/chips.test.cjs:36](<../../../../../../features/worldview/chips.test.cjs#L36>) — static-call-site; coverage not established.
 - [features/worldview/chips.test.cjs:37](<../../../../../../features/worldview/chips.test.cjs#L37>) — static-call-site; coverage not established.
 - [features/worldview/chips.test.cjs:45](<../../../../../../features/worldview/chips.test.cjs#L45>) — static-call-site; coverage not established.
-- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
 - [features/worldview/chips.test.cjs:9](<../../../../../../features/worldview/chips.test.cjs#L9>) — file-import-only; coverage not established.
 
 <a id="s-bac2bbc950832fba"></a>
@@ -371,7 +371,7 @@ Unresolved / external call sites: 8.
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
 - [features/worldview/chips.test.cjs:9](<../../../../../../features/worldview/chips.test.cjs#L9>) — file-import-only; coverage not established.
 
 <a id="s-e76ff7bfadc948d4"></a>
@@ -407,7 +407,7 @@ Unresolved / external call sites: 2.
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
 - [features/worldview/chips.test.cjs:9](<../../../../../../features/worldview/chips.test.cjs#L9>) — file-import-only; coverage not established.
 
 <a id="s-749ee667b518738c"></a>
@@ -442,7 +442,7 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
 - [features/worldview/chips.test.cjs:9](<../../../../../../features/worldview/chips.test.cjs#L9>) — file-import-only; coverage not established.
 
 <a id="s-34509229cdfd5014"></a>
@@ -471,8 +471,8 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [ChipDialog.saveChip](<../entities/chip-dialog.tsx.md#s-0d625644ee855d05>) — [features/entities/chip-dialog.tsx:80](<../../../../../../features/entities/chip-dialog.tsx#L80>)
-- [ChipDialog.generateTags](<../entities/chip-dialog.tsx.md#s-b16fbb59179fd07b>) — [features/entities/chip-dialog.tsx:104](<../../../../../../features/entities/chip-dialog.tsx#L104>)
+- [ChipDialog.handleSubmit](<../entities/chip-dialog.tsx.md#s-b9e45d6ee1c716ee>) — [features/entities/chip-dialog.tsx:111](<../../../../../../features/entities/chip-dialog.tsx#L111>)
+- [ChipDialog.handleGenerateTags](<../entities/chip-dialog.tsx.md#s-e7101244b1168e73>) — [features/entities/chip-dialog.tsx:136](<../../../../../../features/entities/chip-dialog.tsx#L136>)
 - [&lt;anonymous@59:83&gt;](<chips.test.cjs.md#s-698be325b9996ad8>) — [features/worldview/chips.test.cjs:63](<../../../../../../features/worldview/chips.test.cjs#L63>)
 - [&lt;anonymous@59:83&gt;](<chips.test.cjs.md#s-698be325b9996ad8>) — [features/worldview/chips.test.cjs:66](<../../../../../../features/worldview/chips.test.cjs#L66>)
 
@@ -487,7 +487,7 @@ Unresolved / external call sites: 4.
 
 - [features/worldview/chips.test.cjs:63](<../../../../../../features/worldview/chips.test.cjs#L63>) — static-call-site; coverage not established.
 - [features/worldview/chips.test.cjs:66](<../../../../../../features/worldview/chips.test.cjs#L66>) — static-call-site; coverage not established.
-- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
 - [features/worldview/chips.test.cjs:9](<../../../../../../features/worldview/chips.test.cjs#L9>) — file-import-only; coverage not established.
 
 <a id="s-e2d9756e0b60dc83"></a>
@@ -529,7 +529,7 @@ Unresolved / external call sites: 2.
 
 - [features/worldview/chips.test.cjs:60](<../../../../../../features/worldview/chips.test.cjs#L60>) — static-call-site; coverage not established.
 - [features/worldview/chips.test.cjs:61](<../../../../../../features/worldview/chips.test.cjs#L61>) — static-call-site; coverage not established.
-- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
 - [features/worldview/chips.test.cjs:9](<../../../../../../features/worldview/chips.test.cjs#L9>) — file-import-only; coverage not established.
 
 <a id="s-905dd4a93c69d2a1"></a>
@@ -576,7 +576,7 @@ Unresolved / external call sites: 2.
 - [features/worldview/chips.test.cjs:88](<../../../../../../features/worldview/chips.test.cjs#L88>) — static-call-site; coverage not established.
 - [features/worldview/chips.test.cjs:89](<../../../../../../features/worldview/chips.test.cjs#L89>) — static-call-site; coverage not established.
 - [features/worldview/chips.test.cjs:107](<../../../../../../features/worldview/chips.test.cjs#L107>) — static-call-site; coverage not established.
-- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
 - [features/worldview/chips.test.cjs:9](<../../../../../../features/worldview/chips.test.cjs#L9>) — file-import-only; coverage not established.
 
 <a id="s-98577f9be7d02bb8"></a>
@@ -629,5 +629,5 @@ Unresolved / external call sites: 4.
 - [features/worldview/chips.test.cjs:99](<../../../../../../features/worldview/chips.test.cjs#L99>) — static-call-site; coverage not established.
 - [features/worldview/chips.test.cjs:102](<../../../../../../features/worldview/chips.test.cjs#L102>) — static-call-site; coverage not established.
 - [features/worldview/chips.test.cjs:208](<../../../../../../features/worldview/chips.test.cjs#L208>) — static-call-site; coverage not established.
-- [features/worldview/chip-labels.test.cjs:20](<../../../../../../features/worldview/chip-labels.test.cjs#L20>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
 - [features/worldview/chips.test.cjs:9](<../../../../../../features/worldview/chips.test.cjs#L9>) — file-import-only; coverage not established.

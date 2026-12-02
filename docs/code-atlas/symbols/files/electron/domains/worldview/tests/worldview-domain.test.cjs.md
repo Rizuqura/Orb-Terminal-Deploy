@@ -18,39 +18,41 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 - [&lt;anonymous@67:97&gt;.&lt;anonymous@72:5&gt;](<worldview-domain.test.cjs.md#s-9cb4403ad16ba84b>) (ArrowFunction)
 - [&lt;anonymous@67:97&gt;.&lt;anonymous@78:17&gt;](<worldview-domain.test.cjs.md#s-6446705927ec34ff>) (ArrowFunction)
 - [&lt;anonymous@67:97&gt;.&lt;anonymous@79:17&gt;](<worldview-domain.test.cjs.md#s-3e1e5a9db573e0a5>) (ArrowFunction)
-- [&lt;anonymous@91:108&gt;](<worldview-domain.test.cjs.md#s-9de08cc017211dc8>) (ArrowFunction)
-- [&lt;anonymous@91:108&gt;.&lt;anonymous@108:5&gt;](<worldview-domain.test.cjs.md#s-8cb35692aed9514b>) (ArrowFunction)
-- [&lt;anonymous@91:108&gt;.&lt;anonymous@115:5&gt;](<worldview-domain.test.cjs.md#s-3ebb13160ab1d673>) (ArrowFunction)
-- [&lt;anonymous@91:108&gt;.&lt;anonymous@121:17&gt;](<worldview-domain.test.cjs.md#s-8555de68639efbff>) (ArrowFunction)
-- [&lt;anonymous@91:108&gt;.&lt;anonymous@125:5&gt;](<worldview-domain.test.cjs.md#s-956c23a6a0bf774e>) (ArrowFunction)
-- [&lt;anonymous@134:105&gt;](<worldview-domain.test.cjs.md#s-a15f357b4f1ef6c1>) (ArrowFunction)
-- [&lt;anonymous@134:105&gt;.&lt;anonymous@137:17&gt;](<worldview-domain.test.cjs.md#s-12357bad7042467c>) (ArrowFunction)
-- [&lt;anonymous@134:105&gt;.&lt;anonymous@139:5&gt;](<worldview-domain.test.cjs.md#s-7066b359fe3e2a22>) (ArrowFunction)
-- [&lt;anonymous@158:85&gt;](<worldview-domain.test.cjs.md#s-a66edad033d91876>) (ArrowFunction)
-- [&lt;anonymous@158:85&gt;.&lt;anonymous@163:41&gt;](<worldview-domain.test.cjs.md#s-3819e4bfa7984fd0>) (ArrowFunction)
-- [&lt;anonymous@158:85&gt;.&lt;anonymous@167:50&gt;](<worldview-domain.test.cjs.md#s-7de72756e5d20913>) (ArrowFunction)
-- [&lt;anonymous@158:85&gt;.&lt;anonymous@171:51&gt;](<worldview-domain.test.cjs.md#s-409eecd56943de1b>) (ArrowFunction)
-- [&lt;anonymous@158:85&gt;.&lt;anonymous@175:5&gt;](<worldview-domain.test.cjs.md#s-7dc2c93cd701d538>) (ArrowFunction)
-- [&lt;anonymous@186:97&gt;](<worldview-domain.test.cjs.md#s-4ddaa2cce846c1fa>) (ArrowFunction)
-- [&lt;anonymous@186:97&gt;.read](<worldview-domain.test.cjs.md#s-d141d358a14f56ab>) (ArrowFunction)
-- [&lt;anonymous@186:97&gt;.saveChip](<worldview-domain.test.cjs.md#s-a734c166dcb83bfc>) (ArrowFunction)
-- [&lt;anonymous@186:97&gt;.&lt;anonymous@197:5&gt;](<worldview-domain.test.cjs.md#s-f22d12f6f066cf11>) (ArrowFunction)
-- [&lt;anonymous@186:97&gt;.&lt;anonymous@198:5&gt;](<worldview-domain.test.cjs.md#s-8eacfbeb354e855f>) (ArrowFunction)
-- [&lt;anonymous@186:97&gt;.&lt;anonymous@203:7&gt;](<worldview-domain.test.cjs.md#s-71e12099e782ad91>) (ArrowFunction)
-- [&lt;anonymous@223:99&gt;](<worldview-domain.test.cjs.md#s-bbf315728a031ceb>) (ArrowFunction)
-- [&lt;anonymous@223:99&gt;.authorization](<worldview-domain.test.cjs.md#s-bf3e7a0ee1eedfd3>) (ArrowFunction)
-- [&lt;anonymous@223:99&gt;.authorization.&lt;anonymous@250:61&gt;](<worldview-domain.test.cjs.md#s-d0563922f11106a7>) (ArrowFunction)
-- [&lt;anonymous@223:99&gt;.&lt;anonymous@259:7&gt;](<worldview-domain.test.cjs.md#s-6baa7c2acd359c73>) (ArrowFunction)
-- [&lt;anonymous@282:89&gt;](<worldview-domain.test.cjs.md#s-488c29ce8f9a0580>) (ArrowFunction)
-- [&lt;anonymous@282:89&gt;.read](<worldview-domain.test.cjs.md#s-2d695a31d6a12864>) (ArrowFunction)
-- [&lt;anonymous@282:89&gt;.authorization](<worldview-domain.test.cjs.md#s-2c0afd5df66c968b>) (ArrowFunction)
-- [&lt;anonymous@282:89&gt;.&lt;anonymous@304:22&gt;](<worldview-domain.test.cjs.md#s-cd3423b0b7d46729>) (ArrowFunction)
-- [&lt;anonymous@314:75&gt;](<worldview-domain.test.cjs.md#s-03349abb7988ac1b>) (ArrowFunction)
-- [&lt;anonymous@314:75&gt;.authorization](<worldview-domain.test.cjs.md#s-a74787aa7a032518>) (ArrowFunction)
-- [&lt;anonymous@314:75&gt;.read](<worldview-domain.test.cjs.md#s-166a8580ecb911d2>) (ArrowFunction)
-- [&lt;anonymous@328:92&gt;](<worldview-domain.test.cjs.md#s-a99f92d221b5ce7c>) (ArrowFunction)
-- [&lt;anonymous@328:92&gt;.handle](<worldview-domain.test.cjs.md#s-9f2bc9a1355193c5>) (ArrowFunction)
-- [&lt;anonymous@328:92&gt;.&lt;anonymous@333:5&gt;](<worldview-domain.test.cjs.md#s-b82756a654186e68>) (ArrowFunction)
+- [&lt;anonymous@91:82&gt;](<worldview-domain.test.cjs.md#s-782b39bf159bd6a2>) (ArrowFunction)
+- [&lt;anonymous@91:82&gt;.&lt;anonymous@110:5&gt;](<worldview-domain.test.cjs.md#s-e99fcdb1e3e613df>) (ArrowFunction)
+- [&lt;anonymous@91:82&gt;.&lt;anonymous@117:5&gt;](<worldview-domain.test.cjs.md#s-3d393ce46dddd6f7>) (ArrowFunction)
+- [&lt;anonymous@91:82&gt;.&lt;anonymous@123:17&gt;](<worldview-domain.test.cjs.md#s-8760be2cf892f795>) (ArrowFunction)
+- [&lt;anonymous@91:82&gt;.&lt;anonymous@126:17&gt;](<worldview-domain.test.cjs.md#s-f0139649a87a4605>) (ArrowFunction)
+- [&lt;anonymous@91:82&gt;.&lt;anonymous@130:5&gt;](<worldview-domain.test.cjs.md#s-b19dccf3ca7f240d>) (ArrowFunction)
+- [&lt;anonymous@139:105&gt;](<worldview-domain.test.cjs.md#s-136afdd6ec74a67c>) (ArrowFunction)
+- [&lt;anonymous@139:105&gt;.&lt;anonymous@142:17&gt;](<worldview-domain.test.cjs.md#s-37993612b32ce253>) (ArrowFunction)
+- [&lt;anonymous@139:105&gt;.&lt;anonymous@144:5&gt;](<worldview-domain.test.cjs.md#s-26e722234978c77f>) (ArrowFunction)
+- [&lt;anonymous@139:105&gt;.&lt;anonymous@152:9&gt;](<worldview-domain.test.cjs.md#s-bdcfc10cbfe69388>) (ArrowFunction)
+- [&lt;anonymous@172:85&gt;](<worldview-domain.test.cjs.md#s-c777c595f60601d9>) (ArrowFunction)
+- [&lt;anonymous@172:85&gt;.&lt;anonymous@177:41&gt;](<worldview-domain.test.cjs.md#s-ccc4200248a970ce>) (ArrowFunction)
+- [&lt;anonymous@172:85&gt;.&lt;anonymous@181:50&gt;](<worldview-domain.test.cjs.md#s-569d8b5115c2adf9>) (ArrowFunction)
+- [&lt;anonymous@172:85&gt;.&lt;anonymous@185:51&gt;](<worldview-domain.test.cjs.md#s-2dea236619195c85>) (ArrowFunction)
+- [&lt;anonymous@172:85&gt;.&lt;anonymous@189:5&gt;](<worldview-domain.test.cjs.md#s-9a3fb549599919c0>) (ArrowFunction)
+- [&lt;anonymous@200:97&gt;](<worldview-domain.test.cjs.md#s-1a305e164ba79f96>) (ArrowFunction)
+- [&lt;anonymous@200:97&gt;.read](<worldview-domain.test.cjs.md#s-53ee0c8004ad1846>) (ArrowFunction)
+- [&lt;anonymous@200:97&gt;.saveChip](<worldview-domain.test.cjs.md#s-7cbcb56ad2bfbc25>) (ArrowFunction)
+- [&lt;anonymous@200:97&gt;.&lt;anonymous@211:5&gt;](<worldview-domain.test.cjs.md#s-f526ac4cb2ce4ddf>) (ArrowFunction)
+- [&lt;anonymous@200:97&gt;.&lt;anonymous@212:5&gt;](<worldview-domain.test.cjs.md#s-7e06d098dd78f1f4>) (ArrowFunction)
+- [&lt;anonymous@200:97&gt;.&lt;anonymous@217:7&gt;](<worldview-domain.test.cjs.md#s-23d12e9571381f8b>) (ArrowFunction)
+- [&lt;anonymous@237:99&gt;](<worldview-domain.test.cjs.md#s-6a73c092e3fbb827>) (ArrowFunction)
+- [&lt;anonymous@237:99&gt;.authorization](<worldview-domain.test.cjs.md#s-117c701466a1bbcd>) (ArrowFunction)
+- [&lt;anonymous@237:99&gt;.authorization.&lt;anonymous@273:61&gt;](<worldview-domain.test.cjs.md#s-ac8a09d67dbf86e5>) (ArrowFunction)
+- [&lt;anonymous@237:99&gt;.&lt;anonymous@282:7&gt;](<worldview-domain.test.cjs.md#s-1681975abeb55534>) (ArrowFunction)
+- [&lt;anonymous@305:89&gt;](<worldview-domain.test.cjs.md#s-bb34dbfb7f74dcb0>) (ArrowFunction)
+- [&lt;anonymous@305:89&gt;.read](<worldview-domain.test.cjs.md#s-609d4937069c604b>) (ArrowFunction)
+- [&lt;anonymous@305:89&gt;.authorization](<worldview-domain.test.cjs.md#s-a74787aa7a032518>) (ArrowFunction)
+- [&lt;anonymous@305:89&gt;.&lt;anonymous@327:22&gt;](<worldview-domain.test.cjs.md#s-826fed2d0ab54d14>) (ArrowFunction)
+- [&lt;anonymous@337:75&gt;](<worldview-domain.test.cjs.md#s-2fb34cdd192a7221>) (ArrowFunction)
+- [&lt;anonymous@337:75&gt;.authorization](<worldview-domain.test.cjs.md#s-c2d8769e1c8ad494>) (ArrowFunction)
+- [&lt;anonymous@337:75&gt;.read](<worldview-domain.test.cjs.md#s-4d4c0e9eabb82253>) (ArrowFunction)
+- [&lt;anonymous@351:92&gt;](<worldview-domain.test.cjs.md#s-5c7ca3edeb158dae>) (ArrowFunction)
+- [&lt;anonymous@351:92&gt;.handle](<worldview-domain.test.cjs.md#s-4b5240d5bc7d4e14>) (ArrowFunction)
+- [&lt;anonymous@351:92&gt;.&lt;anonymous@356:5&gt;](<worldview-domain.test.cjs.md#s-516af9918fe0be07>) (ArrowFunction)
 
 <a id="s-8126bf01b7c25a18"></a>
 
@@ -92,7 +94,7 @@ No direct static call/import association found; coverage unknown.
 
 [electron/domains/worldview/tests/worldview-domain.test.cjs:17](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L17>) · FunctionDeclaration · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
-Supplies synthetic legacy metadata with no source or external-provider dependency.
+Supplies a canonical semantic connection record with no source or provider dependency.
 
 Purpose evidence: jsdoc.
 
@@ -112,54 +114,56 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@91:108&gt;](<worldview-domain.test.cjs.md#s-9de08cc017211dc8>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:94](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L94>)
-- [&lt;anonymous@91:108&gt;](<worldview-domain.test.cjs.md#s-9de08cc017211dc8>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:106](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L106>)
-- [&lt;anonymous@91:108&gt;.&lt;anonymous@121:17&gt;](<worldview-domain.test.cjs.md#s-8555de68639efbff>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:122](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L122>)
-- [&lt;anonymous@134:105&gt;](<worldview-domain.test.cjs.md#s-a15f357b4f1ef6c1>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:136](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L136>)
-- [&lt;anonymous@134:105&gt;.&lt;anonymous@137:17&gt;](<worldview-domain.test.cjs.md#s-12357bad7042467c>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:137](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L137>)
-- [&lt;anonymous@134:105&gt;.&lt;anonymous@139:5&gt;](<worldview-domain.test.cjs.md#s-7066b359fe3e2a22>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:139](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L139>)
-- [&lt;anonymous@134:105&gt;](<worldview-domain.test.cjs.md#s-a15f357b4f1ef6c1>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:142](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L142>)
-- [&lt;anonymous@158:85&gt;](<worldview-domain.test.cjs.md#s-a66edad033d91876>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:160](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L160>)
-- [&lt;anonymous@158:85&gt;](<worldview-domain.test.cjs.md#s-a66edad033d91876>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:161](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L161>)
-- [&lt;anonymous@186:97&gt;](<worldview-domain.test.cjs.md#s-4ddaa2cce846c1fa>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:213](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L213>)
-- [&lt;anonymous@223:99&gt;](<worldview-domain.test.cjs.md#s-bbf315728a031ceb>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:228](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L228>)
-- [&lt;anonymous@223:99&gt;](<worldview-domain.test.cjs.md#s-bbf315728a031ceb>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:229](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L229>)
-- [&lt;anonymous@223:99&gt;](<worldview-domain.test.cjs.md#s-bbf315728a031ceb>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:231](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L231>)
-- [&lt;anonymous@223:99&gt;](<worldview-domain.test.cjs.md#s-bbf315728a031ceb>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:232](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L232>)
-- [&lt;anonymous@223:99&gt;](<worldview-domain.test.cjs.md#s-bbf315728a031ceb>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:233](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L233>)
-- [&lt;anonymous@223:99&gt;](<worldview-domain.test.cjs.md#s-bbf315728a031ceb>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:235](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L235>)
-- [&lt;anonymous@282:89&gt;](<worldview-domain.test.cjs.md#s-488c29ce8f9a0580>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:284](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L284>)
-- [&lt;anonymous@282:89&gt;](<worldview-domain.test.cjs.md#s-488c29ce8f9a0580>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:285](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L285>)
-- [&lt;anonymous@328:92&gt;](<worldview-domain.test.cjs.md#s-a99f92d221b5ce7c>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:339](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L339>)
-- [&lt;anonymous@328:92&gt;](<worldview-domain.test.cjs.md#s-a99f92d221b5ce7c>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:341](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L341>)
-- [&lt;anonymous@328:92&gt;](<worldview-domain.test.cjs.md#s-a99f92d221b5ce7c>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:345](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L345>)
+- [&lt;anonymous@91:82&gt;](<worldview-domain.test.cjs.md#s-782b39bf159bd6a2>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:92](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L92>)
+- [&lt;anonymous@91:82&gt;.&lt;anonymous@123:17&gt;](<worldview-domain.test.cjs.md#s-8760be2cf892f795>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:124](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L124>)
+- [&lt;anonymous@91:82&gt;.&lt;anonymous@126:17&gt;](<worldview-domain.test.cjs.md#s-f0139649a87a4605>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:127](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L127>)
+- [&lt;anonymous@139:105&gt;](<worldview-domain.test.cjs.md#s-136afdd6ec74a67c>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:141](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L141>)
+- [&lt;anonymous@139:105&gt;.&lt;anonymous@142:17&gt;](<worldview-domain.test.cjs.md#s-37993612b32ce253>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:142](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L142>)
+- [&lt;anonymous@139:105&gt;.&lt;anonymous@144:5&gt;](<worldview-domain.test.cjs.md#s-26e722234978c77f>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:144](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L144>)
+- [&lt;anonymous@139:105&gt;](<worldview-domain.test.cjs.md#s-136afdd6ec74a67c>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:147](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L147>)
+- [&lt;anonymous@172:85&gt;](<worldview-domain.test.cjs.md#s-c777c595f60601d9>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:174](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L174>)
+- [&lt;anonymous@172:85&gt;](<worldview-domain.test.cjs.md#s-c777c595f60601d9>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:175](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L175>)
+- [&lt;anonymous@200:97&gt;](<worldview-domain.test.cjs.md#s-1a305e164ba79f96>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:227](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L227>)
+- [&lt;anonymous@237:99&gt;](<worldview-domain.test.cjs.md#s-6a73c092e3fbb827>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:242](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L242>)
+- [&lt;anonymous@237:99&gt;](<worldview-domain.test.cjs.md#s-6a73c092e3fbb827>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:243](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L243>)
+- [&lt;anonymous@237:99&gt;](<worldview-domain.test.cjs.md#s-6a73c092e3fbb827>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:252](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L252>)
+- [&lt;anonymous@237:99&gt;](<worldview-domain.test.cjs.md#s-6a73c092e3fbb827>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:254](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L254>)
+- [&lt;anonymous@237:99&gt;](<worldview-domain.test.cjs.md#s-6a73c092e3fbb827>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:255](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L255>)
+- [&lt;anonymous@237:99&gt;](<worldview-domain.test.cjs.md#s-6a73c092e3fbb827>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:256](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L256>)
+- [&lt;anonymous@237:99&gt;](<worldview-domain.test.cjs.md#s-6a73c092e3fbb827>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:258](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L258>)
+- [&lt;anonymous@305:89&gt;](<worldview-domain.test.cjs.md#s-bb34dbfb7f74dcb0>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:307](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L307>)
+- [&lt;anonymous@305:89&gt;](<worldview-domain.test.cjs.md#s-bb34dbfb7f74dcb0>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:308](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L308>)
+- [&lt;anonymous@351:92&gt;](<worldview-domain.test.cjs.md#s-5c7ca3edeb158dae>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:362](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L362>)
+- [&lt;anonymous@351:92&gt;](<worldview-domain.test.cjs.md#s-5c7ca3edeb158dae>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:364](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L364>)
+- [&lt;anonymous@351:92&gt;](<worldview-domain.test.cjs.md#s-5c7ca3edeb158dae>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:368](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L368>)
 
 Unresolved / external call sites: 0.
 
 
 **Related tests / acceptance harnesses:**
 
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:94](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L94>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:106](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L106>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:122](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L122>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:136](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L136>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:137](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L137>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:139](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L139>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:92](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L92>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:124](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L124>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:127](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L127>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:141](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L141>) — static-call-site; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:142](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L142>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:160](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L160>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:161](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L161>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:213](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L213>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:228](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L228>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:229](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L229>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:231](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L231>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:232](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L232>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:233](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L233>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:235](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L235>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:284](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L284>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:285](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L285>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:339](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L339>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:341](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L341>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:345](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L345>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:144](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L144>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:147](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L147>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:174](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L174>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:175](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L175>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:227](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L227>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:242](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L242>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:243](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L243>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:252](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L252>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:254](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L254>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:255](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L255>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:256](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L256>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:258](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L258>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:307](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L307>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:308](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L308>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:362](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L362>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:364](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L364>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:368](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L368>) — static-call-site; coverage not established.
 
 <a id="s-039be3acf777df28"></a>
 
@@ -186,9 +190,9 @@ Returns: WorldView (compiler-inferred). Implementation present.
 **Called by (statically resolved):**
 
 - [&lt;anonymous@67:97&gt;](<worldview-domain.test.cjs.md#s-addabe66f9ffffb6>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:68](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L68>)
-- [&lt;anonymous@134:105&gt;](<worldview-domain.test.cjs.md#s-a15f357b4f1ef6c1>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:135](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L135>)
-- [&lt;anonymous@158:85&gt;](<worldview-domain.test.cjs.md#s-a66edad033d91876>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:159](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L159>)
-- [&lt;anonymous@282:89&gt;](<worldview-domain.test.cjs.md#s-488c29ce8f9a0580>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:283](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L283>)
+- [&lt;anonymous@139:105&gt;](<worldview-domain.test.cjs.md#s-136afdd6ec74a67c>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:140](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L140>)
+- [&lt;anonymous@172:85&gt;](<worldview-domain.test.cjs.md#s-c777c595f60601d9>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:173](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L173>)
+- [&lt;anonymous@305:89&gt;](<worldview-domain.test.cjs.md#s-bb34dbfb7f74dcb0>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:306](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L306>)
 
 Unresolved / external call sites: 1.
 
@@ -197,9 +201,9 @@ Unresolved / external call sites: 1.
 **Related tests / acceptance harnesses:**
 
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:68](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L68>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:135](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L135>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:159](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L159>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:283](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L283>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:140](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L140>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:173](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L173>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:306](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L306>) — static-call-site; coverage not established.
 
 <a id="s-2d8d17404a2ff17f"></a>
 
@@ -254,12 +258,12 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [WorldViewService.constructor](<../services/WorldViewService.cjs.md#s-1e8ff3665f91cbf2>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:61](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L61>)
+- [WorldViewService.constructor](<../services/WorldViewService.cjs.md#s-681d336ec2e58fe6>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:61](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L61>)
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@223:99&gt;](<worldview-domain.test.cjs.md#s-bbf315728a031ceb>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:224](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L224>)
-- [&lt;anonymous@328:92&gt;](<worldview-domain.test.cjs.md#s-a99f92d221b5ce7c>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:329](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L329>)
+- [&lt;anonymous@237:99&gt;](<worldview-domain.test.cjs.md#s-6a73c092e3fbb827>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:238](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L238>)
+- [&lt;anonymous@351:92&gt;](<worldview-domain.test.cjs.md#s-5c7ca3edeb158dae>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:352](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L352>)
 
 Unresolved / external call sites: 5.
 
@@ -271,8 +275,8 @@ Unresolved / external call sites: 5.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:224](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L224>) — static-call-site; coverage not established.
-- [electron/domains/worldview/tests/worldview-domain.test.cjs:329](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L329>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:238](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L238>) — static-call-site; coverage not established.
+- [electron/domains/worldview/tests/worldview-domain.test.cjs:352](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L352>) — static-call-site; coverage not established.
 
 <a id="s-abc2b7dd24d3b062"></a>
 
@@ -529,9 +533,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-9de08cc017211dc8"></a>
+<a id="s-782b39bf159bd6a2"></a>
 
-## &lt;anonymous@91:108&gt;
+## &lt;anonymous@91:82&gt;
 
 [electron/domains/worldview/tests/worldview-domain.test.cjs:91](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L91>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
@@ -549,17 +553,14 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:94](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L94>)
-- [Connection.fromLegacy](<../model/Connection.cjs.md#s-8e5b9746944b56b7>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:95](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L95>)
-- [Connection.getSnapshot](<../model/Connection.cjs.md#s-17b741d9ec9a95f0>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:96](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L96>)
-- [Connection.getSnapshot](<../model/Connection.cjs.md#s-17b741d9ec9a95f0>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:97](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L97>)
-- [Connection.toLegacy](<../model/Connection.cjs.md#s-d4415a4694a242b0>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:98](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L98>)
-- [Connection.withMetadata](<../model/Connection.cjs.md#s-80b4d39e5d324be3>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:99](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L99>)
-- [Connection.getSnapshot](<../model/Connection.cjs.md#s-17b741d9ec9a95f0>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:103](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L103>)
-- [Connection.getSnapshot](<../model/Connection.cjs.md#s-17b741d9ec9a95f0>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:104](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L104>)
-- [Connection.getSnapshot](<../model/Connection.cjs.md#s-17b741d9ec9a95f0>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:106](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L106>)
-- [Connection.fromLegacy](<../model/Connection.cjs.md#s-8e5b9746944b56b7>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:106](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L106>)
-- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:106](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L106>)
+- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:92](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L92>)
+- [Connection.fromRecord](<../model/Connection.cjs.md#s-8e5b9746944b56b7>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:93](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L93>)
+- [Connection.getSnapshot](<../model/Connection.cjs.md#s-dd337b87b81c5953>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:94](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L94>)
+- [Connection.toRecord](<../model/Connection.cjs.md#s-8ab560a684d6b70d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:101](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L101>)
+- [Connection.withMetadata](<../model/Connection.cjs.md#s-0ffb60c778ee835c>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:102](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L102>)
+- [Connection.getSnapshot](<../model/Connection.cjs.md#s-dd337b87b81c5953>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:106](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L106>)
+- [Connection.getSnapshot](<../model/Connection.cjs.md#s-dd337b87b81c5953>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:107](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L107>)
+- [Connection.getSnapshot](<../model/Connection.cjs.md#s-dd337b87b81c5953>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:108](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L108>)
 
 **Called by (statically resolved):**
 
@@ -567,31 +568,31 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 9.
 
-- assert.equal — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:96](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L96>)
-- assert.equal — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:97](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L97>)
-- assert.deepEqual — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:98](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L98>)
-- assert.equal — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:103](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L103>)
-- assert.equal — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:104](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L104>)
-- assert.throws — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:107](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L107>)
-- assert.throws — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:114](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L114>)
-- assert.throws — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:121](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L121>)
+- assert.deepEqual — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:94](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L94>)
+- assert.deepEqual — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:101](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L101>)
+- assert.equal — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:106](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L106>)
+- assert.equal — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:107](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L107>)
+- assert.throws — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:109](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L109>)
+- assert.throws — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:116](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L116>)
+- assert.throws — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:123](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L123>)
+- assert.throws — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:126](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L126>)
 - 1 additional sites in [symbol-index.json](<../../../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-8cb35692aed9514b"></a>
+<a id="s-e99fcdb1e3e613df"></a>
 
-## &lt;anonymous@91:108&gt;.&lt;anonymous@108:5&gt;
+## &lt;anonymous@91:82&gt;.&lt;anonymous@110:5&gt;
 
-[electron/domains/worldview/tests/worldview-domain.test.cjs:108](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L108>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/tests/worldview-domain.test.cjs:110](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L110>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@91:108&gt;](<worldview-domain.test.cjs.md#s-9de08cc017211dc8>).
+Lexical owner: [&lt;anonymous@91:82&gt;](<worldview-domain.test.cjs.md#s-782b39bf159bd6a2>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -601,7 +602,7 @@ Returns: Connection (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [Connection.constructor](<../model/Connection.cjs.md#s-d6c1ec5a51d80cca>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:109](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L109>)
+- [Connection.constructor](<../model/Connection.cjs.md#s-d6c1ec5a51d80cca>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:111](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L111>)
 
 **Called by (statically resolved):**
 
@@ -614,17 +615,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-3ebb13160ab1d673"></a>
+<a id="s-3d393ce46dddd6f7"></a>
 
-## &lt;anonymous@91:108&gt;.&lt;anonymous@115:5&gt;
+## &lt;anonymous@91:82&gt;.&lt;anonymous@117:5&gt;
 
-[electron/domains/worldview/tests/worldview-domain.test.cjs:115](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L115>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/tests/worldview-domain.test.cjs:117](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L117>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@91:108&gt;](<worldview-domain.test.cjs.md#s-9de08cc017211dc8>).
+Lexical owner: [&lt;anonymous@91:82&gt;](<worldview-domain.test.cjs.md#s-782b39bf159bd6a2>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -634,7 +635,7 @@ Returns: Connection (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [Connection.constructor](<../model/Connection.cjs.md#s-d6c1ec5a51d80cca>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:116](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L116>)
+- [Connection.constructor](<../model/Connection.cjs.md#s-d6c1ec5a51d80cca>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:118](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L118>)
 
 **Called by (statically resolved):**
 
@@ -647,17 +648,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-8555de68639efbff"></a>
+<a id="s-8760be2cf892f795"></a>
 
-## &lt;anonymous@91:108&gt;.&lt;anonymous@121:17&gt;
+## &lt;anonymous@91:82&gt;.&lt;anonymous@123:17&gt;
 
-[electron/domains/worldview/tests/worldview-domain.test.cjs:121](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L121>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/tests/worldview-domain.test.cjs:123](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L123>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@91:108&gt;](<worldview-domain.test.cjs.md#s-9de08cc017211dc8>).
+Lexical owner: [&lt;anonymous@91:82&gt;](<worldview-domain.test.cjs.md#s-782b39bf159bd6a2>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -667,8 +668,8 @@ Returns: Connection (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [Connection.fromLegacy](<../model/Connection.cjs.md#s-8e5b9746944b56b7>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:122](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L122>)
-- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:122](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L122>)
+- [Connection.fromRecord](<../model/Connection.cjs.md#s-8e5b9746944b56b7>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:124](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L124>)
+- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:124](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L124>)
 
 **Called by (statically resolved):**
 
@@ -681,17 +682,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-956c23a6a0bf774e"></a>
+<a id="s-f0139649a87a4605"></a>
 
-## &lt;anonymous@91:108&gt;.&lt;anonymous@125:5&gt;
+## &lt;anonymous@91:82&gt;.&lt;anonymous@126:17&gt;
 
-[electron/domains/worldview/tests/worldview-domain.test.cjs:125](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L125>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/tests/worldview-domain.test.cjs:126](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L126>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@91:108&gt;](<worldview-domain.test.cjs.md#s-9de08cc017211dc8>).
+Lexical owner: [&lt;anonymous@91:82&gt;](<worldview-domain.test.cjs.md#s-782b39bf159bd6a2>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -701,7 +702,8 @@ Returns: Connection (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [Connection.constructor](<../model/Connection.cjs.md#s-d6c1ec5a51d80cca>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:126](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L126>)
+- [Connection.fromRecord](<../model/Connection.cjs.md#s-8e5b9746944b56b7>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:127](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L127>)
+- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:127](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L127>)
 
 **Called by (statically resolved):**
 
@@ -714,82 +716,27 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-a15f357b4f1ef6c1"></a>
+<a id="s-b19dccf3ca7f240d"></a>
 
-## &lt;anonymous@134:105&gt;
+## &lt;anonymous@91:82&gt;.&lt;anonymous@130:5&gt;
 
-[electron/domains/worldview/tests/worldview-domain.test.cjs:134](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L134>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [electron/domains/worldview/tests/worldview-domain.test.cjs](<worldview-domain.test.cjs.md#s-8126bf01b7c25a18>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| (none) | — | source syntax | — |
-
-Returns: void (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-- [world](<worldview-domain.test.cjs.md#s-039be3acf777df28>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:135](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L135>)
-- [WorldView.connect](<../model/WorldView.cjs.md#s-eb2c0a1c8b491b24>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:136](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L136>)
-- [Connection.fromLegacy](<../model/Connection.cjs.md#s-8e5b9746944b56b7>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:136](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L136>)
-- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:136](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L136>)
-- [WorldView.connect](<../model/WorldView.cjs.md#s-eb2c0a1c8b491b24>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:142](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L142>)
-- [Connection.fromLegacy](<../model/Connection.cjs.md#s-8e5b9746944b56b7>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:142](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L142>)
-- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:142](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L142>)
-- [WorldView.updateConnection](<../model/WorldView.cjs.md#s-756603622bedfc0c>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:143](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L143>)
-- [WorldView.getDirectConnections](<../model/WorldView.cjs.md#s-6fccf54e1a31faa2>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:148](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L148>)
-- [WorldView.getDirectConnections](<../model/WorldView.cjs.md#s-6fccf54e1a31faa2>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:149](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L149>)
-- [WorldView.disconnect](<../model/WorldView.cjs.md#s-c18f68ecd5155e95>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:151](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L151>)
-- [WorldView.removeEntity](<../model/WorldView.cjs.md#s-7d3634b31f12d2cc>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:153](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L153>)
-- [WorldView.getSnapshot](<../model/WorldView.cjs.md#s-fd6f0b92f9be833e>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:154](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L154>)
-- [WorldView.getSnapshot](<../model/WorldView.cjs.md#s-fd6f0b92f9be833e>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:155](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L155>)
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 7.
-
-- assert.throws — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:137](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L137>)
-- assert.throws — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:138](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L138>)
-- assert.equal — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:148](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L148>)
-- assert.equal — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:149](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L149>)
-- assert.equal — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:152](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L152>)
-- assert.equal — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:154](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L154>)
-- assert.equal — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:155](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L155>)
-
-**Related tests / acceptance harnesses:**
-
-No direct static call/import association found; coverage unknown.
-
-<a id="s-12357bad7042467c"></a>
-
-## &lt;anonymous@134:105&gt;.&lt;anonymous@137:17&gt;
-
-[electron/domains/worldview/tests/worldview-domain.test.cjs:137](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L137>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/tests/worldview-domain.test.cjs:130](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L130>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@134:105&gt;](<worldview-domain.test.cjs.md#s-a15f357b4f1ef6c1>).
+Lexical owner: [&lt;anonymous@91:82&gt;](<worldview-domain.test.cjs.md#s-782b39bf159bd6a2>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
 | (none) | — | source syntax | — |
 
-Returns: void (compiler-inferred). Implementation present.
+Returns: Connection (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [WorldView.connect](<../model/WorldView.cjs.md#s-eb2c0a1c8b491b24>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:137](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L137>)
-- [Connection.fromLegacy](<../model/Connection.cjs.md#s-8e5b9746944b56b7>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:137](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L137>)
-- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:137](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L137>)
+- [Connection.constructor](<../model/Connection.cjs.md#s-d6c1ec5a51d80cca>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:131](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L131>)
 
 **Called by (statically resolved):**
 
@@ -802,9 +749,9 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-7066b359fe3e2a22"></a>
+<a id="s-136afdd6ec74a67c"></a>
 
-## &lt;anonymous@134:105&gt;.&lt;anonymous@139:5&gt;
+## &lt;anonymous@139:105&gt;
 
 [electron/domains/worldview/tests/worldview-domain.test.cjs:139](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L139>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
@@ -812,7 +759,7 @@ No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@134:105&gt;](<worldview-domain.test.cjs.md#s-a15f357b4f1ef6c1>).
+Lexical owner: [electron/domains/worldview/tests/worldview-domain.test.cjs](<worldview-domain.test.cjs.md#s-8126bf01b7c25a18>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -822,9 +769,65 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [WorldView.connect](<../model/WorldView.cjs.md#s-eb2c0a1c8b491b24>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:139](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L139>)
-- [Connection.fromLegacy](<../model/Connection.cjs.md#s-8e5b9746944b56b7>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:139](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L139>)
-- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:139](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L139>)
+- [world](<worldview-domain.test.cjs.md#s-039be3acf777df28>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:140](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L140>)
+- [WorldView.connect](<../model/WorldView.cjs.md#s-eb2c0a1c8b491b24>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:141](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L141>)
+- [Connection.fromRecord](<../model/Connection.cjs.md#s-8e5b9746944b56b7>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:141](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L141>)
+- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:141](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L141>)
+- [WorldView.connect](<../model/WorldView.cjs.md#s-eb2c0a1c8b491b24>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:147](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L147>)
+- [Connection.fromRecord](<../model/Connection.cjs.md#s-8e5b9746944b56b7>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:147](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L147>)
+- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:147](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L147>)
+- [WorldView.getDirectConnections](<../model/WorldView.cjs.md#s-6fccf54e1a31faa2>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:149](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L149>)
+- [WorldView.updateConnection](<../model/WorldView.cjs.md#s-756603622bedfc0c>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:157](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L157>)
+- [WorldView.getDirectConnections](<../model/WorldView.cjs.md#s-6fccf54e1a31faa2>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:162](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L162>)
+- [WorldView.getDirectConnections](<../model/WorldView.cjs.md#s-6fccf54e1a31faa2>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:163](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L163>)
+- [WorldView.disconnect](<../model/WorldView.cjs.md#s-c18f68ecd5155e95>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:165](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L165>)
+- [WorldView.removeEntity](<../model/WorldView.cjs.md#s-7d3634b31f12d2cc>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:167](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L167>)
+- [WorldView.getSnapshot](<../model/WorldView.cjs.md#s-fd6f0b92f9be833e>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:168](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L168>)
+- [WorldView.getSnapshot](<../model/WorldView.cjs.md#s-fd6f0b92f9be833e>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:169](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L169>)
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 9.
+
+- assert.throws — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:142](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L142>)
+- assert.throws — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:143](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L143>)
+- assert.ok — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:148](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L148>)
+- model .getDirectConnections("a") .every — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:149](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L149>)
+- assert.equal — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:162](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L162>)
+- assert.equal — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:163](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L163>)
+- assert.equal — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:166](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L166>)
+- assert.equal — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:168](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L168>)
+- 1 additional sites in [symbol-index.json](<../../../../../symbol-index.json>).
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-37993612b32ce253"></a>
+
+## &lt;anonymous@139:105&gt;.&lt;anonymous@142:17&gt;
+
+[electron/domains/worldview/tests/worldview-domain.test.cjs:142](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L142>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [&lt;anonymous@139:105&gt;](<worldview-domain.test.cjs.md#s-136afdd6ec74a67c>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| (none) | — | source syntax | — |
+
+Returns: void (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+- [WorldView.connect](<../model/WorldView.cjs.md#s-eb2c0a1c8b491b24>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:142](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L142>)
+- [Connection.fromRecord](<../model/Connection.cjs.md#s-8e5b9746944b56b7>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:142](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L142>)
+- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:142](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L142>)
 
 **Called by (statically resolved):**
 
@@ -837,11 +840,79 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-a66edad033d91876"></a>
+<a id="s-26e722234978c77f"></a>
 
-## &lt;anonymous@158:85&gt;
+## &lt;anonymous@139:105&gt;.&lt;anonymous@144:5&gt;
 
-[electron/domains/worldview/tests/worldview-domain.test.cjs:158](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L158>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/tests/worldview-domain.test.cjs:144](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L144>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [&lt;anonymous@139:105&gt;](<worldview-domain.test.cjs.md#s-136afdd6ec74a67c>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| (none) | — | source syntax | — |
+
+Returns: void (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+- [WorldView.connect](<../model/WorldView.cjs.md#s-eb2c0a1c8b491b24>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:144](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L144>)
+- [Connection.fromRecord](<../model/Connection.cjs.md#s-8e5b9746944b56b7>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:144](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L144>)
+- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:144](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L144>)
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-bdcfc10cbfe69388"></a>
+
+## &lt;anonymous@139:105&gt;.&lt;anonymous@152:9&gt;
+
+[electron/domains/worldview/tests/worldview-domain.test.cjs:152](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L152>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [&lt;anonymous@139:105&gt;](<worldview-domain.test.cjs.md#s-136afdd6ec74a67c>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| connection | any | compiler-inferred | required |
+
+Returns: boolean (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-c777c595f60601d9"></a>
+
+## &lt;anonymous@172:85&gt;
+
+[electron/domains/worldview/tests/worldview-domain.test.cjs:172](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L172>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -857,18 +928,18 @@ Returns: void (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [world](<worldview-domain.test.cjs.md#s-039be3acf777df28>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:159](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L159>)
-- [WorldView.connect](<../model/WorldView.cjs.md#s-eb2c0a1c8b491b24>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:160](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L160>)
-- [Connection.fromLegacy](<../model/Connection.cjs.md#s-8e5b9746944b56b7>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:160](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L160>)
-- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:160](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L160>)
-- [WorldView.connect](<../model/WorldView.cjs.md#s-eb2c0a1c8b491b24>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:161](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L161>)
-- [Connection.fromLegacy](<../model/Connection.cjs.md#s-8e5b9746944b56b7>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:161](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L161>)
-- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:161](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L161>)
-- [WorldView.getDirectConnections](<../model/WorldView.cjs.md#s-6fccf54e1a31faa2>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:163](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L163>)
-- [WorldView.getDirectConnections](<../model/WorldView.cjs.md#s-6fccf54e1a31faa2>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:167](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L167>)
-- [WorldView.getDirectConnections](<../model/WorldView.cjs.md#s-6fccf54e1a31faa2>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:171](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L171>)
-- [WorldView.updateConnection](<../model/WorldView.cjs.md#s-756603622bedfc0c>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:178](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L178>)
-- [WorldView.getDirectConnections](<../model/WorldView.cjs.md#s-6fccf54e1a31faa2>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:183](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L183>)
+- [world](<worldview-domain.test.cjs.md#s-039be3acf777df28>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:173](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L173>)
+- [WorldView.connect](<../model/WorldView.cjs.md#s-eb2c0a1c8b491b24>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:174](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L174>)
+- [Connection.fromRecord](<../model/Connection.cjs.md#s-8e5b9746944b56b7>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:174](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L174>)
+- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:174](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L174>)
+- [WorldView.connect](<../model/WorldView.cjs.md#s-eb2c0a1c8b491b24>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:175](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L175>)
+- [Connection.fromRecord](<../model/Connection.cjs.md#s-8e5b9746944b56b7>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:175](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L175>)
+- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:175](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L175>)
+- [WorldView.getDirectConnections](<../model/WorldView.cjs.md#s-6fccf54e1a31faa2>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:177](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L177>)
+- [WorldView.getDirectConnections](<../model/WorldView.cjs.md#s-6fccf54e1a31faa2>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:181](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L181>)
+- [WorldView.getDirectConnections](<../model/WorldView.cjs.md#s-6fccf54e1a31faa2>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:185](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L185>)
+- [WorldView.updateConnection](<../model/WorldView.cjs.md#s-756603622bedfc0c>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:192](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L192>)
+- [WorldView.getDirectConnections](<../model/WorldView.cjs.md#s-6fccf54e1a31faa2>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:197](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L197>)
 
 **Called by (statically resolved):**
 
@@ -876,30 +947,30 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 8.
 
-- assert.deepEqual — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:162](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L162>)
-- model.getDirectConnections("a").map — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:163](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L163>)
-- assert.deepEqual — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:166](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L166>)
-- model.getDirectConnections("b", "input").map — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:167](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L167>)
-- assert.deepEqual — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:170](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L170>)
-- model.getDirectConnections("b", "output").map — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:171](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L171>)
-- assert.throws — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:174](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L174>)
-- assert.equal — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:183](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L183>)
+- assert.deepEqual — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:176](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L176>)
+- model.getDirectConnections("a").map — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:177](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L177>)
+- assert.deepEqual — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:180](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L180>)
+- model.getDirectConnections("b", "input").map — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:181](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L181>)
+- assert.deepEqual — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:184](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L184>)
+- model.getDirectConnections("b", "output").map — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:185](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L185>)
+- assert.throws — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:188](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L188>)
+- assert.equal — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:197](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L197>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-3819e4bfa7984fd0"></a>
+<a id="s-ccc4200248a970ce"></a>
 
-## &lt;anonymous@158:85&gt;.&lt;anonymous@163:41&gt;
+## &lt;anonymous@172:85&gt;.&lt;anonymous@177:41&gt;
 
-[electron/domains/worldview/tests/worldview-domain.test.cjs:163](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L163>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/tests/worldview-domain.test.cjs:177](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L177>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@158:85&gt;](<worldview-domain.test.cjs.md#s-a66edad033d91876>).
+Lexical owner: [&lt;anonymous@172:85&gt;](<worldview-domain.test.cjs.md#s-c777c595f60601d9>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -922,17 +993,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-7de72756e5d20913"></a>
+<a id="s-569d8b5115c2adf9"></a>
 
-## &lt;anonymous@158:85&gt;.&lt;anonymous@167:50&gt;
+## &lt;anonymous@172:85&gt;.&lt;anonymous@181:50&gt;
 
-[electron/domains/worldview/tests/worldview-domain.test.cjs:167](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L167>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/tests/worldview-domain.test.cjs:181](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L181>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@158:85&gt;](<worldview-domain.test.cjs.md#s-a66edad033d91876>).
+Lexical owner: [&lt;anonymous@172:85&gt;](<worldview-domain.test.cjs.md#s-c777c595f60601d9>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -955,17 +1026,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-409eecd56943de1b"></a>
+<a id="s-2dea236619195c85"></a>
 
-## &lt;anonymous@158:85&gt;.&lt;anonymous@171:51&gt;
+## &lt;anonymous@172:85&gt;.&lt;anonymous@185:51&gt;
 
-[electron/domains/worldview/tests/worldview-domain.test.cjs:171](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L171>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/tests/worldview-domain.test.cjs:185](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L185>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@158:85&gt;](<worldview-domain.test.cjs.md#s-a66edad033d91876>).
+Lexical owner: [&lt;anonymous@172:85&gt;](<worldview-domain.test.cjs.md#s-c777c595f60601d9>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -988,17 +1059,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-7dc2c93cd701d538"></a>
+<a id="s-9a3fb549599919c0"></a>
 
-## &lt;anonymous@158:85&gt;.&lt;anonymous@175:5&gt;
+## &lt;anonymous@172:85&gt;.&lt;anonymous@189:5&gt;
 
-[electron/domains/worldview/tests/worldview-domain.test.cjs:175](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L175>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/tests/worldview-domain.test.cjs:189](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L189>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@158:85&gt;](<worldview-domain.test.cjs.md#s-a66edad033d91876>).
+Lexical owner: [&lt;anonymous@172:85&gt;](<worldview-domain.test.cjs.md#s-c777c595f60601d9>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1008,7 +1079,7 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [WorldView.getDirectConnections](<../model/WorldView.cjs.md#s-6fccf54e1a31faa2>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:175](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L175>)
+- [WorldView.getDirectConnections](<../model/WorldView.cjs.md#s-6fccf54e1a31faa2>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:189](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L189>)
 
 **Called by (statically resolved):**
 
@@ -1021,11 +1092,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-4ddaa2cce846c1fa"></a>
+<a id="s-1a305e164ba79f96"></a>
 
-## &lt;anonymous@186:97&gt;
+## &lt;anonymous@200:97&gt;
 
-[electron/domains/worldview/tests/worldview-domain.test.cjs:186](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L186>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/tests/worldview-domain.test.cjs:200](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L200>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1041,12 +1112,12 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [WorldViewService.constructor](<../services/WorldViewService.cjs.md#s-1e8ff3665f91cbf2>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:200](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L200>)
-- [WorldViewService.load](<../services/WorldViewService.cjs.md#s-9a49a0d9bfeaa0c2>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:202](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L202>)
-- [WorldViewService.saveChip](<../services/WorldViewService.cjs.md#s-6cf167a187c419b7>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:206](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L206>)
-- [WorldViewService.createConnection](<../services/WorldViewService.cjs.md#s-59ad55cf2312518c>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:213](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L213>)
-- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:213](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L213>)
-- [WorldViewService.disconnect](<../services/WorldViewService.cjs.md#s-2486ee0c7a4665d4>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:217](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L217>)
+- [WorldViewService.constructor](<../services/WorldViewService.cjs.md#s-681d336ec2e58fe6>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:214](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L214>)
+- [WorldViewService.load](<../services/WorldViewService.cjs.md#s-47622285aaf93455>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:216](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L216>)
+- [WorldViewService.saveChip](<../services/WorldViewService.cjs.md#s-9dac2f38bbf311a0>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:220](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L220>)
+- [WorldViewService.createConnection](<../services/WorldViewService.cjs.md#s-bf9efb3d2453cacd>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:227](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L227>)
+- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:227](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L227>)
+- [WorldViewService.disconnect](<../services/WorldViewService.cjs.md#s-49499fbc6b875b47>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:231](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L231>)
 
 **Called by (statically resolved):**
 
@@ -1054,26 +1125,26 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 4.
 
-- assert.rejects — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:201](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L201>)
-- assert.rejects — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:205](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L205>)
-- assert.rejects — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:212](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L212>)
-- assert.rejects — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:216](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L216>)
+- assert.rejects — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:215](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L215>)
+- assert.rejects — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:219](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L219>)
+- assert.rejects — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:226](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L226>)
+- assert.rejects — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:230](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L230>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-d141d358a14f56ab"></a>
+<a id="s-53ee0c8004ad1846"></a>
 
-## &lt;anonymous@186:97&gt;.read
+## &lt;anonymous@200:97&gt;.read
 
-[electron/domains/worldview/tests/worldview-domain.test.cjs:188](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L188>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/tests/worldview-domain.test.cjs:202](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L202>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@186:97&gt;](<worldview-domain.test.cjs.md#s-4ddaa2cce846c1fa>).
+Lexical owner: [&lt;anonymous@200:97&gt;](<worldview-domain.test.cjs.md#s-1a305e164ba79f96>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1091,23 +1162,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- Error — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:189](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L189>)
+- Error — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:203](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L203>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-a734c166dcb83bfc"></a>
+<a id="s-7cbcb56ad2bfbc25"></a>
 
-## &lt;anonymous@186:97&gt;.saveChip
+## &lt;anonymous@200:97&gt;.saveChip
 
-[electron/domains/worldview/tests/worldview-domain.test.cjs:191](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L191>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/tests/worldview-domain.test.cjs:205](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L205>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@186:97&gt;](<worldview-domain.test.cjs.md#s-4ddaa2cce846c1fa>).
+Lexical owner: [&lt;anonymous@200:97&gt;](<worldview-domain.test.cjs.md#s-1a305e164ba79f96>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1125,23 +1196,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- Error — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:192](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L192>)
+- Error — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:206](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L206>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-f22d12f6f066cf11"></a>
+<a id="s-f526ac4cb2ce4ddf"></a>
 
-## &lt;anonymous@186:97&gt;.&lt;anonymous@197:5&gt;
+## &lt;anonymous@200:97&gt;.&lt;anonymous@211:5&gt;
 
-[electron/domains/worldview/tests/worldview-domain.test.cjs:197](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L197>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/tests/worldview-domain.test.cjs:211](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L211>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@186:97&gt;](<worldview-domain.test.cjs.md#s-4ddaa2cce846c1fa>).
+Lexical owner: [&lt;anonymous@200:97&gt;](<worldview-domain.test.cjs.md#s-1a305e164ba79f96>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1164,17 +1235,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-8eacfbeb354e855f"></a>
+<a id="s-7e06d098dd78f1f4"></a>
 
-## &lt;anonymous@186:97&gt;.&lt;anonymous@198:5&gt;
+## &lt;anonymous@200:97&gt;.&lt;anonymous@212:5&gt;
 
-[electron/domains/worldview/tests/worldview-domain.test.cjs:198](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L198>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/tests/worldview-domain.test.cjs:212](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L212>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@186:97&gt;](<worldview-domain.test.cjs.md#s-4ddaa2cce846c1fa>).
+Lexical owner: [&lt;anonymous@200:97&gt;](<worldview-domain.test.cjs.md#s-1a305e164ba79f96>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1197,17 +1268,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-71e12099e782ad91"></a>
+<a id="s-23d12e9571381f8b"></a>
 
-## &lt;anonymous@186:97&gt;.&lt;anonymous@203:7&gt;
+## &lt;anonymous@200:97&gt;.&lt;anonymous@217:7&gt;
 
-[electron/domains/worldview/tests/worldview-domain.test.cjs:203](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L203>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/tests/worldview-domain.test.cjs:217](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L217>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@186:97&gt;](<worldview-domain.test.cjs.md#s-4ddaa2cce846c1fa>).
+Lexical owner: [&lt;anonymous@200:97&gt;](<worldview-domain.test.cjs.md#s-1a305e164ba79f96>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1230,11 +1301,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-bbf315728a031ceb"></a>
+<a id="s-6a73c092e3fbb827"></a>
 
-## &lt;anonymous@223:99&gt;
+## &lt;anonymous@237:99&gt;
 
-[electron/domains/worldview/tests/worldview-domain.test.cjs:223](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L223>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/tests/worldview-domain.test.cjs:237](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L237>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1250,53 +1321,54 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [fixture](<worldview-domain.test.cjs.md#s-4337a6c8e6e4f156>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:224](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L224>)
-- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:228](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L228>)
-- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:229](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L229>)
-- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:231](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L231>)
-- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:232](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L232>)
-- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:233](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L233>)
-- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:235](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L235>)
-- [WorldViewRepository.constructor](<../repositories/WorldViewRepository.cjs.md#s-daa329050e52f346>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:245](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L245>)
-- [WorldViewRepository.read](<../repositories/WorldViewRepository.cjs.md#s-91419ef7bf2fa99e>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:246](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L246>)
-- [WorldView.constructor](<../model/WorldView.cjs.md#s-eb02dd22cedad2c1>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:247](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L247>)
-- [WorldViewService.constructor](<../services/WorldViewService.cjs.md#s-1e8ff3665f91cbf2>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:249](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L249>)
-- [WorldViewService.disconnect](<../services/WorldViewService.cjs.md#s-2486ee0c7a4665d4>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:253](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L253>)
-- [loadConnectors](<../repositories/legacy-connection-store.cjs.md#s-2937b562dd1ce8b4>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:256](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L256>)
-- [loadConnectors](<../repositories/legacy-connection-store.cjs.md#s-2937b562dd1ce8b4>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:265](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L265>)
-- [WorldViewRepository.read](<../repositories/WorldViewRepository.cjs.md#s-91419ef7bf2fa99e>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:270](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L270>)
+- [fixture](<worldview-domain.test.cjs.md#s-4337a6c8e6e4f156>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:238](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L238>)
+- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:242](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L242>)
+- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:243](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L243>)
+- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:252](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L252>)
+- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:254](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L254>)
+- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:255](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L255>)
+- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:256](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L256>)
+- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:258](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L258>)
+- [WorldViewRepository.constructor](<../repositories/WorldViewRepository.cjs.md#s-daa329050e52f346>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:268](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L268>)
+- [WorldViewRepository.read](<../repositories/WorldViewRepository.cjs.md#s-91419ef7bf2fa99e>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:269](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L269>)
+- [WorldView.constructor](<../model/WorldView.cjs.md#s-eb02dd22cedad2c1>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:270](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L270>)
+- [WorldViewService.constructor](<../services/WorldViewService.cjs.md#s-681d336ec2e58fe6>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:272](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L272>)
+- [WorldViewService.disconnect](<../services/WorldViewService.cjs.md#s-49499fbc6b875b47>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:276](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L276>)
+- [loadConnectors](<../repositories/legacy-connection-store.cjs.md#s-b0d61ea194bcf31c>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:279](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L279>)
+- [loadConnectors](<../repositories/legacy-connection-store.cjs.md#s-b0d61ea194bcf31c>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:288](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L288>)
+- [WorldViewRepository.read](<../repositories/WorldViewRepository.cjs.md#s-91419ef7bf2fa99e>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:293](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L293>)
 
 **Called by (statically resolved):**
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 34.
+Unresolved / external call sites: 38.
 
-- path.join — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:225](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L225>)
-- fs.appendFile — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:226](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L226>)
-- fs.readFile — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:227](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L227>)
-- service.createConnection — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:228](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L228>)
-- service.createConnection — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:229](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L229>)
-- assert.equal — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:230](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L230>)
-- fs.readFile — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:230](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L230>)
-- service.updateConnection — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:232](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L232>)
-- 26 additional sites in [symbol-index.json](<../../../../../symbol-index.json>).
+- path.join — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:239](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L239>)
+- fs.appendFile — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:240](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L240>)
+- fs.readFile — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:241](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L241>)
+- service.createConnection — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:242](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L242>)
+- service.createConnection — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:243](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L243>)
+- assert.equal — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:244](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L244>)
+- fs.readFile — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:244](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L244>)
+- assert.deepEqual — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:245](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L245>)
+- 30 additional sites in [symbol-index.json](<../../../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-bf3e7a0ee1eedfd3"></a>
+<a id="s-117c701466a1bbcd"></a>
 
-## &lt;anonymous@223:99&gt;.authorization
+## &lt;anonymous@237:99&gt;.authorization
 
-[electron/domains/worldview/tests/worldview-domain.test.cjs:250](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L250>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/tests/worldview-domain.test.cjs:273](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L273>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@223:99&gt;](<worldview-domain.test.cjs.md#s-bbf315728a031ceb>).
+Lexical owner: [&lt;anonymous@237:99&gt;](<worldview-domain.test.cjs.md#s-6a73c092e3fbb827>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1314,23 +1386,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- entityIds.every — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:250](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L250>)
+- entityIds.every — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:273](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L273>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-d0563922f11106a7"></a>
+<a id="s-ac8a09d67dbf86e5"></a>
 
-## &lt;anonymous@223:99&gt;.authorization.&lt;anonymous@250:61&gt;
+## &lt;anonymous@237:99&gt;.authorization.&lt;anonymous@273:61&gt;
 
-[electron/domains/worldview/tests/worldview-domain.test.cjs:250](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L250>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/tests/worldview-domain.test.cjs:273](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L273>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@223:99&gt;.authorization](<worldview-domain.test.cjs.md#s-bf3e7a0ee1eedfd3>).
+Lexical owner: [&lt;anonymous@237:99&gt;.authorization](<worldview-domain.test.cjs.md#s-117c701466a1bbcd>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1353,17 +1425,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-6baa7c2acd359c73"></a>
+<a id="s-1681975abeb55534"></a>
 
-## &lt;anonymous@223:99&gt;.&lt;anonymous@259:7&gt;
+## &lt;anonymous@237:99&gt;.&lt;anonymous@282:7&gt;
 
-[electron/domains/worldview/tests/worldview-domain.test.cjs:259](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L259>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/tests/worldview-domain.test.cjs:282](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L282>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@223:99&gt;](<worldview-domain.test.cjs.md#s-bbf315728a031ceb>).
+Lexical owner: [&lt;anonymous@237:99&gt;](<worldview-domain.test.cjs.md#s-6a73c092e3fbb827>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1386,11 +1458,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-488c29ce8f9a0580"></a>
+<a id="s-bb34dbfb7f74dcb0"></a>
 
-## &lt;anonymous@282:89&gt;
+## &lt;anonymous@305:89&gt;
 
-[electron/domains/worldview/tests/worldview-domain.test.cjs:282](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L282>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/tests/worldview-domain.test.cjs:305](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L305>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1406,16 +1478,16 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [world](<worldview-domain.test.cjs.md#s-039be3acf777df28>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:283](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L283>)
-- [WorldView.connect](<../model/WorldView.cjs.md#s-eb2c0a1c8b491b24>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:284](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L284>)
-- [Connection.fromLegacy](<../model/Connection.cjs.md#s-8e5b9746944b56b7>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:284](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L284>)
-- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:284](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L284>)
-- [WorldView.connect](<../model/WorldView.cjs.md#s-eb2c0a1c8b491b24>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:285](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L285>)
-- [Connection.fromLegacy](<../model/Connection.cjs.md#s-8e5b9746944b56b7>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:285](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L285>)
-- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:285](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L285>)
-- [WorldViewService.constructor](<../services/WorldViewService.cjs.md#s-1e8ff3665f91cbf2>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:292](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L292>)
-- [WorldViewService.listDirectConnections](<../services/WorldViewService.cjs.md#s-49499fbc6b875b47>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:299](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L299>)
-- [WorldViewService.listDirectConnections](<../services/WorldViewService.cjs.md#s-49499fbc6b875b47>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:309](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L309>)
+- [world](<worldview-domain.test.cjs.md#s-039be3acf777df28>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:306](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L306>)
+- [WorldView.connect](<../model/WorldView.cjs.md#s-eb2c0a1c8b491b24>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:307](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L307>)
+- [Connection.fromRecord](<../model/Connection.cjs.md#s-8e5b9746944b56b7>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:307](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L307>)
+- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:307](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L307>)
+- [WorldView.connect](<../model/WorldView.cjs.md#s-eb2c0a1c8b491b24>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:308](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L308>)
+- [Connection.fromRecord](<../model/Connection.cjs.md#s-8e5b9746944b56b7>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:308](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L308>)
+- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:308](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L308>)
+- [WorldViewService.constructor](<../services/WorldViewService.cjs.md#s-681d336ec2e58fe6>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:315](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L315>)
+- [WorldViewService.listDirectConnections](<../services/WorldViewService.cjs.md#s-bec23f4e3c8fba0b>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:322](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L322>)
+- [WorldViewService.listDirectConnections](<../services/WorldViewService.cjs.md#s-bec23f4e3c8fba0b>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:332](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L332>)
 
 **Called by (statically resolved):**
 
@@ -1423,28 +1495,28 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 6.
 
-- assert.deepEqual — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:303](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L303>)
-- result.items.map — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:304](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L304>)
-- assert.ok — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:307](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L307>)
-- JSON.stringify(result).includes — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:307](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L307>)
-- JSON.stringify — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:307](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L307>)
-- assert.rejects — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:308](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L308>)
+- assert.deepEqual — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:326](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L326>)
+- result.items.map — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:327](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L327>)
+- assert.ok — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:330](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L330>)
+- JSON.stringify(result).includes — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:330](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L330>)
+- JSON.stringify — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:330](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L330>)
+- assert.rejects — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:331](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L331>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-2d695a31d6a12864"></a>
+<a id="s-609d4937069c604b"></a>
 
-## &lt;anonymous@282:89&gt;.read
+## &lt;anonymous@305:89&gt;.read
 
-[electron/domains/worldview/tests/worldview-domain.test.cjs:287](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L287>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/tests/worldview-domain.test.cjs:310](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L310>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@282:89&gt;](<worldview-domain.test.cjs.md#s-488c29ce8f9a0580>).
+Lexical owner: [&lt;anonymous@305:89&gt;](<worldview-domain.test.cjs.md#s-bb34dbfb7f74dcb0>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1463,23 +1535,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- assert.equal — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:288](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L288>)
+- assert.equal — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:311](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L311>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-2c0afd5df66c968b"></a>
+<a id="s-a74787aa7a032518"></a>
 
-## &lt;anonymous@282:89&gt;.authorization
+## &lt;anonymous@305:89&gt;.authorization
 
-[electron/domains/worldview/tests/worldview-domain.test.cjs:294](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L294>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/tests/worldview-domain.test.cjs:317](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L317>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@282:89&gt;](<worldview-domain.test.cjs.md#s-488c29ce8f9a0580>).
+Lexical owner: [&lt;anonymous@305:89&gt;](<worldview-domain.test.cjs.md#s-bb34dbfb7f74dcb0>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1502,17 +1574,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-cd3423b0b7d46729"></a>
+<a id="s-826fed2d0ab54d14"></a>
 
-## &lt;anonymous@282:89&gt;.&lt;anonymous@304:22&gt;
+## &lt;anonymous@305:89&gt;.&lt;anonymous@327:22&gt;
 
-[electron/domains/worldview/tests/worldview-domain.test.cjs:304](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L304>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/tests/worldview-domain.test.cjs:327](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L327>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@282:89&gt;](<worldview-domain.test.cjs.md#s-488c29ce8f9a0580>).
+Lexical owner: [&lt;anonymous@305:89&gt;](<worldview-domain.test.cjs.md#s-bb34dbfb7f74dcb0>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1535,11 +1607,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-03349abb7988ac1b"></a>
+<a id="s-2fb34cdd192a7221"></a>
 
-## &lt;anonymous@314:75&gt;
+## &lt;anonymous@337:75&gt;
 
-[electron/domains/worldview/tests/worldview-domain.test.cjs:314](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L314>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/tests/worldview-domain.test.cjs:337](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L337>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1555,8 +1627,8 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [WorldViewService.constructor](<../services/WorldViewService.cjs.md#s-1e8ff3665f91cbf2>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:316](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L316>)
-- [WorldViewService.load](<../services/WorldViewService.cjs.md#s-9a49a0d9bfeaa0c2>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:325](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L325>)
+- [WorldViewService.constructor](<../services/WorldViewService.cjs.md#s-681d336ec2e58fe6>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:339](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L339>)
+- [WorldViewService.load](<../services/WorldViewService.cjs.md#s-47622285aaf93455>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:348](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L348>)
 
 **Called by (statically resolved):**
 
@@ -1564,23 +1636,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- assert.rejects — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:325](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L325>)
+- assert.rejects — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:348](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L348>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-a74787aa7a032518"></a>
+<a id="s-c2d8769e1c8ad494"></a>
 
-## &lt;anonymous@314:75&gt;.authorization
+## &lt;anonymous@337:75&gt;.authorization
 
-[electron/domains/worldview/tests/worldview-domain.test.cjs:317](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L317>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/tests/worldview-domain.test.cjs:340](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L340>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@314:75&gt;](<worldview-domain.test.cjs.md#s-03349abb7988ac1b>).
+Lexical owner: [&lt;anonymous@337:75&gt;](<worldview-domain.test.cjs.md#s-2fb34cdd192a7221>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1603,17 +1675,17 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-166a8580ecb911d2"></a>
+<a id="s-4d4c0e9eabb82253"></a>
 
-## &lt;anonymous@314:75&gt;.read
+## &lt;anonymous@337:75&gt;.read
 
-[electron/domains/worldview/tests/worldview-domain.test.cjs:319](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L319>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/tests/worldview-domain.test.cjs:342](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L342>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@314:75&gt;](<worldview-domain.test.cjs.md#s-03349abb7988ac1b>).
+Lexical owner: [&lt;anonymous@337:75&gt;](<worldview-domain.test.cjs.md#s-2fb34cdd192a7221>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1636,11 +1708,11 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-a99f92d221b5ce7c"></a>
+<a id="s-5c7ca3edeb158dae"></a>
 
-## &lt;anonymous@328:92&gt;
+## &lt;anonymous@351:92&gt;
 
-[electron/domains/worldview/tests/worldview-domain.test.cjs:328](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L328>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/tests/worldview-domain.test.cjs:351](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L351>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1656,12 +1728,12 @@ Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [fixture](<worldview-domain.test.cjs.md#s-4337a6c8e6e4f156>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:329](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L329>)
-- [registerWorldViewIpc](<../../../core/ipc/worldview-ipc.cjs.md#s-820a552f500a2bc1>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:331](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L331>)
-- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:339](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L339>)
-- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:341](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L341>)
-- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:345](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L345>)
-- [loadConnectors](<../repositories/legacy-connection-store.cjs.md#s-2937b562dd1ce8b4>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:368](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L368>)
+- [fixture](<worldview-domain.test.cjs.md#s-4337a6c8e6e4f156>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:352](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L352>)
+- [registerWorldViewIpc](<../../../core/ipc/worldview-ipc.cjs.md#s-820a552f500a2bc1>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:354](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L354>)
+- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:362](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L362>)
+- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:364](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L364>)
+- [edge](<worldview-domain.test.cjs.md#s-426c80b200c5641d>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:368](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L368>)
+- [loadConnectors](<../repositories/legacy-connection-store.cjs.md#s-b0d61ea194bcf31c>) — [electron/domains/worldview/tests/worldview-domain.test.cjs:391](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L391>)
 
 **Called by (statically resolved):**
 
@@ -1669,31 +1741,31 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 21.
 
-- Map — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:330](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L330>)
-- handlers.get("worldview:connector-create") — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:337](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L337>)
-- handlers.get — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:337](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L337>)
-- assert.deepEqual — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:341](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L341>)
-- handlers.get("worldview:load") — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:342](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L342>)
-- handlers.get — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:342](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L342>)
-- assert.equal — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:343](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L343>)
-- assert.equal — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:344](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L344>)
+- Map — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:353](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L353>)
+- handlers.get("worldview:connector-create") — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:360](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L360>)
+- handlers.get — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:360](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L360>)
+- assert.deepEqual — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:364](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L364>)
+- handlers.get("worldview:load") — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:365](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L365>)
+- handlers.get — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:365](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L365>)
+- assert.equal — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:366](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L366>)
+- assert.equal — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:367](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L367>)
 - 13 additional sites in [symbol-index.json](<../../../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-9f2bc9a1355193c5"></a>
+<a id="s-4b5240d5bc7d4e14"></a>
 
-## &lt;anonymous@328:92&gt;.handle
+## &lt;anonymous@351:92&gt;.handle
 
-[electron/domains/worldview/tests/worldview-domain.test.cjs:332](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L332>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/tests/worldview-domain.test.cjs:355](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L355>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@328:92&gt;](<worldview-domain.test.cjs.md#s-a99f92d221b5ce7c>).
+Lexical owner: [&lt;anonymous@351:92&gt;](<worldview-domain.test.cjs.md#s-5c7ca3edeb158dae>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -1712,23 +1784,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- handlers.set — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:332](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L332>)
+- handlers.set — external-or-dynamic-dispatch; [electron/domains/worldview/tests/worldview-domain.test.cjs:355](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L355>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-b82756a654186e68"></a>
+<a id="s-516af9918fe0be07"></a>
 
-## &lt;anonymous@328:92&gt;.&lt;anonymous@333:5&gt;
+## &lt;anonymous@351:92&gt;.&lt;anonymous@356:5&gt;
 
-[electron/domains/worldview/tests/worldview-domain.test.cjs:333](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L333>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/tests/worldview-domain.test.cjs:356](<../../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L356>) · ArrowFunction · test · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [&lt;anonymous@328:92&gt;](<worldview-domain.test.cjs.md#s-a99f92d221b5ce7c>).
+Lexical owner: [&lt;anonymous@351:92&gt;](<worldview-domain.test.cjs.md#s-5c7ca3edeb158dae>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |

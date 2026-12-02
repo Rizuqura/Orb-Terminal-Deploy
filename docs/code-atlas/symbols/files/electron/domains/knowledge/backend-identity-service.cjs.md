@@ -107,8 +107,8 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@554:111&gt;.&lt;anonymous@555:11&gt;](<../../backend-identity.test.cjs.md#s-c55af5cfbf10921e>) — [electron/backend-identity.test.cjs:592](<../../../../../../../electron/backend-identity.test.cjs#L592>)
-- [&lt;anonymous@554:111&gt;.&lt;anonymous@555:11&gt;](<../../backend-identity.test.cjs.md#s-c55af5cfbf10921e>) — [electron/backend-identity.test.cjs:596](<../../../../../../../electron/backend-identity.test.cjs#L596>)
+- [&lt;anonymous@636:111&gt;.&lt;anonymous@637:11&gt;](<../../backend-identity.test.cjs.md#s-34e6807c47a8a244>) — [electron/backend-identity.test.cjs:674](<../../../../../../../electron/backend-identity.test.cjs#L674>)
+- [&lt;anonymous@636:111&gt;.&lt;anonymous@637:11&gt;](<../../backend-identity.test.cjs.md#s-34e6807c47a8a244>) — [electron/backend-identity.test.cjs:678](<../../../../../../../electron/backend-identity.test.cjs#L678>)
 - [registerWorldViewIpc.inspectIdentity](<../../core/ipc/worldview-ipc.cjs.md#s-283f7f5c9bfa8b2e>) — [electron/core/ipc/worldview-ipc.cjs:13](<../../../../../../../electron/core/ipc/worldview-ipc.cjs#L13>)
 
 Unresolved / external call sites: 9.
@@ -125,8 +125,8 @@ Unresolved / external call sites: 9.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/backend-identity.test.cjs:592](<../../../../../../../electron/backend-identity.test.cjs#L592>) — static-call-site; coverage not established.
-- [electron/backend-identity.test.cjs:596](<../../../../../../../electron/backend-identity.test.cjs#L596>) — static-call-site; coverage not established.
+- [electron/backend-identity.test.cjs:674](<../../../../../../../electron/backend-identity.test.cjs#L674>) — static-call-site; coverage not established.
+- [electron/backend-identity.test.cjs:678](<../../../../../../../electron/backend-identity.test.cjs#L678>) — static-call-site; coverage not established.
 - [electron/backend-identity.test.cjs:25](<../../../../../../../electron/backend-identity.test.cjs#L25>) — file-import-only; coverage not established.
 
 <a id="s-f958d8a5c5e1a550"></a>

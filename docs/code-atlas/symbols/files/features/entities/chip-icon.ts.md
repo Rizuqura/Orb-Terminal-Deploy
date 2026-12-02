@@ -60,7 +60,7 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [ChipDialog.uploadIcon](<chip-dialog.tsx.md#s-6e83dcf19c544e3d>) — [features/entities/chip-dialog.tsx:140](<../../../../../../features/entities/chip-dialog.tsx#L140>)
+- [ChipDialog.handleIconUpload](<chip-dialog.tsx.md#s-04e8536eb85b0a54>) — [features/entities/chip-dialog.tsx:173](<../../../../../../features/entities/chip-dialog.tsx#L173>)
 - [&lt;anonymous@47:61&gt;](<../worldview/chip-colors.test.cjs.md#s-b8576c9eccc1e66e>) — [features/worldview/chip-colors.test.cjs:49](<../../../../../../features/worldview/chip-colors.test.cjs#L49>)
 - [&lt;anonymous@47:61&gt;](<../worldview/chip-colors.test.cjs.md#s-b8576c9eccc1e66e>) — [features/worldview/chip-colors.test.cjs:53](<../../../../../../features/worldview/chip-colors.test.cjs#L53>)
 

@@ -24,7 +24,9 @@ export function StartupProgress({
           width={360}
           height={120}
         />
-        <p className="startup-version">{`Victoria ${version} (Beta)`}</p>
+        <p className="startup-version">
+          {version.replace(/-alpha$/i, " Alpha")}
+        </p>
         <p className="startup-stage" role="status" aria-live="polite">
           {label}
         </p>

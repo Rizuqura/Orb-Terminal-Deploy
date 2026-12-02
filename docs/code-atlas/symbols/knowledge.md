@@ -7,6 +7,6 @@ Generated from AST declarations. Compiler-inferred contracts are approximate and
 ## Source files
 
 - [electron/domains/indexing/knowledge-index.cjs](<files/electron/domains/indexing/knowledge-index.cjs.md#s-fd6ab399e2af1d2e>) (production; 4 declarations)
-- [electron/domains/knowledge/knowledge-source-access.cjs](<files/electron/domains/knowledge/knowledge-source-access.cjs.md#s-6adcb9bb250cbec8>) (production; 6 declarations)
-- [electron/domains/knowledge/knowledge-store.cjs](<files/electron/domains/knowledge/knowledge-store.cjs.md#s-161d775acbcf7375>) (production; 15 declarations)
-- [electron/domains/knowledge/knowledge-store.test.cjs](<files/electron/domains/knowledge/knowledge-store.test.cjs.md#s-92310af64c0b6cb7>) (test; 16 declarations)
+- [electron/domains/knowledge/knowledge-source-access.cjs](<files/electron/domains/knowledge/knowledge-source-access.cjs.md#s-6adcb9bb250cbec8>) (production; 7 declarations)
+- [electron/domains/knowledge/knowledge-store.cjs](<files/electron/domains/knowledge/knowledge-store.cjs.md#s-161d775acbcf7375>) (production; 17 declarations)
+- [electron/domains/knowledge/knowledge-store.test.cjs](<files/electron/domains/knowledge/knowledge-store.test.cjs.md#s-92310af64c0b6cb7>) (test; 18 declarations)

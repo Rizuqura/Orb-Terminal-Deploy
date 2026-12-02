@@ -126,8 +126,9 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 0.
+Unresolved / external call sites: 1.
 
+- version.replace — external-or-dynamic-dispatch; [components/startup-progress.tsx:28](<../../../../../components/startup-progress.tsx#L28>)
 
 **Related tests / acceptance harnesses:**
 

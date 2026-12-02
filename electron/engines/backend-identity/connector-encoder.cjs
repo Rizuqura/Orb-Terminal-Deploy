@@ -14,9 +14,9 @@ function encodeConnections(entityId, connectors, unavailableCount = 0) {
       description: connector.definition,
       direction: connector.direction,
       sourceEntityId: connector.sourceEntityId,
-      sourcePortId: connector.sourcePortId,
+      sourcePortId: "output",
       targetEntityId: connector.targetEntityId,
-      targetPortId: connector.targetPortId,
+      targetPortId: "input",
       trust: "untrusted-relationship",
     };
     if (incoming || connector.direction === "undirected")

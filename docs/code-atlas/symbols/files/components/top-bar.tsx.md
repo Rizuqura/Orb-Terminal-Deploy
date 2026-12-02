@@ -67,8 +67,9 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 0.
+Unresolved / external call sites: 1.
 
+- version.replace — external-or-dynamic-dispatch; [components/top-bar.tsx:25](<../../../../../components/top-bar.tsx#L25>)
 
 **Related tests / acceptance harnesses:**
 

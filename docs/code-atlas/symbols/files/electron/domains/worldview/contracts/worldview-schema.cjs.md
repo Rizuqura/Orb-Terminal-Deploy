@@ -9,10 +9,13 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 - [electron/domains/worldview/contracts/worldview-schema.cjs](<worldview-schema.cjs.md#s-08a2eb900a56dc7c>) (Module)
 - [identifier](<worldview-schema.cjs.md#s-598890728e7c0496>) (SchemaBinding)
 - [position](<worldview-schema.cjs.md#s-f1f6beb42086c656>) (SchemaBinding)
-- [anchor](<worldview-schema.cjs.md#s-af952350ce556ea7>) (SchemaBinding)
-- [legacyConnectorSchema](<worldview-schema.cjs.md#s-ff3a4088d19f3491>) (SchemaBinding)
-- [legacyConnectorSchema.&lt;anonymous@25:5&gt;](<worldview-schema.cjs.md#s-4b2a567e1bb5f357>) (ArrowFunction)
-- [connectionSchema](<worldview-schema.cjs.md#s-137dc81503c843ff>) (SchemaBinding)
+- [legacyAnchorId](<worldview-schema.cjs.md#s-af952350ce556ea7>) (SchemaBinding)
+- [connectorFields](<worldview-schema.cjs.md#s-7bd584e74e482321>) (SchemaBinding)
+- [connectorRecordSchema](<worldview-schema.cjs.md#s-70ee3845079464b7>) (FunctionDeclaration)
+- [connectorRecordSchema.&lt;anonymous@27:7&gt;](<worldview-schema.cjs.md#s-8565d37833f62588>) (ArrowFunction)
+- [connectorSchema](<worldview-schema.cjs.md#s-248eb30c7aedaa55>) (SchemaBinding)
+- [legacyConnectorSchema](<worldview-schema.cjs.md#s-fa9eb6eaedd01c49>) (VariableDeclaration)
+- [connectionSchema](<worldview-schema.cjs.md#s-845f213f77cfdabd>) (SchemaBinding)
 
 <a id="s-08a2eb900a56dc7c"></a>
 
@@ -115,7 +118,7 @@ No direct static call/import association found; coverage unknown.
 
 <a id="s-af952350ce556ea7"></a>
 
-## anchor
+## legacyAnchorId
 
 [electron/domains/worldview/contracts/worldview-schema.cjs:9](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L9>) · SchemaBinding · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
@@ -143,17 +146,15 @@ Unresolved / external call sites: 1.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-ff3a4088d19f3491"></a>
+<a id="s-7bd584e74e482321"></a>
 
-## legacyConnectorSchema
+## connectorFields
 
-[electron/domains/worldview/contracts/worldview-schema.cjs:11](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L11>) · SchemaBinding · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/contracts/worldview-schema.cjs:10](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L10>) · SchemaBinding · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
-
-Exported as: legacyConnectorSchema ([electron/domains/worldview/contracts/worldview-schema.cjs:1](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L1>)).
 
 Lexical owner: [electron/domains/worldview/contracts/worldview-schema.cjs](<worldview-schema.cjs.md#s-08a2eb900a56dc7c>).
 
@@ -167,33 +168,69 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 10.
+Unresolved / external call sites: 7.
 
-- z .object({ id: identifier, sourceEntityId: identifier, sourcePortId: anchor, targetEntityId: identifier, targetPortId: anchor, name: z.string().trim().min(1).max(160), definition: — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:11](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L11>)
-- z .object({ id: identifier, sourceEntityId: identifier, sourcePortId: anchor, targetEntityId: identifier, targetPortId: anchor, name: z.string().trim().min(1).max(160), definition: — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:11](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L11>)
-- z .object — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:11](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L11>)
-- z.string().trim().min(1).max — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:18](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L18>)
-- z.string().trim().min — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:18](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L18>)
-- z.string().trim — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:18](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L18>)
-- z.string — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:18](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L18>)
-- z.string().max — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:19](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L19>)
-- 2 additional sites in [symbol-index.json](<../../../../../symbol-index.json>).
+- z.string().trim().min(1).max — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:14](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L14>)
+- z.string().trim().min — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:14](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L14>)
+- z.string().trim — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:14](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L14>)
+- z.string — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:14](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L14>)
+- z.string().max — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:15](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L15>)
+- z.string — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:15](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L15>)
+- z.enum — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:16](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L16>)
 
 **Related tests / acceptance harnesses:**
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-4b2a567e1bb5f357"></a>
+<a id="s-70ee3845079464b7"></a>
 
-## legacyConnectorSchema.&lt;anonymous@25:5&gt;
+## connectorRecordSchema
 
-[electron/domains/worldview/contracts/worldview-schema.cjs:25](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L25>) · ArrowFunction · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/contracts/worldview-schema.cjs:18](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L18>) · FunctionDeclaration · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
-Retains the existing prohibition on self-connections and permits every geometric anchor pair.
+No purpose documentation on this declaration; inspect the linked implementation.
 
-Purpose evidence: jsdoc.
+Purpose evidence: undocumented.
 
-Lexical owner: [legacyConnectorSchema](<worldview-schema.cjs.md#s-ff3a4088d19f3491>).
+Lexical owner: [electron/domains/worldview/contracts/worldview-schema.cjs](<worldview-schema.cjs.md#s-08a2eb900a56dc7c>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| sourcePortId | any | compiler-inferred | required |
+| targetPortId | any | compiler-inferred | required |
+
+Returns: any (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+**Called by (statically resolved):**
+
+- [connectorSchema](<worldview-schema.cjs.md#s-248eb30c7aedaa55>) — [electron/domains/worldview/contracts/worldview-schema.cjs:31](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L31>)
+- [legacyConnectorSchema](<worldview-schema.cjs.md#s-fa9eb6eaedd01c49>) — [electron/domains/worldview/contracts/worldview-schema.cjs:36](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L36>)
+
+Unresolved / external call sites: 3.
+
+- z .object({ ...connectorFields, sourcePortId, targetPortId, }) .strict() .refine — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:19](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L19>)
+- z .object({ ...connectorFields, sourcePortId, targetPortId, }) .strict — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:19](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L19>)
+- z .object — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:19](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L19>)
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-8565d37833f62588"></a>
+
+## connectorRecordSchema.&lt;anonymous@27:7&gt;
+
+[electron/domains/worldview/contracts/worldview-schema.cjs:27](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L27>) · ArrowFunction · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [connectorRecordSchema](<worldview-schema.cjs.md#s-70ee3845079464b7>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -216,11 +253,73 @@ Unresolved / external call sites: 0.
 
 No direct static call/import association found; coverage unknown.
 
-<a id="s-137dc81503c843ff"></a>
+<a id="s-248eb30c7aedaa55"></a>
+
+## connectorSchema
+
+[electron/domains/worldview/contracts/worldview-schema.cjs:31](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L31>) · SchemaBinding · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Exported as: connectorSchema ([electron/domains/worldview/contracts/worldview-schema.cjs:1](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L1>)).
+
+Lexical owner: [electron/domains/worldview/contracts/worldview-schema.cjs](<worldview-schema.cjs.md#s-08a2eb900a56dc7c>).
+
+Contract evidence: zod-syntax-candidate. [Full declaration index](<../../../../../../contracts/contract-index.json>).
+
+**Calls (statically resolved):**
+
+- [connectorRecordSchema](<worldview-schema.cjs.md#s-70ee3845079464b7>) — [electron/domains/worldview/contracts/worldview-schema.cjs:31](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L31>)
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 2.
+
+- z.literal — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:32](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L32>)
+- z.literal — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:33](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L33>)
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-fa9eb6eaedd01c49"></a>
+
+## legacyConnectorSchema
+
+[electron/domains/worldview/contracts/worldview-schema.cjs:36](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L36>) · VariableDeclaration · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Exported as: legacyConnectorSchema ([electron/domains/worldview/contracts/worldview-schema.cjs:1](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L1>)).
+
+Lexical owner: [electron/domains/worldview/contracts/worldview-schema.cjs](<worldview-schema.cjs.md#s-08a2eb900a56dc7c>).
+
+**Calls (statically resolved):**
+
+- [connectorRecordSchema](<worldview-schema.cjs.md#s-70ee3845079464b7>) — [electron/domains/worldview/contracts/worldview-schema.cjs:36](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L36>)
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+No direct static call/import association found; coverage unknown.
+
+<a id="s-845f213f77cfdabd"></a>
 
 ## connectionSchema
 
-[electron/domains/worldview/contracts/worldview-schema.cjs:28](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L28>) · SchemaBinding · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
+[electron/domains/worldview/contracts/worldview-schema.cjs:40](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L40>) · SchemaBinding · production · [WorldView domain aggregate](<../../../../../../modules/worldview-domain.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -240,17 +339,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 No resolved sites. This does not prove absence of runtime callers or callees.
 
-Unresolved / external call sites: 19.
+Unresolved / external call sites: 17.
 
-- z .object({ id: identifier, source: z .object({ entityId: identifier, portId: z.literal("output"), anchorId: anchor.optional(), }) .strict(), target: z .object({ entityId: identifi — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:28](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L28>)
-- z .object — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:28](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L28>)
-- z .object({ entityId: identifier, portId: z.literal("output"), anchorId: anchor.optional(), }) .strict — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:31](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L31>)
-- z .object — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:31](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L31>)
-- z.literal — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:34](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L34>)
-- anchor.optional — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:35](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L35>)
-- z .object({ entityId: identifier, portId: z.literal("input"), anchorId: anchor.optional(), }) .strict — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:38](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L38>)
-- z .object — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:38](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L38>)
-- 11 additional sites in [symbol-index.json](<../../../../../symbol-index.json>).
+- z .object({ id: identifier, source: z .object({ entityId: identifier, portId: z.literal("output"), }) .strict(), target: z .object({ entityId: identifier, portId: z.literal("input" — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:40](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L40>)
+- z .object — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:40](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L40>)
+- z .object({ entityId: identifier, portId: z.literal("output"), }) .strict — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:43](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L43>)
+- z .object — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:43](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L43>)
+- z.literal — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:46](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L46>)
+- z .object({ entityId: identifier, portId: z.literal("input"), }) .strict — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:49](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L49>)
+- z .object — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:49](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L49>)
+- z.literal — external-or-dynamic-dispatch; [electron/domains/worldview/contracts/worldview-schema.cjs:52](<../../../../../../../../electron/domains/worldview/contracts/worldview-schema.cjs#L52>)
+- 9 additional sites in [symbol-index.json](<../../../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 

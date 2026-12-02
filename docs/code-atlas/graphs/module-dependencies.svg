@@ -43,7 +43,8 @@
 <rect x="600" y="352" width="30" height="30" fill="#162734"><title>WorldView domain aggregate imports Electron composition and IPC security: 0 sites</title></rect>
 <rect x="632" y="352" width="30" height="30" fill="#162734"><title>WorldView domain aggregate imports WorldView desktop IPC: 0 sites</title></rect>
 <rect x="664" y="352" width="30" height="30" fill="#162734"><title>WorldView domain aggregate imports Vault and stations: 0 sites</title></rect>
-<rect x="696" y="352" width="30" height="30" fill="#162734"><title>WorldView domain aggregate imports Knowledge indexing and source access: 0 sites</title></rect>
+<rect x="696" y="352" width="30" height="30" fill="#225b70"><title>WorldView domain aggregate imports Knowledge indexing and source access: 1 sites</title></rect>
+<text x="711" y="372" text-anchor="middle">1</text>
 <rect x="728" y="352" width="30" height="30" fill="#162734"><title>WorldView domain aggregate imports Connectors: 0 sites</title></rect>
 <rect x="760" y="352" width="30" height="30" fill="#162734"><title>WorldView domain aggregate imports Backend Identity: 0 sites</title></rect>
 <rect x="792" y="352" width="30" height="30" fill="#162734"><title>WorldView domain aggregate imports Assigned Agents and jurisdiction: 0 sites</title></rect>

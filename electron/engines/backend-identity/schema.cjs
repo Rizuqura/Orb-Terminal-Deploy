@@ -1,6 +1,6 @@
 const { z } = require("zod");
 const { createHash } = require("node:crypto");
-const VERSION = "1.1.0";
+const VERSION = "1.2.0";
 const LIMITS = Object.freeze({
   sources: 256,
   textBytes: 2 * 1024 * 1024,
@@ -21,12 +21,26 @@ const connectionSchema = z
     description: z.string().max(16000),
     direction: z.enum(["directed", "undirected"]),
     sourceEntityId: id,
-    sourcePortId: z.enum(["north", "east", "south", "west"]),
+    sourcePortId: z.literal("output"),
     targetEntityId: id,
-    targetPortId: z.enum(["north", "east", "south", "west"]),
+    targetPortId: z.literal("input"),
     trust: z.literal("untrusted-relationship"),
   })
   .strict();
+// Immutable snapshots from compiler 1.1.0 encoded geometric anchors.
+const historicalConnectionSchema = connectionSchema
+  .extend({
+    sourcePortId: z.enum(["north", "east", "south", "west"]),
+    targetPortId: z.enum(["north", "east", "south", "west"]),
+  })
+  .strict();
+function storedConnectionSchema(type) {
+  const current = connectionSchema.extend({ type: z.literal(type) });
+  const historical = historicalConnectionSchema.extend({
+    type: z.literal(type),
+  });
+  return z.union([current, historical]);
+}
 const chunkReference = z
   .object({
     chunkId: hash,
@@ -162,10 +176,8 @@ const manifestSchema = z
     // Optional only for immutable snapshots produced before compiler 1.1.0.
     connections: z
       .object({
-        inputs: z.array(connectionSchema.extend({ type: z.literal("input") })),
-        outputs: z.array(
-          connectionSchema.extend({ type: z.literal("output") }),
-        ),
+        inputs: z.array(storedConnectionSchema("input")),
+        outputs: z.array(storedConnectionSchema("output")),
         unavailableCount: z.number().int().nonnegative(),
       })
       .strict()
@@ -254,6 +266,7 @@ module.exports = {
   chunkReference,
   chunkSchema,
   capabilitySchema,
+  connectionSchema,
   manifestSchema,
   logSchema,
   definition,

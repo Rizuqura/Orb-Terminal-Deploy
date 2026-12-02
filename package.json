@@ -1,6 +1,6 @@
 {
   "name": "orbistry",
-  "version": "1.0.6",
+  "version": "1.0.0-alpha",
   "description": "Local-first AI-native knowledge and research workspace",
   "private": true,
   "license": "UNLICENSED",
@@ -97,7 +97,7 @@
   "build": {
     "asar": true,
     "compression": "maximum",
-    "artifactName": "ORB-Terminal-${version}-Victoria-Beta-${os}-${arch}.${ext}",
+    "artifactName": "ORB-Terminal-${version}-${os}-${arch}.${ext}",
     "asarUnpack": [
       "electron/windows-ocr.ps1"
     ],

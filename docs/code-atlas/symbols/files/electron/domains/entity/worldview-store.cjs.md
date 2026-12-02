@@ -75,7 +75,7 @@ Unresolved / external call sites: 9.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:18](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L18>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
@@ -121,7 +121,7 @@ Unresolved / external call sites: 9.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:18](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L18>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
@@ -170,7 +170,7 @@ Unresolved / external call sites: 2.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:18](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L18>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
@@ -215,7 +215,7 @@ Unresolved / external call sites: 2.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:18](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L18>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
@@ -266,7 +266,7 @@ Unresolved / external call sites: 11.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:18](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L18>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
@@ -313,7 +313,7 @@ Unresolved / external call sites: 3.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:18](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L18>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
@@ -371,7 +371,7 @@ Unresolved / external call sites: 6.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:18](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L18>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
@@ -416,7 +416,7 @@ Unresolved / external call sites: 3.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:18](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L18>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
@@ -462,7 +462,7 @@ Unresolved / external call sites: 0.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:18](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L18>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
@@ -515,7 +515,7 @@ Unresolved / external call sites: 10.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:18](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L18>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
@@ -558,7 +558,7 @@ Unresolved / external call sites: 1.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:18](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L18>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
@@ -602,7 +602,7 @@ Unresolved / external call sites: 2.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:18](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L18>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
@@ -653,7 +653,7 @@ Unresolved / external call sites: 5.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:18](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L18>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
@@ -696,7 +696,7 @@ Unresolved / external call sites: 0.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:18](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L18>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
@@ -745,7 +745,7 @@ Unresolved / external call sites: 4.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:18](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L18>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
@@ -793,7 +793,7 @@ Unresolved / external call sites: 4.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:18](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L18>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
@@ -834,7 +834,7 @@ Unresolved / external call sites: 0.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:18](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L18>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
@@ -892,7 +892,7 @@ Unresolved / external call sites: 9.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:18](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L18>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
@@ -933,7 +933,7 @@ Unresolved / external call sites: 0.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:18](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L18>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
@@ -975,7 +975,7 @@ Unresolved / external call sites: 1.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:18](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L18>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
@@ -1017,7 +1017,7 @@ Unresolved / external call sites: 0.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:18](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L18>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
@@ -1063,7 +1063,7 @@ Unresolved / external call sites: 2.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:18](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L18>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
@@ -1113,7 +1113,7 @@ Unresolved / external call sites: 3.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:18](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L18>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
@@ -1154,7 +1154,7 @@ Unresolved / external call sites: 0.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:18](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L18>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
@@ -1197,7 +1197,7 @@ Unresolved / external call sites: 1.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:18](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L18>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
@@ -1242,7 +1242,7 @@ Unresolved / external call sites: 2.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:18](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L18>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
@@ -1286,7 +1286,7 @@ Unresolved / external call sites: 0.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:18](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L18>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
@@ -1330,7 +1330,7 @@ Unresolved / external call sites: 0.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:18](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L18>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
@@ -1375,7 +1375,7 @@ Unresolved / external call sites: 1.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:18](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L18>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
@@ -1426,7 +1426,7 @@ Unresolved / external call sites: 4.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:18](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L18>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.
@@ -1469,7 +1469,7 @@ Unresolved / external call sites: 0.
 - [electron/domains/entity/connector-store.test.cjs:6](<../../../../../../../electron/domains/entity/connector-store.test.cjs#L6>) — file-import-only; coverage not established.
 - [electron/domains/entity/tests/entity-repository.test.cjs:7](<../../../../../../../electron/domains/entity/tests/entity-repository.test.cjs#L7>) — file-import-only; coverage not established.
 - [electron/domains/entity/worldview-store.test.cjs:19](<../../../../../../../electron/domains/entity/worldview-store.test.cjs#L19>) — file-import-only; coverage not established.
-- [electron/domains/knowledge/knowledge-store.test.cjs:17](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L17>) — file-import-only; coverage not established.
+- [electron/domains/knowledge/knowledge-store.test.cjs:18](<../../../../../../../electron/domains/knowledge/knowledge-store.test.cjs#L18>) — file-import-only; coverage not established.
 - [electron/domains/worldview/tests/worldview-domain.test.cjs:12](<../../../../../../../electron/domains/worldview/tests/worldview-domain.test.cjs#L12>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-backend-reset-smoke.cjs:33](<../../../../../../../scripts/acceptance/electron-backend-reset-smoke.cjs#L33>) — file-import-only; coverage not established.
 - [scripts/acceptance/electron-entity-runtime-live.cjs:8](<../../../../../../../scripts/acceptance/electron-entity-runtime-live.cjs#L8>) — file-import-only; coverage not established.

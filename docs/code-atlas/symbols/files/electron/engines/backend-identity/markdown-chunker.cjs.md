@@ -66,10 +66,10 @@ Returns: {} (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@267:118&gt;](<../../backend-identity.test.cjs.md#s-e449f7a518006417>) — [electron/backend-identity.test.cjs:278](<../../../../../../../electron/backend-identity.test.cjs#L278>)
-- [&lt;anonymous@267:118&gt;](<../../backend-identity.test.cjs.md#s-e449f7a518006417>) — [electron/backend-identity.test.cjs:304](<../../../../../../../electron/backend-identity.test.cjs#L304>)
-- [&lt;anonymous@267:118&gt;](<../../backend-identity.test.cjs.md#s-e449f7a518006417>) — [electron/backend-identity.test.cjs:305](<../../../../../../../electron/backend-identity.test.cjs#L305>)
-- [&lt;anonymous@308:107&gt;](<../../backend-identity.test.cjs.md#s-6d7e45f93a84d2ec>) — [electron/backend-identity.test.cjs:313](<../../../../../../../electron/backend-identity.test.cjs#L313>)
+- [&lt;anonymous@349:118&gt;](<../../backend-identity.test.cjs.md#s-cb75c1e79687c6cc>) — [electron/backend-identity.test.cjs:360](<../../../../../../../electron/backend-identity.test.cjs#L360>)
+- [&lt;anonymous@349:118&gt;](<../../backend-identity.test.cjs.md#s-cb75c1e79687c6cc>) — [electron/backend-identity.test.cjs:386](<../../../../../../../electron/backend-identity.test.cjs#L386>)
+- [&lt;anonymous@349:118&gt;](<../../backend-identity.test.cjs.md#s-cb75c1e79687c6cc>) — [electron/backend-identity.test.cjs:387](<../../../../../../../electron/backend-identity.test.cjs#L387>)
+- [&lt;anonymous@390:107&gt;](<../../backend-identity.test.cjs.md#s-6b8b7c3807a879af>) — [electron/backend-identity.test.cjs:395](<../../../../../../../electron/backend-identity.test.cjs#L395>)
 - [generate.compileIdentity.encodeSource](<identity-compiler.cjs.md#s-80e161a08d14a00f>) — [electron/engines/backend-identity/identity-compiler.cjs:294](<../../../../../../../electron/engines/backend-identity/identity-compiler.cjs#L294>)
 
 Unresolved / external call sites: 13.
@@ -86,10 +86,10 @@ Unresolved / external call sites: 13.
 
 **Related tests / acceptance harnesses:**
 
-- [electron/backend-identity.test.cjs:278](<../../../../../../../electron/backend-identity.test.cjs#L278>) — static-call-site; coverage not established.
-- [electron/backend-identity.test.cjs:304](<../../../../../../../electron/backend-identity.test.cjs#L304>) — static-call-site; coverage not established.
-- [electron/backend-identity.test.cjs:305](<../../../../../../../electron/backend-identity.test.cjs#L305>) — static-call-site; coverage not established.
-- [electron/backend-identity.test.cjs:313](<../../../../../../../electron/backend-identity.test.cjs#L313>) — static-call-site; coverage not established.
+- [electron/backend-identity.test.cjs:360](<../../../../../../../electron/backend-identity.test.cjs#L360>) — static-call-site; coverage not established.
+- [electron/backend-identity.test.cjs:386](<../../../../../../../electron/backend-identity.test.cjs#L386>) — static-call-site; coverage not established.
+- [electron/backend-identity.test.cjs:387](<../../../../../../../electron/backend-identity.test.cjs#L387>) — static-call-site; coverage not established.
+- [electron/backend-identity.test.cjs:395](<../../../../../../../electron/backend-identity.test.cjs#L395>) — static-call-site; coverage not established.
 - [electron/backend-identity.test.cjs:18](<../../../../../../../electron/backend-identity.test.cjs#L18>) — file-import-only; coverage not established.
 
 <a id="s-ee891e9bc8ebaa48"></a>

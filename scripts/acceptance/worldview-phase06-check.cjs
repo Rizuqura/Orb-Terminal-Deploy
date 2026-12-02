@@ -89,12 +89,10 @@ async function verifyUniversalConnectors({
     y: bounds.y + bounds.height / 2,
   };
   const offsets = {
-    north: [-48, -24],
-    east: [48, -24],
-    south: [48, 24],
-    west: [-48, 24],
+    input: [-48, -24],
+    output: [48, 24],
   };
-  /** Computes the exact anchor in the default camera for synthetic entities at known world coordinates. */
+  /** Computes the exact semantic port position in the default camera. */
   function anchor(entity, portId) {
     const x = entity.id === source.id ? -3 : 3;
     return {
@@ -102,10 +100,10 @@ async function verifyUniversalConnectors({
       y: center.y + x * 24 + offsets[portId][1],
     };
   }
-  /** Drags freely from any occupied/unoccupied origin to the specified destination port. */
-  async function connect(from, fromPort, to, toPort) {
-    const start = anchor(from, fromPort);
-    const end = anchor(to, toPort);
+  /** Drags from one Entity's output to another Entity's input. */
+  async function connect(from, to) {
+    const start = anchor(from, "output");
+    const end = anchor(to, "input");
     await page.mouse.move(start.x, start.y);
     await page.mouse.down();
     await page.mouse.move(center.x, center.y - 160, { steps: 3 });
@@ -116,9 +114,9 @@ async function verifyUniversalConnectors({
     name: "Define Relationship",
     exact: true,
   });
-  await connect(source, "north", source, "south");
+  await connect(source, source);
   assert.equal(await dialog.count(), 0, "same entity is ineligible");
-  await connect(source, "north", target, "north");
+  await connect(source, target);
   await dialog.getByRole("button", { name: "Cancel", exact: true }).click();
   assert.equal(
     await page
@@ -128,17 +126,13 @@ async function verifyUniversalConnectors({
     0,
   );
   const expected = [];
-  const pairs = [];
-  for (const fromPort of Object.keys(offsets))
-    for (const toPort of Object.keys(offsets))
-      pairs.push([source, fromPort, target, toPort]);
-  for (let index = 0; index < 5; index++) {
-    pairs.push([source, "north", target, "north"]);
-    pairs.push([target, "north", source, "north"]);
-  }
-  for (const [from, fromPort, to, toPort] of pairs) {
+  const pairs = [
+    ...Array.from({ length: 5 }, () => [source, target]),
+    ...Array.from({ length: 5 }, () => [target, source]),
+  ];
+  for (const [from, to] of pairs) {
     const index = expected.length;
-    await connect(from, fromPort, to, toPort);
+    await connect(from, to);
     const name = `Relationship ${index}`;
     const definition = `Independent definition ${index}`;
     const direction = index % 2 ? "undirected" : "directed";
@@ -156,9 +150,9 @@ async function verifyUniversalConnectors({
       definition,
       direction,
       sourceEntityId: from.id,
-      sourcePortId: fromPort,
+      sourcePortId: "output",
       targetEntityId: to.id,
-      targetPortId: toPort,
+      targetPortId: "input",
     });
     if (expected.length === 2) {
       await gridImage(page);
@@ -184,7 +178,7 @@ async function verifyUniversalConnectors({
   });
   assert.equal(
     await labels.getByRole("button", { includeHidden: true }).count(),
-    26,
+    10,
   );
   assert.ok((await labels.innerText()).includes("Independent definition 0"));
   const labelId = await labels.locator("button").evaluateAll((buttons) => {
@@ -297,8 +291,8 @@ async function verifyUniversalConnectors({
       .getAttribute("data-connector-id"),
     labelId,
   );
-  assert.equal(original.length, 26);
-  assert.equal(new Set(original.map((item) => item.id)).size, 26);
+  assert.equal(original.length, 10);
+  assert.equal(new Set(original.map((item) => item.id)).size, 10);
   for (const item of expected)
     assert.deepEqual(
       original.find((record) => record.name === item.name),
@@ -383,10 +377,10 @@ async function verifyUniversalConnectors({
     name: "WorldView relationships",
     exact: true,
   });
-  assert.equal(await list.getByRole("button").count(), 26);
+  assert.equal(await list.getByRole("button").count(), 10);
   await list
     .getByRole("button")
-    .nth(10)
+    .nth(5)
     .evaluate((button) => button.click());
   await page
     .getByRole("region", { name: "Selected relationship", exact: true })
@@ -557,7 +551,7 @@ async function verifyUniversalConnectors({
     .getByRole("dialog")
     .getByRole("button", { name: "Cancel", exact: true })
     .click();
-  assert.equal((await saved()).length, 26);
+  assert.equal((await saved()).length, 10);
   const removedId = await selected.getAttribute("data-connector-id");
   await page
     .getByRole("button", { name: "Delete Relationship", exact: true })
@@ -591,8 +585,8 @@ async function verifyUniversalConnectors({
   assert.equal((await saved()).length, 0);
   return {
     status: "passed",
-    portCombinations: 16,
-    relationships: 26,
+    semanticPorts: 2,
+    relationships: 10,
     sharedOriginsAndDestinations: true,
     persistence: true,
     movement: true,

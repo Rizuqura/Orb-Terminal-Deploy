@@ -7,6 +7,14 @@
 
 ---
 
+# Orbistry v1.0.0 Alpha
+
+- Standardize WorldView connector ports as semantic `output` and `input` endpoints.
+- Migrate stored compass-anchor connections to the semantic port contract while retaining historical Identity snapshots.
+- Set the application and installer version label to **1.0.0 Alpha**.
+
+---
+
 # Orbistry v1.0.5 Victoria (Beta)
 
 This release adds Yahoo financial statements and earnings to WorldView Knowledge Cards and reorganizes the WorldView documentation.

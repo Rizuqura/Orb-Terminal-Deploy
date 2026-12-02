@@ -2678,7 +2678,7 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 **Called by (statically resolved):**
 
-- [previewKnowledgeSource.previewSource](<../knowledge/knowledge-store.cjs.md#s-7bbe281df15093b6>) — [electron/domains/knowledge/knowledge-store.cjs:125](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L125>)
+- [previewKnowledgeSource.previewSource](<../knowledge/knowledge-store.cjs.md#s-4291ad6c43deafce>) — [electron/domains/knowledge/knowledge-store.cjs:135](<../../../../../../../electron/domains/knowledge/knowledge-store.cjs#L135>)
 
 Unresolved / external call sites: 11.
 

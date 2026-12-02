@@ -42,7 +42,7 @@ class WorldView {
     for (const connection of this.getDirectConnections(entityId))
       this.#connections.delete(connection.id);
   }
-  /** Adds a structurally valid edge with unique identity; allows existing multiple-edge-per-anchor behavior. */
+  /** Adds a structurally valid edge with unique identity; many edges may share each semantic port. */
   connect(value) {
     const connection =
       value instanceof Connection ? value : new Connection(value);

@@ -23,9 +23,9 @@ Output order, IDs, LF encoding and graph layout are deterministic for the same s
 
 ## Discovery scope
 
-455 inventoried repository files; 369 analyzed source files (2 PowerShell, remainder JavaScript/TypeScript); 6839 symbols including file scopes; 6080 callable declarations; 299 TypeScript/Zod contract declarations; 773 compiler-observed/literal-bridge exports.
+455 inventoried repository files; 369 analyzed source files (2 PowerShell, remainder JavaScript/TypeScript); 6864 symbols including file scopes; 6100 callable declarations; 303 TypeScript/Zod contract declarations; 776 compiler-observed/literal-bridge exports.
 
-5945 statically resolved call sites; 26156 unresolved/external call sites; 1688 import/re-export/require sites; 187 IPC observations. 5346 callable declarations have no purpose JSDoc. These are discovery counts, not code-quality scores or coverage measurements.
+5970 statically resolved call sites; 26243 unresolved/external call sites; 1690 import/re-export/require sites; 187 IPC observations. 5363 callable declarations have no purpose JSDoc. These are discovery counts, not code-quality scores or coverage measurements.
 
 Discovery uses rg --files --hidden with repository ignore rules plus explicit exclusions for dependencies, generated output, Atlas output, temporary files, credentials, application state and Universe data. TypeScript AST analysis covers JS, JSX, CJS, MJS, TS, TSX, CTS and MTS, including tests, scripts, declarations, examples and root configuration. Native PowerShell AST analysis adds the Windows OCR helper and parser-tool script without executing them. Other inventoried formats (CSS, Markdown, YAML, images and generic JSON) are listed but are not parsed as JS/TS. Ignored local files and third-party/vendor source are not repository implementation evidence.
 

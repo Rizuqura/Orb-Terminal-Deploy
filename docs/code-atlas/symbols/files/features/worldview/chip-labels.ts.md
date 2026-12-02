@@ -70,8 +70,8 @@ Returns: Point (annotation). Implementation present.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@62:66&gt;](<chip-labels.test.cjs.md#s-fefc609890b3cde2>) — [features/worldview/chip-labels.test.cjs:81](<../../../../../../features/worldview/chip-labels.test.cjs#L81>)
-- [&lt;anonymous@62:66&gt;](<chip-labels.test.cjs.md#s-fefc609890b3cde2>) — [features/worldview/chip-labels.test.cjs:87](<../../../../../../features/worldview/chip-labels.test.cjs#L87>)
+- [&lt;anonymous@58:66&gt;](<chip-labels.test.cjs.md#s-e0956a45ad668607>) — [features/worldview/chip-labels.test.cjs:77](<../../../../../../features/worldview/chip-labels.test.cjs#L77>)
+- [&lt;anonymous@58:66&gt;](<chip-labels.test.cjs.md#s-e0956a45ad668607>) — [features/worldview/chip-labels.test.cjs:83](<../../../../../../features/worldview/chip-labels.test.cjs#L83>)
 - [updateChipLabels](<chip-labels.ts.md#s-06a874e07ffa5d87>) — [features/worldview/chip-labels.ts:146](<../../../../../../features/worldview/chip-labels.ts#L146>)
 
 Unresolved / external call sites: 0.
@@ -79,8 +79,8 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/chip-labels.test.cjs:81](<../../../../../../features/worldview/chip-labels.test.cjs#L81>) — static-call-site; coverage not established.
-- [features/worldview/chip-labels.test.cjs:87](<../../../../../../features/worldview/chip-labels.test.cjs#L87>) — static-call-site; coverage not established.
+- [features/worldview/chip-labels.test.cjs:77](<../../../../../../features/worldview/chip-labels.test.cjs#L77>) — static-call-site; coverage not established.
+- [features/worldview/chip-labels.test.cjs:83](<../../../../../../features/worldview/chip-labels.test.cjs#L83>) — static-call-site; coverage not established.
 - [features/worldview/chip-labels.test.cjs:19](<../../../../../../features/worldview/chip-labels.test.cjs#L19>) — file-import-only; coverage not established.
 
 <a id="s-56440dd4a16ca4bb"></a>
@@ -109,12 +109,12 @@ Returns: boolean (annotation). Implementation present.
 **Calls (statically resolved):**
 
 - [hitTestWorld](<chip-renderer.ts.md#s-9f8923f1efd018f7>) — [features/worldview/chip-labels.ts:43](<../../../../../../features/worldview/chip-labels.ts#L43>)
-- [hitTestPort](<connectors.ts.md#s-5dc2a0651adbdadf>) — [features/worldview/chip-labels.ts:44](<../../../../../../features/worldview/chip-labels.ts#L44>)
+- [hitTestPort](<connectors.ts.md#s-cf90d681ff29a73a>) — [features/worldview/chip-labels.ts:44](<../../../../../../features/worldview/chip-labels.ts#L44>)
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@25:80&gt;](<chip-labels.test.cjs.md#s-7da6c7fcbc76f655>) — [features/worldview/chip-labels.test.cjs:31](<../../../../../../features/worldview/chip-labels.test.cjs#L31>)
-- [&lt;anonymous@25:80&gt;](<chip-labels.test.cjs.md#s-7da6c7fcbc76f655>) — [features/worldview/chip-labels.test.cjs:33](<../../../../../../features/worldview/chip-labels.test.cjs#L33>)
+- [&lt;anonymous@26:80&gt;](<chip-labels.test.cjs.md#s-e0bf8118dcc0c063>) — [features/worldview/chip-labels.test.cjs:32](<../../../../../../features/worldview/chip-labels.test.cjs#L32>)
+- [&lt;anonymous@26:80&gt;](<chip-labels.test.cjs.md#s-e0bf8118dcc0c063>) — [features/worldview/chip-labels.test.cjs:34](<../../../../../../features/worldview/chip-labels.test.cjs#L34>)
 - [updateChipLabels](<chip-labels.ts.md#s-06a874e07ffa5d87>) — [features/worldview/chip-labels.ts:180](<../../../../../../features/worldview/chip-labels.ts#L180>)
 
 Unresolved / external call sites: 0.
@@ -122,8 +122,8 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/chip-labels.test.cjs:31](<../../../../../../features/worldview/chip-labels.test.cjs#L31>) — static-call-site; coverage not established.
-- [features/worldview/chip-labels.test.cjs:33](<../../../../../../features/worldview/chip-labels.test.cjs#L33>) — static-call-site; coverage not established.
+- [features/worldview/chip-labels.test.cjs:32](<../../../../../../features/worldview/chip-labels.test.cjs#L32>) — static-call-site; coverage not established.
+- [features/worldview/chip-labels.test.cjs:34](<../../../../../../features/worldview/chip-labels.test.cjs#L34>) — static-call-site; coverage not established.
 - [features/worldview/chip-labels.test.cjs:19](<../../../../../../features/worldview/chip-labels.test.cjs#L19>) — file-import-only; coverage not established.
 
 <a id="s-62d0ffbc24e3261a"></a>
@@ -176,7 +176,7 @@ Unresolved / external call sites: 14.
 
 [features/worldview/chip-labels.ts:93](<../../../../../../features/worldview/chip-labels.ts#L93>) · FunctionDeclaration · production · [WorldView and Knowledge Cards (Portal)](<../../../../modules/portal-worldview.md>)
 
-Anchors the 22px assignment control below the bottom-right side face, reserving the south port's constant-pixel hit area at every zoom level. Pure.
+Anchors the 22px assignment control below the bottom-right side face, reserving the bottom output port's hit area at every zoom level. Pure.
 
 Purpose evidence: jsdoc.
 
@@ -199,8 +199,8 @@ Returns: Point (annotation). Implementation present.
 
 **Called by (statically resolved):**
 
-- [&lt;anonymous@25:80&gt;](<chip-labels.test.cjs.md#s-7da6c7fcbc76f655>) — [features/worldview/chip-labels.test.cjs:30](<../../../../../../features/worldview/chip-labels.test.cjs#L30>)
-- [&lt;anonymous@39:95&gt;](<chip-labels.test.cjs.md#s-554d690bc54a95e7>) — [features/worldview/chip-labels.test.cjs:51](<../../../../../../features/worldview/chip-labels.test.cjs#L51>)
+- [&lt;anonymous@26:80&gt;](<chip-labels.test.cjs.md#s-e0bf8118dcc0c063>) — [features/worldview/chip-labels.test.cjs:31](<../../../../../../features/worldview/chip-labels.test.cjs#L31>)
+- [&lt;anonymous@40:84&gt;](<chip-labels.test.cjs.md#s-02d846ceee61c81d>) — [features/worldview/chip-labels.test.cjs:47](<../../../../../../features/worldview/chip-labels.test.cjs#L47>)
 - [updateChipLabels](<chip-labels.ts.md#s-06a874e07ffa5d87>) — [features/worldview/chip-labels.ts:166](<../../../../../../features/worldview/chip-labels.ts#L166>)
 
 Unresolved / external call sites: 1.
@@ -209,8 +209,8 @@ Unresolved / external call sites: 1.
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/chip-labels.test.cjs:30](<../../../../../../features/worldview/chip-labels.test.cjs#L30>) — static-call-site; coverage not established.
-- [features/worldview/chip-labels.test.cjs:51](<../../../../../../features/worldview/chip-labels.test.cjs#L51>) — static-call-site; coverage not established.
+- [features/worldview/chip-labels.test.cjs:31](<../../../../../../features/worldview/chip-labels.test.cjs#L31>) — static-call-site; coverage not established.
+- [features/worldview/chip-labels.test.cjs:47](<../../../../../../features/worldview/chip-labels.test.cjs#L47>) — static-call-site; coverage not established.
 - [features/worldview/chip-labels.test.cjs:19](<../../../../../../features/worldview/chip-labels.test.cjs#L19>) — file-import-only; coverage not established.
 
 <a id="s-06a874e07ffa5d87"></a>

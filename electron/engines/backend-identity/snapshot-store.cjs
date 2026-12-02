@@ -9,6 +9,7 @@ const {
   idSchema,
   hashSchema,
   manifestSchema,
+  connectionSchema,
   capabilitySchema,
   chunkReference,
   chunkSchema,
@@ -95,7 +96,23 @@ async function current(root, entityId) {
   const manifest = await readVersion(root, entityId, pointer.identityVersion);
   if (digest(manifest) !== pointer.manifestHash)
     throw new Error("Identity manifest integrity check failed.");
-  return manifest;
+  if (!manifest.connections) return manifest;
+  return {
+    ...manifest,
+    connections: {
+      ...manifest.connections,
+      inputs: manifest.connections.inputs.map((connection) => ({
+        ...connection,
+        sourcePortId: "output",
+        targetPortId: "input",
+      })),
+      outputs: manifest.connections.outputs.map((connection) => ({
+        ...connection,
+        sourcePortId: "output",
+        targetPortId: "input",
+      })),
+    },
+  };
 }
 /** Retrieves compact chunk descriptors or full capability contracts from an immutable, hash-checked snapshot. */
 async function index(root, manifest, kind) {
@@ -158,6 +175,9 @@ async function putChunk(root, chunk) {
 /** Publishes metadata only after all validated chunks and both indexes are durable. Existing versions remain immutable. */
 async function publish(root, manifest, chunks, capabilities) {
   manifestSchema.parse(manifest);
+  for (const connections of Object.values(manifest.connections ?? {}))
+    if (Array.isArray(connections))
+      for (const connection of connections) connectionSchema.parse(connection);
   const size = [manifest, chunks, capabilities].some(
     (value) => Buffer.byteLength(JSON.stringify(value)) > LIMITS.manifestBytes,
   );

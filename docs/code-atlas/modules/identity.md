@@ -6,7 +6,7 @@ Compiles versioned Entity identity and knowledge snapshots with scoped retrieval
 
 Owns: electron/engines/backend-identity/ and backend-identity-service.cjs. This ownership is editorial; source locations and import edges below are generated facts.
 
-10 source files; 108 callable declarations; 17 contract declarations.
+10 source files; 113 callable declarations; 20 contract declarations.
 
 ## Entry points and exported symbols
 
@@ -25,16 +25,16 @@ Candidates from compiler export tables and methods on exported classes. Registra
 | [createIdentityRuntime](<../symbols/files/electron/engines/backend-identity/identity-runtime.cjs.md#s-f3672ac091501d51>) | [electron/engines/backend-identity/identity-runtime.cjs:14](<../../../electron/engines/backend-identity/identity-runtime.cjs#L14>) | FunctionDeclaration |
 | [chunkMarkdown](<../symbols/files/electron/engines/backend-identity/markdown-chunker.cjs.md#s-647ff3dd5dad92e8>) | [electron/engines/backend-identity/markdown-chunker.cjs:5](<../../../electron/engines/backend-identity/markdown-chunker.cjs#L5>) | FunctionDeclaration |
 | [describePackageSources](<../symbols/files/electron/engines/backend-identity/package-sources.cjs.md#s-c0728523774959cf>) | [electron/engines/backend-identity/package-sources.cjs:2](<../../../electron/engines/backend-identity/package-sources.cjs#L2>) | FunctionDeclaration |
-| [location](<../symbols/files/electron/engines/backend-identity/snapshot-store.cjs.md#s-d045ef361cdcece4>) | [electron/engines/backend-identity/snapshot-store.cjs:36](<../../../electron/engines/backend-identity/snapshot-store.cjs#L36>) | FunctionDeclaration |
-| [read](<../symbols/files/electron/engines/backend-identity/snapshot-store.cjs.md#s-c2efce1b7070b548>) | [electron/engines/backend-identity/snapshot-store.cjs:47](<../../../electron/engines/backend-identity/snapshot-store.cjs#L47>) | FunctionDeclaration |
-| [readVersion](<../symbols/files/electron/engines/backend-identity/snapshot-store.cjs.md#s-a51351659d223525>) | [electron/engines/backend-identity/snapshot-store.cjs:62](<../../../electron/engines/backend-identity/snapshot-store.cjs#L62>) | FunctionDeclaration |
-| [current](<../symbols/files/electron/engines/backend-identity/snapshot-store.cjs.md#s-1b3b25fe1054f619>) | [electron/engines/backend-identity/snapshot-store.cjs:86](<../../../electron/engines/backend-identity/snapshot-store.cjs#L86>) | FunctionDeclaration |
-| [index](<../symbols/files/electron/engines/backend-identity/snapshot-store.cjs.md#s-0306e55cc435f9ec>) | [electron/engines/backend-identity/snapshot-store.cjs:101](<../../../electron/engines/backend-identity/snapshot-store.cjs#L101>) | FunctionDeclaration |
-| [getChunk](<../symbols/files/electron/engines/backend-identity/snapshot-store.cjs.md#s-4d5e1ea6610b8273>) | [electron/engines/backend-identity/snapshot-store.cjs:128](<../../../electron/engines/backend-identity/snapshot-store.cjs#L128>) | FunctionDeclaration |
-| [putChunk](<../symbols/files/electron/engines/backend-identity/snapshot-store.cjs.md#s-ed9516fc7e10fb38>) | [electron/engines/backend-identity/snapshot-store.cjs:146](<../../../electron/engines/backend-identity/snapshot-store.cjs#L146>) | FunctionDeclaration |
-| [publish](<../symbols/files/electron/engines/backend-identity/snapshot-store.cjs.md#s-aad15ef56f75a7c7>) | [electron/engines/backend-identity/snapshot-store.cjs:159](<../../../electron/engines/backend-identity/snapshot-store.cjs#L159>) | FunctionDeclaration |
-| [recordAttempt](<../symbols/files/electron/engines/backend-identity/snapshot-store.cjs.md#s-ae275b9de6284ebc>) | [electron/engines/backend-identity/snapshot-store.cjs:233](<../../../electron/engines/backend-identity/snapshot-store.cjs#L233>) | FunctionDeclaration |
-| [lastAttempt](<../symbols/files/electron/engines/backend-identity/snapshot-store.cjs.md#s-739f94fed52517ad>) | [electron/engines/backend-identity/snapshot-store.cjs:241](<../../../electron/engines/backend-identity/snapshot-store.cjs#L241>) | FunctionDeclaration |
+| [location](<../symbols/files/electron/engines/backend-identity/snapshot-store.cjs.md#s-7a0279f7b55844de>) | [electron/engines/backend-identity/snapshot-store.cjs:37](<../../../electron/engines/backend-identity/snapshot-store.cjs#L37>) | FunctionDeclaration |
+| [read](<../symbols/files/electron/engines/backend-identity/snapshot-store.cjs.md#s-6de7bd9923da9ee8>) | [electron/engines/backend-identity/snapshot-store.cjs:48](<../../../electron/engines/backend-identity/snapshot-store.cjs#L48>) | FunctionDeclaration |
+| [readVersion](<../symbols/files/electron/engines/backend-identity/snapshot-store.cjs.md#s-bf113fde6aa08bd0>) | [electron/engines/backend-identity/snapshot-store.cjs:63](<../../../electron/engines/backend-identity/snapshot-store.cjs#L63>) | FunctionDeclaration |
+| [current](<../symbols/files/electron/engines/backend-identity/snapshot-store.cjs.md#s-6d2922d2d787c59a>) | [electron/engines/backend-identity/snapshot-store.cjs:87](<../../../electron/engines/backend-identity/snapshot-store.cjs#L87>) | FunctionDeclaration |
+| [index](<../symbols/files/electron/engines/backend-identity/snapshot-store.cjs.md#s-96f36b0a631c8e86>) | [electron/engines/backend-identity/snapshot-store.cjs:118](<../../../electron/engines/backend-identity/snapshot-store.cjs#L118>) | FunctionDeclaration |
+| [getChunk](<../symbols/files/electron/engines/backend-identity/snapshot-store.cjs.md#s-b1a942f95dc3351a>) | [electron/engines/backend-identity/snapshot-store.cjs:145](<../../../electron/engines/backend-identity/snapshot-store.cjs#L145>) | FunctionDeclaration |
+| [putChunk](<../symbols/files/electron/engines/backend-identity/snapshot-store.cjs.md#s-ffdd018c5d7fbd65>) | [electron/engines/backend-identity/snapshot-store.cjs:163](<../../../electron/engines/backend-identity/snapshot-store.cjs#L163>) | FunctionDeclaration |
+| [publish](<../symbols/files/electron/engines/backend-identity/snapshot-store.cjs.md#s-820d46294866145e>) | [electron/engines/backend-identity/snapshot-store.cjs:176](<../../../electron/engines/backend-identity/snapshot-store.cjs#L176>) | FunctionDeclaration |
+| [recordAttempt](<../symbols/files/electron/engines/backend-identity/snapshot-store.cjs.md#s-e76f6c9bde9d35ab>) | [electron/engines/backend-identity/snapshot-store.cjs:253](<../../../electron/engines/backend-identity/snapshot-store.cjs#L253>) | FunctionDeclaration |
+| [lastAttempt](<../symbols/files/electron/engines/backend-identity/snapshot-store.cjs.md#s-8fb02e949871697f>) | [electron/engines/backend-identity/snapshot-store.cjs:261](<../../../electron/engines/backend-identity/snapshot-store.cjs#L261>) | FunctionDeclaration |
 | [inspect.authorize](<../symbols/files/electron/domains/knowledge/backend-identity-service.cjs.md#s-f958d8a5c5e1a550>) | [electron/domains/knowledge/backend-identity-service.cjs:28](<../../../electron/domains/knowledge/backend-identity-service.cjs#L28>) | MethodDeclaration |
 
 ## Depends on
@@ -64,21 +64,24 @@ Literal runtime production-file imports only; lazy imports are included. Type, t
 - [hash](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-d1d72cee1bd5a7d9>) — zod-syntax-candidate; local schema/type.
 - [sourceId](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-deebf62f18607b91>) — zod-syntax-candidate; local schema/type.
 - [connectionSchema](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-1fd2e5bacacc138b>) — zod-syntax-candidate; local schema/type.
-- [chunkReference](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-d9f24fb24a86fa17>) — zod-syntax-candidate; local schema/type.
-- [chunkSchema](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-48c4773c98dcb0b6>) — zod-syntax-candidate; local schema/type.
-- [sourceSchema](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-a34443dcbf098579>) — zod-syntax-candidate; local schema/type.
-- [capabilitySchema](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-536b8e5354ed62f7>) — zod-syntax-candidate; local schema/type.
-- [logSchema](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-fe81b4b135922b2c>) — zod-syntax-candidate; local schema/type.
-- [manifestSchema](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-19a6d9f8e49548b2>) — zod-syntax-candidate; local schema/type.
-- [pointerSchema](<../symbols/files/electron/engines/backend-identity/snapshot-store.cjs.md#s-3d698d57fbf15c48>) — zod-syntax-candidate; local schema/type.
-- [attemptSchema](<../symbols/files/electron/engines/backend-identity/snapshot-store.cjs.md#s-94998d70a14c0291>) — zod-syntax-candidate; local schema/type.
-- [index.schema](<../symbols/files/electron/engines/backend-identity/snapshot-store.cjs.md#s-f94bcd088de6429f>) — zod-syntax-candidate; local schema/type.
+- [historicalConnectionSchema](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-df6e5783b8f39962>) — zod-syntax-candidate; local schema/type.
+- [storedConnectionSchema.current](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-91841d8ba84f39e4>) — zod-syntax-candidate; local schema/type.
+- [storedConnectionSchema.historical](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-e25da7a5d56a0de2>) — zod-syntax-candidate; local schema/type.
+- [chunkReference](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-7ebc09bd775b4690>) — zod-syntax-candidate; local schema/type.
+- [chunkSchema](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-f0f76f989914bc85>) — zod-syntax-candidate; local schema/type.
+- [sourceSchema](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-7cf1cf91443f7b03>) — zod-syntax-candidate; local schema/type.
+- [capabilitySchema](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-951458099c264c47>) — zod-syntax-candidate; local schema/type.
+- [logSchema](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-603ee83497cdb137>) — zod-syntax-candidate; local schema/type.
+- [manifestSchema](<../symbols/files/electron/engines/backend-identity/schema.cjs.md#s-7c2508329d2eb74e>) — zod-syntax-candidate; local schema/type.
+- [pointerSchema](<../symbols/files/electron/engines/backend-identity/snapshot-store.cjs.md#s-54b13e0b708e3a62>) — zod-syntax-candidate; local schema/type.
+- [attemptSchema](<../symbols/files/electron/engines/backend-identity/snapshot-store.cjs.md#s-81c22d420ab24fb4>) — zod-syntax-candidate; local schema/type.
+- [index.schema](<../symbols/files/electron/engines/backend-identity/snapshot-store.cjs.md#s-00137ee6382cfaef>) — zod-syntax-candidate; local schema/type.
 
 ## Source inventory
 
 | File | Role | Declarations |
 | --- | --- | --- |
-| [electron/backend-identity.test.cjs:1](<../../../electron/backend-identity.test.cjs#L1>) | test | 47 |
+| [electron/backend-identity.test.cjs:1](<../../../electron/backend-identity.test.cjs#L1>) | test | 49 |
 | [electron/domains/knowledge/backend-identity-service.cjs:1](<../../../electron/domains/knowledge/backend-identity-service.cjs#L1>) | production | 3 |
 | [electron/engines/backend-identity/capability-registry.cjs:1](<../../../electron/engines/backend-identity/capability-registry.cjs#L1>) | production | 3 |
 | [electron/engines/backend-identity/connector-encoder.cjs:1](<../../../electron/engines/backend-identity/connector-encoder.cjs#L1>) | production | 2 |
@@ -86,5 +89,5 @@ Literal runtime production-file imports only; lazy imports are included. Type, t
 | [electron/engines/backend-identity/identity-runtime.cjs:1](<../../../electron/engines/backend-identity/identity-runtime.cjs#L1>) | production | 19 |
 | [electron/engines/backend-identity/markdown-chunker.cjs:1](<../../../electron/engines/backend-identity/markdown-chunker.cjs#L1>) | production | 3 |
 | [electron/engines/backend-identity/package-sources.cjs:1](<../../../electron/engines/backend-identity/package-sources.cjs#L1>) | production | 1 |
-| [electron/engines/backend-identity/schema.cjs:1](<../../../electron/engines/backend-identity/schema.cjs#L1>) | production | 12 |
-| [electron/engines/backend-identity/snapshot-store.cjs:1](<../../../electron/engines/backend-identity/snapshot-store.cjs#L1>) | production | 15 |
+| [electron/engines/backend-identity/schema.cjs:1](<../../../electron/engines/backend-identity/schema.cjs#L1>) | production | 16 |
+| [electron/engines/backend-identity/snapshot-store.cjs:1](<../../../electron/engines/backend-identity/snapshot-store.cjs#L1>) | production | 17 |

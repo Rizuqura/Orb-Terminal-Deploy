@@ -6,7 +6,7 @@ Persists explicit relationship metadata; relationships do not grant endpoint per
 
 Owns: electron/domains/entity/connector-store.cjs. This ownership is editorial; source locations and import edges below are generated facts.
 
-2 source files; 12 callable declarations; 0 contract declarations.
+2 source files; 15 callable declarations; 0 contract declarations.
 
 ## Entry points and exported symbols
 
@@ -38,4 +38,4 @@ No TypeScript/Zod contract declaration indexed here. Function signatures and IPC
 | File | Role | Declarations |
 | --- | --- | --- |
 | [electron/domains/entity/connector-store.cjs:1](<../../../electron/domains/entity/connector-store.cjs#L1>) | production | 0 |
-| [electron/domains/entity/connector-store.test.cjs:1](<../../../electron/domains/entity/connector-store.test.cjs#L1>) | test | 12 |
+| [electron/domains/entity/connector-store.test.cjs:1](<../../../electron/domains/entity/connector-store.test.cjs#L1>) | test | 15 |

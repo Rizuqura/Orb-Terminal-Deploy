@@ -17,33 +17,35 @@ Compiler-inferred contracts exclude external/global types. No static relationshi
 - [verifyUniversalConnectors.&lt;anonymous@63:32&gt;](<worldview-phase06-check.cjs.md#s-075238e6797e7df6>) (ArrowFunction)
 - [verifyUniversalConnectors.&lt;anonymous@64:32&gt;](<worldview-phase06-check.cjs.md#s-7e1026d8c5465419>) (ArrowFunction)
 - [verifyUniversalConnectors.&lt;anonymous@66:5&gt;](<worldview-phase06-check.cjs.md#s-8585e6d34f1cd392>) (ArrowFunction)
-- [verifyUniversalConnectors.anchor](<worldview-phase06-check.cjs.md#s-7d26b7cdf9c80f34>) (FunctionDeclaration)
-- [verifyUniversalConnectors.connect](<worldview-phase06-check.cjs.md#s-1f8d324246f68dc2>) (FunctionDeclaration)
-- [verifyUniversalConnectors.saved](<worldview-phase06-check.cjs.md#s-dae0efe2b21a24a7>) (FunctionDeclaration)
-- [verifyUniversalConnectors.saved.&lt;anonymous@174:7&gt;](<worldview-phase06-check.cjs.md#s-311d937f8b1c4576>) (ArrowFunction)
-- [verifyUniversalConnectors.&lt;anonymous@190:62&gt;](<worldview-phase06-check.cjs.md#s-653d94028a8b3683>) (ArrowFunction)
-- [verifyUniversalConnectors.&lt;anonymous@190:62&gt;.&lt;anonymous@191:34&gt;](<worldview-phase06-check.cjs.md#s-89071e378243043d>) (ArrowFunction)
-- [verifyUniversalConnectors.&lt;anonymous@214:31&gt;](<worldview-phase06-check.cjs.md#s-fbed95d99419a3bc>) (ArrowFunction)
-- [verifyUniversalConnectors.&lt;anonymous@224:31&gt;](<worldview-phase06-check.cjs.md#s-a0c8f164b6768d9f>) (ArrowFunction)
-- [verifyUniversalConnectors.&lt;anonymous@231:33&gt;](<worldview-phase06-check.cjs.md#s-7ccfefe8dbbfcf34>) (ArrowFunction)
-- [verifyUniversalConnectors.&lt;anonymous@269:33&gt;](<worldview-phase06-check.cjs.md#s-6527627afbb73e92>) (ArrowFunction)
-- [verifyUniversalConnectors.&lt;anonymous@274:31&gt;](<worldview-phase06-check.cjs.md#s-216eab64be4e99f4>) (ArrowFunction)
-- [verifyUniversalConnectors.&lt;anonymous@282:33&gt;](<worldview-phase06-check.cjs.md#s-744b9e2dd3067f79>) (ArrowFunction)
-- [verifyUniversalConnectors.&lt;anonymous@286:42&gt;](<worldview-phase06-check.cjs.md#s-a69e62f4c25a0535>) (ArrowFunction)
-- [verifyUniversalConnectors.&lt;anonymous@301:37&gt;](<worldview-phase06-check.cjs.md#s-6a7a11b9fe243022>) (ArrowFunction)
-- [verifyUniversalConnectors.&lt;anonymous@304:21&gt;](<worldview-phase06-check.cjs.md#s-495db95bde652937>) (ArrowFunction)
-- [verifyUniversalConnectors.&lt;anonymous@305:27&gt;](<worldview-phase06-check.cjs.md#s-56d250c4a7b11f27>) (ArrowFunction)
-- [verifyUniversalConnectors.&lt;anonymous@323:9&gt;](<worldview-phase06-check.cjs.md#s-da8f4bbd10a19b73>) (ArrowFunction)
-- [verifyUniversalConnectors.&lt;anonymous@368:46&gt;](<worldview-phase06-check.cjs.md#s-5d5b623c3ffd197c>) (ArrowFunction)
-- [verifyUniversalConnectors.&lt;anonymous@390:15&gt;](<worldview-phase06-check.cjs.md#s-775618621f6d7624>) (ArrowFunction)
-- [verifyUniversalConnectors.&lt;anonymous@403:53&gt;](<worldview-phase06-check.cjs.md#s-6ac7805fec0f6e53>) (ArrowFunction)
-- [verifyUniversalConnectors.&lt;anonymous@414:5&gt;](<worldview-phase06-check.cjs.md#s-e2b1d3ff6eac959e>) (ArrowFunction)
-- [verifyUniversalConnectors.&lt;anonymous@433:7&gt;](<worldview-phase06-check.cjs.md#s-d033454e427bcc62>) (ArrowFunction)
-- [verifyUniversalConnectors.&lt;anonymous@477:5&gt;](<worldview-phase06-check.cjs.md#s-15676edfd1e8e604>) (ArrowFunction)
-- [verifyUniversalConnectors.&lt;anonymous@531:27&gt;](<worldview-phase06-check.cjs.md#s-8c66cb3ae502a86e>) (ArrowFunction)
-- [verifyUniversalConnectors.&lt;anonymous@549:15&gt;](<worldview-phase06-check.cjs.md#s-c28ffce8b8014f06>) (ArrowFunction)
-- [verifyUniversalConnectors.&lt;anonymous@572:21&gt;](<worldview-phase06-check.cjs.md#s-ba70316998a91bb7>) (ArrowFunction)
-- [verifyUniversalConnectors.&lt;anonymous@576:5&gt;](<worldview-phase06-check.cjs.md#s-dd12fed2e57c6036>) (ArrowFunction)
+- [verifyUniversalConnectors.anchor](<worldview-phase06-check.cjs.md#s-b44402c4ab3fd544>) (FunctionDeclaration)
+- [verifyUniversalConnectors.connect](<worldview-phase06-check.cjs.md#s-d44ea508be41b83c>) (FunctionDeclaration)
+- [verifyUniversalConnectors.&lt;anonymous@130:34&gt;](<worldview-phase06-check.cjs.md#s-9587de579310bbcc>) (ArrowFunction)
+- [verifyUniversalConnectors.&lt;anonymous@131:34&gt;](<worldview-phase06-check.cjs.md#s-50ce71452c54030f>) (ArrowFunction)
+- [verifyUniversalConnectors.saved](<worldview-phase06-check.cjs.md#s-4e912a709836a7a5>) (FunctionDeclaration)
+- [verifyUniversalConnectors.saved.&lt;anonymous@168:7&gt;](<worldview-phase06-check.cjs.md#s-40a934e0d0d1b822>) (ArrowFunction)
+- [verifyUniversalConnectors.&lt;anonymous@184:62&gt;](<worldview-phase06-check.cjs.md#s-d137a58a7d19d654>) (ArrowFunction)
+- [verifyUniversalConnectors.&lt;anonymous@184:62&gt;.&lt;anonymous@185:34&gt;](<worldview-phase06-check.cjs.md#s-ad1ba3e2ea2a7656>) (ArrowFunction)
+- [verifyUniversalConnectors.&lt;anonymous@208:31&gt;](<worldview-phase06-check.cjs.md#s-415b13085cec8c20>) (ArrowFunction)
+- [verifyUniversalConnectors.&lt;anonymous@218:31&gt;](<worldview-phase06-check.cjs.md#s-427449a7c0f53304>) (ArrowFunction)
+- [verifyUniversalConnectors.&lt;anonymous@225:33&gt;](<worldview-phase06-check.cjs.md#s-97324e1e7960c055>) (ArrowFunction)
+- [verifyUniversalConnectors.&lt;anonymous@263:33&gt;](<worldview-phase06-check.cjs.md#s-3fdc57a4d7ff727c>) (ArrowFunction)
+- [verifyUniversalConnectors.&lt;anonymous@268:31&gt;](<worldview-phase06-check.cjs.md#s-932d9a986da0971a>) (ArrowFunction)
+- [verifyUniversalConnectors.&lt;anonymous@276:33&gt;](<worldview-phase06-check.cjs.md#s-149214bea3505b83>) (ArrowFunction)
+- [verifyUniversalConnectors.&lt;anonymous@280:42&gt;](<worldview-phase06-check.cjs.md#s-bbd9462773a34ffc>) (ArrowFunction)
+- [verifyUniversalConnectors.&lt;anonymous@295:37&gt;](<worldview-phase06-check.cjs.md#s-fe565afbcad9e57d>) (ArrowFunction)
+- [verifyUniversalConnectors.&lt;anonymous@298:21&gt;](<worldview-phase06-check.cjs.md#s-461180ae87f033d3>) (ArrowFunction)
+- [verifyUniversalConnectors.&lt;anonymous@299:27&gt;](<worldview-phase06-check.cjs.md#s-1d5a11a18450828d>) (ArrowFunction)
+- [verifyUniversalConnectors.&lt;anonymous@317:9&gt;](<worldview-phase06-check.cjs.md#s-4fcd2112fb504449>) (ArrowFunction)
+- [verifyUniversalConnectors.&lt;anonymous@362:46&gt;](<worldview-phase06-check.cjs.md#s-484d6169d4c70548>) (ArrowFunction)
+- [verifyUniversalConnectors.&lt;anonymous@384:15&gt;](<worldview-phase06-check.cjs.md#s-4ebbc95c39c91a3c>) (ArrowFunction)
+- [verifyUniversalConnectors.&lt;anonymous@397:53&gt;](<worldview-phase06-check.cjs.md#s-4bb60797618ba345>) (ArrowFunction)
+- [verifyUniversalConnectors.&lt;anonymous@408:5&gt;](<worldview-phase06-check.cjs.md#s-36b1a1fa3df75baa>) (ArrowFunction)
+- [verifyUniversalConnectors.&lt;anonymous@427:7&gt;](<worldview-phase06-check.cjs.md#s-767cbaf0c8631dfb>) (ArrowFunction)
+- [verifyUniversalConnectors.&lt;anonymous@471:5&gt;](<worldview-phase06-check.cjs.md#s-982340f948f37c54>) (ArrowFunction)
+- [verifyUniversalConnectors.&lt;anonymous@525:27&gt;](<worldview-phase06-check.cjs.md#s-8f7a8b1cb5f367b3>) (ArrowFunction)
+- [verifyUniversalConnectors.&lt;anonymous@543:15&gt;](<worldview-phase06-check.cjs.md#s-370e30d222d5e99d>) (ArrowFunction)
+- [verifyUniversalConnectors.&lt;anonymous@566:21&gt;](<worldview-phase06-check.cjs.md#s-ebe2cc86f40fea6e>) (ArrowFunction)
+- [verifyUniversalConnectors.&lt;anonymous@570:5&gt;](<worldview-phase06-check.cjs.md#s-aeffe468ddbc7107>) (ArrowFunction)
 
 <a id="s-d7f23762ef6dc9a1"></a>
 
@@ -137,13 +139,13 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 - [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:61](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L61>)
 - [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:84](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L84>)
-- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:170](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L170>)
-- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:366](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L366>)
-- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:380](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L380>)
-- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:402](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L402>)
-- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:545](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L545>)
-- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:569](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L569>)
-- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:589](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L589>)
+- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:164](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L164>)
+- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:360](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L360>)
+- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:374](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L374>)
+- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:396](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L396>)
+- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:539](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L539>)
+- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:563](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L563>)
+- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:583](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L583>)
 
 Unresolved / external call sites: 1.
 
@@ -153,13 +155,13 @@ Unresolved / external call sites: 1.
 
 - [scripts/acceptance/worldview-phase06-check.cjs:61](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L61>) — static-call-site; coverage not established.
 - [scripts/acceptance/worldview-phase06-check.cjs:84](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L84>) — static-call-site; coverage not established.
-- [scripts/acceptance/worldview-phase06-check.cjs:170](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L170>) — static-call-site; coverage not established.
-- [scripts/acceptance/worldview-phase06-check.cjs:366](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L366>) — static-call-site; coverage not established.
-- [scripts/acceptance/worldview-phase06-check.cjs:380](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L380>) — static-call-site; coverage not established.
-- [scripts/acceptance/worldview-phase06-check.cjs:402](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L402>) — static-call-site; coverage not established.
-- [scripts/acceptance/worldview-phase06-check.cjs:545](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L545>) — static-call-site; coverage not established.
-- [scripts/acceptance/worldview-phase06-check.cjs:569](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L569>) — static-call-site; coverage not established.
-- [scripts/acceptance/worldview-phase06-check.cjs:589](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L589>) — static-call-site; coverage not established.
+- [scripts/acceptance/worldview-phase06-check.cjs:164](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L164>) — static-call-site; coverage not established.
+- [scripts/acceptance/worldview-phase06-check.cjs:360](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L360>) — static-call-site; coverage not established.
+- [scripts/acceptance/worldview-phase06-check.cjs:374](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L374>) — static-call-site; coverage not established.
+- [scripts/acceptance/worldview-phase06-check.cjs:396](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L396>) — static-call-site; coverage not established.
+- [scripts/acceptance/worldview-phase06-check.cjs:539](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L539>) — static-call-site; coverage not established.
+- [scripts/acceptance/worldview-phase06-check.cjs:563](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L563>) — static-call-site; coverage not established.
+- [scripts/acceptance/worldview-phase06-check.cjs:583](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L583>) — static-call-site; coverage not established.
 - [scripts/acceptance/electron-worldview-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L10>) — file-import-only; coverage not established.
 
 <a id="s-9cc059ed36fa49a2"></a>
@@ -224,8 +226,8 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:329](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L329>)
-- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:447](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L447>)
+- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:323](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L323>)
+- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:441](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L441>)
 
 Unresolved / external call sites: 1.
 
@@ -233,8 +235,8 @@ Unresolved / external call sites: 1.
 
 **Related tests / acceptance harnesses:**
 
-- [scripts/acceptance/worldview-phase06-check.cjs:329](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L329>) — static-call-site; coverage not established.
-- [scripts/acceptance/worldview-phase06-check.cjs:447](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L447>) — static-call-site; coverage not established.
+- [scripts/acceptance/worldview-phase06-check.cjs:323](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L323>) — static-call-site; coverage not established.
+- [scripts/acceptance/worldview-phase06-check.cjs:441](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L441>) — static-call-site; coverage not established.
 - [scripts/acceptance/electron-worldview-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L10>) — file-import-only; coverage not established.
 
 <a id="s-42692cb3f06aa109"></a>
@@ -334,42 +336,42 @@ Returns: unknown (compiler-inferred). Implementation present.
 
 - [waitSaved](<worldview-phase06-check.cjs.md#s-57c1ef14207530cf>) — [scripts/acceptance/worldview-phase06-check.cjs:61](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L61>)
 - [waitSaved](<worldview-phase06-check.cjs.md#s-57c1ef14207530cf>) — [scripts/acceptance/worldview-phase06-check.cjs:84](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L84>)
-- [verifyUniversalConnectors.connect](<worldview-phase06-check.cjs.md#s-1f8d324246f68dc2>) — [scripts/acceptance/worldview-phase06-check.cjs:119](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L119>)
-- [verifyUniversalConnectors.connect](<worldview-phase06-check.cjs.md#s-1f8d324246f68dc2>) — [scripts/acceptance/worldview-phase06-check.cjs:121](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L121>)
-- [verifyUniversalConnectors.connect](<worldview-phase06-check.cjs.md#s-1f8d324246f68dc2>) — [scripts/acceptance/worldview-phase06-check.cjs:141](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L141>)
-- [waitSaved](<worldview-phase06-check.cjs.md#s-57c1ef14207530cf>) — [scripts/acceptance/worldview-phase06-check.cjs:170](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L170>)
-- [verifyUniversalConnectors.saved](<worldview-phase06-check.cjs.md#s-dae0efe2b21a24a7>) — [scripts/acceptance/worldview-phase06-check.cjs:180](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L180>)
-- [connectorRoutes](<../../features/worldview/connectors.ts.md#s-595e3c6abe032dbb>) — [scripts/acceptance/worldview-phase06-check.cjs:309](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L309>)
-- [routePoint](<../../features/worldview/connectors.ts.md#s-10a92d551da55140>) — [scripts/acceptance/worldview-phase06-check.cjs:321](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L321>)
-- [hitTestConnectors](<../../features/worldview/connectors.ts.md#s-c2b3a0c567f9a58d>) — [scripts/acceptance/worldview-phase06-check.cjs:328](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L328>)
-- [exposedConnectionPoint](<worldview-phase06-check.cjs.md#s-40a1b54711659b5e>) — [scripts/acceptance/worldview-phase06-check.cjs:329](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L329>)
-- [waitSaved](<worldview-phase06-check.cjs.md#s-57c1ef14207530cf>) — [scripts/acceptance/worldview-phase06-check.cjs:366](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L366>)
-- [verifyUniversalConnectors.saved](<worldview-phase06-check.cjs.md#s-dae0efe2b21a24a7>) — [scripts/acceptance/worldview-phase06-check.cjs:370](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L370>)
-- [verifyUniversalConnectors.saved](<worldview-phase06-check.cjs.md#s-dae0efe2b21a24a7>) — [scripts/acceptance/worldview-phase06-check.cjs:377](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L377>)
-- [waitSaved](<worldview-phase06-check.cjs.md#s-57c1ef14207530cf>) — [scripts/acceptance/worldview-phase06-check.cjs:380](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L380>)
-- [verifyUniversalConnectors.saved](<worldview-phase06-check.cjs.md#s-dae0efe2b21a24a7>) — [scripts/acceptance/worldview-phase06-check.cjs:381](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L381>)
-- [waitSaved](<worldview-phase06-check.cjs.md#s-57c1ef14207530cf>) — [scripts/acceptance/worldview-phase06-check.cjs:402](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L402>)
-- [connectorRoutes](<../../features/worldview/connectors.ts.md#s-595e3c6abe032dbb>) — [scripts/acceptance/worldview-phase06-check.cjs:407](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L407>)
-- [routePoint](<../../features/worldview/connectors.ts.md#s-10a92d551da55140>) — [scripts/acceptance/worldview-phase06-check.cjs:424](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L424>)
-- [exposedConnectionPoint](<worldview-phase06-check.cjs.md#s-40a1b54711659b5e>) — [scripts/acceptance/worldview-phase06-check.cjs:447](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L447>)
-- [hitTestConnectors](<../../features/worldview/connectors.ts.md#s-c2b3a0c567f9a58d>) — [scripts/acceptance/worldview-phase06-check.cjs:460](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L460>)
-- [verifyUniversalConnectors.saved](<worldview-phase06-check.cjs.md#s-dae0efe2b21a24a7>) — [scripts/acceptance/worldview-phase06-check.cjs:472](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L472>)
-- [verifyUniversalConnectors.saved](<worldview-phase06-check.cjs.md#s-dae0efe2b21a24a7>) — [scripts/acceptance/worldview-phase06-check.cjs:502](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L502>)
-- [verifyUniversalConnectors.saved](<worldview-phase06-check.cjs.md#s-dae0efe2b21a24a7>) — [scripts/acceptance/worldview-phase06-check.cjs:510](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L510>)
-- [verifyUniversalConnectors.saved](<worldview-phase06-check.cjs.md#s-dae0efe2b21a24a7>) — [scripts/acceptance/worldview-phase06-check.cjs:534](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L534>)
-- [waitSaved](<worldview-phase06-check.cjs.md#s-57c1ef14207530cf>) — [scripts/acceptance/worldview-phase06-check.cjs:545](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L545>)
-- [verifyUniversalConnectors.saved](<worldview-phase06-check.cjs.md#s-dae0efe2b21a24a7>) — [scripts/acceptance/worldview-phase06-check.cjs:546](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L546>)
-- [verifyUniversalConnectors.saved](<worldview-phase06-check.cjs.md#s-dae0efe2b21a24a7>) — [scripts/acceptance/worldview-phase06-check.cjs:560](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L560>)
-- [waitSaved](<worldview-phase06-check.cjs.md#s-57c1ef14207530cf>) — [scripts/acceptance/worldview-phase06-check.cjs:569](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L569>)
-- [verifyUniversalConnectors.saved](<worldview-phase06-check.cjs.md#s-dae0efe2b21a24a7>) — [scripts/acceptance/worldview-phase06-check.cjs:571](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L571>)
-- [waitSaved](<worldview-phase06-check.cjs.md#s-57c1ef14207530cf>) — [scripts/acceptance/worldview-phase06-check.cjs:589](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L589>)
-- [verifyUniversalConnectors.saved](<worldview-phase06-check.cjs.md#s-dae0efe2b21a24a7>) — [scripts/acceptance/worldview-phase06-check.cjs:591](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L591>)
+- [verifyUniversalConnectors.connect](<worldview-phase06-check.cjs.md#s-d44ea508be41b83c>) — [scripts/acceptance/worldview-phase06-check.cjs:117](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L117>)
+- [verifyUniversalConnectors.connect](<worldview-phase06-check.cjs.md#s-d44ea508be41b83c>) — [scripts/acceptance/worldview-phase06-check.cjs:119](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L119>)
+- [verifyUniversalConnectors.connect](<worldview-phase06-check.cjs.md#s-d44ea508be41b83c>) — [scripts/acceptance/worldview-phase06-check.cjs:135](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L135>)
+- [waitSaved](<worldview-phase06-check.cjs.md#s-57c1ef14207530cf>) — [scripts/acceptance/worldview-phase06-check.cjs:164](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L164>)
+- [verifyUniversalConnectors.saved](<worldview-phase06-check.cjs.md#s-4e912a709836a7a5>) — [scripts/acceptance/worldview-phase06-check.cjs:174](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L174>)
+- [connectorRoutes](<../../features/worldview/connectors.ts.md#s-aad5a88e48a402a8>) — [scripts/acceptance/worldview-phase06-check.cjs:303](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L303>)
+- [routePoint](<../../features/worldview/connectors.ts.md#s-feb92d4c7072f0da>) — [scripts/acceptance/worldview-phase06-check.cjs:315](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L315>)
+- [hitTestConnectors](<../../features/worldview/connectors.ts.md#s-2c1d529ddfb8853e>) — [scripts/acceptance/worldview-phase06-check.cjs:322](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L322>)
+- [exposedConnectionPoint](<worldview-phase06-check.cjs.md#s-40a1b54711659b5e>) — [scripts/acceptance/worldview-phase06-check.cjs:323](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L323>)
+- [waitSaved](<worldview-phase06-check.cjs.md#s-57c1ef14207530cf>) — [scripts/acceptance/worldview-phase06-check.cjs:360](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L360>)
+- [verifyUniversalConnectors.saved](<worldview-phase06-check.cjs.md#s-4e912a709836a7a5>) — [scripts/acceptance/worldview-phase06-check.cjs:364](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L364>)
+- [verifyUniversalConnectors.saved](<worldview-phase06-check.cjs.md#s-4e912a709836a7a5>) — [scripts/acceptance/worldview-phase06-check.cjs:371](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L371>)
+- [waitSaved](<worldview-phase06-check.cjs.md#s-57c1ef14207530cf>) — [scripts/acceptance/worldview-phase06-check.cjs:374](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L374>)
+- [verifyUniversalConnectors.saved](<worldview-phase06-check.cjs.md#s-4e912a709836a7a5>) — [scripts/acceptance/worldview-phase06-check.cjs:375](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L375>)
+- [waitSaved](<worldview-phase06-check.cjs.md#s-57c1ef14207530cf>) — [scripts/acceptance/worldview-phase06-check.cjs:396](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L396>)
+- [connectorRoutes](<../../features/worldview/connectors.ts.md#s-aad5a88e48a402a8>) — [scripts/acceptance/worldview-phase06-check.cjs:401](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L401>)
+- [routePoint](<../../features/worldview/connectors.ts.md#s-feb92d4c7072f0da>) — [scripts/acceptance/worldview-phase06-check.cjs:418](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L418>)
+- [exposedConnectionPoint](<worldview-phase06-check.cjs.md#s-40a1b54711659b5e>) — [scripts/acceptance/worldview-phase06-check.cjs:441](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L441>)
+- [hitTestConnectors](<../../features/worldview/connectors.ts.md#s-2c1d529ddfb8853e>) — [scripts/acceptance/worldview-phase06-check.cjs:454](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L454>)
+- [verifyUniversalConnectors.saved](<worldview-phase06-check.cjs.md#s-4e912a709836a7a5>) — [scripts/acceptance/worldview-phase06-check.cjs:466](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L466>)
+- [verifyUniversalConnectors.saved](<worldview-phase06-check.cjs.md#s-4e912a709836a7a5>) — [scripts/acceptance/worldview-phase06-check.cjs:496](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L496>)
+- [verifyUniversalConnectors.saved](<worldview-phase06-check.cjs.md#s-4e912a709836a7a5>) — [scripts/acceptance/worldview-phase06-check.cjs:504](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L504>)
+- [verifyUniversalConnectors.saved](<worldview-phase06-check.cjs.md#s-4e912a709836a7a5>) — [scripts/acceptance/worldview-phase06-check.cjs:528](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L528>)
+- [waitSaved](<worldview-phase06-check.cjs.md#s-57c1ef14207530cf>) — [scripts/acceptance/worldview-phase06-check.cjs:539](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L539>)
+- [verifyUniversalConnectors.saved](<worldview-phase06-check.cjs.md#s-4e912a709836a7a5>) — [scripts/acceptance/worldview-phase06-check.cjs:540](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L540>)
+- [verifyUniversalConnectors.saved](<worldview-phase06-check.cjs.md#s-4e912a709836a7a5>) — [scripts/acceptance/worldview-phase06-check.cjs:554](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L554>)
+- [waitSaved](<worldview-phase06-check.cjs.md#s-57c1ef14207530cf>) — [scripts/acceptance/worldview-phase06-check.cjs:563](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L563>)
+- [verifyUniversalConnectors.saved](<worldview-phase06-check.cjs.md#s-4e912a709836a7a5>) — [scripts/acceptance/worldview-phase06-check.cjs:565](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L565>)
+- [waitSaved](<worldview-phase06-check.cjs.md#s-57c1ef14207530cf>) — [scripts/acceptance/worldview-phase06-check.cjs:583](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L583>)
+- [verifyUniversalConnectors.saved](<worldview-phase06-check.cjs.md#s-4e912a709836a7a5>) — [scripts/acceptance/worldview-phase06-check.cjs:585](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L585>)
 
 **Called by (statically resolved):**
 
 - [main](<electron-worldview-smoke.cjs.md#s-7e5acd9c14250a68>) — [scripts/acceptance/electron-worldview-smoke.cjs:1199](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L1199>)
 
-Unresolved / external call sites: 259.
+Unresolved / external call sites: 256.
 
 - console.log — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:58](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L58>)
 - createChip — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:59](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L59>)
@@ -379,7 +381,7 @@ Unresolved / external call sites: 259.
 - entities.find — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:64](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L64>)
 - page.evaluate — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:65](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L65>)
 - page.reload — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:82](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L82>)
-- 251 additional sites in [symbol-index.json](<../../../symbol-index.json>).
+- 248 additional sites in [symbol-index.json](<../../../symbol-index.json>).
 
 **Related tests / acceptance harnesses:**
 
@@ -488,13 +490,13 @@ Unresolved / external call sites: 3.
 
 - [scripts/acceptance/electron-worldview-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L10>) — file-import-only; coverage not established.
 
-<a id="s-7d26b7cdf9c80f34"></a>
+<a id="s-b44402c4ab3fd544"></a>
 
 ## verifyUniversalConnectors.anchor
 
-[scripts/acceptance/worldview-phase06-check.cjs:98](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L98>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/worldview-phase06-check.cjs:96](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L96>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
-Computes the exact anchor in the default camera for synthetic entities at known world coordinates.
+Computes the exact semantic port position in the default camera.
 
 Purpose evidence: jsdoc.
 
@@ -513,25 +515,25 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [verifyUniversalConnectors.connect](<worldview-phase06-check.cjs.md#s-1f8d324246f68dc2>) — [scripts/acceptance/worldview-phase06-check.cjs:107](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L107>)
-- [verifyUniversalConnectors.connect](<worldview-phase06-check.cjs.md#s-1f8d324246f68dc2>) — [scripts/acceptance/worldview-phase06-check.cjs:108](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L108>)
+- [verifyUniversalConnectors.connect](<worldview-phase06-check.cjs.md#s-d44ea508be41b83c>) — [scripts/acceptance/worldview-phase06-check.cjs:105](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L105>)
+- [verifyUniversalConnectors.connect](<worldview-phase06-check.cjs.md#s-d44ea508be41b83c>) — [scripts/acceptance/worldview-phase06-check.cjs:106](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L106>)
 
 Unresolved / external call sites: 0.
 
 
 **Related tests / acceptance harnesses:**
 
-- [scripts/acceptance/worldview-phase06-check.cjs:107](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L107>) — static-call-site; coverage not established.
-- [scripts/acceptance/worldview-phase06-check.cjs:108](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L108>) — static-call-site; coverage not established.
+- [scripts/acceptance/worldview-phase06-check.cjs:105](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L105>) — static-call-site; coverage not established.
+- [scripts/acceptance/worldview-phase06-check.cjs:106](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L106>) — static-call-site; coverage not established.
 - [scripts/acceptance/electron-worldview-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L10>) — file-import-only; coverage not established.
 
-<a id="s-1f8d324246f68dc2"></a>
+<a id="s-d44ea508be41b83c"></a>
 
 ## verifyUniversalConnectors.connect
 
-[scripts/acceptance/worldview-phase06-check.cjs:106](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L106>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/worldview-phase06-check.cjs:104](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L104>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
-Drags freely from any occupied/unoccupied origin to the specified destination port.
+Drags from one Entity's output to another Entity's input.
 
 Purpose evidence: jsdoc.
 
@@ -540,43 +542,107 @@ Lexical owner: [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
 | from | any | compiler-inferred | required |
-| fromPort | any | compiler-inferred | required |
 | to | any | compiler-inferred | required |
-| toPort | any | compiler-inferred | required |
 
 Returns: any (compiler-inferred). Implementation present.
 
 **Calls (statically resolved):**
 
-- [verifyUniversalConnectors.anchor](<worldview-phase06-check.cjs.md#s-7d26b7cdf9c80f34>) — [scripts/acceptance/worldview-phase06-check.cjs:107](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L107>)
-- [verifyUniversalConnectors.anchor](<worldview-phase06-check.cjs.md#s-7d26b7cdf9c80f34>) — [scripts/acceptance/worldview-phase06-check.cjs:108](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L108>)
+- [verifyUniversalConnectors.anchor](<worldview-phase06-check.cjs.md#s-b44402c4ab3fd544>) — [scripts/acceptance/worldview-phase06-check.cjs:105](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L105>)
+- [verifyUniversalConnectors.anchor](<worldview-phase06-check.cjs.md#s-b44402c4ab3fd544>) — [scripts/acceptance/worldview-phase06-check.cjs:106](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L106>)
 
 **Called by (statically resolved):**
 
+- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:117](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L117>)
 - [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:119](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L119>)
-- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:121](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L121>)
-- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:141](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L141>)
+- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:135](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L135>)
 
 Unresolved / external call sites: 5.
 
+- page.mouse.move — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:107](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L107>)
+- page.mouse.down — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:108](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L108>)
 - page.mouse.move — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:109](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L109>)
-- page.mouse.down — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:110](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L110>)
-- page.mouse.move — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:111](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L111>)
-- page.mouse.move — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:112](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L112>)
-- page.mouse.up — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:113](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L113>)
+- page.mouse.move — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:110](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L110>)
+- page.mouse.up — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:111](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L111>)
 
 **Related tests / acceptance harnesses:**
 
+- [scripts/acceptance/worldview-phase06-check.cjs:117](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L117>) — static-call-site; coverage not established.
 - [scripts/acceptance/worldview-phase06-check.cjs:119](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L119>) — static-call-site; coverage not established.
-- [scripts/acceptance/worldview-phase06-check.cjs:121](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L121>) — static-call-site; coverage not established.
-- [scripts/acceptance/worldview-phase06-check.cjs:141](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L141>) — static-call-site; coverage not established.
+- [scripts/acceptance/worldview-phase06-check.cjs:135](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L135>) — static-call-site; coverage not established.
 - [scripts/acceptance/electron-worldview-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L10>) — file-import-only; coverage not established.
 
-<a id="s-dae0efe2b21a24a7"></a>
+<a id="s-9587de579310bbcc"></a>
+
+## verifyUniversalConnectors.&lt;anonymous@130:34&gt;
+
+[scripts/acceptance/worldview-phase06-check.cjs:130](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L130>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| (none) | — | source syntax | — |
+
+Returns: {} (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+- [scripts/acceptance/electron-worldview-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L10>) — file-import-only; coverage not established.
+
+<a id="s-50ce71452c54030f"></a>
+
+## verifyUniversalConnectors.&lt;anonymous@131:34&gt;
+
+[scripts/acceptance/worldview-phase06-check.cjs:131](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L131>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| (none) | — | source syntax | — |
+
+Returns: {} (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+- [scripts/acceptance/electron-worldview-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L10>) — file-import-only; coverage not established.
+
+<a id="s-4e912a709836a7a5"></a>
 
 ## verifyUniversalConnectors.saved
 
-[scripts/acceptance/worldview-phase06-check.cjs:172](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L172>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/worldview-phase06-check.cjs:166](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L166>) · FunctionDeclaration · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 Reads actual persisted records through the guarded desktop boundary.
 
@@ -596,50 +662,50 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 **Called by (statically resolved):**
 
-- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:180](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L180>)
-- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:370](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L370>)
-- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:377](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L377>)
-- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:381](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L381>)
-- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:472](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L472>)
-- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:502](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L502>)
-- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:510](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L510>)
-- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:534](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L534>)
-- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:546](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L546>)
-- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:560](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L560>)
-- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:571](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L571>)
-- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:591](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L591>)
+- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:174](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L174>)
+- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:364](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L364>)
+- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:371](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L371>)
+- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:375](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L375>)
+- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:466](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L466>)
+- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:496](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L496>)
+- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:504](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L504>)
+- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:528](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L528>)
+- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:540](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L540>)
+- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:554](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L554>)
+- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:565](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L565>)
+- [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>) — [scripts/acceptance/worldview-phase06-check.cjs:585](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L585>)
 
 Unresolved / external call sites: 1.
 
-- page.evaluate — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:173](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L173>)
+- page.evaluate — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:167](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L167>)
 
 **Related tests / acceptance harnesses:**
 
-- [scripts/acceptance/worldview-phase06-check.cjs:180](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L180>) — static-call-site; coverage not established.
-- [scripts/acceptance/worldview-phase06-check.cjs:370](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L370>) — static-call-site; coverage not established.
-- [scripts/acceptance/worldview-phase06-check.cjs:377](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L377>) — static-call-site; coverage not established.
-- [scripts/acceptance/worldview-phase06-check.cjs:381](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L381>) — static-call-site; coverage not established.
-- [scripts/acceptance/worldview-phase06-check.cjs:472](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L472>) — static-call-site; coverage not established.
-- [scripts/acceptance/worldview-phase06-check.cjs:502](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L502>) — static-call-site; coverage not established.
-- [scripts/acceptance/worldview-phase06-check.cjs:510](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L510>) — static-call-site; coverage not established.
-- [scripts/acceptance/worldview-phase06-check.cjs:534](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L534>) — static-call-site; coverage not established.
-- [scripts/acceptance/worldview-phase06-check.cjs:546](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L546>) — static-call-site; coverage not established.
-- [scripts/acceptance/worldview-phase06-check.cjs:560](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L560>) — static-call-site; coverage not established.
-- [scripts/acceptance/worldview-phase06-check.cjs:571](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L571>) — static-call-site; coverage not established.
-- [scripts/acceptance/worldview-phase06-check.cjs:591](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L591>) — static-call-site; coverage not established.
+- [scripts/acceptance/worldview-phase06-check.cjs:174](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L174>) — static-call-site; coverage not established.
+- [scripts/acceptance/worldview-phase06-check.cjs:364](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L364>) — static-call-site; coverage not established.
+- [scripts/acceptance/worldview-phase06-check.cjs:371](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L371>) — static-call-site; coverage not established.
+- [scripts/acceptance/worldview-phase06-check.cjs:375](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L375>) — static-call-site; coverage not established.
+- [scripts/acceptance/worldview-phase06-check.cjs:466](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L466>) — static-call-site; coverage not established.
+- [scripts/acceptance/worldview-phase06-check.cjs:496](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L496>) — static-call-site; coverage not established.
+- [scripts/acceptance/worldview-phase06-check.cjs:504](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L504>) — static-call-site; coverage not established.
+- [scripts/acceptance/worldview-phase06-check.cjs:528](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L528>) — static-call-site; coverage not established.
+- [scripts/acceptance/worldview-phase06-check.cjs:540](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L540>) — static-call-site; coverage not established.
+- [scripts/acceptance/worldview-phase06-check.cjs:554](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L554>) — static-call-site; coverage not established.
+- [scripts/acceptance/worldview-phase06-check.cjs:565](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L565>) — static-call-site; coverage not established.
+- [scripts/acceptance/worldview-phase06-check.cjs:585](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L585>) — static-call-site; coverage not established.
 - [scripts/acceptance/electron-worldview-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L10>) — file-import-only; coverage not established.
 
-<a id="s-311d937f8b1c4576"></a>
+<a id="s-40a934e0d0d1b822"></a>
 
-## verifyUniversalConnectors.saved.&lt;anonymous@174:7&gt;
+## verifyUniversalConnectors.saved.&lt;anonymous@168:7&gt;
 
-[scripts/acceptance/worldview-phase06-check.cjs:174](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L174>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/worldview-phase06-check.cjs:168](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L168>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyUniversalConnectors.saved](<worldview-phase06-check.cjs.md#s-dae0efe2b21a24a7>).
+Lexical owner: [verifyUniversalConnectors.saved](<worldview-phase06-check.cjs.md#s-4e912a709836a7a5>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -657,17 +723,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- window.orbistryDesktop.worldview.request — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:175](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L175>)
+- window.orbistryDesktop.worldview.request — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:169](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L169>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-worldview-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L10>) — file-import-only; coverage not established.
 
-<a id="s-653d94028a8b3683"></a>
+<a id="s-d137a58a7d19d654"></a>
 
-## verifyUniversalConnectors.&lt;anonymous@190:62&gt;
+## verifyUniversalConnectors.&lt;anonymous@184:62&gt;
 
-[scripts/acceptance/worldview-phase06-check.cjs:190](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L190>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/worldview-phase06-check.cjs:184](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L184>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -691,23 +757,23 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- buttons.find — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:191](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L191>)
+- buttons.find — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:185](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L185>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-worldview-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L10>) — file-import-only; coverage not established.
 
-<a id="s-89071e378243043d"></a>
+<a id="s-ad1ba3e2ea2a7656"></a>
 
-## verifyUniversalConnectors.&lt;anonymous@190:62&gt;.&lt;anonymous@191:34&gt;
+## verifyUniversalConnectors.&lt;anonymous@184:62&gt;.&lt;anonymous@185:34&gt;
 
-[scripts/acceptance/worldview-phase06-check.cjs:191](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L191>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/worldview-phase06-check.cjs:185](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L185>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
 Purpose evidence: undocumented.
 
-Lexical owner: [verifyUniversalConnectors.&lt;anonymous@190:62&gt;](<worldview-phase06-check.cjs.md#s-653d94028a8b3683>).
+Lexical owner: [verifyUniversalConnectors.&lt;anonymous@184:62&gt;](<worldview-phase06-check.cjs.md#s-d137a58a7d19d654>).
 
 | Parameter | Contract | Evidence | Optional / rest |
 | --- | --- | --- | --- |
@@ -725,19 +791,19 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 3.
 
-- button.getBoundingClientRect — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:192](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L192>)
-- document .elementFromPoint( bounds.x + bounds.width / 2, bounds.y + bounds.height / 2, ) ?.closest — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:194](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L194>)
-- document .elementFromPoint — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:194](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L194>)
+- button.getBoundingClientRect — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:186](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L186>)
+- document .elementFromPoint( bounds.x + bounds.width / 2, bounds.y + bounds.height / 2, ) ?.closest — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:188](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L188>)
+- document .elementFromPoint — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:188](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L188>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-worldview-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L10>) — file-import-only; coverage not established.
 
-<a id="s-fbed95d99419a3bc"></a>
+<a id="s-415b13085cec8c20"></a>
 
-## verifyUniversalConnectors.&lt;anonymous@214:31&gt;
+## verifyUniversalConnectors.&lt;anonymous@208:31&gt;
 
-[scripts/acceptance/worldview-phase06-check.cjs:214](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L214>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/worldview-phase06-check.cjs:208](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L208>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -761,17 +827,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- getComputedStyle — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:214](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L214>)
+- getComputedStyle — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:208](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L208>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-worldview-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L10>) — file-import-only; coverage not established.
 
-<a id="s-a0c8f164b6768d9f"></a>
+<a id="s-427449a7c0f53304"></a>
 
-## verifyUniversalConnectors.&lt;anonymous@224:31&gt;
+## verifyUniversalConnectors.&lt;anonymous@218:31&gt;
 
-[scripts/acceptance/worldview-phase06-check.cjs:224](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L224>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/worldview-phase06-check.cjs:218](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L218>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -795,17 +861,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- getComputedStyle — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:224](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L224>)
+- getComputedStyle — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:218](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L218>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-worldview-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L10>) — file-import-only; coverage not established.
 
-<a id="s-7ccfefe8dbbfcf34"></a>
+<a id="s-97324e1e7960c055"></a>
 
-## verifyUniversalConnectors.&lt;anonymous@231:33&gt;
+## verifyUniversalConnectors.&lt;anonymous@225:33&gt;
 
-[scripts/acceptance/worldview-phase06-check.cjs:231](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L231>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/worldview-phase06-check.cjs:225](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L225>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -829,17 +895,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- getComputedStyle — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:231](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L231>)
+- getComputedStyle — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:225](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L225>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-worldview-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L10>) — file-import-only; coverage not established.
 
-<a id="s-6527627afbb73e92"></a>
+<a id="s-3fdc57a4d7ff727c"></a>
 
-## verifyUniversalConnectors.&lt;anonymous@269:33&gt;
+## verifyUniversalConnectors.&lt;anonymous@263:33&gt;
 
-[scripts/acceptance/worldview-phase06-check.cjs:269](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L269>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/worldview-phase06-check.cjs:263](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L263>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -863,17 +929,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- getComputedStyle — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:269](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L269>)
+- getComputedStyle — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:263](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L263>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-worldview-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L10>) — file-import-only; coverage not established.
 
-<a id="s-216eab64be4e99f4"></a>
+<a id="s-932d9a986da0971a"></a>
 
-## verifyUniversalConnectors.&lt;anonymous@274:31&gt;
+## verifyUniversalConnectors.&lt;anonymous@268:31&gt;
 
-[scripts/acceptance/worldview-phase06-check.cjs:274](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L274>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/worldview-phase06-check.cjs:268](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L268>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -902,11 +968,11 @@ Unresolved / external call sites: 0.
 
 - [scripts/acceptance/electron-worldview-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L10>) — file-import-only; coverage not established.
 
-<a id="s-744b9e2dd3067f79"></a>
+<a id="s-149214bea3505b83"></a>
 
-## verifyUniversalConnectors.&lt;anonymous@282:33&gt;
+## verifyUniversalConnectors.&lt;anonymous@276:33&gt;
 
-[scripts/acceptance/worldview-phase06-check.cjs:282](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L282>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/worldview-phase06-check.cjs:276](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L276>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -930,17 +996,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- getComputedStyle — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:282](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L282>)
+- getComputedStyle — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:276](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L276>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-worldview-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L10>) — file-import-only; coverage not established.
 
-<a id="s-a69e62f4c25a0535"></a>
+<a id="s-bbd9462773a34ffc"></a>
 
-## verifyUniversalConnectors.&lt;anonymous@286:42&gt;
+## verifyUniversalConnectors.&lt;anonymous@280:42&gt;
 
-[scripts/acceptance/worldview-phase06-check.cjs:286](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L286>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/worldview-phase06-check.cjs:280](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L280>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -969,11 +1035,11 @@ Unresolved / external call sites: 0.
 
 - [scripts/acceptance/electron-worldview-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L10>) — file-import-only; coverage not established.
 
-<a id="s-6a7a11b9fe243022"></a>
+<a id="s-fe565afbcad9e57d"></a>
 
-## verifyUniversalConnectors.&lt;anonymous@301:37&gt;
+## verifyUniversalConnectors.&lt;anonymous@295:37&gt;
 
-[scripts/acceptance/worldview-phase06-check.cjs:301](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L301>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/worldview-phase06-check.cjs:295](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L295>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1002,44 +1068,11 @@ Unresolved / external call sites: 0.
 
 - [scripts/acceptance/electron-worldview-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L10>) — file-import-only; coverage not established.
 
-<a id="s-495db95bde652937"></a>
+<a id="s-461180ae87f033d3"></a>
 
-## verifyUniversalConnectors.&lt;anonymous@304:21&gt;
+## verifyUniversalConnectors.&lt;anonymous@298:21&gt;
 
-[scripts/acceptance/worldview-phase06-check.cjs:304](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L304>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
-
-No purpose documentation on this declaration; inspect the linked implementation.
-
-Purpose evidence: undocumented.
-
-Lexical owner: [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>).
-
-| Parameter | Contract | Evidence | Optional / rest |
-| --- | --- | --- | --- |
-| record | any | compiler-inferred | required |
-
-Returns: boolean (compiler-inferred). Implementation present.
-
-**Calls (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-**Called by (statically resolved):**
-
-No resolved sites. This does not prove absence of runtime callers or callees.
-
-Unresolved / external call sites: 0.
-
-
-**Related tests / acceptance harnesses:**
-
-- [scripts/acceptance/electron-worldview-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L10>) — file-import-only; coverage not established.
-
-<a id="s-56d250c4a7b11f27"></a>
-
-## verifyUniversalConnectors.&lt;anonymous@305:27&gt;
-
-[scripts/acceptance/worldview-phase06-check.cjs:305](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L305>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/worldview-phase06-check.cjs:298](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L298>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1068,11 +1101,44 @@ Unresolved / external call sites: 0.
 
 - [scripts/acceptance/electron-worldview-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L10>) — file-import-only; coverage not established.
 
-<a id="s-da8f4bbd10a19b73"></a>
+<a id="s-1d5a11a18450828d"></a>
 
-## verifyUniversalConnectors.&lt;anonymous@323:9&gt;
+## verifyUniversalConnectors.&lt;anonymous@299:27&gt;
 
-[scripts/acceptance/worldview-phase06-check.cjs:323](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L323>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/worldview-phase06-check.cjs:299](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L299>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+
+No purpose documentation on this declaration; inspect the linked implementation.
+
+Purpose evidence: undocumented.
+
+Lexical owner: [verifyUniversalConnectors](<worldview-phase06-check.cjs.md#s-415abacc0c6fdfcd>).
+
+| Parameter | Contract | Evidence | Optional / rest |
+| --- | --- | --- | --- |
+| record | any | compiler-inferred | required |
+
+Returns: boolean (compiler-inferred). Implementation present.
+
+**Calls (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+**Called by (statically resolved):**
+
+No resolved sites. This does not prove absence of runtime callers or callees.
+
+Unresolved / external call sites: 0.
+
+
+**Related tests / acceptance harnesses:**
+
+- [scripts/acceptance/electron-worldview-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L10>) — file-import-only; coverage not established.
+
+<a id="s-4fcd2112fb504449"></a>
+
+## verifyUniversalConnectors.&lt;anonymous@317:9&gt;
+
+[scripts/acceptance/worldview-phase06-check.cjs:317](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L317>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1096,18 +1162,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- Math.abs — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:324](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L324>)
-- Math.abs — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:325](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L325>)
+- Math.abs — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:318](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L318>)
+- Math.abs — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:319](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L319>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-worldview-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L10>) — file-import-only; coverage not established.
 
-<a id="s-5d5b623c3ffd197c"></a>
+<a id="s-484d6169d4c70548"></a>
 
-## verifyUniversalConnectors.&lt;anonymous@368:46&gt;
+## verifyUniversalConnectors.&lt;anonymous@362:46&gt;
 
-[scripts/acceptance/worldview-phase06-check.cjs:368](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L368>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/worldview-phase06-check.cjs:362](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L362>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1136,11 +1202,11 @@ Unresolved / external call sites: 0.
 
 - [scripts/acceptance/electron-worldview-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L10>) — file-import-only; coverage not established.
 
-<a id="s-775618621f6d7624"></a>
+<a id="s-4ebbc95c39c91a3c"></a>
 
-## verifyUniversalConnectors.&lt;anonymous@390:15&gt;
+## verifyUniversalConnectors.&lt;anonymous@384:15&gt;
 
-[scripts/acceptance/worldview-phase06-check.cjs:390](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L390>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/worldview-phase06-check.cjs:384](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L384>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1164,17 +1230,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- button.click — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:390](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L390>)
+- button.click — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:384](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L384>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-worldview-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L10>) — file-import-only; coverage not established.
 
-<a id="s-6ac7805fec0f6e53"></a>
+<a id="s-4bb60797618ba345"></a>
 
-## verifyUniversalConnectors.&lt;anonymous@403:53&gt;
+## verifyUniversalConnectors.&lt;anonymous@397:53&gt;
 
-[scripts/acceptance/worldview-phase06-check.cjs:403](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L403>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/worldview-phase06-check.cjs:397](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L397>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1203,11 +1269,11 @@ Unresolved / external call sites: 0.
 
 - [scripts/acceptance/electron-worldview-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L10>) — file-import-only; coverage not established.
 
-<a id="s-e2b1d3ff6eac959e"></a>
+<a id="s-36b1a1fa3df75baa"></a>
 
-## verifyUniversalConnectors.&lt;anonymous@414:5&gt;
+## verifyUniversalConnectors.&lt;anonymous@408:5&gt;
 
-[scripts/acceptance/worldview-phase06-check.cjs:414](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L414>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/worldview-phase06-check.cjs:408](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L408>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1236,11 +1302,11 @@ Unresolved / external call sites: 0.
 
 - [scripts/acceptance/electron-worldview-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L10>) — file-import-only; coverage not established.
 
-<a id="s-d033454e427bcc62"></a>
+<a id="s-767cbaf0c8631dfb"></a>
 
-## verifyUniversalConnectors.&lt;anonymous@433:7&gt;
+## verifyUniversalConnectors.&lt;anonymous@427:7&gt;
 
-[scripts/acceptance/worldview-phase06-check.cjs:433](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L433>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/worldview-phase06-check.cjs:427](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L427>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1264,18 +1330,18 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- Math.abs — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:434](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L434>)
-- Math.abs — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:438](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L438>)
+- Math.abs — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:428](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L428>)
+- Math.abs — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:432](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L432>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-worldview-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L10>) — file-import-only; coverage not established.
 
-<a id="s-15676edfd1e8e604"></a>
+<a id="s-982340f948f37c54"></a>
 
-## verifyUniversalConnectors.&lt;anonymous@477:5&gt;
+## verifyUniversalConnectors.&lt;anonymous@471:5&gt;
 
-[scripts/acceptance/worldview-phase06-check.cjs:477](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L477>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/worldview-phase06-check.cjs:471](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L471>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1304,11 +1370,11 @@ Unresolved / external call sites: 0.
 
 - [scripts/acceptance/electron-worldview-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L10>) — file-import-only; coverage not established.
 
-<a id="s-8c66cb3ae502a86e"></a>
+<a id="s-8f7a8b1cb5f367b3"></a>
 
-## verifyUniversalConnectors.&lt;anonymous@531:27&gt;
+## verifyUniversalConnectors.&lt;anonymous@525:27&gt;
 
-[scripts/acceptance/worldview-phase06-check.cjs:531](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L531>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/worldview-phase06-check.cjs:525](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L525>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1337,11 +1403,11 @@ Unresolved / external call sites: 0.
 
 - [scripts/acceptance/electron-worldview-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L10>) — file-import-only; coverage not established.
 
-<a id="s-c28ffce8b8014f06"></a>
+<a id="s-370e30d222d5e99d"></a>
 
-## verifyUniversalConnectors.&lt;anonymous@549:15&gt;
+## verifyUniversalConnectors.&lt;anonymous@543:15&gt;
 
-[scripts/acceptance/worldview-phase06-check.cjs:549](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L549>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/worldview-phase06-check.cjs:543](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L543>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1365,17 +1431,17 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 1.
 
-- button.click — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:549](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L549>)
+- button.click — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:543](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L543>)
 
 **Related tests / acceptance harnesses:**
 
 - [scripts/acceptance/electron-worldview-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L10>) — file-import-only; coverage not established.
 
-<a id="s-ba70316998a91bb7"></a>
+<a id="s-ebe2cc86f40fea6e"></a>
 
-## verifyUniversalConnectors.&lt;anonymous@572:21&gt;
+## verifyUniversalConnectors.&lt;anonymous@566:21&gt;
 
-[scripts/acceptance/worldview-phase06-check.cjs:572](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L572>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/worldview-phase06-check.cjs:566](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L566>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1404,11 +1470,11 @@ Unresolved / external call sites: 0.
 
 - [scripts/acceptance/electron-worldview-smoke.cjs:10](<../../../../../../scripts/acceptance/electron-worldview-smoke.cjs#L10>) — file-import-only; coverage not established.
 
-<a id="s-dd12fed2e57c6036"></a>
+<a id="s-aeffe468ddbc7107"></a>
 
-## verifyUniversalConnectors.&lt;anonymous@576:5&gt;
+## verifyUniversalConnectors.&lt;anonymous@570:5&gt;
 
-[scripts/acceptance/worldview-phase06-check.cjs:576](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L576>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
+[scripts/acceptance/worldview-phase06-check.cjs:570](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L570>) · ArrowFunction · tooling · [Development and acceptance tooling](<../../../../modules/tooling.md>)
 
 No purpose documentation on this declaration; inspect the linked implementation.
 
@@ -1432,8 +1498,8 @@ No resolved sites. This does not prove absence of runtime callers or callees.
 
 Unresolved / external call sites: 2.
 
-- bridge.request — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:579](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L579>)
-- bridge.request — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:583](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L583>)
+- bridge.request — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:573](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L573>)
+- bridge.request — external-or-dynamic-dispatch; [scripts/acceptance/worldview-phase06-check.cjs:577](<../../../../../../scripts/acceptance/worldview-phase06-check.cjs#L577>)
 
 **Related tests / acceptance harnesses:**
 

@@ -50,7 +50,7 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:22](<../../../../../../features/worldview/chip-labels.test.cjs#L22>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:25](<../../../../../../features/worldview/connectors.test.cjs#L25>) — file-import-only; coverage not established.
 - [features/worldview/coordinates.test.cjs:14](<../../../../../../features/worldview/coordinates.test.cjs#L14>) — file-import-only; coverage not established.
 
@@ -81,7 +81,7 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:22](<../../../../../../features/worldview/chip-labels.test.cjs#L22>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:25](<../../../../../../features/worldview/connectors.test.cjs#L25>) — file-import-only; coverage not established.
 - [features/worldview/coordinates.test.cjs:14](<../../../../../../features/worldview/coordinates.test.cjs#L14>) — file-import-only; coverage not established.
 
@@ -112,7 +112,7 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:22](<../../../../../../features/worldview/chip-labels.test.cjs#L22>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:25](<../../../../../../features/worldview/connectors.test.cjs#L25>) — file-import-only; coverage not established.
 - [features/worldview/coordinates.test.cjs:14](<../../../../../../features/worldview/coordinates.test.cjs#L14>) — file-import-only; coverage not established.
 
@@ -143,7 +143,7 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:22](<../../../../../../features/worldview/chip-labels.test.cjs#L22>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:25](<../../../../../../features/worldview/connectors.test.cjs#L25>) — file-import-only; coverage not established.
 - [features/worldview/coordinates.test.cjs:14](<../../../../../../features/worldview/coordinates.test.cjs#L14>) — file-import-only; coverage not established.
 
@@ -174,7 +174,7 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:22](<../../../../../../features/worldview/chip-labels.test.cjs#L22>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:25](<../../../../../../features/worldview/connectors.test.cjs#L25>) — file-import-only; coverage not established.
 - [features/worldview/coordinates.test.cjs:14](<../../../../../../features/worldview/coordinates.test.cjs#L14>) — file-import-only; coverage not established.
 
@@ -207,7 +207,7 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:22](<../../../../../../features/worldview/chip-labels.test.cjs#L22>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:25](<../../../../../../features/worldview/connectors.test.cjs#L25>) — file-import-only; coverage not established.
 - [features/worldview/coordinates.test.cjs:14](<../../../../../../features/worldview/coordinates.test.cjs#L14>) — file-import-only; coverage not established.
 
@@ -240,7 +240,7 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:22](<../../../../../../features/worldview/chip-labels.test.cjs#L22>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:25](<../../../../../../features/worldview/connectors.test.cjs#L25>) — file-import-only; coverage not established.
 - [features/worldview/coordinates.test.cjs:14](<../../../../../../features/worldview/coordinates.test.cjs#L14>) — file-import-only; coverage not established.
 
@@ -273,7 +273,7 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:22](<../../../../../../features/worldview/chip-labels.test.cjs#L22>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:25](<../../../../../../features/worldview/connectors.test.cjs#L25>) — file-import-only; coverage not established.
 - [features/worldview/coordinates.test.cjs:14](<../../../../../../features/worldview/coordinates.test.cjs#L14>) — file-import-only; coverage not established.
 
@@ -304,7 +304,7 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:22](<../../../../../../features/worldview/chip-labels.test.cjs#L22>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:25](<../../../../../../features/worldview/connectors.test.cjs#L25>) — file-import-only; coverage not established.
 - [features/worldview/coordinates.test.cjs:14](<../../../../../../features/worldview/coordinates.test.cjs#L14>) — file-import-only; coverage not established.
 
@@ -353,7 +353,7 @@ Unresolved / external call sites: 0.
 - [features/worldview/coordinates.test.cjs:30](<../../../../../../features/worldview/coordinates.test.cjs#L30>) — static-call-site; coverage not established.
 - [features/worldview/coordinates.test.cjs:31](<../../../../../../features/worldview/coordinates.test.cjs#L31>) — static-call-site; coverage not established.
 - [features/worldview/coordinates.test.cjs:37](<../../../../../../features/worldview/coordinates.test.cjs#L37>) — static-call-site; coverage not established.
-- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:22](<../../../../../../features/worldview/chip-labels.test.cjs#L22>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:25](<../../../../../../features/worldview/connectors.test.cjs#L25>) — file-import-only; coverage not established.
 - [features/worldview/coordinates.test.cjs:14](<../../../../../../features/worldview/coordinates.test.cjs#L14>) — file-import-only; coverage not established.
 
@@ -393,7 +393,7 @@ Unresolved / external call sites: 0.
 **Related tests / acceptance harnesses:**
 
 - [features/worldview/coordinates.test.cjs:37](<../../../../../../features/worldview/coordinates.test.cjs#L37>) — static-call-site; coverage not established.
-- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:22](<../../../../../../features/worldview/chip-labels.test.cjs#L22>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:25](<../../../../../../features/worldview/connectors.test.cjs#L25>) — file-import-only; coverage not established.
 - [features/worldview/coordinates.test.cjs:14](<../../../../../../features/worldview/coordinates.test.cjs#L14>) — file-import-only; coverage not established.
 
@@ -426,18 +426,18 @@ Returns: Point (annotation). Implementation present.
 **Called by (statically resolved):**
 
 - [hitTestFileBuilding](<building-renderer.ts.md#s-9df5fe0af1c30539>) — [features/worldview/building-renderer.ts:68](<../../../../../../features/worldview/building-renderer.ts#L68>)
-- [&lt;anonymous@39:95&gt;](<chip-labels.test.cjs.md#s-554d690bc54a95e7>) — [features/worldview/chip-labels.test.cjs:46](<../../../../../../features/worldview/chip-labels.test.cjs#L46>)
-- [&lt;anonymous@62:66&gt;](<chip-labels.test.cjs.md#s-fefc609890b3cde2>) — [features/worldview/chip-labels.test.cjs:80](<../../../../../../features/worldview/chip-labels.test.cjs#L80>)
-- [&lt;anonymous@62:66&gt;](<chip-labels.test.cjs.md#s-fefc609890b3cde2>) — [features/worldview/chip-labels.test.cjs:86](<../../../../../../features/worldview/chip-labels.test.cjs#L86>)
+- [&lt;anonymous@58:66&gt;](<chip-labels.test.cjs.md#s-e0956a45ad668607>) — [features/worldview/chip-labels.test.cjs:76](<../../../../../../features/worldview/chip-labels.test.cjs#L76>)
+- [&lt;anonymous@58:66&gt;](<chip-labels.test.cjs.md#s-e0956a45ad668607>) — [features/worldview/chip-labels.test.cjs:82](<../../../../../../features/worldview/chip-labels.test.cjs#L82>)
 - [chipLabelAnchor](<chip-labels.ts.md#s-d95382b476d6da70>) — [features/worldview/chip-labels.ts:21](<../../../../../../features/worldview/chip-labels.ts#L21>)
 - [chipScreenBuckets](<chip-labels.ts.md#s-62d0ffbc24e3261a>) — [features/worldview/chip-labels.ts:59](<../../../../../../features/worldview/chip-labels.ts#L59>)
 - [chipAgentAnchor](<chip-labels.ts.md#s-099d940751a1951f>) — [features/worldview/chip-labels.ts:99](<../../../../../../features/worldview/chip-labels.ts#L99>)
 - [hitTestWorld](<chip-renderer.ts.md#s-9f8923f1efd018f7>) — [features/worldview/chip-renderer.ts:74](<../../../../../../features/worldview/chip-renderer.ts#L74>)
 - [drawWorldChips](<chip-renderer.ts.md#s-2b109a269a813bfa>) — [features/worldview/chip-renderer.ts:135](<../../../../../../features/worldview/chip-renderer.ts#L135>)
 - [updateConnectorLabels.&lt;anonymous@155:5&gt;](<connector-labels.ts.md#s-b009b1d2c5da04e7>) — [features/worldview/connector-labels.ts:156](<../../../../../../features/worldview/connector-labels.ts#L156>)
-- [portPoint](<connectors.ts.md#s-6903675123075515>) — [features/worldview/connectors.ts:55](<../../../../../../features/worldview/connectors.ts#L55>)
-- [connectorRoutes.&lt;anonymous@120:84&gt;](<connectors.ts.md#s-2ad7b5fa25b21317>) — [features/worldview/connectors.ts:158](<../../../../../../features/worldview/connectors.ts#L158>)
-- [connectorRoutes.&lt;anonymous@120:84&gt;](<connectors.ts.md#s-2ad7b5fa25b21317>) — [features/worldview/connectors.ts:163](<../../../../../../features/worldview/connectors.ts#L163>)
+- [&lt;anonymous@34:71&gt;](<connectors.test.cjs.md#s-3ca20eafb25a7971>) — [features/worldview/connectors.test.cjs:80](<../../../../../../features/worldview/connectors.test.cjs#L80>)
+- [portPoint](<connectors.ts.md#s-32e67ae7c2583ec9>) — [features/worldview/connectors.ts:53](<../../../../../../features/worldview/connectors.ts#L53>)
+- [connectorRoutes.&lt;anonymous@118:84&gt;](<connectors.ts.md#s-42216095fbb947f7>) — [features/worldview/connectors.ts:144](<../../../../../../features/worldview/connectors.ts#L144>)
+- [connectorRoutes.&lt;anonymous@118:84&gt;](<connectors.ts.md#s-42216095fbb947f7>) — [features/worldview/connectors.ts:149](<../../../../../../features/worldview/connectors.ts#L149>)
 - [&lt;anonymous@29:83&gt;](<coordinates.test.cjs.md#s-a6c8fd84398394ec>) — [features/worldview/coordinates.test.cjs:46](<../../../../../../features/worldview/coordinates.test.cjs#L46>)
 - [&lt;anonymous@58:72&gt;](<coordinates.test.cjs.md#s-ecf44f187224b064>) — [features/worldview/coordinates.test.cjs:63](<../../../../../../features/worldview/coordinates.test.cjs#L63>)
 - [&lt;anonymous@58:72&gt;](<coordinates.test.cjs.md#s-ecf44f187224b064>) — [features/worldview/coordinates.test.cjs:71](<../../../../../../features/worldview/coordinates.test.cjs#L71>)
@@ -451,15 +451,15 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/chip-labels.test.cjs:46](<../../../../../../features/worldview/chip-labels.test.cjs#L46>) — static-call-site; coverage not established.
-- [features/worldview/chip-labels.test.cjs:80](<../../../../../../features/worldview/chip-labels.test.cjs#L80>) — static-call-site; coverage not established.
-- [features/worldview/chip-labels.test.cjs:86](<../../../../../../features/worldview/chip-labels.test.cjs#L86>) — static-call-site; coverage not established.
+- [features/worldview/chip-labels.test.cjs:76](<../../../../../../features/worldview/chip-labels.test.cjs#L76>) — static-call-site; coverage not established.
+- [features/worldview/chip-labels.test.cjs:82](<../../../../../../features/worldview/chip-labels.test.cjs#L82>) — static-call-site; coverage not established.
+- [features/worldview/connectors.test.cjs:80](<../../../../../../features/worldview/connectors.test.cjs#L80>) — static-call-site; coverage not established.
 - [features/worldview/coordinates.test.cjs:46](<../../../../../../features/worldview/coordinates.test.cjs#L46>) — static-call-site; coverage not established.
 - [features/worldview/coordinates.test.cjs:63](<../../../../../../features/worldview/coordinates.test.cjs#L63>) — static-call-site; coverage not established.
 - [features/worldview/coordinates.test.cjs:71](<../../../../../../features/worldview/coordinates.test.cjs#L71>) — static-call-site; coverage not established.
 - [features/worldview/coordinates.test.cjs:93](<../../../../../../features/worldview/coordinates.test.cjs#L93>) — static-call-site; coverage not established.
 - [features/worldview/coordinates.test.cjs:104](<../../../../../../features/worldview/coordinates.test.cjs#L104>) — static-call-site; coverage not established.
-- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:22](<../../../../../../features/worldview/chip-labels.test.cjs#L22>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:25](<../../../../../../features/worldview/connectors.test.cjs#L25>) — file-import-only; coverage not established.
 - [features/worldview/coordinates.test.cjs:14](<../../../../../../features/worldview/coordinates.test.cjs#L14>) — file-import-only; coverage not established.
 
@@ -492,8 +492,8 @@ Returns: Point (annotation). Implementation present.
 **Called by (statically resolved):**
 
 - [draggedChipPosition](<chip-renderer.ts.md#s-bd9aa40a9c5f1327>) — [features/worldview/chip-renderer.ts:97](<../../../../../../features/worldview/chip-renderer.ts#L97>)
-- [&lt;anonymous@167:76&gt;](<connectors.test.cjs.md#s-77689194805bf6f3>) — [features/worldview/connectors.test.cjs:217](<../../../../../../features/worldview/connectors.test.cjs#L217>)
-- [&lt;anonymous@167:76&gt;](<connectors.test.cjs.md#s-77689194805bf6f3>) — [features/worldview/connectors.test.cjs:218](<../../../../../../features/worldview/connectors.test.cjs#L218>)
+- [&lt;anonymous@158:76&gt;](<connectors.test.cjs.md#s-b119299ca2b60fee>) — [features/worldview/connectors.test.cjs:208](<../../../../../../features/worldview/connectors.test.cjs#L208>)
+- [&lt;anonymous@158:76&gt;](<connectors.test.cjs.md#s-b119299ca2b60fee>) — [features/worldview/connectors.test.cjs:209](<../../../../../../features/worldview/connectors.test.cjs#L209>)
 - [&lt;anonymous@29:83&gt;](<coordinates.test.cjs.md#s-a6c8fd84398394ec>) — [features/worldview/coordinates.test.cjs:45](<../../../../../../features/worldview/coordinates.test.cjs#L45>)
 - [&lt;anonymous@84:67&gt;](<coordinates.test.cjs.md#s-eb425c317c2c57cc>) — [features/worldview/coordinates.test.cjs:88](<../../../../../../features/worldview/coordinates.test.cjs#L88>)
 - [&lt;anonymous@84:67&gt;](<coordinates.test.cjs.md#s-eb425c317c2c57cc>) — [features/worldview/coordinates.test.cjs:92](<../../../../../../features/worldview/coordinates.test.cjs#L92>)
@@ -504,7 +504,7 @@ Returns: Point (annotation). Implementation present.
 - [visibleWorldBounds](<coordinates.ts.md#s-7136899dfe740341>) — [features/worldview/coordinates.ts:96](<../../../../../../features/worldview/coordinates.ts#L96>)
 - [visibleWorldBounds](<coordinates.ts.md#s-7136899dfe740341>) — [features/worldview/coordinates.ts:97](<../../../../../../features/worldview/coordinates.ts#L97>)
 - [visibleWorldBounds](<coordinates.ts.md#s-7136899dfe740341>) — [features/worldview/coordinates.ts:98](<../../../../../../features/worldview/coordinates.ts#L98>)
-- [WorldView.connectWorldCanvas.startDrag](<worldview.tsx.md#s-8232bd9f09185164>) — [features/worldview/worldview.tsx:552](<../../../../../../features/worldview/worldview.tsx#L552>)
+- [WorldView.connectWorldCanvas.startDrag](<worldview.tsx.md#s-8232bd9f09185164>) — [features/worldview/worldview.tsx:553](<../../../../../../features/worldview/worldview.tsx#L553>)
 - [WorldView.connectWorldCanvas.createChip](<worldview.tsx.md#s-5eca98fe9e1f676c>) — [features/worldview/worldview.tsx:748](<../../../../../../features/worldview/worldview.tsx#L748>)
 
 Unresolved / external call sites: 0.
@@ -512,13 +512,13 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/connectors.test.cjs:217](<../../../../../../features/worldview/connectors.test.cjs#L217>) — static-call-site; coverage not established.
-- [features/worldview/connectors.test.cjs:218](<../../../../../../features/worldview/connectors.test.cjs#L218>) — static-call-site; coverage not established.
+- [features/worldview/connectors.test.cjs:208](<../../../../../../features/worldview/connectors.test.cjs#L208>) — static-call-site; coverage not established.
+- [features/worldview/connectors.test.cjs:209](<../../../../../../features/worldview/connectors.test.cjs#L209>) — static-call-site; coverage not established.
 - [features/worldview/coordinates.test.cjs:45](<../../../../../../features/worldview/coordinates.test.cjs#L45>) — static-call-site; coverage not established.
 - [features/worldview/coordinates.test.cjs:88](<../../../../../../features/worldview/coordinates.test.cjs#L88>) — static-call-site; coverage not established.
 - [features/worldview/coordinates.test.cjs:92](<../../../../../../features/worldview/coordinates.test.cjs#L92>) — static-call-site; coverage not established.
 - [features/worldview/coordinates.test.cjs:115](<../../../../../../features/worldview/coordinates.test.cjs#L115>) — static-call-site; coverage not established.
-- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:22](<../../../../../../features/worldview/chip-labels.test.cjs#L22>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:25](<../../../../../../features/worldview/connectors.test.cjs#L25>) — file-import-only; coverage not established.
 - [features/worldview/coordinates.test.cjs:14](<../../../../../../features/worldview/coordinates.test.cjs#L14>) — file-import-only; coverage not established.
 
@@ -551,7 +551,7 @@ Returns: WorldCamera (annotation). Implementation present.
 
 - [&lt;anonymous@58:72&gt;](<coordinates.test.cjs.md#s-ecf44f187224b064>) — [features/worldview/coordinates.test.cjs:70](<../../../../../../features/worldview/coordinates.test.cjs#L70>)
 - [&lt;anonymous@58:72&gt;](<coordinates.test.cjs.md#s-ecf44f187224b064>) — [features/worldview/coordinates.test.cjs:76](<../../../../../../features/worldview/coordinates.test.cjs#L76>)
-- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-c9cbc6a06e08fe3f>) — [features/worldview/worldview.tsx:642](<../../../../../../features/worldview/worldview.tsx#L642>)
+- [WorldView.connectWorldCanvas.moveDrag](<worldview.tsx.md#s-93026c2bf7149d63>) — [features/worldview/worldview.tsx:642](<../../../../../../features/worldview/worldview.tsx#L642>)
 - [WorldView.connectWorldCanvas.keyControl](<worldview.tsx.md#s-d5810270e0ac232a>) — [features/worldview/worldview.tsx:827](<../../../../../../features/worldview/worldview.tsx#L827>)
 
 Unresolved / external call sites: 0.
@@ -561,7 +561,7 @@ Unresolved / external call sites: 0.
 
 - [features/worldview/coordinates.test.cjs:70](<../../../../../../features/worldview/coordinates.test.cjs#L70>) — static-call-site; coverage not established.
 - [features/worldview/coordinates.test.cjs:76](<../../../../../../features/worldview/coordinates.test.cjs#L76>) — static-call-site; coverage not established.
-- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:22](<../../../../../../features/worldview/chip-labels.test.cjs#L22>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:25](<../../../../../../features/worldview/connectors.test.cjs#L25>) — file-import-only; coverage not established.
 - [features/worldview/coordinates.test.cjs:14](<../../../../../../features/worldview/coordinates.test.cjs#L14>) — file-import-only; coverage not established.
 
@@ -607,7 +607,7 @@ Unresolved / external call sites: 2.
 **Related tests / acceptance harnesses:**
 
 - [features/worldview/coordinates.test.cjs:90](<../../../../../../features/worldview/coordinates.test.cjs#L90>) — static-call-site; coverage not established.
-- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:22](<../../../../../../features/worldview/chip-labels.test.cjs#L22>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:25](<../../../../../../features/worldview/connectors.test.cjs#L25>) — file-import-only; coverage not established.
 - [features/worldview/coordinates.test.cjs:14](<../../../../../../features/worldview/coordinates.test.cjs#L14>) — file-import-only; coverage not established.
 
@@ -659,7 +659,7 @@ Unresolved / external call sites: 12.
 **Related tests / acceptance harnesses:**
 
 - [features/worldview/coordinates.test.cjs:108](<../../../../../../features/worldview/coordinates.test.cjs#L108>) — static-call-site; coverage not established.
-- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:22](<../../../../../../features/worldview/chip-labels.test.cjs#L22>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:25](<../../../../../../features/worldview/connectors.test.cjs#L25>) — file-import-only; coverage not established.
 - [features/worldview/coordinates.test.cjs:14](<../../../../../../features/worldview/coordinates.test.cjs#L14>) — file-import-only; coverage not established.
 
@@ -694,7 +694,7 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:22](<../../../../../../features/worldview/chip-labels.test.cjs#L22>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:25](<../../../../../../features/worldview/connectors.test.cjs#L25>) — file-import-only; coverage not established.
 - [features/worldview/coordinates.test.cjs:14](<../../../../../../features/worldview/coordinates.test.cjs#L14>) — file-import-only; coverage not established.
 
@@ -729,7 +729,7 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:22](<../../../../../../features/worldview/chip-labels.test.cjs#L22>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:25](<../../../../../../features/worldview/connectors.test.cjs#L25>) — file-import-only; coverage not established.
 - [features/worldview/coordinates.test.cjs:14](<../../../../../../features/worldview/coordinates.test.cjs#L14>) — file-import-only; coverage not established.
 
@@ -764,7 +764,7 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:22](<../../../../../../features/worldview/chip-labels.test.cjs#L22>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:25](<../../../../../../features/worldview/connectors.test.cjs#L25>) — file-import-only; coverage not established.
 - [features/worldview/coordinates.test.cjs:14](<../../../../../../features/worldview/coordinates.test.cjs#L14>) — file-import-only; coverage not established.
 
@@ -799,6 +799,6 @@ Unresolved / external call sites: 0.
 
 **Related tests / acceptance harnesses:**
 
-- [features/worldview/chip-labels.test.cjs:21](<../../../../../../features/worldview/chip-labels.test.cjs#L21>) — file-import-only; coverage not established.
+- [features/worldview/chip-labels.test.cjs:22](<../../../../../../features/worldview/chip-labels.test.cjs#L22>) — file-import-only; coverage not established.
 - [features/worldview/connectors.test.cjs:25](<../../../../../../features/worldview/connectors.test.cjs#L25>) — file-import-only; coverage not established.
 - [features/worldview/coordinates.test.cjs:14](<../../../../../../features/worldview/coordinates.test.cjs#L14>) — file-import-only; coverage not established.
