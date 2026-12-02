@@ -101,4 +101,20 @@ async function resolveKnowledgeSource(rootPath, id, sourceId) {
   return source;
 }
 
-module.exports = { readRecord, resolveKnowledgeSource };
+/** Deletes an entity-specific Knowledge companion safely and idempotently. */
+async function deleteKnowledgeRecord(rootPath, id) {
+  const target = await knowledgePath(rootPath, id);
+  await rejectSymlink(target);
+  try {
+    await fs.unlink(target);
+  } catch (error) {
+    if (error.code === "ENOENT") return;
+    throw error;
+  }
+}
+
+module.exports = {
+  readRecord,
+  resolveKnowledgeSource,
+  deleteKnowledgeRecord,
+};

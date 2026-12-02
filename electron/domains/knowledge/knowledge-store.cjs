@@ -7,9 +7,11 @@ const {
 } = require("../entity/worldview-store.cjs");
 const { readVaultPreview } = require("../universe/vault-service.cjs");
 const { parseKnowledgeIndex } = require("../indexing/knowledge-index.cjs");
+
 const {
   readRecord,
   resolveKnowledgeSource,
+  deleteKnowledgeRecord,
 } = require("./knowledge-source-access.cjs");
 
 /** Returns only logical editor state, excluding filesystem paths and internal serialization fields. */
@@ -103,6 +105,14 @@ async function saveKnowledgeIndex(rootPath, id, draft, revision, apply) {
   });
 }
 
+/** Deletes only an existing Entity's companion Knowledge Index; repeated deletes are safe. */
+async function deleteKnowledgeIndex(rootPath, entityId) {
+  return withWorldViewMutation(rootPath, async function removeIndex() {
+    await readWorldViewChip(rootPath, entityId);
+    await deleteKnowledgeRecord(rootPath, entityId);
+  });
+}
+
 /** Resolves one applied named carousel using stable entity/group IDs. Never processes its sources. */
 async function resolveKnowledgeCarousel(rootPath, id, carouselId) {
   await readWorldViewChip(rootPath, id);
@@ -156,6 +166,7 @@ module.exports = {
   readKnowledgeIndex,
   validateKnowledgeIndex,
   saveKnowledgeIndex,
+  deleteKnowledgeIndex,
   previewKnowledgeSource,
   resolveKnowledgeSource,
   resolveKnowledgeCarousel,

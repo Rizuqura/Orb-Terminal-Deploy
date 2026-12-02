@@ -6,6 +6,10 @@ const {
   WorldViewRepository,
 } = require("../repositories/WorldViewRepository.cjs");
 
+const {
+  deleteKnowledgeIndex,
+} = require("../../knowledge/knowledge-store.cjs");
+
 /** Coordinates WorldView invariants with trusted host authorization and compatible persistence. Never invokes knowledge readers or inference. */
 class WorldViewService {
   /** Host supplies authority; absent/false/truthy non-boolean admission denies. Context must be constructed by trusted backend code. */
@@ -49,17 +53,26 @@ class WorldViewService {
     await this.permit(context, "save", [chip.id]);
     return this.repository.saveChip(context.root, chip);
   }
+
   /** Removes membership via the existing deletion boundary. Physical dangling connections remain readable for legacy compatibility; no source is deleted. */
   async removeEntity(context, entityId) {
     identifier.parse(entityId);
     await this.permit(context, "remove", [entityId]);
+
     const { world } = await this.repository.read(context.root, {
       metadataOnly: true,
     });
+
     world.removeEntity(entityId);
+
     await this.permit(context, "remove", [entityId]);
+
+    // Remove the companion index before deleting the Entity that owns it.
+    await deleteKnowledgeIndex(context.root, entityId);
+
     return this.repository.deleteChip(context.root, entityId);
   }
+
   /** Validates logical endpoints and membership before compatible, queued creation. Exact retries are still accepted by storage. */
   async createConnection(context, record) {
     const value = Connection.fromLegacy(record),

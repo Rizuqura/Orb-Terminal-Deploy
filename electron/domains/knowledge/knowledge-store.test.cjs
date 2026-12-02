@@ -8,6 +8,7 @@ const {
   readKnowledgeIndex,
   validateKnowledgeIndex,
   saveKnowledgeIndex,
+  deleteKnowledgeIndex,
   previewKnowledgeSource,
 } = require("./knowledge-store.cjs");
 const {
@@ -290,5 +291,39 @@ test("knowledge metadata concurrency, corruption, and entity boundaries fail exp
       /frontmatter/,
     );
     assert.equal(await fs.readFile(target, "utf8"), "corrupt document");
+  });
+});
+
+/** Deletes only the Entity's Knowledge companion and keeps the Entity and Vault source intact. */
+test("deleting a Knowledge Index is scoped to an existing Entity and is idempotent", async () => {
+  await withUniverse(async (root, files) => {
+    await saveKnowledgeIndex(
+      root,
+      "tsmc",
+      "# Overview\nsource: notes.md",
+      null,
+      true,
+    );
+    const indexPath = path.join(
+      root,
+      ".wonnyy",
+      "worldview",
+      "knowledge",
+      "tsmc.md",
+    );
+    const sourcePath = path.join(root, "notes.md");
+
+    await deleteKnowledgeIndex(root, "tsmc");
+
+    await assert.rejects(fs.stat(indexPath), { code: "ENOENT" });
+    assert.deepEqual(await readKnowledgeIndex(root, "tsmc"), {
+      draft: "",
+      applied: null,
+      menus: [],
+      revision: null,
+    });
+    assert.equal(await fs.readFile(sourcePath, "utf8"), files["notes.md"]);
+    await deleteKnowledgeIndex(root, "tsmc");
+    await assert.rejects(deleteKnowledgeIndex(root, "missing-entity"));
   });
 });
