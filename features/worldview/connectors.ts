@@ -7,21 +7,21 @@ import {
 } from "./coordinates";
 import type { ChipPreview } from "./chip-renderer";
 
-// IDs describe geometric anchors only. Every anchor accepts every relationship direction.
+// Input sits at the upper-left corner; output sits at the lower-right corner.
 export const PORT_OFFSETS = {
-  north: { x: -1, y: 0 },
-  east: { x: 0, y: -1 },
-  south: { x: 1, y: 0 },
-  west: { x: 0, y: 1 },
+  input: { x: -1, y: 0 },
+  output: { x: 1, y: 0 },
 } as const;
 export type PortId = keyof typeof PORT_OFFSETS;
+type LegacyAnchorId = "north" | "east" | "south" | "west";
 export type PortEndpoint = Readonly<{ entityId: string; portId: PortId }>;
+// Saved connectors retain their legacy geometric anchors; rendering uses PortId instead.
 export type WorldConnector = Readonly<{
   id: string;
   sourceEntityId: string;
-  sourcePortId: PortId;
+  sourcePortId: LegacyAnchorId;
   targetEntityId: string;
-  targetPortId: PortId;
+  targetPortId: LegacyAnchorId;
   name: string;
   definition: string;
   direction: "directed" | "undirected";
@@ -42,7 +42,7 @@ function connectorSeed(id: string): number {
   return seed >>> 0;
 }
 
-/** Projects an anchor using the same world transform and optional live chip preview as the platforms. */
+/** Projects the semantic input/output port using the same transform as the chip. */
 export function portPoint(
   chip: WorldViewChip,
   portId: PortId,
@@ -83,7 +83,7 @@ export function hitTestPort(
   return nearest;
 }
 
-/** Routes independent relationships as identity-seeded cubic curves and coincident-anchor loops. Camera transforms preserve their shapes and exact ports. Pure. */
+/** Routes saved relationships between the current output/input ports with independent identity-seeded curves. Pure. */
 export function connectorRoutes(
   connectors: readonly WorldConnector[],
   chips: readonly WorldViewChip[],
@@ -124,20 +124,8 @@ export function connectorRoutes(
         const source = entities.get(connector.sourceEntityId);
         const target = entities.get(connector.targetEntityId);
         if (!source || !target) return;
-        const start = portPoint(
-          source,
-          connector.sourcePortId,
-          camera,
-          viewport,
-          preview,
-        );
-        const end = portPoint(
-          target,
-          connector.targetPortId,
-          camera,
-          viewport,
-          preview,
-        );
+        const start = portPoint(source, "output", camera, viewport, preview);
+        const end = portPoint(target, "input", camera, viewport, preview);
         const length = Math.hypot(end.x - start.x, end.y - start.y) || 1;
         const orientation = source.id < target.id ? 1 : -1;
         const seed = connectorSeed(connector.id);

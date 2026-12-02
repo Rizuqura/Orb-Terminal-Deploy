@@ -17,6 +17,7 @@ const {
   chipAgentAnchor,
   chipAgentControlClear,
 } = require("./chip-labels.ts");
+const { portPoint } = require("./connectors.ts");
 const { CHIP_THICKNESS } = require("./chips.ts");
 const { worldToScreen, TILE_HEIGHT } = require("./coordinates.ts");
 hooks.deregister();
@@ -36,22 +37,17 @@ test("assignment controls yield to overlapping canvas entities and buildings", (
 });
 
 /** Protects native connector dragging from DOM assignment controls, including minimum zoom and live entity dragging. */
-test("agent assignment controls reserve the south connector handle across camera transforms", () => {
+test("agent assignment controls reserve the output port across camera transforms", () => {
   const chip = { id: "entity", position: { x: -3, y: 2 } };
   const viewport = { width: 1200, height: 800 };
   for (const zoom of [0.25, 0.5, 1, 2, 3]) {
     const camera = { center: { x: 4, y: -2 }, zoom };
     for (const preview of [null, { id: chip.id, position: { x: 8, y: 5 } }]) {
-      const position = preview?.position ?? chip.position;
-      const southPort = worldToScreen(
-        { x: position.x + 1, y: position.y },
-        camera,
-        viewport,
-      );
+      const outputPort = portPoint(chip, "output", camera, viewport, preview);
       const button = chipAgentAnchor(chip, camera, viewport, preview);
-      assert.equal(button.x + 11, southPort.x);
+      assert.equal(button.x + 11, outputPort.x);
       assert.ok(
-        button.y - southPort.y >= 12,
+        button.y - outputPort.y >= 12,
         "button stays outside the connector hit area",
       );
     }

@@ -22,7 +22,7 @@ const {
   hitTestConnectors,
 } = require("./connectors.ts");
 const { connectorLabelLayouts } = require("./connector-labels.ts");
-const { screenToWorld } = require("./coordinates.ts");
+const { screenToWorld, worldToScreen } = require("./coordinates.ts");
 hooks.deregister();
 const chips = [
   { id: "a", position: { x: -4, y: 0 } },
@@ -30,12 +30,13 @@ const chips = [
 ];
 const viewport = { width: 1000, height: 700 };
 
-/** Verifies all anchor combinations, distinct shared-port lanes, movement/zoom transforms and crossing selection. */
-test("universal anchors retain exact geometry and independent overlapping selection", () => {
+/** Verifies two visible ports, legacy-anchor compatibility, lane separation and crossing selection. */
+test("input and output ports retain their positions and legacy connections remain readable", () => {
   const camera = { center: { x: 0, y: 0 }, zoom: 1 };
+  const legacyPortIds = ["north", "east", "south", "west"];
   const connectors = [];
-  for (const sourcePortId of Object.keys(PORT_OFFSETS))
-    for (const targetPortId of Object.keys(PORT_OFFSETS)) {
+  for (const sourcePortId of legacyPortIds)
+    for (const targetPortId of legacyPortIds) {
       connectors.push({
         id: `${sourcePortId}-${targetPortId}`,
         sourceEntityId: "a",
@@ -61,22 +62,11 @@ test("universal anchors retain exact geometry and independent overlapping select
     for (const route of routes) {
       assert.deepEqual(
         route.start,
-        portPoint(
-          chips[0],
-          route.connector.sourcePortId,
-          activeCamera,
-          viewport,
-          preview,
-        ),
+        portPoint(chips[0], "output", activeCamera, viewport, preview),
       );
       assert.deepEqual(
         route.end,
-        portPoint(
-          chips[1],
-          route.connector.targetPortId,
-          activeCamera,
-          viewport,
-        ),
+        portPoint(chips[1], "input", activeCamera, viewport),
       );
       assert.ok(
         hitTestConnectors(routePoint(route, 0.5), routes).some(
@@ -93,6 +83,14 @@ test("universal anchors retain exact geometry and independent overlapping select
       5,
     );
   }
+  assert.deepEqual(Object.keys(PORT_OFFSETS), ["input", "output"]);
+  const center = worldToScreen(chips[0].position, camera, viewport);
+  const input = portPoint(chips[0], "input", camera, viewport);
+  const output = portPoint(chips[0], "output", camera, viewport);
+  assert.ok(input.x < center.x);
+  assert.ok(input.y < center.y);
+  assert.ok(output.x > center.x);
+  assert.ok(output.y > center.y);
   for (const portId of Object.keys(PORT_OFFSETS)) {
     const point = portPoint(chips[0], portId, camera, viewport);
     assert.deepEqual(hitTestPort(point, chips, camera, viewport), {

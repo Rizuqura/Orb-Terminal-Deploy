@@ -479,6 +479,7 @@ export function WorldView({
       const start = localPoint(event);
       const port = visiblePort(start);
       if (port) {
+        if (port.portId !== "output") return;
         selectChip(null);
         connectionDrag = {
           pointerId: event.pointerId,
@@ -575,15 +576,14 @@ export function WorldView({
       if (connectionDrag) {
         if (connectionDrag.pointerId !== event.pointerId) return;
         connectionDrag.point = point;
-        connectionDrag.target = visiblePort(
-          point,
-          connectionDrag.origin.entityId,
-        );
+        const target = visiblePort(point, connectionDrag.origin.entityId);
+        connectionDrag.target = target?.portId === "input" ? target : null;
         schedulePaint();
         return;
       }
       if (!drag) {
-        canvas!.style.cursor = visiblePort(point) ? "crosshair" : "";
+        canvas!.style.cursor =
+          visiblePort(point)?.portId === "output" ? "crosshair" : "";
         const hit = hitTestWorld(point, getSessionChips(), camera, viewport);
         const building = hit?.building;
         const target =
@@ -656,9 +656,9 @@ export function WorldView({
         if (finished.target && event?.type === "pointerup")
           setConnectorEndpoints({
             sourceEntityId: finished.origin.entityId,
-            sourcePortId: finished.origin.portId,
+            sourcePortId: "south",
             targetEntityId: finished.target.entityId,
-            targetPortId: finished.target.portId,
+            targetPortId: "north",
           });
         if (canvas!.hasPointerCapture(finished.pointerId))
           canvas!.releasePointerCapture(finished.pointerId);

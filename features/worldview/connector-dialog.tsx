@@ -94,8 +94,7 @@ export function ConnectorDialog({
           {connector ? "Edit Connection" : "Define Relationship"}
         </h2>
         <p>
-          {sourceName} · {endpoints.sourcePortId} → {targetName} ·{" "}
-          {endpoints.targetPortId}
+          {sourceName} · output → {targetName} · input
         </p>
         <label>
           Name

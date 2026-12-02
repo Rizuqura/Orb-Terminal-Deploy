@@ -89,7 +89,7 @@ function chipScreenBuckets(
   return buckets;
 }
 
-/** Anchors the 22px assignment control below the bottom-right side face, reserving the south port's constant-pixel hit area at every zoom level. Pure. */
+/** Anchors the 22px assignment control below the bottom-right side face, reserving the bottom output port's hit area at every zoom level. Pure. */
 export function chipAgentAnchor(
   chip: WorldViewChip,
   camera: WorldCamera,
