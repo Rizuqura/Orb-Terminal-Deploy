@@ -26,29 +26,52 @@ export function ChipDialog({
   onSave,
   onClose,
 }: Readonly<{
+  /** Existing Entity when editing; absent when the parent opens the create flow. */
   chip?: WorldViewChip;
+  /** Parent callback: WorldView routes this draft to its create or update action. */
   onSave: (draft: ChipDraft) => void;
+  /** Parent callback that closes the dialog without itself changing Entity data. */
   onClose: () => void;
 }>) {
+  /** Ref attached to <dialog>; the effect opens it modally and cleanup closes it. */
   const dialogRef = useRef<HTMLDialogElement>(null);
+
+  /** Ref attached to the file input so Remove can clear the browser's selected-file value. */
   const fileInputRef = useRef<HTMLInputElement>(null);
+
+  /** Prevents a second submit while this dialog remains open after the first callback. */
   const submitted = useRef(false);
+
+  /** Token for icon reads; changing it invalidates stale async reads and reads after close. */
   const uploadVersion = useRef(0);
+
+  /** Validation/image error rendered in the form's role=alert message. */
   const [error, setError] = useState("");
+
+  /** Staged PNG data URL used by the preview and included in the draft passed to onSave. */
   const [iconImage, setIconImage] = useState(chip?.iconImage);
+
+  /** Staged color controlled by ColorWheel and read again from the form on submit. */
   const [color, setColor] = useState(chip?.color ?? DEFAULT_CHIP_COLOR);
+
+  /** Disables image selection and submission while readChipIcon decodes the chosen file. */
   const [readingImage, setReadingImage] = useState(false);
+
+  /** Stable Entity ID shown read-only in the form; generated once for a new dialog. */
   const [entityKey, setEntityKey] = useState(chip?.id ?? "");
+
+  /** Controlled Tags input; suggestions and manual edits both update this value. */
   const [tags, setTags] = useState(chip?.tags.join(", ") ?? "");
+
+  /** Status text below Generate tags, explaining whether suggestions were added. */
   const [generationStatus, setGenerationStatus] = useState("");
 
-  /** Opens with focus containment; cleanup invalidates pending image reads and restores prior focus. */
+  /** Opens the dialog, creates a key for a new Entity, and restores focus on unmount. */
   useEffect(function openDialog() {
     const dialog = dialogRef.current!;
     const previous = document.activeElement;
     if (!chip) setEntityKey(crypto.randomUUID());
     dialog.showModal();
-    /** Discards late icon reads and restores focus when creation/editing ends. */
     return function closeDialog() {
       uploadVersion.current += 1;
       dialog.close();
@@ -57,17 +80,25 @@ export function ChipDialog({
     };
   }, []);
 
-  /** Validates the staged key and metadata, then submits once; errors preserve the current draft and suggestions. */
-  function saveChip(event: FormEvent<HTMLFormElement>): void {
+  /** Button action shared by Cancel and native dialog cancellation. */
+  function closeDialog(): void {
+    onClose();
+  }
+
+  /** Submit action for Create Chip / Save Changes; passes the validated draft to the parent. */
+  function handleSubmit(event: FormEvent<HTMLFormElement>): void {
     event.preventDefault();
     if (submitted.current || readingImage || !entityKey) return;
+
     const data = new FormData(event.currentTarget);
     const name = String(data.get("name") ?? "").trim();
     if (!name) {
       setError("Enter a chip name.");
       return;
     }
+
     try {
+      // The parent creates or updates the Entity and queues persistence; this handler does not await disk.
       const validColor = normalizeChipColor(String(data.get("color") ?? ""));
       submitted.current = true;
       onSave({
@@ -79,7 +110,7 @@ export function ChipDialog({
         category: String(data.get("category") ?? "").trim() || undefined,
         tags: parseChipTags(tags),
       });
-      onClose();
+      closeDialog();
     } catch (cause) {
       submitted.current = false;
       setError(
@@ -88,18 +119,19 @@ export function ChipDialog({
     }
   }
 
-  /** Makes Escape discard all staged edits just like Cancel. */
-  function cancelDialog(event: SyntheticEvent<HTMLDialogElement>): void {
+  /** Handles native dialog cancellation so the parent owns closing it. */
+  function handleDialogCancel(event: SyntheticEvent<HTMLDialogElement>): void {
     event.preventDefault();
-    onClose();
+    closeDialog();
   }
-  /** Clears stale validation feedback while the user edits the form. */
+
+  /** Clears a displayed validation error when the user edits the form. */
   function clearError(): void {
     if (error) setError("");
   }
 
-  /** Adds local suggestions from the current form and assigned filename metadata; writes stay staged until Save/Create. */
-  function generateTags(event: MouseEvent<HTMLButtonElement>): void {
+  /** Generate tags button: updates the editable Tags field from form values and assigned filenames. */
+  function handleGenerateTags(event: MouseEvent<HTMLButtonElement>): void {
     const data = new FormData(event.currentTarget.form!);
     const current = parseChipTags(tags);
     const next = suggestChipTags(
@@ -121,18 +153,19 @@ export function ChipDialog({
     );
   }
 
-  /** Keeps generated/manual tags editable and clears stale generation feedback. */
-  function editTags(event: ChangeEvent<HTMLInputElement>): void {
+  /** Tags input: stores manual edits and clears the previous suggestion status. */
+  function handleTagsChange(event: ChangeEvent<HTMLInputElement>): void {
     setTags(event.target.value);
     setGenerationStatus("");
   }
 
-  /** Decodes the latest chosen image locally; older reads and reads after closing are ignored. */
-  async function uploadIcon(
+  /** Upload icon input: decodes locally and ignores results from stale or canceled reads. */
+  async function handleIconUpload(
     event: ChangeEvent<HTMLInputElement>,
   ): Promise<void> {
     const file = event.target.files?.[0];
     if (!file) return;
+
     const version = ++uploadVersion.current;
     setReadingImage(true);
     setError("");
@@ -149,8 +182,8 @@ export function ChipDialog({
     }
   }
 
-  /** Removes the staged image and resets the native field so the same file can be chosen again. */
-  function removeImage(): void {
+  /** Remove image button: clears preview and input so the same file can be selected again. */
+  function handleRemoveIcon(): void {
     uploadVersion.current += 1;
     setReadingImage(false);
     setIconImage(undefined);
@@ -163,9 +196,9 @@ export function ChipDialog({
       className="worldview-chip-dialog"
       aria-labelledby="chip-dialog-title"
       aria-describedby="chip-session-notice"
-      onCancel={cancelDialog}
+      onCancel={handleDialogCancel}
     >
-      <form onSubmit={saveChip} onInput={clearError}>
+      <form onSubmit={handleSubmit} onInput={clearError}>
         <h2 id="chip-dialog-title">{chip ? "Edit Chip" : "Add Chip"}</h2>
         <p id="chip-session-notice">
           Chips and file assignments are saved in Universe.
@@ -199,7 +232,7 @@ export function ChipDialog({
                 type="file"
                 aria-label="Upload icon"
                 accept="image/png,image/jpeg,image/webp"
-                onChange={uploadIcon}
+                onChange={handleIconUpload}
                 disabled={readingImage}
               />
               <small>PNG, JPEG, WebP · up to 5 MB</small>
@@ -213,13 +246,14 @@ export function ChipDialog({
                 width={40}
                 height={40}
               />
-              <button type="button" onClick={removeImage}>
+              <button type="button" onClick={handleRemoveIcon}>
                 Remove image
               </button>
             </div>
           )}
           {readingImage && <span role="status">Reading icon…</span>}
         </fieldset>
+        {/* ColorWheel emits selected hex values into the state consumed by handleSubmit. */}
         <ColorWheel value={color} onChange={setColor} />
         <div className="worldview-chip-metadata">
           <label>
@@ -237,13 +271,13 @@ export function ChipDialog({
               name="tags"
               maxLength={500}
               value={tags}
-              onChange={editTags}
+              onChange={handleTagsChange}
               placeholder="Separate tags with commas"
             />
           </label>
         </div>
         <div className="worldview-tag-generation">
-          <button type="button" onClick={generateTags}>
+          <button type="button" onClick={handleGenerateTags}>
             Generate tags
           </button>
           <small>Uses the name, category and assigned filenames.</small>
@@ -255,7 +289,7 @@ export function ChipDialog({
           </p>
         )}
         <div className="worldview-dialog-actions">
-          <button type="button" onClick={onClose}>
+          <button type="button" onClick={closeDialog}>
             Cancel
           </button>
           <button type="submit" disabled={readingImage || !entityKey}>
